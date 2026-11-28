@@ -173,5 +173,48 @@
   ],
   "cardTitle": "Victor Hugo quotes",
   "cardText": "Hoop, liefde en de rust na de storm, uit Les Misérables, de gedichten en de toespraken."
+ },
+ "seneca": {
+  "title": "Seneca quotes en citaten over zware tijden, piekeren en de lange termijn",
+  "description": "Seneca quotes uit de Brieven aan Lucilius en zijn dialogen, in eenvoudige woorden: over zware tijden, over laat beginnen, over piekeren, over jezelf aardig vinden, over de mensen van wie je houdt, over het moment zelf en over de lange termijn. Bij elke quote staat uit welk werk hij komt.",
+  "ogTitle": "Seneca quotes in eenvoudige woorden",
+  "ogDesc": "Zinnen uit de Brieven aan Lucilius en de dialogen, geordend naar waar je ze voor nodig hebt.",
+  "heroAlt": "Een zee van wolken onder een richel in de bergen bij zonsopgang",
+  "h1": "Seneca quotes",
+  "lede": "Seneca schreef in zijn laatste jaren brieven aan een jongere vriend over hoe je goed leeft en standvastig blijft. Dit zijn zinnen uit die brieven en uit zijn dialogen, in eenvoudige woorden, geordend naar waar je ze voor nodig hebt.",
+  "keywords": "seneca quotes, seneca citaten, seneca spreuken, stoïcijnse quotes, stoïcijnse citaten, brieven aan lucilius, over de kortheid van het leven",
+  "aboutH": "Wie Seneca was",
+  "about": [
+   "Lucius Annaeus Seneca was een Romeinse stoïcijnse filosoof, schrijver en staatsman. Hij werd rond 4 v.Chr. geboren in Córdoba, in het huidige Spanje, en woonde het grootste deel van zijn leven in Rome, waar hij leraar en later adviseur van keizer Nero was. Hij stierf in 65 n.Chr.",
+   "Zijn geliefdste werk zijn de <em>Brieven aan Lucilius</em>, 124 bemoedigende brieven aan een vriend. Hij schreef ook dialogen zoals <em>Over de kortheid van het leven</em>, <em>Over gemoedsrust</em> en <em>Over het gelukkige leven</em>, en een lang boek, <em>Over weldaden</em>."
+  ],
+  "sourceH": "Waar deze zinnen vandaan komen",
+  "source": "Elke zin is in eenvoudig, hedendaags Engels gezet vanuit vertalingen uit het publieke domein: de <em>Brieven aan Lucilius</em> van Richard M. Gummere (1917 tot 1925), en de dialogen (<em>Minor Dialogues</em>, 1889) en <em>Over weldaden</em> (1887) van Aubrey Stewart. Een aantal beroemde Seneca quotes op internet is de formulering van moderne vertalingen, en sommige zijn helemaal niet van hem. Deze blijven dicht bij wat de oude vertalers op de pagina vonden.",
+  "sourceTranslated": "Elke zin werd eerst in eenvoudig, hedendaags Engels gezet vanuit vertalingen uit het publieke domein: de <em>Brieven aan Lucilius</em> van Richard M. Gummere (1917 tot 1925), en de dialogen (<em>Minor Dialogues</em>, 1889) en <em>Over weldaden</em> (1887) van Aubrey Stewart. Daarna werd hij vanuit dat Engels vertaald. Een aantal beroemde Seneca quotes op internet is de formulering van moderne vertalingen, en sommige zijn helemaal niet van hem. Deze blijven dicht bij wat de oude vertalers op de pagina vonden.",
+  "sections": {
+   "youve-done-harder-things": "Seneca's favoriete beeld voor zware tijden is de boom in de wind: juist de windstoten zetten zijn wortels vast.",
+   "youre-allowed-to-be-a-beginner": "Voor iedereen die ergens aan begint, of opnieuw begint, later dan gehoopt.",
+   "when-the-worry-wont-sit-down": "Over bijna niets schreef hij zoveel als over piekeren. Het meeste komt hierop neer: van dichtbij is het meestal kleiner.",
+   "like-yourself-today": "Zinnen voor een dag waarop je streng voor jezelf bent geweest.",
+   "love-your-people": "Over vrienden en de mensen van wie je houdt, van iemand die 124 brieven aan één vriend schreef.",
+   "come-back-to-right-now": "Zijn beroemdste advies: houd vast aan vandaag, want dat is het deel dat je echt hebt.",
+   "the-long-view": "Over wachten, over seizoenen, en over het geluk dat zich bedenkt."
+  },
+  "faq": [
+   {
+    "q": "Wat is een goede Seneca quote om mee te beginnen?",
+    "a": "“{q:dc988ee5}” is er een die veel mensen bewaren. Voor iets korters: probeer “{q:9da1889e}”"
+   },
+   {
+    "q": "Zei Seneca “Geluk is wat er gebeurt als voorbereiding en kans elkaar ontmoeten”?",
+    "a": "Nee. Die zin staat niet in de geschriften van Seneca, al wordt hij hem vaak toegeschreven. Elke zin op deze pagina komt uit zijn <em>Brieven</em> of zijn dialogen, en onder elke zin staat het werk."
+   },
+   {
+    "q": "Kan ik een Seneca quote op mijn telefoon zetten?",
+    "a": "Ja. Onder elke zin zet “Maak er een achtergrond van” hem gratis op een afbeelding voor je toegangsscherm, en met “Verstuur hem in een envelop” stuur je hem naar iemand. Dailies, de app waar deze site bij hoort, zet elke dag een nieuwe zin op je toegangsscherm."
+   }
+  ],
+  "cardTitle": "Seneca quotes",
+  "cardText": "De brieven van een stoïcijn aan een vriend, over zware tijden, piekeren en de lange termijn."
  }
 }

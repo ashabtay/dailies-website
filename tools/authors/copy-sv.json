@@ -173,5 +173,48 @@
   ],
   "cardTitle": "Victor Hugo citat",
   "cardText": "Hopp, kärlek och lugnet efter stormen, ur Samhällets olycksbarn, dikterna och talen."
+ },
+ "seneca": {
+  "title": "Seneca citat om tunga tider, oro och det långa perspektivet",
+  "description": "Seneca citat ur Brev till Lucilius och hans dialoger, med enkla ord: om tunga tider, om att börja sent, om oro, om att tycka om dig själv, om människorna du älskar, om stunden just nu och om det långa perspektivet. Vid varje citat står verket det kommer från.",
+  "ogTitle": "Seneca citat med enkla ord",
+  "ogDesc": "Rader ur Brev till Lucilius och dialogerna, ordnade efter vad du kan behöva dem till.",
+  "heroAlt": "Ett hav av moln nedanför en bergsavsats i gryningen",
+  "h1": "Seneca citat",
+  "lede": "Seneca ägnade sina sista år åt att skriva brev till en yngre vän om hur man lever väl och förblir stadig. Här är rader ur de breven och ur hans dialoger, med enkla ord, ordnade efter vad du kan behöva dem till.",
+  "keywords": "seneca citat, citat av seneca, seneca citat på svenska, stoiska citat, stoicism citat, brev till lucilius, om livets korthet",
+  "aboutH": "Vem Seneca var",
+  "about": [
+   "Lucius Annaeus Seneca var en romersk stoisk filosof, författare och statsman. Han föddes omkring år 4 f.Kr. i Córdoba i dagens Spanien och levde större delen av sitt liv i Rom, där han var lärare och sedan rådgivare åt kejsar Nero. Han dog år 65 e.Kr.",
+   "Hans mest älskade verk är <em>Brev till Lucilius</em>, 124 uppmuntrande brev till en vän. Han skrev också dialoger som <em>Om livets korthet</em>, <em>Om sinnesro</em> och <em>Om det lyckliga livet</em>, och en lång bok, <em>Om välgärningar</em>."
+  ],
+  "sourceH": "Var raderna kommer ifrån",
+  "source": "Varje rad är återgiven på enkel, nutida engelska utifrån översättningar som är fria från upphovsrätt: Richard M. Gummeres <em>Brev till Lucilius</em> (1917 till 1925), och Aubrey Stewarts översättningar av dialogerna (<em>Minor Dialogues</em>, 1889) och av <em>Om välgärningar</em> (1887). Flera kända Seneca citat på nätet är formuleringar från moderna översättningar, och vissa är inte hans alls. De här håller sig nära det de gamla översättarna fann på sidan.",
+  "sourceTranslated": "Varje rad återgavs först på enkel, nutida engelska utifrån översättningar som är fria från upphovsrätt: Richard M. Gummeres <em>Brev till Lucilius</em> (1917 till 1925), och Aubrey Stewarts översättningar av dialogerna (<em>Minor Dialogues</em>, 1889) och av <em>Om välgärningar</em> (1887). Sedan översattes den från den engelskan. Flera kända Seneca citat på nätet är formuleringar från moderna översättningar, och vissa är inte hans alls. De här håller sig nära det de gamla översättarna fann på sidan.",
+  "sections": {
+   "youve-done-harder-things": "Senecas favoritbild för tunga tider är trädet i vinden: det är vindbyarna som får rötterna att fästa.",
+   "youre-allowed-to-be-a-beginner": "För alla som börjar med något, eller börjar om senare än de hade hoppats.",
+   "when-the-worry-wont-sit-down": "Han skrev mer om oro än om nästan något annat. Det mesta handlar om detta: på nära håll är den oftast mindre.",
+   "like-yourself-today": "Rader att läsa en dag då du har varit hård mot dig själv.",
+   "love-your-people": "Om vänner och människorna du älskar, från någon som skrev 124 brev till en enda vän.",
+   "come-back-to-right-now": "Hans mest kända råd: håll fast vid i dag, för det är den del du faktiskt har.",
+   "the-long-view": "Om att vänta, om årstider och om turen som ändrar sig."
+  },
+  "faq": [
+   {
+    "q": "Vilket Seneca citat är bra att börja med?",
+    "a": "”{q:dc988ee5}” är ett som många sparar. För ett kortare, prova ”{q:9da1889e}”"
+   },
+   {
+    "q": "Sa Seneca ”Tur är när förberedelse möter möjlighet”?",
+    "a": "Nej. Den raden finns inte i Senecas skrifter, även om den ofta tillskrivs honom. Varje rad på den här sidan kommer från hans <em>Brev</em> eller hans dialoger, och verket står under varje rad."
+   },
+   {
+    "q": "Kan jag lägga ett Seneca citat på mobilen?",
+    "a": "Ja. Under varje rad lägger ”Gör den till bakgrundsbild” den på en bild för låsskärmen, gratis, och med ”Skicka den i ett kuvert” skickar du den till någon. Dailies, appen som den här webbplatsen handlar om, lägger en ny rad på din låsskärm varje dag."
+   }
+  ],
+  "cardTitle": "Seneca citat",
+  "cardText": "En stoikers brev till en vän, om tunga tider, oro och det långa perspektivet."
  }
 }

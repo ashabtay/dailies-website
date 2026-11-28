@@ -173,5 +173,48 @@
   ],
   "cardTitle": "Citations de Victor Hugo",
   "cardText": "L’espoir, l’amour et le calme après la tempête, tirés des Misérables, des poèmes et des discours."
+ },
+ "seneca": {
+  "title": "Citations de Sénèque sur les moments durs, l’inquiétude et le temps long",
+  "description": "Des citations de Sénèque tirées des Lettres à Lucilius et de ses dialogues, en mots simples : sur les moments durs, sur le fait de commencer tard, sur l’inquiétude, sur l’estime de soi, sur les gens que tu aimes, sur le moment présent et sur le temps long. Chacune indique l’œuvre dont elle vient.",
+  "ogTitle": "Citations de Sénèque, en mots simples",
+  "ogDesc": "Des citations des Lettres à Lucilius et des dialogues, classées selon le moment où tu pourrais en avoir besoin.",
+  "heroAlt": "Une mer de nuages sous une corniche de montagne à l’aube",
+  "h1": "Citations de Sénèque",
+  "lede": "Sénèque a passé ses dernières années à écrire des lettres à un ami plus jeune sur l’art de bien vivre et de garder son équilibre. Voici des phrases de ces lettres et de ses dialogues, en mots simples, classées selon le moment où tu pourrais en avoir besoin.",
+  "keywords": "citations de sénèque, citation sénèque, citations stoïciennes de sénèque, lettres à lucilius citations, de la brièveté de la vie citations, citations stoïciennes",
+  "aboutH": "Qui était Sénèque",
+  "about": [
+   "Lucius Annaeus Seneca, dit Sénèque, était un philosophe stoïcien, écrivain et homme d’État romain. Il est né à Cordoue, dans l’actuelle Espagne, vers 4 av. J.-C., et a passé la plus grande partie de sa vie à Rome, où il a été le précepteur puis le conseiller de l’empereur Néron. Il est mort en 65 apr. J.-C.",
+   "Son œuvre la plus aimée, ce sont les <em>Lettres à Lucilius</em>, 124 lettres d’encouragement à un ami. Il a aussi écrit des dialogues comme <em>De la brièveté de la vie</em>, <em>De la tranquillité de l’âme</em> et <em>De la vie heureuse</em>, et un long livre, <em>Des bienfaits</em>."
+  ],
+  "sourceH": "D’où viennent ces citations",
+  "source": "Chaque phrase est rendue en anglais simple et actuel à partir de traductions du domaine public : les <em>Moral Letters to Lucilius</em> de Richard M. Gummere (1917 à 1925), ainsi que les <em>Minor Dialogues</em> (1889) et <em>On Benefits</em> (1887) d’Aubrey Stewart. Plusieurs citations de Sénèque célèbres sur Internet reprennent la formulation de traductions modernes, et certaines ne sont pas de lui du tout. Celles-ci restent proches de ce que les anciens traducteurs ont trouvé sur la page.",
+  "sourceTranslated": "Chaque phrase a d’abord été rendue en anglais simple et actuel à partir de traductions du domaine public : les <em>Moral Letters to Lucilius</em> de Richard M. Gummere (1917 à 1925), ainsi que les <em>Minor Dialogues</em> (1889) et <em>On Benefits</em> (1887) d’Aubrey Stewart, puis traduite depuis cet anglais. Plusieurs citations de Sénèque célèbres sur Internet reprennent la formulation de traductions modernes, et certaines ne sont pas de lui du tout. Celles-ci restent proches de ce que les anciens traducteurs ont trouvé sur la page.",
+  "sections": {
+   "youve-done-harder-things": "L’image préférée de Sénèque pour les moments durs, c’est l’arbre dans le vent : ce sont les rafales qui ancrent ses racines.",
+   "youre-allowed-to-be-a-beginner": "Pour qui commence quelque chose, ou recommence plus tard que prévu.",
+   "when-the-worry-wont-sit-down": "Il a écrit sur l’inquiétude plus que sur presque tout le reste. L’essentiel tient en ceci : de près, elle est souvent plus petite.",
+   "like-yourself-today": "Des phrases pour un jour où tu te juges trop durement.",
+   "love-your-people": "Sur les amis et les gens que tu aimes, par quelqu’un qui a écrit 124 lettres à un seul ami.",
+   "come-back-to-right-now": "Son conseil le plus célèbre : accroche-toi à aujourd’hui, parce que c’est la part que tu as vraiment.",
+   "the-long-view": "Sur l’attente, sur les saisons et sur la chance qui change d’avis."
+  },
+  "faq": [
+   {
+    "q": "Par quelle citation de Sénèque commencer ?",
+    "a": "« {q:dc988ee5} » est de celles que beaucoup de gens gardent. Pour une plus courte, essaie « {q:9da1889e} »"
+   },
+   {
+    "q": "Sénèque a-t-il dit « La chance, c’est quand la préparation rencontre l’occasion » ?",
+    "a": "Non. Cette phrase ne figure pas dans les écrits de Sénèque, même si on la lui attribue souvent. Chaque phrase de cette page vient de ses <em>Lettres</em> ou de ses dialogues, et l’œuvre est indiquée sous chacune."
+   },
+   {
+    "q": "Je peux mettre une citation de Sénèque sur mon téléphone ?",
+    "a": "Oui. Sous chaque phrase, « En faire un fond d’écran » la place gratuitement sur une image pour l’écran verrouillé, et « L’envoyer dans une enveloppe » l’envoie à quelqu’un. Dailies, l’app derrière ce site, met une nouvelle phrase sur ton écran verrouillé chaque jour."
+   }
+  ],
+  "cardTitle": "Citations de Sénèque",
+  "cardText": "Les lettres d’un stoïcien à un ami, sur les moments durs, l’inquiétude et le temps long."
  }
 }

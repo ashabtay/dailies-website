@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The author pages: Rumi, Marcus Aurelius, Goethe and Victor Hugo quotes, in every language.
+"""The author pages: Rumi, Marcus Aurelius, Seneca, Goethe and Victor Hugo quotes, in every language.
 
 Each is a quote collection on the blog (/blog/rumi-quotes/ and its
 translations; Marcus Aurelius in every language but English, where the older
@@ -54,6 +54,7 @@ ICON = {
     "marcus-aurelius": '<path d="M4 8.5 12 4l8 4.5M5 8.5h14M7 8.5v10M12 8.5v10M17 8.5v10M4 20h16"/>',
     "goethe": '<path d="M4 20h16"/><path d="M6 20c0-5 3-9 6-12 3 3 6 7 6 12"/><path d="M12 8V4"/>',
     "victor-hugo": '<path d="M3 16c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/><path d="M3 20c2-1.5 4-1.5 6 0s4 1.5 6 0 4-1.5 6 0"/><circle cx="12" cy="8" r="3"/>',
+    "seneca": '<path d="M4 15h16"/><path d="M7 15a5 5 0 0 1 10 0"/><path d="M12 6V4M6.3 8.3 5 7M17.7 8.3 19 7M4 19h16"/>',
 }
 
 

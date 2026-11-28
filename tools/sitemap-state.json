@@ -17,7 +17,7 @@
   },
   "/ar/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "cd582ccc439161dba3a3a972d6513af57ced58b93bb20b23850f19b9e7a71099"
+    "sig": "0380c4041e1d53cf1a15570e5431893a562e7cb51860c6a8e3abaaf841f4e931"
   },
   "/ar/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -118,6 +118,10 @@
   "/ar/blog/rumi-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "12ba9a807ec001c7a314fc249abda3e88ef855f1750ec096928e4ef7d6d01823"
+  },
+  "/ar/blog/seneca-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "6258f518b7e63d0dd46b9abd87720590a2e4b0fef733125b89e97e14609429c6"
   },
   "/ar/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
@@ -309,7 +313,7 @@
   },
   "/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "9128d6a48f9ef2af22e78142a548b737773e5df6f8c3bc2d57d6df15b502a91a"
+    "sig": "b61ab736e1ee7c55a85c48e47d0d648aa1b67c50ffa68038d9f9dab437542270"
   },
   "/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -422,6 +426,10 @@
   "/blog/rumi-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "db3a7866c13da362b5968ae30b974846c00fb8e0e0115b7485e59261ceb02100"
+  },
+  "/blog/seneca-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "ec1d166fb410b24c4a2ab31b69830ad464de5721f8b45b5417bf9ead4e3004b7"
   },
   "/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
@@ -597,7 +605,7 @@
   },
   "/de/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "7f76ca70612aabef4a86590d4407fd42dabcc5c11b872e0436603b9b9af2a6d8"
+    "sig": "7c4598911b4141bed3707843a51ed8cc1248ad73cb315728d0d57426acfe37f8"
   },
   "/de/blog/aufhoeren-zu-gruebeln/": {
     "lastmod": "2026-11-28",
@@ -650,6 +658,10 @@
   "/de/blog/rumi-zitate/": {
     "lastmod": "2026-11-28",
     "sig": "a3687d63a2c187ed48e98cdede843be13b21d6137460401f2b0f8c5287fa9c78"
+  },
+  "/de/blog/seneca-zitate/": {
+    "lastmod": "2026-11-28",
+    "sig": "1aeb982aab063f3c95dafb8ce232e8bb262df6e6ab5b3ca11082814460bb94f1"
   },
   "/de/blog/sich-selbst-motivieren/": {
     "lastmod": "2026-11-28",
@@ -805,7 +817,7 @@
   },
   "/es/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "50a358d2a9f5b7bd8c98b9d1c729196e5d2ff1425051b7664b54d92eb47bff9b"
+    "sig": "07fe0a9737eefe904cea1352c9fa91fdfcdf35d0cf346eac2e12cc102bc65144"
   },
   "/es/blog/afirmaciones-diarias/": {
     "lastmod": "2026-11-28",
@@ -862,6 +874,10 @@
   "/es/blog/frases-de-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "3d6f17f95761ddd44852994c7ba82ac8b065419e23dc7a23be945dc54972d607"
+  },
+  "/es/blog/frases-de-seneca/": {
+    "lastmod": "2026-11-28",
+    "sig": "6d9dabc9ded4f06fd54fe002f48e5eca89351e40c13807a9cd1f5e6c39ba5c41"
   },
   "/es/blog/frases-de-victor-hugo/": {
     "lastmod": "2026-11-28",
@@ -1109,7 +1125,7 @@
   },
   "/fr/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "61f3fbb97b28623bea5addda4ae24f3b1662361d4ff66e3c80f498a44d7bac66"
+    "sig": "928c07f2fcf266ada9ba315ac663804dd1f2272e8b62838fef12d455764cc702"
   },
   "/fr/blog/affirmations-positives-quotidiennes/": {
     "lastmod": "2026-11-28",
@@ -1142,6 +1158,10 @@
   "/fr/blog/citations-de-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "f406ef7b5b437f87293daa8ca6274306fd7db3aeaf54ecf97b2649c0317a43b2"
+  },
+  "/fr/blog/citations-de-seneque/": {
+    "lastmod": "2026-11-28",
+    "sig": "d12d956710376ccddb029d7bf5c9121221a10e9904237509d00acee4ff88d668"
   },
   "/fr/blog/citations-de-victor-hugo/": {
     "lastmod": "2026-11-28",
@@ -1513,7 +1533,7 @@
   },
   "/it/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "3215142ee9f5ba7e324d0958a860a891ed58a0c760a51d5c4232fdec8267d900"
+    "sig": "e82e3dc50e921ee8f49645deaf933d65d23485dcd37785b7055a4750c107b9f2"
   },
   "/it/blog/affermazioni-quotidiane/": {
     "lastmod": "2026-11-28",
@@ -1562,6 +1582,10 @@
   "/it/blog/frasi-di-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "3c234b421dd2d52756e88b951eb0217a1c8dbb916fe31fa9375fe157e986b591"
+  },
+  "/it/blog/frasi-di-seneca/": {
+    "lastmod": "2026-11-28",
+    "sig": "72e119530ec2e8f44d90b4cc8552bb7e55528b27e2034d2e714894c2f3a216ff"
   },
   "/it/blog/frasi-di-victor-hugo/": {
     "lastmod": "2026-11-28",
@@ -1813,7 +1837,7 @@
   },
   "/ja/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "6e7a50e51e34260fc314d84b48db23a2976278e07ed925ad7178b3921645d575"
+    "sig": "8c5c6d65b3ed347f08ba973ca5035f542f3f2e9345cec79188629103769daf20"
   },
   "/ja/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -1914,6 +1938,10 @@
   "/ja/blog/rumi-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "eecd7fb2a4000b821a177c1cf50e5b9f7d196b358d2c4a063c6920e1cb129a0b"
+  },
+  "/ja/blog/seneca-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "c5e0b83fcff0533aee8470c5a97d2229491bfd330c8ce57fb2eebf7d2f2da88c"
   },
   "/ja/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
@@ -2113,7 +2141,7 @@
   },
   "/ko/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "447e331b7720460099b12b79b9022e45dfd77c7d5661e9e638b56bd966333eb8"
+    "sig": "5a9be725db64898332c63e1b969fb48b8900991908886963281469fc17ac5eff"
   },
   "/ko/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -2214,6 +2242,10 @@
   "/ko/blog/rumi-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "4ca36d261b6fc9a41d7676e2eaebd0da0e62d51c44d43c01c9b7ea88409c838c"
+  },
+  "/ko/blog/seneca-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "8381a1384822b51f0d7cd2590ea51f01139ce9b94c7bef4f1150abfd9ab13f2b"
   },
   "/ko/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
@@ -2425,7 +2457,7 @@
   },
   "/nl/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "ffd906765cccb0ad054e5f91a3408c45b5aadfdf38356d909c86d735cd060b3c"
+    "sig": "00fc1135e9bbbcd4c20d237c9d9a2334de7e58ad760d1d6ffa77c587d4bf8138"
   },
   "/nl/blog/dagelijkse-affirmaties/": {
     "lastmod": "2026-11-28",
@@ -2518,6 +2550,10 @@
   "/nl/blog/rumi-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "75bda09d62664113a9d58c88b16416e15166656ed2f1c286eb196d5ef8a90cba"
+  },
+  "/nl/blog/seneca-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "8a85ce302ca1a8800f602d94512510c92d0513c40a6dab1f66e31ccfb06bdfa2"
   },
   "/nl/blog/stoppen-met-piekeren/": {
     "lastmod": "2026-11-28",
@@ -2737,7 +2773,7 @@
   },
   "/pt/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "9bdced089652340343f1b5a8c9d39cca64ba1ad7c11fefc8430203b063ca122b"
+    "sig": "3c0d09161449bacde7cf760b11a4ec297865fc647a4381750767127b41efe316"
   },
   "/pt/blog/afirmacoes-diarias/": {
     "lastmod": "2026-11-28",
@@ -2798,6 +2834,10 @@
   "/pt/blog/frases-de-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "6f93ac6c5e72f71e66b37a4c70e8d7b3c5ab0ae55e6245d5b5ff60575f19d5e1"
+  },
+  "/pt/blog/frases-de-seneca/": {
+    "lastmod": "2026-11-28",
+    "sig": "884566b759911ab10b64194fc355bd34b5ec1ccdc3df014ce91cf9928baf197a"
   },
   "/pt/blog/frases-de-victor-hugo/": {
     "lastmod": "2026-11-28",
@@ -3037,7 +3077,7 @@
   },
   "/sv/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "e7607e730102ad2b66ffa903a1210e8a12f55e62876dab9ad5f7eeaa1510430c"
+    "sig": "bd061ef6d5f53c2e9dd5eb38e3c94e86544277683df63ca6ed08547b6b224820"
   },
   "/sv/blog/anvanda-mobilen-mindre/": {
     "lastmod": "2026-11-28",
@@ -3134,6 +3174,10 @@
   "/sv/blog/rumi-citat/": {
     "lastmod": "2026-11-28",
     "sig": "6c3487f471929b171a00fa5494b02104973bd2c24130f2259c674685a7cabd7d"
+  },
+  "/sv/blog/seneca-citat/": {
+    "lastmod": "2026-11-28",
+    "sig": "d4cc88ebaa30ba26ef015f7f4a1c6558a5956df19359af19abd4d442be4b4580"
   },
   "/sv/blog/sluta-prokrastinera/": {
     "lastmod": "2026-11-28",
@@ -3349,7 +3393,7 @@
   },
   "/zh-hant/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "35ab66f18cb8b3d6d412a6af48442d44e537c143d82fcac404313cd67346a3b7"
+    "sig": "41120c5aa732ae74c39c80751964be4147dfb959af233c43ae131e2e03decd52"
   },
   "/zh-hant/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -3450,6 +3494,10 @@
   "/zh-hant/blog/rumi-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "fc696ad161ff1a52bcea2ed38fd00e89b97082fd4c73a886c8f59463fed450cb"
+  },
+  "/zh-hant/blog/seneca-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "937f5698faba4f8be9cfdee75f1a48af2f20dbbdbffc072f329ca5cc4600a383"
   },
   "/zh-hant/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",

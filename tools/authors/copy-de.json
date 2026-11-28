@@ -173,5 +173,48 @@
   ],
   "cardTitle": "Victor Hugo Zitate und Sprüche",
   "cardText": "Hoffnung, Liebe und die Ruhe nach dem Sturm, aus Die Elenden, den Gedichten und den Reden."
+ },
+ "seneca": {
+  "title": "Seneca Zitate und Sprüche über schwere Zeiten, Sorgen und den langen Weg",
+  "description": "Seneca Zitate und Sprüche aus den Briefen an Lucilius und seinen Dialogen, in einfachen Worten: über schwere Zeiten, über späte Anfänge, über Sorgen, darüber, dich selbst zu mögen, über die Menschen, die du liebst, über das Hier und Jetzt und über den langen Weg. Bei jeder Zeile steht das Werk, aus dem sie stammt.",
+  "ogTitle": "Seneca Zitate und Sprüche in einfachen Worten",
+  "ogDesc": "Zeilen aus den Briefen an Lucilius und den Dialogen, sortiert danach, wofür du sie gerade brauchst.",
+  "heroAlt": "Ein Wolkenmeer unter einem Felsvorsprung im Gebirge bei Tagesanbruch",
+  "h1": "Seneca Zitate und Sprüche",
+  "lede": "Seneca schrieb in seinen letzten Jahren Briefe an einen jüngeren Freund darüber, wie man gut lebt und dabei standhaft bleibt. Hier sind Zeilen aus diesen Briefen und aus seinen Dialogen, in einfachen Worten, sortiert danach, wofür du sie gerade brauchst.",
+  "keywords": "seneca zitate, seneca sprüche, seneca zitate deutsch, stoische zitate, stoizismus zitate, briefe an lucilius zitate, von der kürze des lebens zitate",
+  "aboutH": "Wer Seneca war",
+  "about": [
+   "Lucius Annaeus Seneca war ein römischer Philosoph der Stoa, Schriftsteller und Staatsmann. Er wurde um 4 v. Chr. in Córdoba im heutigen Spanien geboren und verbrachte den größten Teil seines Lebens in Rom, wo er Lehrer und später Berater des Kaisers Nero war. Er starb 65 n. Chr.",
+   "Sein beliebtestes Werk sind die <em>Briefe an Lucilius</em>, 124 aufmunternde Briefe an einen Freund. Außerdem schrieb er Dialoge wie <em>Von der Kürze des Lebens</em>, <em>Von der Seelenruhe</em> und <em>Vom glücklichen Leben</em> sowie ein langes Buch <em>Über die Wohltaten</em>."
+  ],
+  "sourceH": "Woher diese Zeilen stammen",
+  "source": "Jede Zeile ist aus gemeinfreien Übersetzungen in schlichtes, heutiges Englisch übertragen: aus Richard M. Gummeres Übersetzung der <em>Briefe an Lucilius</em> (1917 bis 1925) sowie aus Aubrey Stewarts Übersetzungen der Dialoge (<em>Minor Dialogues</em>, 1889) und von <em>Über die Wohltaten</em> (1887). Mehrere berühmte Seneca Zitate aus dem Internet sind der Wortlaut moderner Übersetzungen, und manche stammen gar nicht von ihm. Diese bleiben nah an dem, was die alten Übersetzer auf der Seite fanden.",
+  "sourceTranslated": "Jede Zeile wurde zuerst aus gemeinfreien Übersetzungen in schlichtes, heutiges Englisch übertragen: aus Richard M. Gummeres Übersetzung der <em>Briefe an Lucilius</em> (1917 bis 1925) sowie aus Aubrey Stewarts Übersetzungen der Dialoge (<em>Minor Dialogues</em>, 1889) und von <em>Über die Wohltaten</em> (1887). Aus diesem Englisch wurde sie dann ins Deutsche übersetzt. Mehrere berühmte Seneca Zitate aus dem Internet sind der Wortlaut moderner Übersetzungen, und manche stammen gar nicht von ihm. Diese bleiben nah an dem, was die alten Übersetzer auf der Seite fanden.",
+  "sections": {
+   "youve-done-harder-things": "Senecas liebstes Bild für schwere Zeiten ist der Baum im Wind: Erst die Böen geben seinen Wurzeln festen Halt.",
+   "youre-allowed-to-be-a-beginner": "Für alle, die etwas Neues anfangen oder später als erhofft noch einmal von vorn beginnen.",
+   "when-the-worry-wont-sit-down": "Über kaum etwas schrieb er so viel wie über Sorgen. Das meiste davon läuft auf eins hinaus: Aus der Nähe sind sie meist kleiner.",
+   "like-yourself-today": "Zeilen für einen Tag, an dem du streng mit dir warst.",
+   "love-your-people": "Über Freunde und die Menschen, die du liebst, von jemandem, der einem einzigen Freund 124 Briefe schrieb.",
+   "come-back-to-right-now": "Sein berühmtester Rat: Halt dich an den heutigen Tag, denn er ist das, was du wirklich hast.",
+   "the-long-view": "Über das Warten, über Jahreszeiten und über das Glück, das es sich anders überlegt."
+  },
+  "faq": [
+   {
+    "q": "Mit welchem Seneca Zitat fängt man am besten an?",
+    "a": "„{q:dc988ee5}“ ist eines, das viele für sich aufheben. Wer es kürzer mag: „{q:9da1889e}“"
+   },
+   {
+    "q": "Hat Seneca „Glück ist, wenn Vorbereitung auf Gelegenheit trifft“ gesagt?",
+    "a": "Nein. Dieser Satz steht nicht in Senecas Schriften, auch wenn er ihm oft zugeschrieben wird. Jede Zeile auf dieser Seite stammt aus seinen <em>Briefen</em> oder seinen Dialogen, und unter jeder steht das Werk."
+   },
+   {
+    "q": "Kann ich mir einen Seneca Spruch aufs Handy holen?",
+    "a": "Ja. Unter jeder Zeile macht „Als Hintergrundbild“ daraus kostenlos ein Bild für den Sperrbildschirm, und mit „Im Umschlag verschicken“ schickst du sie jemandem. Dailies, die App zu dieser Website, zeigt dir jeden Tag eine neue Zeile auf dem Sperrbildschirm."
+   }
+  ],
+  "cardTitle": "Seneca Zitate und Sprüche",
+  "cardText": "Die Briefe eines Stoikers an einen Freund, über schwere Zeiten, Sorgen und den langen Weg."
  }
 }

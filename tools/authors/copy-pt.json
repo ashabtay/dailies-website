@@ -137,5 +137,39 @@
   ],
   "cardTitle": "Frases de Victor Hugo",
   "cardText": "Esperança, amor e a calma depois da tempestade, de Os miseráveis, dos poemas e dos discursos."
+ },
+ "seneca": {
+  "title": "Frases de Sêneca sobre tempos difíceis, preocupação e o longo prazo",
+  "description": "Frases de Sêneca das Cartas a Lucílio e dos diálogos dele, em palavras simples: sobre os tempos difíceis, sobre começar tarde, sobre a preocupação, sobre gostar de si, sobre as pessoas que você ama, sobre o agora e sobre o longo prazo. Cada uma diz de qual obra vem.",
+  "ogTitle": "Frases de Sêneca, em palavras simples",
+  "ogDesc": "Frases das Cartas a Lucílio e dos diálogos, agrupadas pelo momento em que você pode precisar delas.",
+  "heroAlt": "Um mar de nuvens abaixo de uma saliência de montanha ao amanhecer",
+  "h1": "Frases de Sêneca",
+  "lede": "Sêneca passou os últimos anos de vida escrevendo cartas a um amigo mais jovem sobre como viver bem e manter a firmeza. Estas são frases dessas cartas e dos diálogos dele, em palavras simples, agrupadas pelo momento em que você pode precisar delas.",
+  "keywords": "frases de sêneca, sêneca frases, frases estoicas de sêneca, cartas a lucílio frases, sobre a brevidade da vida frases, frases estoicas",
+  "aboutH": "Quem foi Sêneca",
+  "about": [
+   "Lúcio Aneu Sêneca foi um filósofo estoico, escritor e estadista romano. Nasceu em Córdoba, na atual Espanha, por volta de 4 a.C., e passou a maior parte da vida em Roma, onde foi tutor e depois conselheiro do imperador Nero. Morreu em 65 d.C.",
+   "Sua obra mais querida são as <em>Cartas a Lucílio</em>, 124 cartas de encorajamento a um amigo. Ele também escreveu diálogos como <em>Sobre a brevidade da vida</em>, <em>Sobre a tranquilidade da alma</em> e <em>Sobre a vida feliz</em>, e um longo livro, <em>Sobre os benefícios</em>."
+  ],
+  "sourceH": "De onde vêm estas frases",
+  "source": "Cada frase foi passada para um inglês simples e atual a partir de traduções em domínio público: as <em>Moral Letters to Lucilius</em> de Richard M. Gummere (1917 a 1925), e os <em>Minor Dialogues</em> (1889) e <em>On Benefits</em> (1887) de Aubrey Stewart. Várias frases famosas de Sêneca na internet são a redação de traduções modernas, e algumas nem são dele. Estas ficam perto do que os antigos tradutores encontraram na página.",
+  "sourceTranslated": "Cada frase foi passada primeiro para um inglês simples e atual a partir de traduções em domínio público: as <em>Moral Letters to Lucilius</em> de Richard M. Gummere (1917 a 1925), e os <em>Minor Dialogues</em> (1889) e <em>On Benefits</em> (1887) de Aubrey Stewart, e depois traduzida desse inglês. Várias frases famosas de Sêneca na internet são a redação de traduções modernas, e algumas nem são dele. Estas ficam perto do que os antigos tradutores encontraram na página.",
+  "sections": {
+   "youve-done-harder-things": "A imagem preferida de Sêneca para os tempos difíceis é a árvore no vento: são as rajadas que firmam as raízes dela.",
+   "youre-allowed-to-be-a-beginner": "Para quem está começando algo, ou recomeçando mais tarde do que esperava.",
+   "when-the-worry-wont-sit-down": "Ele escreveu sobre a preocupação mais do que sobre quase qualquer outra coisa. Quase tudo se resume a isto: de perto, ela costuma ser menor.",
+   "like-yourself-today": "Frases para um dia em que você se cobrou demais.",
+   "love-your-people": "Sobre os amigos e as pessoas que você ama, de alguém que escreveu 124 cartas a um único amigo.",
+   "come-back-to-right-now": "O conselho mais famoso dele: segure o dia de hoje, porque é a parte que você realmente tem.",
+   "the-long-view": "Sobre a espera, sobre as estações e sobre a sorte que muda de ideia."
+  },
+  "faq": [
+   {"q": "Qual é uma boa frase de Sêneca para começar?", "a": "“{q:dc988ee5}” é uma que muita gente guarda. Para uma mais curta, experimente “{q:9da1889e}”"},
+   {"q": "Sêneca disse “Sorte é o que acontece quando a preparação encontra a oportunidade”?", "a": "Não. Essa frase não está nos escritos de Sêneca, embora muitas vezes seja atribuída a ele. Cada frase desta página vem das <em>Cartas</em> ou dos diálogos dele, e a obra aparece embaixo de cada uma."},
+   {"q": "Posso colocar uma frase de Sêneca no meu celular?", "a": "Sim. Embaixo de cada frase, “Transformar em papel de parede” coloca a frase numa imagem para a Tela Bloqueada, de graça, e “Enviar em um envelope” manda a frase para alguém. O Dailies, o app deste site, coloca uma frase nova na sua Tela Bloqueada todos os dias."}
+  ],
+  "cardTitle": "Frases de Sêneca",
+  "cardText": "As cartas de um estoico a um amigo, sobre tempos difíceis, preocupação e o longo prazo."
  }
 }

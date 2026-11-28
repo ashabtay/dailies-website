@@ -455,5 +455,119 @@
     ]
    }
   ]
+ },
+ "seneca": {
+  "author": "Seneca",
+  "published": "2026-11-28",
+  "image": {
+   "from": "sky_above_the_clouds.jpg",
+   "name": "seneca-quotes",
+   "hero_y": 0.4,
+   "quote_y": 0.45
+  },
+  "urls": {
+   "en": "/blog/seneca-quotes/",
+   "es": "/es/blog/frases-de-seneca/",
+   "pt": "/pt/blog/frases-de-seneca/",
+   "fr": "/fr/blog/citations-de-seneque/",
+   "de": "/de/blog/seneca-zitate/",
+   "ja": "/ja/blog/seneca-quotes/",
+   "it": "/it/blog/frasi-di-seneca/",
+   "ko": "/ko/blog/seneca-quotes/",
+   "zh-hant": "/zh-hant/blog/seneca-quotes/",
+   "nl": "/nl/blog/seneca-quotes/",
+   "sv": "/sv/blog/seneca-citat/",
+   "ar": "/ar/blog/seneca-quotes/"
+  },
+  "related": [
+   "/blog/marcus-aurelius-quotes/",
+   "/blog/goethe-quotes/",
+   "/blog/quotes-for-anxiety-and-overthinking/"
+  ],
+  "person": {
+   "name": "Seneca",
+   "alternateName": "Lucius Annaeus Seneca",
+   "deathDate": "0065",
+   "sameAs": "https://en.wikipedia.org/wiki/Seneca_the_Younger"
+  },
+  "sections": [
+   {
+    "topic": "youve-done-harder-things",
+    "ids": [
+     "dc988ee5-6c88-4fd6-b537-5c9360c65de7",
+     "58b9a4c2-d2b3-40a5-bb3e-2ed0d5c5834e",
+     "225e60c9-025e-4ca9-8c7b-baa07d00ca98",
+     "c705a39a-4764-4e22-bbc0-f31c91006b09",
+     "1987f7e7-0fae-48a8-be75-f6e9b9edfcfe",
+     "aa5f88d9-ad9d-41cc-b8da-9e538cc9a7b8"
+    ]
+   },
+   {
+    "topic": "youre-allowed-to-be-a-beginner",
+    "ids": [
+     "678a8a5f-8a74-44d6-b51e-d085431cb133",
+     "7b0f0d35-0a70-4b5a-a829-5b566eb7cef4",
+     "26858a83-7bce-4007-aac5-d88564aadab1",
+     "8546b71e-9c03-4f9a-9820-2585b39a531d",
+     "62f7a3a5-5788-4525-91df-8112beeb9f92",
+     "27d0d2d2-5a2e-421a-b39e-83e07f86bb98"
+    ]
+   },
+   {
+    "topic": "when-the-worry-wont-sit-down",
+    "ids": [
+     "e0e3f213-ebb2-41e9-9d82-421fb74a32c3",
+     "523a6e96-d1da-41b4-b8f0-54fdb866d0e2",
+     "dfef1aec-2ea0-4303-9554-a9767c2140b2",
+     "1b76e2bc-37ee-4350-8767-d89bb4fd2263",
+     "d843e49e-48ad-4c2d-9f83-3ddf5afce63a",
+     "e6264437-9491-48ae-90bc-cf4ada93f104"
+    ]
+   },
+   {
+    "topic": "like-yourself-today",
+    "ids": [
+     "fa9e5972-69a8-48bb-832f-eced534bcc07",
+     "4a45461a-3eb2-482f-ba5e-c36d9ec4c82b",
+     "aaf26cfa-b53a-44d8-b332-0e0da39cac90",
+     "c4d0588e-583c-48a1-85df-dccb25a7d33e",
+     "a9110433-4f5a-41a3-ab29-1954de6ac7c9",
+     "954bbcbf-8fb3-4f9b-9f58-0077398c43d8"
+    ]
+   },
+   {
+    "topic": "love-your-people",
+    "ids": [
+     "0a4651b5-04bc-4461-b003-6f52e396198f",
+     "8b3ad0b9-ed55-49a3-ae3b-a96bc1894fdb",
+     "369d4373-360e-4c3c-8eb6-104fd025ac5c",
+     "2e36aa25-1d8e-46fc-a922-36f2398adb6c",
+     "436ab798-9485-45da-b23b-3ba3a8dc6304",
+     "da6ca52d-a3d9-4424-ab41-629a87341857"
+    ]
+   },
+   {
+    "topic": "come-back-to-right-now",
+    "ids": [
+     "3dd0e53d-23f0-408e-a52a-c07fe1bcb119",
+     "07387388-e268-4d68-a8b8-64406573d5e3",
+     "f574b634-8d1f-47cb-9bdd-bcf16218432a",
+     "4727498f-e82c-44b0-b5ef-afad9f5025af",
+     "a5afb77b-cff7-4164-8172-1cd1ab827636",
+     "ef152d5d-4fda-4a3f-acd0-00f311d2df05"
+    ]
+   },
+   {
+    "topic": "the-long-view",
+    "ids": [
+     "06d3729f-0f15-4caa-a3c5-900579f94e18",
+     "9102a622-498e-4556-a45c-5e369675fc1e",
+     "90fba386-55fa-4567-8b1e-6652b846b554",
+     "9da1889e-742a-4f72-8396-11bdfafd3580",
+     "272b5a70-3023-4e63-a438-5ebc582d1ffb",
+     "c81bab05-8039-421f-a54c-675072777ae9"
+    ]
+   }
+  ]
  }
 }

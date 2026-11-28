@@ -137,5 +137,39 @@
   ],
   "cardTitle": "Frasi di Victor Hugo",
   "cardText": "Speranza, amore e la calma dopo la tempesta, da I miserabili, dalle poesie e dai discorsi."
+ },
+ "seneca": {
+  "title": "Frasi di Seneca sui momenti difficili, le preoccupazioni e lo sguardo lungo",
+  "description": "Frasi di Seneca dalle Lettere a Lucilio e dai dialoghi, in parole semplici: sui momenti difficili, sul cominciare tardi, sulle preoccupazioni, sul volersi bene, sulle persone che ami, sul momento presente e sullo sguardo lungo. Ognuna indica l'opera da cui viene.",
+  "ogTitle": "Frasi di Seneca, in parole semplici",
+  "ogDesc": "Frasi dalle Lettere a Lucilio e dai dialoghi, raggruppate secondo il momento in cui potrebbero servirti.",
+  "heroAlt": "Un mare di nuvole sotto una cengia di montagna all'alba",
+  "h1": "Frasi di Seneca",
+  "lede": "Seneca passò i suoi ultimi anni a scrivere lettere a un amico più giovane su come vivere bene e mantenere l'equilibrio. Queste sono frasi da quelle lettere e dai suoi dialoghi, in parole semplici, raggruppate secondo il momento in cui potrebbero servirti.",
+  "keywords": "frasi di seneca, aforismi di seneca, citazioni di seneca, lettere a lucilio frasi, la brevità della vita frasi, frasi stoiche",
+  "aboutH": "Chi era Seneca",
+  "about": [
+   "Lucio Anneo Seneca fu un filosofo stoico, scrittore e uomo politico romano. Nacque a Cordova, nell'attuale Spagna, intorno al 4 a.C., e passò gran parte della vita a Roma, dove fu precettore e poi consigliere dell'imperatore Nerone. Morì nel 65 d.C.",
+   "La sua opera più amata sono le <em>Lettere a Lucilio</em>, 124 lettere di incoraggiamento a un amico. Scrisse anche dialoghi come <em>La brevità della vita</em>, <em>La tranquillità dell'animo</em> e <em>La vita felice</em>, e un lungo libro, <em>I benefici</em>."
+  ],
+  "sourceH": "Da dove vengono queste frasi",
+  "source": "Ogni frase è resa in un inglese semplice e attuale a partire da traduzioni di pubblico dominio: le <em>Moral Letters to Lucilius</em> di Richard M. Gummere (dal 1917 al 1925), e i <em>Minor Dialogues</em> (1889) e <em>On Benefits</em> (1887) di Aubrey Stewart. Diverse frasi di Seneca famose in rete riprendono la formulazione di traduzioni moderne, e alcune non sono affatto sue. Queste restano vicine a ciò che i vecchi traduttori trovarono sulla pagina.",
+  "sourceTranslated": "Ogni frase è stata prima resa in un inglese semplice e attuale a partire da traduzioni di pubblico dominio: le <em>Moral Letters to Lucilius</em> di Richard M. Gummere (dal 1917 al 1925), e i <em>Minor Dialogues</em> (1889) e <em>On Benefits</em> (1887) di Aubrey Stewart, e poi tradotta da quell'inglese. Diverse frasi di Seneca famose in rete riprendono la formulazione di traduzioni moderne, e alcune non sono affatto sue. Queste restano vicine a ciò che i vecchi traduttori trovarono sulla pagina.",
+  "sections": {
+   "youve-done-harder-things": "L'immagine preferita di Seneca per i momenti difficili è l'albero nel vento: sono le raffiche a rafforzarne le radici.",
+   "youre-allowed-to-be-a-beginner": "Per chi sta cominciando qualcosa, o ricomincia più tardi di quanto sperava.",
+   "when-the-worry-wont-sit-down": "Scrisse delle preoccupazioni più che di quasi ogni altra cosa. Quasi tutto si riduce a questo: da vicino, di solito sono più piccole.",
+   "like-yourself-today": "Frasi per un giorno in cui ti giudichi troppo duramente.",
+   "love-your-people": "Sugli amici e sulle persone che ami, da qualcuno che scrisse 124 lettere a un solo amico.",
+   "come-back-to-right-now": "Il suo consiglio più famoso: tieniti stretto il giorno di oggi, perché è la parte che hai davvero.",
+   "the-long-view": "Sull'attesa, sulle stagioni e sulla fortuna che cambia idea."
+  },
+  "faq": [
+   {"q": "Qual è una buona frase di Seneca per cominciare?", "a": "«{q:dc988ee5}» è una che molte persone conservano. Per una più breve, prova «{q:9da1889e}»"},
+   {"q": "Seneca ha detto «La fortuna è ciò che accade quando la preparazione incontra l'opportunità»?", "a": "No. Quella frase non si trova negli scritti di Seneca, anche se gli viene spesso attribuita. Ogni frase di questa pagina viene dalle sue <em>Lettere</em> o dai suoi dialoghi, e sotto ognuna c'è il nome dell'opera."},
+   {"q": "Posso mettere una frase di Seneca sul telefono?", "a": "Sì. Sotto ogni frase, «Trasformala in uno sfondo» la mette gratis su un'immagine per la schermata di blocco, e «Inviala in una busta» la manda a qualcuno. Dailies, l'app dietro questo sito, mette una frase nuova sulla tua schermata di blocco ogni giorno."}
+  ],
+  "cardTitle": "Frasi di Seneca",
+  "cardText": "Le lettere di uno stoico a un amico, sui momenti difficili, le preoccupazioni e lo sguardo lungo."
  }
 }

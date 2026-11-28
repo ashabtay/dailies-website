@@ -173,5 +173,48 @@
   ],
   "cardTitle": "Victor Hugo quotes",
   "cardText": "Hope, love and the calm after the storm, from Les Misérables, the poems and the speeches."
+ },
+ "seneca": {
+  "title": "Seneca quotes on hard times, worry and the long view",
+  "description": "Seneca quotes in plain English, from his Letters to Lucilius and his dialogues: on hard times, on starting late, on worry, on liking yourself, on the people you love, on right now and on the long view. Each one names the work it comes from.",
+  "ogTitle": "Seneca quotes, in plain English",
+  "ogDesc": "Lines from the Letters to Lucilius and the dialogues, grouped by what you might need them for.",
+  "heroAlt": "A sea of clouds below a mountain ledge at dawn",
+  "h1": "Seneca quotes",
+  "lede": "Seneca spent his last years writing letters to a younger friend about how to live well and stay steady. These are lines from those letters and from his dialogues, in plain English, grouped by what you might need them for.",
+  "keywords": "seneca quotes, seneca stoic quotes, letters to lucilius quotes, on the shortness of life quotes, stoic quotes",
+  "aboutH": "Who Seneca was",
+  "about": [
+   "Lucius Annaeus Seneca was a Roman Stoic philosopher, writer and statesman. He was born in Córdoba, in what is now Spain, around 4 BC, and spent most of his life in Rome, where he was tutor and then adviser to the emperor Nero. He died in 65 AD.",
+   "His best-loved work is the <em>Moral Letters to Lucilius</em>, 124 letters of encouragement to a friend. He also wrote dialogues such as <em>On the Shortness of Life</em>, <em>On Peace of Mind</em> and <em>On the Happy Life</em>, and a long book <em>On Benefits</em>."
+  ],
+  "sourceH": "Where these lines come from",
+  "source": "Each line is rendered into plain, current English from public-domain translations: Richard M. Gummere's <em>Moral Letters to Lucilius</em> (1917 to 1925), and Aubrey Stewart's <em>Minor Dialogues</em> (1889) and <em>On Benefits</em> (1887). Several famous internet Seneca lines are the wording of modern translations, and some are not his at all. These stay close to what the old translators found on the page.",
+  "sourceTranslated": "Each line was first rendered into plain, current English from public-domain translations: Richard M. Gummere's <em>Moral Letters to Lucilius</em> (1917 to 1925), and Aubrey Stewart's <em>Minor Dialogues</em> (1889) and <em>On Benefits</em> (1887), and then translated from that English. Several famous internet Seneca lines are the wording of modern translations, and some are not his at all. These stay close to what the old translators found on the page.",
+  "sections": {
+   "youve-done-harder-things": "Seneca's favorite picture for hard times is the tree in the wind: the gusts are what set its roots.",
+   "youre-allowed-to-be-a-beginner": "For anyone starting something, or starting again later than they hoped.",
+   "when-the-worry-wont-sit-down": "He wrote more about worry than about almost anything else. Most of it comes down to this: it is usually smaller up close.",
+   "like-yourself-today": "Lines for a day you have been hard on yourself.",
+   "love-your-people": "On friends and the people you love, from someone who wrote 124 letters to one friend.",
+   "come-back-to-right-now": "His most famous advice: hold on to today, because it is the part you actually have.",
+   "the-long-view": "On waiting, on seasons, and on the luck that changes its mind."
+  },
+  "faq": [
+   {
+    "q": "What is a good Seneca quote to start with?",
+    "a": "“{q:dc988ee5}” is one people keep. For a shorter one, try “{q:9da1889e}”"
+   },
+   {
+    "q": "Did Seneca say “Luck is what happens when preparation meets opportunity”?",
+    "a": "No. That line is not in Seneca's writings, though it is often credited to him. Every line on this page comes from his <em>Letters</em> or his dialogues, and the work is named under each one."
+   },
+   {
+    "q": "Can I put a Seneca quote on my phone?",
+    "a": "Yes. Under each line, Make it a wallpaper puts it on a Lock Screen picture for free, and Send it in an envelope sends it to someone. Dailies, the app this site is for, puts a new line on your Lock Screen every day."
+   }
+  ],
+  "cardTitle": "Seneca quotes",
+  "cardText": "A Stoic's letters to a friend, on hard times, worry and the long view."
  }
 }
