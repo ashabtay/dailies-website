@@ -87,5 +87,91 @@
   ],
   "cardTitle": "Marcus Aurelius quotes",
   "cardText": "De notities van een Romeinse keizer aan zichzelf, geordend naar waar je ze voor nodig hebt."
+ },
+ "goethe": {
+  "title": "Goethe quotes en citaten over maken, fouten en de lange termijn",
+  "description": "Goethe quotes uit Faust, de Maximen en reflecties, zijn gedichten en zijn romans, in eenvoudige woorden: over wat je meebrengt, over beginner zijn, over iets maken, over piekeren, over de mensen van wie je houdt, over het moment zelf en over de lange termijn. Bij elke quote staat uit welk werk hij komt.",
+  "ogTitle": "Goethe quotes in eenvoudige woorden",
+  "ogDesc": "Zinnen uit Faust, de Maximen en reflecties, de gedichten en de romans, geordend naar waar je ze voor nodig hebt.",
+  "heroAlt": "Glooiende heuvels die in de ochtendnevel vervagen boven een herfstbos",
+  "h1": "Goethe quotes",
+  "lede": "Goethe schreef gedichten, toneelstukken, romans en duizenden korte spreuken, en hij bleef werken tot ver in de tachtig. Dit zijn zijn zinnen in eenvoudige woorden, geordend naar waar je ze voor nodig hebt, en bij elke zin staat uit welk werk hij komt.",
+  "keywords": "goethe quotes, goethe citaten, johann wolfgang von goethe citaten, goethe uitspraken, goethe quotes leven, faust citaten, goethe gedichten",
+  "aboutH": "Wie Goethe was",
+  "about": [
+   "Johann Wolfgang von Goethe was een Duitse dichter, toneelschrijver, romanschrijver en wetenschapper. Hij werd in 1749 geboren in Frankfurt en woonde het grootste deel van zijn leven in Weimar, waar hij in 1832 stierf.",
+   "Hij is het bekendst om <em>Faust</em>, een toneelstuk waaraan hij zo'n zestig jaar werkte, en om <em>Het lijden van de jonge Werther</em>. Hij liet ook de <em>Maximen en reflecties</em> na, honderden korte notities over het leven, en de <em>Tamme xeniën</em>, een bundel korte rijmspreuken."
+  ],
+  "sourceH": "Waar deze zinnen vandaan komen",
+  "source": "Elke zin is onze eigen vertaling in eenvoudig Engels van Goethes Duits, woord voor woord nagekeken aan de hand van de oorspronkelijke tekst. Verschillende zinnen die online als Goethe worden gedeeld, zijn niet van hem. De bekendste, over beginnen aan alles wat je kunt doen of droomt te kunnen, komt uit de zeer vrije Engelse versie van Faust die John Anster in 1835 maakte, niet uit Goethes Duits.",
+  "sourceTranslated": "Elke zin is woord voor woord nagekeken aan de hand van Goethes oorspronkelijke Duits en daaruit vertaald. Verschillende zinnen die online als Goethe worden gedeeld, zijn niet van hem. De bekendste, over beginnen aan alles wat je kunt doen of droomt te kunnen, komt uit de zeer vrije Engelse versie van Faust die John Anster in 1835 maakte, niet uit Goethes Duits.",
+  "sections": {
+   "know-what-you-bring": "Goethe kwam steeds terug op het idee dat je ontdekt wat er in je zit door dingen te doen, niet door naar binnen te kijken.",
+   "youre-allowed-to-be-a-beginner": "Voor iedereen die ergens aan begint. Zijn beroemdste zin over fouten komt uit Faust.",
+   "make-something": "Hij maakte zijn hele leven dingen: gedichten, toneelstukken, theorieën over kleur en over planten. Deze gaan over het plezier van het werk zelf.",
+   "when-the-worry-wont-sit-down": "Korte rijmen, veel uit zijn oude dag, over erop vertrouwen dat het goed komt.",
+   "love-your-people": "Over vrienden, over liefde, en over de mensen die goed voor je zijn geweest.",
+   "come-back-to-right-now": "Over de dag die voor je ligt, en wat die van je vraagt.",
+   "the-long-view": "Zijn beeld voor een goed leven: als een ster, zonder haast maar ook zonder rust."
+  },
+  "faq": [
+   {
+    "q": "Wat is een goede Goethe quote om mee te beginnen?",
+    "a": "“{q:bf686e84}” is er een die veel mensen bewaren. Voor iets korters: probeer “{q:6819d5c0}”"
+   },
+   {
+    "q": "Zei Goethe “Wat je ook kunt doen, of droomt te kunnen, begin eraan”?",
+    "a": "Nee. Die woorden staan nergens in het werk van Goethe. Ze komen uit de zeer vrije Engelse versie van <em>Faust</em> die John Anster in 1835 maakte, en werden later beroemd als woorden van Goethe. Elke zin op deze pagina is nagekeken aan de hand van Goethes eigen Duits."
+   },
+   {
+    "q": "Kan ik een Goethe quote op mijn telefoon zetten?",
+    "a": "Ja. Onder elke zin zet “Maak er een achtergrond van” hem gratis op een afbeelding voor je toegangsscherm, en met “Verstuur hem in een envelop” stuur je hem naar iemand. Dailies, de app waar deze site bij hoort, zet elke dag een nieuwe zin op je toegangsscherm."
+   }
+  ],
+  "cardTitle": "Goethe quotes",
+  "cardText": "Over maken, over fouten en over de lange termijn, uit Faust, de gedichten en de Maximen."
+ },
+ "victor-hugo": {
+  "title": "Victor Hugo quotes en citaten over hoop, liefde en zware tijden",
+  "description": "Victor Hugo quotes uit Les Misérables, De zwoegers van de zee, zijn gedichten en zijn toespraken, in eenvoudige woorden: over zware tijden, over liefde, over piekeren, over wat je meebrengt, over wat er hierna komt, over vergeving en over de lange termijn. Bij elke quote staat uit welk werk hij komt.",
+  "ogTitle": "Victor Hugo quotes in eenvoudige woorden",
+  "ogDesc": "Zinnen uit Les Misérables, De zwoegers van de zee, de gedichten en de toespraken, geordend naar waar je ze voor nodig hebt.",
+  "heroAlt": "Golven die bij zonsondergang over donkere rotsen breken",
+  "h1": "Victor Hugo quotes",
+  "lede": "Victor Hugo schreef Les Misérables, een hele bibliotheek aan gedichten en een leven lang toespraken, en bijna alles daarvan komt terug op hoop. Dit zijn zijn zinnen in eenvoudige woorden, geordend naar waar je ze voor nodig hebt, en bij elke zin staat uit welk werk hij komt.",
+  "keywords": "victor hugo quotes, victor hugo citaten, victor hugo uitspraken, les misérables quotes, victor hugo quotes liefde, victor hugo citaten leven",
+  "aboutH": "Wie Victor Hugo was",
+  "about": [
+   "Victor Hugo was een Franse dichter, romanschrijver en toneelschrijver. Hij werd in 1802 geboren in Besançon en stierf in 1885 in Parijs.",
+   "Hij schreef <em>Les Misérables</em> en <em>De klokkenluider van de Notre-Dame</em>, en veel dichtbundels. Hij leefde bijna twintig jaar in ballingschap op de Kanaaleilanden, waar hij <em>De zwoegers van de zee</em> schreef, en toen hij stierf, volgden zo'n twee miljoen mensen zijn kist door Parijs."
+  ],
+  "sourceH": "Waar deze zinnen vandaan komen",
+  "source": "Elke zin is onze eigen vertaling in eenvoudig Engels van Hugo's Frans, woord voor woord nagekeken aan de hand van de oorspronkelijke tekst. Een paar zinnen die online als Hugo worden gedeeld, komen uit de musical Les Misérables, niet van Hugo. Die staan hier geen van alle.",
+  "sourceTranslated": "Elke zin is woord voor woord nagekeken aan de hand van Hugo's oorspronkelijke Frans en daaruit vertaald. Een paar zinnen die online als Hugo worden gedeeld, komen uit de musical Les Misérables, niet van Hugo. Die staan hier geen van alle.",
+  "sections": {
+   "youve-done-harder-things": "Voor het stuk dat pijn doet. Hugo's favoriete beeld is de rust vlak na de storm.",
+   "love-your-people": "Liefde loopt door alles wat hij schreef, van Les Misérables tot zijn brieven.",
+   "when-the-worry-wont-sit-down": "Over angst, over tijd, en over hoe groot het heden lijkt zolang je er middenin zit.",
+   "know-what-you-bring": "Over de waarde van kleine dingen en stille mensen.",
+   "decide-whats-next": "Over dromen, en over de mensen die zeggen: “Zo doen we het.”",
+   "put-down-the-blame": "Hugo geloofde in vergeving zoals hij in hoop geloofde: helemaal.",
+   "the-long-view": "Zinnen uit zijn oude dag, over een hart dat niet verandert."
+  },
+  "faq": [
+   {
+    "q": "Wat is een goede Victor Hugo quote om mee te beginnen?",
+    "a": "“{q:e8d41d79}” is er een die veel mensen bewaren. Over liefde: probeer “{q:a3756c28}”"
+   },
+   {
+    "q": "Komen deze uit de musical Les Misérables?",
+    "a": "Nee. Sommige zinnen die online als Hugo worden gedeeld, komen uit de musical, die een eeuw na hem werd geschreven. Elke zin hier komt uit Hugo's eigen boeken, gedichten en toespraken, en onder elke zin staat het werk."
+   },
+   {
+    "q": "Kan ik een Victor Hugo quote op mijn telefoon zetten?",
+    "a": "Ja. Onder elke zin zet “Maak er een achtergrond van” hem gratis op een afbeelding voor je toegangsscherm, en met “Verstuur hem in een envelop” stuur je hem naar iemand. Dailies, de app waar deze site bij hoort, zet elke dag een nieuwe zin op je toegangsscherm."
+   }
+  ],
+  "cardTitle": "Victor Hugo quotes",
+  "cardText": "Hoop, liefde en de rust na de storm, uit Les Misérables, de gedichten en de toespraken."
  }
 }

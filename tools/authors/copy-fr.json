@@ -87,5 +87,91 @@
   ],
   "cardTitle": "Citations de Marc Aurèle",
   "cardText": "Les notes d’un empereur romain pour lui-même, classées selon le moment où tu pourrais en avoir besoin."
+ },
+ "goethe": {
+  "title": "Citations de Goethe sur la création, les erreurs et le temps long",
+  "description": "Des citations de Goethe tirées de Faust, des Maximes et réflexions, de ses poèmes et de ses romans, en mots simples : sur ce que tu apportes, sur les débuts, sur l’envie de créer, sur l’inquiétude, sur les gens que tu aimes, sur le moment présent et sur le temps long. Chacune indique l’œuvre dont elle vient.",
+  "ogTitle": "Citations de Goethe, en mots simples",
+  "ogDesc": "Des citations de Faust, des Maximes et réflexions, des poèmes et des romans, classées selon le moment où tu pourrais en avoir besoin.",
+  "heroAlt": "Des collines qui s’effacent dans la brume du matin au-dessus d’un bois d’automne",
+  "h1": "Citations de Goethe",
+  "lede": "Goethe a écrit des poèmes, des pièces, des romans et des milliers de courtes maximes, et il a continué à travailler bien après ses quatre-vingts ans. Voici ses phrases en mots simples, classées selon le moment où tu pourrais en avoir besoin, et chacune indique l’œuvre dont elle vient.",
+  "keywords": "citations de goethe, citation goethe, citations de goethe sur la vie, citations de faust, goethe maximes et réflexions, johann wolfgang von goethe citations",
+  "aboutH": "Qui était Goethe",
+  "about": [
+   "Johann Wolfgang von Goethe était un poète, dramaturge, romancier et scientifique allemand. Il est né à Francfort en 1749 et a passé la plus grande partie de sa vie à Weimar, où il est mort en 1832.",
+   "Il est surtout connu pour <em>Faust</em>, une pièce à laquelle il a travaillé pendant une soixantaine d’années, et pour <em>Les Souffrances du jeune Werther</em>. Il a aussi laissé les <em>Maximes et réflexions</em>, des centaines de courtes notes sur la vie, et les <em>Xénies apprivoisées</em>, un recueil de courtes sentences rimées."
+  ],
+  "sourceH": "D’où viennent ces citations",
+  "source": "Chaque phrase est notre propre traduction en anglais simple de l’allemand de Goethe, vérifiée mot à mot sur le texte original. Plusieurs phrases attribuées à Goethe sur Internet ne sont pas de lui. La plus connue, sur l’idée de commencer tout ce que tu peux faire ou rêver, vient de la version anglaise très libre de Faust publiée par John Anster en 1835, pas de l’allemand de Goethe.",
+  "sourceTranslated": "Chaque phrase a été vérifiée mot à mot sur l’allemand original de Goethe, puis traduite depuis celui-ci. Plusieurs phrases attribuées à Goethe sur Internet ne sont pas de lui. La plus connue, sur l’idée de commencer tout ce que tu peux faire ou rêver, vient de la version anglaise très libre de Faust publiée par John Anster en 1835, pas de l’allemand de Goethe.",
+  "sections": {
+   "know-what-you-bring": "Goethe revenait sans cesse à l’idée qu’on découvre ce dont on est capable en agissant, pas en s’observant.",
+   "youre-allowed-to-be-a-beginner": "Pour toute personne qui commence quelque chose. Sa phrase la plus célèbre sur les erreurs vient de Faust.",
+   "make-something": "Il a créé toute sa vie : des poèmes, des pièces, des théories des couleurs et des plantes. Celles-ci parlent du plaisir du travail lui-même.",
+   "when-the-worry-wont-sit-down": "De courtes rimes, souvent de sa vieillesse, sur l’art de laisser les choses s’arranger.",
+   "love-your-people": "Sur les amis, sur l’amour et sur les gens qui ont été bons avec toi.",
+   "come-back-to-right-now": "Sur la journée qui est devant toi, et sur ce qu’elle demande.",
+   "the-long-view": "Son image d’une vie bonne : comme un astre, sans hâte mais sans repos."
+  },
+  "faq": [
+   {
+    "q": "Par quelle citation de Goethe commencer ?",
+    "a": "« {q:bf686e84} » est de celles que beaucoup de gens gardent. Pour une plus courte, essaie « {q:6819d5c0} »"
+   },
+   {
+    "q": "Goethe a-t-il dit « Quoi que tu rêves d’entreprendre, commence-le » ?",
+    "a": "Non. Ces mots ne figurent pas dans l’œuvre de Goethe. Ils viennent de la version anglaise très libre de <em>Faust</em> publiée par John Anster en 1835, et ce n’est que plus tard qu’ils sont devenus célèbres sous le nom de Goethe. Chaque phrase de cette page a été vérifiée sur l’allemand de Goethe lui-même."
+   },
+   {
+    "q": "Je peux mettre une citation de Goethe sur mon téléphone ?",
+    "a": "Oui. Sous chaque phrase, « En faire un fond d’écran » la place gratuitement sur une image pour l’écran verrouillé, et « L’envoyer dans une enveloppe » l’envoie à quelqu’un. Dailies, l’app derrière ce site, met une nouvelle phrase sur ton écran verrouillé chaque jour."
+   }
+  ],
+  "cardTitle": "Citations de Goethe",
+  "cardText": "Sur la création, les erreurs et le temps long, tirées de Faust, des poèmes et des Maximes."
+ },
+ "victor-hugo": {
+  "title": "Citations de Victor Hugo sur l’espoir, l’amour et les moments durs",
+  "description": "Des citations de Victor Hugo dans le texte, tirées des Misérables, des Travailleurs de la mer, de ses poèmes et de ses discours : sur les moments durs, sur l’amour, sur l’inquiétude, sur ce que tu apportes, sur la suite, sur le pardon et sur le temps long. Chacune indique l’œuvre dont elle vient.",
+  "ogTitle": "Citations de Victor Hugo, dans le texte",
+  "ogDesc": "Des phrases des Misérables, des Travailleurs de la mer, des poèmes et des discours, classées selon le moment où tu pourrais en avoir besoin.",
+  "heroAlt": "Des vagues qui se brisent sur des rochers sombres au coucher du soleil",
+  "h1": "Citations de Victor Hugo",
+  "lede": "Victor Hugo a écrit Les Misérables, une bibliothèque de poèmes et toute une vie de discours, et presque tout y revient à l’espoir. Voici ses phrases telles qu’il les a écrites, classées selon le moment où tu pourrais en avoir besoin, et chacune indique l’œuvre dont elle vient.",
+  "keywords": "citations de victor hugo, citation victor hugo, citations des misérables, citation victor hugo amour, citations de victor hugo sur la vie, victor hugo citation espoir",
+  "aboutH": "Qui était Victor Hugo",
+  "about": [
+   "Victor Hugo était un poète, romancier et dramaturge français. Il est né à Besançon en 1802 et il est mort à Paris en 1885.",
+   "Il a écrit <em>Les Misérables</em> et <em>Notre-Dame de Paris</em>, ainsi que de nombreux recueils de poèmes. Il a passé près de vingt ans en exil dans les îles Anglo-Normandes, où il a écrit <em>Les Travailleurs de la mer</em>, et à sa mort, quelque deux millions de personnes ont suivi son cercueil dans Paris."
+  ],
+  "sourceH": "D’où viennent ces citations",
+  "source": "Chaque phrase est de Hugo lui-même, dans son propre français, vérifiée mot à mot sur le texte original. Quelques phrases attribuées à Hugo sur Internet viennent de la comédie musicale Les Misérables, pas de Hugo. Aucune d’elles n’est ici.",
+  "sourceTranslated": "Ces phrases ne sont pas traduites : ce sont les mots mêmes de Hugo, en français, vérifiés mot à mot sur le texte original. Quelques phrases attribuées à Hugo sur Internet viennent de la comédie musicale Les Misérables, pas de Hugo. Aucune d’elles n’est ici.",
+  "sections": {
+   "youve-done-harder-things": "Pour le passage qui fait mal. L’image préférée de Hugo, c’est le calme juste après la tempête.",
+   "love-your-people": "L’amour traverse tout ce qu’il a écrit, des Misérables à ses lettres.",
+   "when-the-worry-wont-sit-down": "Sur la peur, sur le temps, et sur la place immense que semble prendre le présent quand tu es dedans.",
+   "know-what-you-bring": "Sur la valeur des petites choses et des gens discrets.",
+   "decide-whats-next": "Sur les rêves, et sur les gens qui disent « Voici comment. »",
+   "put-down-the-blame": "Hugo croyait au pardon comme il croyait à l’espoir : complètement.",
+   "the-long-view": "Des phrases de sa vieillesse, sur un cœur qui ne change pas."
+  },
+  "faq": [
+   {
+    "q": "Par quelle citation de Victor Hugo commencer ?",
+    "a": "« {q:e8d41d79} » est de celles que beaucoup de gens gardent. Pour l’amour, essaie « {q:a3756c28} »"
+   },
+   {
+    "q": "Ces citations viennent-elles de la comédie musicale Les Misérables ?",
+    "a": "Non. Certaines phrases attribuées à Hugo sur Internet viennent de la comédie musicale, écrite un siècle après lui. Chaque phrase ici vient des livres, des poèmes et des discours de Hugo lui-même, et l’œuvre est indiquée sous chacune."
+   },
+   {
+    "q": "Je peux mettre une citation de Victor Hugo sur mon téléphone ?",
+    "a": "Oui. Sous chaque phrase, « En faire un fond d’écran » la place gratuitement sur une image pour l’écran verrouillé, et « L’envoyer dans une enveloppe » l’envoie à quelqu’un. Dailies, l’app derrière ce site, met une nouvelle phrase sur ton écran verrouillé chaque jour."
+   }
+  ],
+  "cardTitle": "Citations de Victor Hugo",
+  "cardText": "L’espoir, l’amour et le calme après la tempête, tirés des Misérables, des poèmes et des discours."
  }
 }

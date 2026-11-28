@@ -29,9 +29,18 @@
    "the-long-view": "On growth that takes its time, and a road that is longer than one bad day."
   },
   "faq": [
-   {"q": "What is a good Rumi quote to start with?", "a": "“{q:7f5fb516}” is one people keep. For love, try “{q:acdef368}”"},
-   {"q": "Are these real Rumi quotes?", "a": "Yes. Every line here comes from the <em>Masnavi</em> or the <em>Divan of Shams of Tabriz</em>, by way of the public-domain translations named above, and the book is named under each one. Many popular “Rumi quotes” come from loose modern versions, or from no poem of his at all."},
-   {"q": "Can I put a Rumi quote on my phone?", "a": "Yes. Under each line, Make it a wallpaper puts it on a Lock Screen picture for free, and Send it in an envelope sends it to someone. Dailies, the app this site is for, puts a new line on your Lock Screen every day."}
+   {
+    "q": "What is a good Rumi quote to start with?",
+    "a": "“{q:7f5fb516}” is one people keep. For love, try “{q:acdef368}”"
+   },
+   {
+    "q": "Are these real Rumi quotes?",
+    "a": "Yes. Every line here comes from the <em>Masnavi</em> or the <em>Divan of Shams of Tabriz</em>, by way of the public-domain translations named above, and the book is named under each one. Many popular “Rumi quotes” come from loose modern versions, or from no poem of his at all."
+   },
+   {
+    "q": "Can I put a Rumi quote on my phone?",
+    "a": "Yes. Under each line, Make it a wallpaper puts it on a Lock Screen picture for free, and Send it in an envelope sends it to someone. Dailies, the app this site is for, puts a new line on your Lock Screen every day."
+   }
   ],
   "cardTitle": "Rumi quotes",
   "cardText": "Love, longing and a self bigger than it looks, from the Masnavi and the Divan."
@@ -63,11 +72,106 @@
    "meaning-quietly": "A good life, as Marcus saw it, is mostly small: be good today, and be glad when something small goes well."
   },
   "faq": [
-   {"q": "What is a good Marcus Aurelius quote to start with?", "a": "“{q:e09dee63}” is one of his best known. For a shorter one, try “{q:428606e9}”"},
-   {"q": "What are the Meditations?", "a": "A private notebook Marcus Aurelius kept in Greek while he was Roman emperor, from 161 to 180 AD. It is now read as one of the classic works of Stoic philosophy."},
-   {"q": "Can I put a Marcus Aurelius quote on my phone?", "a": "Yes. Under each line, Make it a wallpaper puts it on a Lock Screen picture for free, and Send it in an envelope sends it to someone. Dailies, the app this site is for, puts a new line on your Lock Screen every day."}
+   {
+    "q": "What is a good Marcus Aurelius quote to start with?",
+    "a": "“{q:e09dee63}” is one of his best known. For a shorter one, try “{q:428606e9}”"
+   },
+   {
+    "q": "What are the Meditations?",
+    "a": "A private notebook Marcus Aurelius kept in Greek while he was Roman emperor, from 161 to 180 AD. It is now read as one of the classic works of Stoic philosophy."
+   },
+   {
+    "q": "Can I put a Marcus Aurelius quote on my phone?",
+    "a": "Yes. Under each line, Make it a wallpaper puts it on a Lock Screen picture for free, and Send it in an envelope sends it to someone. Dailies, the app this site is for, puts a new line on your Lock Screen every day."
+   }
   ],
   "cardTitle": "Marcus Aurelius quotes",
   "cardText": "A Roman emperor's notes to himself, grouped by what you might need them for."
+ },
+ "goethe": {
+  "title": "Goethe quotes on making things, mistakes and the long view",
+  "description": "Goethe quotes in plain English, from Faust, the Maxims and Reflections, his poems and his novels: on what you bring, on being a beginner, on making something, on worry, on the people you love, on right now and on the long view. Each one names the work it comes from.",
+  "ogTitle": "Goethe quotes, in plain English",
+  "ogDesc": "Lines from Faust, the Maxims and Reflections, the poems and the novels, grouped by what you might need them for.",
+  "heroAlt": "Rolling hills fading into morning haze above an autumn wood",
+  "h1": "Goethe quotes",
+  "lede": "Goethe wrote poems, plays, novels and thousands of short sayings, and kept working well into his eighties. These are his lines in plain English, grouped by what you might need them for, and every one names the work it comes from.",
+  "keywords": "goethe quotes, johann wolfgang von goethe quotes, goethe quotes on life, faust quotes, maxims and reflections",
+  "aboutH": "Who Goethe was",
+  "about": [
+   "Johann Wolfgang von Goethe was a German poet, playwright, novelist and scientist. He was born in Frankfurt in 1749 and spent most of his life in Weimar, where he died in 1832.",
+   "He is best known for <em>Faust</em>, a play he worked on for some sixty years, and for <em>The Sorrows of Young Werther</em>. He also left the <em>Maxims and Reflections</em>, hundreds of short notes on living, and the <em>Tame Xenia</em>, a collection of short rhymed sayings."
+  ],
+  "sourceH": "Where these lines come from",
+  "source": "Each line is our own plain English translation of Goethe's German, checked word for word against the original text. Several lines shared online as Goethe's are not his. The best known, about beginning whatever you can do or dream, is from John Anster's very loose 1835 English version of Faust, not from Goethe's German.",
+  "sourceTranslated": "Each line was checked word for word against Goethe's original German and translated from it. Several lines shared online as Goethe's are not his. The best known, about beginning whatever you can do or dream, is from John Anster's very loose 1835 English version of Faust, not from Goethe's German.",
+  "sections": {
+   "know-what-you-bring": "Goethe kept coming back to the idea that you find out what you are made of by doing things, not by looking inward.",
+   "youre-allowed-to-be-a-beginner": "For anyone starting something. His most famous line on mistakes comes from Faust.",
+   "make-something": "He made things all his life: poems, plays, theories of color and of plants. These are about the pleasure of the work itself.",
+   "when-the-worry-wont-sit-down": "Short rhymes, many from his old age, about letting things work out.",
+   "love-your-people": "On friends, on love, and on the people who have been good to you.",
+   "come-back-to-right-now": "On the day in front of you, and what it asks.",
+   "the-long-view": "His picture for a good life: like a star, without haste but without rest."
+  },
+  "faq": [
+   {
+    "q": "What is a good Goethe quote to start with?",
+    "a": "“{q:bf686e84}” is one people keep. For a shorter one, try “{q:6819d5c0}”"
+   },
+   {
+    "q": "Did Goethe say “Whatever you can do, or dream you can, begin it”?",
+    "a": "No. Those words are not in Goethe's work. They come from John Anster's very free 1835 English version of <em>Faust</em>, and were later made famous as Goethe's. Every line on this page has been checked against Goethe's own German."
+   },
+   {
+    "q": "Can I put a Goethe quote on my phone?",
+    "a": "Yes. Under each line, Make it a wallpaper puts it on a Lock Screen picture for free, and Send it in an envelope sends it to someone. Dailies, the app this site is for, puts a new line on your Lock Screen every day."
+   }
+  ],
+  "cardTitle": "Goethe quotes",
+  "cardText": "On making things, on mistakes and on the long view, from Faust, the poems and the Maxims."
+ },
+ "victor-hugo": {
+  "title": "Victor Hugo quotes on hope, love and hard times",
+  "description": "Victor Hugo quotes in plain English, from Les Misérables, Toilers of the Sea, his poems and his speeches: on hard times, on love, on worry, on what you bring, on what comes next, on forgiveness and on the long view. Each one names the work it comes from.",
+  "ogTitle": "Victor Hugo quotes, in plain English",
+  "ogDesc": "Lines from Les Misérables, Toilers of the Sea, the poems and the speeches, grouped by what you might need them for.",
+  "heroAlt": "Waves breaking over dark rocks at sunset",
+  "h1": "Victor Hugo quotes",
+  "lede": "Victor Hugo wrote Les Misérables, a library of poems and a lifetime of speeches, and almost all of it comes back to hope. These are his lines in plain English, grouped by what you might need them for, and every one names the work it comes from.",
+  "keywords": "victor hugo quotes, les miserables quotes, victor hugo quotes on love, victor hugo quotes about life",
+  "aboutH": "Who Victor Hugo was",
+  "about": [
+   "Victor Hugo was a French poet, novelist and playwright. He was born in Besançon in 1802 and died in Paris in 1885.",
+   "He wrote <em>Les Misérables</em> and <em>The Hunchback of Notre-Dame</em>, and many books of poems. He spent nearly twenty years in exile on the Channel Islands, where he wrote <em>Toilers of the Sea</em>, and when he died, some two million people followed his coffin through Paris."
+  ],
+  "sourceH": "Where these lines come from",
+  "source": "Each line is our own plain English translation of Hugo's French, checked word for word against the original text. A few lines shared online as Hugo's come from the Les Misérables musical, not from Hugo. None of those are here.",
+  "sourceTranslated": "Each line was checked word for word against Hugo's original French and translated from it. A few lines shared online as Hugo's come from the Les Misérables musical, not from Hugo. None of those are here.",
+  "sections": {
+   "youve-done-harder-things": "For the stretch that hurts. Hugo's favorite picture is the calm right after the storm.",
+   "love-your-people": "Love runs through everything he wrote, from Les Misérables to his letters.",
+   "when-the-worry-wont-sit-down": "On fear, on time, and on how big the present looks while you are in it.",
+   "know-what-you-bring": "On the worth of small things and quiet people.",
+   "decide-whats-next": "On dreams, and on the people who say “Here is how.”",
+   "put-down-the-blame": "Hugo believed in forgiveness the way he believed in hope: completely.",
+   "the-long-view": "Lines from his old age, about a heart that does not change."
+  },
+  "faq": [
+   {
+    "q": "What is a good Victor Hugo quote to start with?",
+    "a": "“{q:e8d41d79}” is one people keep. For love, try “{q:a3756c28}”"
+   },
+   {
+    "q": "Are these from the Les Misérables musical?",
+    "a": "No. Some lines shared online as Hugo's come from the musical, which was written a century after him. Every line here comes from Hugo's own books, poems and speeches, and the work is named under each one."
+   },
+   {
+    "q": "Can I put a Victor Hugo quote on my phone?",
+    "a": "Yes. Under each line, Make it a wallpaper puts it on a Lock Screen picture for free, and Send it in an envelope sends it to someone. Dailies, the app this site is for, puts a new line on your Lock Screen every day."
+   }
+  ],
+  "cardTitle": "Victor Hugo quotes",
+  "cardText": "Hope, love and the calm after the storm, from Les Misérables, the poems and the speeches."
  }
 }

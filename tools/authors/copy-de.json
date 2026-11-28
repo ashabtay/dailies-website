@@ -87,5 +87,91 @@
   ],
   "cardTitle": "Mark Aurel Zitate und Sprüche",
   "cardText": "Die Notizen eines römischen Kaisers an sich selbst, sortiert danach, wofür du sie gerade brauchst."
+ },
+ "goethe": {
+  "title": "Goethe Zitate und Sprüche über das Schaffen, Fehler und den langen Weg",
+  "description": "Goethe Zitate und Sprüche im Original, aus dem Faust, den Maximen und Reflexionen, seinen Gedichten und seinen Romanen: über das, was du mitbringst, darüber, Anfänger zu sein, über das Schaffen, über Sorgen, über die Menschen, die du liebst, über das Hier und Jetzt und über den langen Weg. Bei jedem steht das Werk, aus dem er stammt.",
+  "ogTitle": "Goethe Zitate und Sprüche im Original",
+  "ogDesc": "Zeilen aus dem Faust, den Maximen und Reflexionen, den Gedichten und den Romanen, sortiert danach, wofür du sie gerade brauchst.",
+  "heroAlt": "Sanfte Hügel, die über einem herbstlichen Wald im Morgendunst verblassen",
+  "h1": "Goethe Zitate und Sprüche",
+  "lede": "Goethe schrieb Gedichte, Dramen, Romane und Tausende kurzer Sprüche, und er arbeitete bis weit in seine Achtziger. Hier sind seine Zeilen in seinen eigenen Worten, sortiert danach, wofür du sie gerade brauchst, und bei jeder steht das Werk, aus dem sie stammt.",
+  "keywords": "goethe zitate, goethe sprüche, johann wolfgang von goethe zitate, goethe zitate leben, faust zitate, goethe gedichte, maximen und reflexionen",
+  "aboutH": "Wer Goethe war",
+  "about": [
+   "Johann Wolfgang von Goethe war ein deutscher Dichter, Dramatiker, Romanautor und Naturforscher. Er wurde 1749 in Frankfurt geboren und verbrachte den größten Teil seines Lebens in Weimar, wo er 1832 starb.",
+   "Am bekanntesten ist er für den <em>Faust</em>, an dem er rund sechzig Jahre arbeitete, und für <em>Die Leiden des jungen Werthers</em>. Außerdem hinterließ er die <em>Maximen und Reflexionen</em>, Hunderte kurzer Notizen über das Leben, und <em>Zahme Xenien</em>, eine Sammlung kurzer gereimter Sprüche."
+  ],
+  "sourceH": "Woher diese Zeilen stammen",
+  "source": "Jede Zeile steht hier in Goethes eigenen Worten, im deutschen Original, Wort für Wort mit dem Originaltext abgeglichen. Mehrere Zeilen, die online als Goethe geteilt werden, stammen nicht von ihm. Die bekannteste, darüber, alles zu beginnen, was du tun kannst oder erträumst, stammt aus John Ansters sehr freier englischer Fassung des Faust von 1835, nicht aus Goethes Deutsch.",
+  "sourceTranslated": "Jede Zeile steht hier in Goethes eigenen Worten, im deutschen Original, Wort für Wort mit dem Originaltext abgeglichen. Mehrere Zeilen, die online als Goethe geteilt werden, stammen nicht von ihm. Die bekannteste, darüber, alles zu beginnen, was du tun kannst oder erträumst, stammt aus John Ansters sehr freier englischer Fassung des Faust von 1835, nicht aus Goethes Deutsch.",
+  "sections": {
+   "know-what-you-bring": "Goethe kam immer wieder auf den Gedanken zurück, dass du herausfindest, was in dir steckt, indem du Dinge tust, nicht indem du in dich hineinschaust.",
+   "youre-allowed-to-be-a-beginner": "Für alle, die gerade etwas anfangen. Sein berühmtester Satz über Fehler stammt aus dem Faust.",
+   "make-something": "Er hat sein Leben lang Dinge geschaffen: Gedichte, Dramen, Lehren über die Farben und über die Pflanzen. Hier geht es um die Freude an der Arbeit selbst.",
+   "when-the-worry-wont-sit-down": "Kurze Reime, viele aus seinem Alter, darüber, die Dinge sich fügen zu lassen.",
+   "love-your-people": "Über Freunde, über die Liebe und über die Menschen, die gut zu dir waren.",
+   "come-back-to-right-now": "Über den Tag, der vor dir liegt, und was er von dir verlangt.",
+   "the-long-view": "Sein Bild für ein gutes Leben: wie das Gestirn, ohne Hast, aber ohne Rast."
+  },
+  "faq": [
+   {
+    "q": "Mit welchem Goethe Zitat fängt man am besten an?",
+    "a": "„{q:bf686e84}“ ist eines, das viele für sich aufheben. Wer es kürzer mag: „{q:6819d5c0}“"
+   },
+   {
+    "q": "Hat Goethe gesagt: „Was immer du tun kannst oder träumst, es zu können, fang damit an“?",
+    "a": "Nein. Diese Worte stehen nicht in Goethes Werk. Sie stammen aus John Ansters sehr freier englischer Fassung des <em>Faust</em> von 1835 und wurden erst später als Goethe berühmt. Jede Zeile auf dieser Seite steht in Goethes eigenem Deutsch und wurde mit dem Originaltext abgeglichen."
+   },
+   {
+    "q": "Kann ich mir einen Goethe Spruch aufs Handy holen?",
+    "a": "Ja. Unter jeder Zeile macht „Als Hintergrundbild“ daraus kostenlos ein Bild für den Sperrbildschirm, und mit „Im Umschlag verschicken“ schickst du sie jemandem. Dailies, die App zu dieser Website, zeigt dir jeden Tag eine neue Zeile auf dem Sperrbildschirm."
+   }
+  ],
+  "cardTitle": "Goethe Zitate und Sprüche",
+  "cardText": "Über das Schaffen, über Fehler und über den langen Weg, aus dem Faust, den Gedichten und den Maximen."
+ },
+ "victor-hugo": {
+  "title": "Victor Hugo Zitate und Sprüche über Hoffnung, Liebe und schwere Zeiten",
+  "description": "Victor Hugo Zitate und Sprüche aus Die Elenden (Les Misérables), Die Arbeiter des Meeres, seinen Gedichten und seinen Reden, in einfachen Worten: über schwere Zeiten, über die Liebe, über Sorgen, über das, was du mitbringst, über das, was als Nächstes kommt, über das Verzeihen und über den langen Weg. Bei jedem steht das Werk, aus dem er stammt.",
+  "ogTitle": "Victor Hugo Zitate und Sprüche in einfachen Worten",
+  "ogDesc": "Zeilen aus Die Elenden, Die Arbeiter des Meeres, den Gedichten und den Reden, sortiert danach, wofür du sie gerade brauchst.",
+  "heroAlt": "Wellen, die bei Sonnenuntergang über dunkle Felsen brechen",
+  "h1": "Victor Hugo Zitate und Sprüche",
+  "lede": "Victor Hugo schrieb Die Elenden, eine ganze Bibliothek an Gedichten und die Reden eines ganzen Lebens, und fast alles davon kommt auf die Hoffnung zurück. Hier sind seine Zeilen in einfachen Worten, sortiert danach, wofür du sie gerade brauchst, und bei jeder steht das Werk, aus dem sie stammt.",
+  "keywords": "victor hugo zitate, victor hugo sprüche, victor hugo zitate liebe, victor hugo zitate leben, die elenden zitate, les misérables zitate",
+  "aboutH": "Wer Victor Hugo war",
+  "about": [
+   "Victor Hugo war ein französischer Dichter, Romanautor und Dramatiker. Er wurde 1802 in Besançon geboren und starb 1885 in Paris.",
+   "Er schrieb <em>Die Elenden</em> und <em>Der Glöckner von Notre-Dame</em> sowie viele Gedichtbände. Fast zwanzig Jahre verbrachte er im Exil auf den Kanalinseln, wo er <em>Die Arbeiter des Meeres</em> schrieb, und als er starb, folgten rund zwei Millionen Menschen seinem Sarg durch Paris."
+  ],
+  "sourceH": "Woher diese Zeilen stammen",
+  "source": "Jede Zeile ist unsere eigene Übertragung von Hugos Französisch in einfaches Englisch, Wort für Wort mit dem Originaltext abgeglichen. Einige Zeilen, die online als Hugo geteilt werden, stammen aus dem Musical Les Misérables, nicht von Hugo. Keine davon steht hier.",
+  "sourceTranslated": "Jede Zeile wurde Wort für Wort mit Hugos französischem Original abgeglichen und daraus übersetzt. Einige Zeilen, die online als Hugo geteilt werden, stammen aus dem Musical Les Misérables, nicht von Hugo. Keine davon steht hier.",
+  "sections": {
+   "youve-done-harder-things": "Für die Strecke, die wehtut. Hugos liebstes Bild ist die Ruhe direkt nach dem Sturm.",
+   "love-your-people": "Die Liebe zieht sich durch alles, was er schrieb, von seinem Roman Die Elenden bis zu seinen Briefen.",
+   "when-the-worry-wont-sit-down": "Über die Angst, über die Zeit und darüber, wie groß die Gegenwart wirkt, solange du mitten in ihr steckst.",
+   "know-what-you-bring": "Über den Wert kleiner Dinge und stiller Menschen.",
+   "decide-whats-next": "Über Träume und über die Menschen, die sagen: „So wird es gemacht.“",
+   "put-down-the-blame": "Hugo glaubte an das Verzeihen, wie er an die Hoffnung glaubte: ganz und gar.",
+   "the-long-view": "Zeilen aus seinem Alter, über ein Herz, das sich nicht ändert."
+  },
+  "faq": [
+   {
+    "q": "Mit welchem Victor Hugo Zitat fängt man am besten an?",
+    "a": "„{q:e8d41d79}“ ist eines, das viele für sich aufheben. Zum Thema Liebe passt „{q:a3756c28}“"
+   },
+   {
+    "q": "Stammen diese Zeilen aus dem Musical Les Misérables?",
+    "a": "Nein. Einige Zeilen, die online als Hugo geteilt werden, stammen aus dem Musical, das ein Jahrhundert nach ihm entstand. Jede Zeile hier stammt aus Hugos eigenen Büchern, Gedichten und Reden, und unter jeder steht das Werk."
+   },
+   {
+    "q": "Kann ich mir einen Victor Hugo Spruch aufs Handy holen?",
+    "a": "Ja. Unter jeder Zeile macht „Als Hintergrundbild“ daraus kostenlos ein Bild für den Sperrbildschirm, und mit „Im Umschlag verschicken“ schickst du sie jemandem. Dailies, die App zu dieser Website, zeigt dir jeden Tag eine neue Zeile auf dem Sperrbildschirm."
+   }
+  ],
+  "cardTitle": "Victor Hugo Zitate und Sprüche",
+  "cardText": "Hoffnung, Liebe und die Ruhe nach dem Sturm, aus Die Elenden, den Gedichten und den Reden."
  }
 }

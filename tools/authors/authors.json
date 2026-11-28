@@ -225,5 +225,235 @@
     ]
    }
   ]
+ },
+ "goethe": {
+  "author": "Johann Wolfgang von Goethe",
+  "published": "2026-11-28",
+  "image": {
+   "from": "field_valley_dawn.jpg",
+   "name": "goethe-quotes",
+   "hero_y": 0.33,
+   "quote_y": 0.3
+  },
+  "urls": {
+   "en": "/blog/goethe-quotes/",
+   "es": "/es/blog/frases-de-goethe/",
+   "pt": "/pt/blog/frases-de-goethe/",
+   "fr": "/fr/blog/citations-de-goethe/",
+   "de": "/de/blog/goethe-zitate/",
+   "ja": "/ja/blog/goethe-quotes/",
+   "it": "/it/blog/frasi-di-goethe/",
+   "ko": "/ko/blog/goethe-quotes/",
+   "zh-hant": "/zh-hant/blog/goethe-quotes/",
+   "nl": "/nl/blog/goethe-quotes/",
+   "sv": "/sv/blog/goethe-citat/",
+   "ar": "/ar/blog/goethe-quotes/"
+  },
+  "related": [
+   "/blog/marcus-aurelius-quotes/",
+   "/blog/rumi-quotes/",
+   "/blog/quotes-about-strength-to-keep-going/"
+  ],
+  "person": {
+   "name": "Johann Wolfgang von Goethe",
+   "alternateName": "Goethe",
+   "birthDate": "1749",
+   "deathDate": "1832",
+   "sameAs": "https://en.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+  },
+  "sections": [
+   {
+    "topic": "know-what-you-bring",
+    "ids": [
+     "33e352f5-fd15-48f9-a89f-7de80b4478c4",
+     "84b317d6-78b8-4488-9935-38f469427a14",
+     "f12b9935-79c7-4eda-8d39-9743d2884b5f",
+     "fda842d2-04ae-4b80-9af1-0f7b38c2a352",
+     "63fc8145-b1f8-4331-9de7-72185e5a4fa5",
+     "a167bb65-3960-41c0-8f39-cdfe1f51b826"
+    ]
+   },
+   {
+    "topic": "youre-allowed-to-be-a-beginner",
+    "ids": [
+     "6819d5c0-599b-4081-a08d-3fc617e8dce7",
+     "fe54ad27-fd5c-4b0a-8f11-29620972034b",
+     "cfa6dadb-a5c9-460e-bda6-9b675558b3da",
+     "f29632bf-42fd-4a2f-936e-48d114d642d7",
+     "dce59e08-10f0-4c28-a837-882882dbc597",
+     "24cacd53-cfe7-4612-8b0f-c8f41c2cb1cf"
+    ]
+   },
+   {
+    "topic": "make-something",
+    "ids": [
+     "098d942d-1f7c-495c-a1b3-65fb2378f147",
+     "c38a9429-a7c4-49ad-b237-e83714a2c0f4",
+     "d7b229c5-7b8d-4fb2-8d45-a5cc5f5e7360",
+     "b5d38c00-fa4a-4345-bdba-8146aee27f2b",
+     "bc9de73f-5af4-40e5-a920-d27cf669a86d",
+     "83ccd088-345a-4361-ae84-8a7db66bd8be"
+    ]
+   },
+   {
+    "topic": "when-the-worry-wont-sit-down",
+    "ids": [
+     "36a2e956-2b9d-42ea-8d55-e9c4a0204a2d",
+     "dedecbf4-7f8d-44d2-b8fa-c607cec50c85",
+     "813e1300-c517-41a6-b14e-84376a101bb9",
+     "9f5765f7-6987-4047-9f74-3036e95fccda",
+     "df64124b-17dc-4fb9-bbd0-e29477da6d8b",
+     "302cbe00-9996-46c5-821f-63a15c7a90bb"
+    ]
+   },
+   {
+    "topic": "love-your-people",
+    "ids": [
+     "8b9d4a40-1a66-4f8e-bfac-3836bfbd2234",
+     "3c56d95a-6316-44bc-bacd-884179800a04",
+     "230d1be6-03e5-454e-ae9f-21fb53c26751",
+     "cfb4ae1b-c7f2-429f-9a4b-710aae144cb9",
+     "1bcadb7a-e08b-4211-8a5b-6753a2b9d9f4",
+     "dcc9ca88-b051-4733-ac68-9de8230fd5b1"
+    ]
+   },
+   {
+    "topic": "come-back-to-right-now",
+    "ids": [
+     "ebf7f822-74bc-49b8-817d-35a387f1b550",
+     "9baa124d-7bdc-419e-aa72-7bd698fdd7bd",
+     "be502b2a-044f-4231-8d54-66cec8a8eb13",
+     "0c392968-b292-47c6-839f-216fb074927b",
+     "e157180d-53ae-46bb-a683-171387934e30",
+     "b3684fdf-9935-4910-bbb2-cc4d125962af"
+    ]
+   },
+   {
+    "topic": "the-long-view",
+    "ids": [
+     "bf686e84-8aa2-44a1-9729-913e2b199b4a",
+     "e90d12bc-215f-4899-933a-c3573eef6bb1",
+     "a4058ed5-a545-4a71-ba64-4898b036b2b5",
+     "ac6bb6e0-8020-4a83-b54e-aa25fb629fc8",
+     "0e1c7fc6-785d-44ca-a085-eb10f93cd388",
+     "933cb4b7-a98b-4f6d-a6d4-c696a3bdc43b"
+    ]
+   }
+  ]
+ },
+ "victor-hugo": {
+  "author": "Victor Hugo",
+  "published": "2026-11-28",
+  "image": {
+   "from": "sea_sunset_surf.jpg",
+   "name": "victor-hugo-quotes",
+   "hero_y": 0.6,
+   "quote_y": 0.55
+  },
+  "urls": {
+   "en": "/blog/victor-hugo-quotes/",
+   "es": "/es/blog/frases-de-victor-hugo/",
+   "pt": "/pt/blog/frases-de-victor-hugo/",
+   "fr": "/fr/blog/citations-de-victor-hugo/",
+   "de": "/de/blog/victor-hugo-zitate/",
+   "ja": "/ja/blog/victor-hugo-quotes/",
+   "it": "/it/blog/frasi-di-victor-hugo/",
+   "ko": "/ko/blog/victor-hugo-quotes/",
+   "zh-hant": "/zh-hant/blog/victor-hugo-quotes/",
+   "nl": "/nl/blog/victor-hugo-quotes/",
+   "sv": "/sv/blog/victor-hugo-citat/",
+   "ar": "/ar/blog/victor-hugo-quotes/"
+  },
+  "related": [
+   "/blog/rumi-quotes/",
+   "/blog/marcus-aurelius-quotes/",
+   "/blog/quotes-for-anxiety-and-overthinking/"
+  ],
+  "person": {
+   "name": "Victor Hugo",
+   "alternateName": "Victor-Marie Hugo",
+   "birthDate": "1802",
+   "deathDate": "1885",
+   "sameAs": "https://en.wikipedia.org/wiki/Victor_Hugo"
+  },
+  "sections": [
+   {
+    "topic": "youve-done-harder-things",
+    "ids": [
+     "250dc19a-a976-4448-88c9-844c666b2efa",
+     "8bc9ea1d-6571-4a18-afad-8e2da90fb0e4",
+     "0a0c7664-acb2-4766-9037-93faafe7bdb1",
+     "67d4d004-34a3-44e7-b263-fb76828bf1b6",
+     "e211ccbb-2d36-4771-930d-513b12fa7b85",
+     "cda9c647-cdca-42d3-b785-2dfc8f4e6bb7"
+    ]
+   },
+   {
+    "topic": "love-your-people",
+    "ids": [
+     "aebb89b9-314e-4bbd-b27a-34e4fa7ce609",
+     "6044c33c-539c-48da-bf9b-d4b03ec73f7f",
+     "a3756c28-b082-4ca3-8558-e50f058c84d6",
+     "8647d21a-829c-4548-8c0d-ff086ec16578",
+     "d9bd31e5-a45a-4734-b57d-f784434d3be9",
+     "0d343628-6ef1-426d-8954-d4fbb4fc7ea2"
+    ]
+   },
+   {
+    "topic": "when-the-worry-wont-sit-down",
+    "ids": [
+     "d5952745-a0c0-4f99-a9ae-92f876427356",
+     "e8d41d79-ac59-42a5-ae77-6ec1555e9ffc",
+     "290b485a-15a9-422a-b80d-bba4b63a2cba",
+     "c417c9e9-9550-4cec-8aa8-f4e64a2d0474",
+     "aee774a6-abd1-43e8-b702-69adc1e8febc",
+     "af6c82bf-e510-4681-86fe-7ca422f92396"
+    ]
+   },
+   {
+    "topic": "know-what-you-bring",
+    "ids": [
+     "0b09e63b-fca6-4a1b-b2e4-1be51b5473cb",
+     "b5b208cc-0d53-4634-92b0-f9d425ec20c9",
+     "b0fee51b-a490-4a03-a79c-a8e88c1dd761",
+     "bc9772f5-ba8f-41f5-8cfb-51914bb57876",
+     "33bbd8df-454b-4d03-9a3a-33d185b91d17",
+     "fafcd530-8635-4e49-8db5-dfcdafc1f948"
+    ]
+   },
+   {
+    "topic": "decide-whats-next",
+    "ids": [
+     "5139ed70-dd8a-40c7-9b5a-30fe52395a5c",
+     "671060db-bbe7-4367-ad17-59c54965a06f",
+     "b8051e68-3619-4900-a8cc-8292bd15e165",
+     "f6aae3c4-d2f2-44ba-aec0-81865f742473",
+     "127d5df4-3088-4edb-9d1f-4fc4bc3539c0",
+     "388434ba-435a-44d9-b6ec-f8b261068cbc"
+    ]
+   },
+   {
+    "topic": "put-down-the-blame",
+    "ids": [
+     "76a9aff8-ad6b-4ee1-a003-539a9e22ff90",
+     "aeef9299-61e3-456c-8ae2-bb9773d5ced0",
+     "16d2df7d-3249-4305-af92-e9afe43c0768",
+     "5f2de30a-88c8-454d-82ff-56ecf09d8122",
+     "16250199-54b1-4b75-a2df-713f8a37e049",
+     "f274d822-be4e-48b3-9d02-55d0cbf982b5"
+    ]
+   },
+   {
+    "topic": "the-long-view",
+    "ids": [
+     "3851b72c-ae82-49eb-a991-c01a7ce7dc7a",
+     "9c7aa67f-7f28-4328-bffe-33092e2322d9",
+     "59692f27-cb78-48eb-8dfc-998efd7f5630",
+     "e84211ee-b58d-4c96-ad84-a8e2bb23cae2",
+     "cf0359e4-7423-4739-ac16-7a8f476d55dd",
+     "bd3cc1ea-338c-4a4f-9916-59b01787627a"
+    ]
+   }
+  ]
  }
 }

@@ -17,7 +17,7 @@
   },
   "/ar/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "c4caf701fe14a6f149d837d0cc10069e4a1b0d7d53d86b0e9feea2ea0371b0ac"
+    "sig": "cd582ccc439161dba3a3a972d6513af57ced58b93bb20b23850f19b9e7a71099"
   },
   "/ar/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -38,6 +38,10 @@
   "/ar/blog/feeling-trapped-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "01666f538f9167bb9b7d0f9beb10b95cac34005302898b88bed83ceb1fb87994"
+  },
+  "/ar/blog/goethe-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "b48a9023255f82209e5e80763aa1b3719b1f65b4156f6ec1be13ab5190c58998"
   },
   "/ar/blog/how-long-does-it-take-to-form-a-habit/": {
     "lastmod": "2026-11-28",
@@ -118,6 +122,10 @@
   "/ar/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "d47c93e79c48be3ed9048cdd5ee0e19a54f809691793326cc86e63f632522f09"
+  },
+  "/ar/blog/victor-hugo-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "5a8b6673e64717b78d6174f0473df15ccc0edabf2df453a61d3cc07467d18ad7"
   },
   "/ar/compare/": {
     "lastmod": "2026-11-28",
@@ -301,7 +309,7 @@
   },
   "/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "ffbbbf1c38be51f1cb58c171fb395b70c547f4e6665fe9ad0c81a51e6f3263bd"
+    "sig": "9128d6a48f9ef2af22e78142a548b737773e5df6f8c3bc2d57d6df15b502a91a"
   },
   "/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -322,6 +330,10 @@
   "/blog/feeling-trapped-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "ca8adf86425740046119bff6c1d2a8c7d6877ab58a2b9992b7b367f8d9cc2943"
+  },
+  "/blog/goethe-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "164e54ed5b5a744745a33c4befc775fb659c1dfa436d48f7d243e5c546c8abda"
   },
   "/blog/how-long-does-it-take-to-form-a-habit/": {
     "lastmod": "2026-11-26",
@@ -414,6 +426,10 @@
   "/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "f1021ed318186315936018242be4b029ea348dac7d20d6ce2f31f8748413abe7"
+  },
+  "/blog/victor-hugo-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "73910aee882de741d08d713d74809d5fecb413d96acfebc6dbb1ba44add4efd1"
   },
   "/blog/winter-quotes/": {
     "lastmod": "2026-11-28",
@@ -581,7 +597,7 @@
   },
   "/de/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "2e29dbbc9fe9fd8d4af73a135a10be27e268a4279f42f1f8742f03a1f5fa98df"
+    "sig": "7f76ca70612aabef4a86590d4407fd42dabcc5c11b872e0436603b9b9af2a6d8"
   },
   "/de/blog/aufhoeren-zu-gruebeln/": {
     "lastmod": "2026-11-28",
@@ -594,6 +610,10 @@
   "/de/blog/funktionieren-affirmationen/": {
     "lastmod": "2026-11-28",
     "sig": "e37ed490170954086150b27b761fd8715ef44a9de9bf7b2d15e5ad2dd089ca19"
+  },
+  "/de/blog/goethe-zitate/": {
+    "lastmod": "2026-11-28",
+    "sig": "28a5bbb74ac4d8d800ae79085fc5b30f6c77ccdedeb2df5abf5d6465e5717ca4"
   },
   "/de/blog/gute-vorsaetze-fuer-das-neue-jahr/": {
     "lastmod": "2026-11-28",
@@ -650,6 +670,10 @@
   "/de/blog/taegliche-affirmationen/": {
     "lastmod": "2026-11-28",
     "sig": "91a6171da9fc70a49a65c289036cd088569597b8bca5faa0d6a70830d8a436d3"
+  },
+  "/de/blog/victor-hugo-zitate/": {
+    "lastmod": "2026-11-28",
+    "sig": "f2debc1590a8f9e8260e84e37592acb67d1812814c1dd7576b0572fc8c20b2dd"
   },
   "/de/blog/weihnachtssprueche/": {
     "lastmod": "2026-11-28",
@@ -781,7 +805,7 @@
   },
   "/es/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "f8aa6ae9768f04a87d3d2ee4be942e8c4d57d3882e72ce90b609332ec04b2e38"
+    "sig": "50a358d2a9f5b7bd8c98b9d1c729196e5d2ff1425051b7664b54d92eb47bff9b"
   },
   "/es/blog/afirmaciones-diarias/": {
     "lastmod": "2026-11-28",
@@ -819,6 +843,10 @@
     "lastmod": "2026-11-28",
     "sig": "3e21f4474e32e78e85c6e210c851776674f061bff2a96e51954d6766c1d098ac"
   },
+  "/es/blog/frases-de-goethe/": {
+    "lastmod": "2026-11-28",
+    "sig": "f2ad11733baf6a202ba1c0534e0858f740165d72a346ba4bc5b2b6c900598d17"
+  },
   "/es/blog/frases-de-marco-aurelio/": {
     "lastmod": "2026-11-28",
     "sig": "0c02a75b688c6f1f404bba65c637abb211f4a933332fffc898abcd65b4ea4f6a"
@@ -834,6 +862,10 @@
   "/es/blog/frases-de-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "3d6f17f95761ddd44852994c7ba82ac8b065419e23dc7a23be945dc54972d607"
+  },
+  "/es/blog/frases-de-victor-hugo/": {
+    "lastmod": "2026-11-28",
+    "sig": "6dcacff9006723925fa08be0decd794aa75ddb587c3b8d1f4a3b15e11021a917"
   },
   "/es/blog/frases-motivadoras-cortas/": {
     "lastmod": "2026-11-28",
@@ -1077,7 +1109,7 @@
   },
   "/fr/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "ac121a1547d38cc9f4c14133b97a9c393993e0767b45bdefb967f436a2d35d63"
+    "sig": "61f3fbb97b28623bea5addda4ae24f3b1662361d4ff66e3c80f498a44d7bac66"
   },
   "/fr/blog/affirmations-positives-quotidiennes/": {
     "lastmod": "2026-11-28",
@@ -1090,6 +1122,10 @@
   "/fr/blog/citations-contre-le-doute-de-soi/": {
     "lastmod": "2026-11-28",
     "sig": "4869efd516a60388307a340d3c9a7541d574fd06f1701e4ee06f636e469af907"
+  },
+  "/fr/blog/citations-de-goethe/": {
+    "lastmod": "2026-11-28",
+    "sig": "d8fca41809954e1f9fb648bd80c7d9e5b38c28e163340d2fbfc4e161ddbcc5d4"
   },
   "/fr/blog/citations-de-marc-aurele/": {
     "lastmod": "2026-11-28",
@@ -1106,6 +1142,10 @@
   "/fr/blog/citations-de-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "f406ef7b5b437f87293daa8ca6274306fd7db3aeaf54ecf97b2649c0317a43b2"
+  },
+  "/fr/blog/citations-de-victor-hugo/": {
+    "lastmod": "2026-11-28",
+    "sig": "46895f27411ffd519f07cd96432d2b1b3836b82a10067e559a01b8034f5e7af1"
   },
   "/fr/blog/citations-motivantes-courtes/": {
     "lastmod": "2026-11-28",
@@ -1473,7 +1513,7 @@
   },
   "/it/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "4183880472efc8c5942537dc26cf18f478d07edd359962c384720e8acfa5be7e"
+    "sig": "3215142ee9f5ba7e324d0958a860a891ed58a0c760a51d5c4232fdec8267d900"
   },
   "/it/blog/affermazioni-quotidiane/": {
     "lastmod": "2026-11-28",
@@ -1507,6 +1547,10 @@
     "lastmod": "2026-11-28",
     "sig": "d8d65540797aa0f3aa2df2b103f5096d9d0c7a55c4b22bb96296fb4857399f45"
   },
+  "/it/blog/frasi-di-goethe/": {
+    "lastmod": "2026-11-28",
+    "sig": "75d6089d7aa2c561259bbbfd74ae28d538d03419d708de8ab547485c895b91fe"
+  },
   "/it/blog/frasi-di-marco-aurelio/": {
     "lastmod": "2026-11-28",
     "sig": "b66826d05610f39c45b423b1372775d629e9b326f6176919747031791861396a"
@@ -1518,6 +1562,10 @@
   "/it/blog/frasi-di-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "3c234b421dd2d52756e88b951eb0217a1c8dbb916fe31fa9375fe157e986b591"
+  },
+  "/it/blog/frasi-di-victor-hugo/": {
+    "lastmod": "2026-11-28",
+    "sig": "bacca0ce610474d8f3796d9fa454526796d696b6d51fa570de0852bd455d87f2"
   },
   "/it/blog/frasi-motivazionali-brevi/": {
     "lastmod": "2026-11-28",
@@ -1765,7 +1813,7 @@
   },
   "/ja/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "7cccc8b13b6a047bb719e94d5647771697c765114c8a912d16e20d908bd3387e"
+    "sig": "6e7a50e51e34260fc314d84b48db23a2976278e07ed925ad7178b3921645d575"
   },
   "/ja/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -1786,6 +1834,10 @@
   "/ja/blog/feeling-trapped-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "248954fd28459eecd61d2f5298cd79d815a6094699a185d0690df906e35a63a8"
+  },
+  "/ja/blog/goethe-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "2797e42282399af758485ec1962bbad82cbdc2e8059dd73b884553107313c085"
   },
   "/ja/blog/how-long-does-it-take-to-form-a-habit/": {
     "lastmod": "2026-11-28",
@@ -1866,6 +1918,10 @@
   "/ja/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "e77755269beedd0010691c82eb3062a50534012e6095aba1e90d367a636c7cbd"
+  },
+  "/ja/blog/victor-hugo-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "b0922fb75566212f44fff938f5cb9c95e82a7a5d5c0b87a7c47b117b79def1f1"
   },
   "/ja/compare/": {
     "lastmod": "2026-11-26",
@@ -2057,7 +2113,7 @@
   },
   "/ko/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "d8a1bb71c2b2ae4e91d194e19ee0f8fb7a2e7ed5c3e7ffedf67f81c5377abce0"
+    "sig": "447e331b7720460099b12b79b9022e45dfd77c7d5661e9e638b56bd966333eb8"
   },
   "/ko/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -2078,6 +2134,10 @@
   "/ko/blog/feeling-trapped-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "d145e35eeefe9ac502412066d3d737d830bed097913e89c95a597610eb7811ac"
+  },
+  "/ko/blog/goethe-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "c4c5d4c29f0413605872e19d47b0a0b8fa122b408ce6d14c4152dececf669642"
   },
   "/ko/blog/how-long-does-it-take-to-form-a-habit/": {
     "lastmod": "2026-11-28",
@@ -2158,6 +2218,10 @@
   "/ko/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "a780146632a0bef80b53dd03948fe8ffca3358f872247ff6bb6fba4f28f279bb"
+  },
+  "/ko/blog/victor-hugo-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "7ee51b1f3e051f37e74f2212ea66316789f23279e956e8f7fcbc344db35f37d1"
   },
   "/ko/compare/": {
     "lastmod": "2026-11-26",
@@ -2361,7 +2425,7 @@
   },
   "/nl/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "e2c8cb986e09d7638942b67db20d15c1bdd1ae2b2e32f6527e98cc84b74cbb79"
+    "sig": "ffd906765cccb0ad054e5f91a3408c45b5aadfdf38356d909c86d735cd060b3c"
   },
   "/nl/blog/dagelijkse-affirmaties/": {
     "lastmod": "2026-11-28",
@@ -2374,6 +2438,10 @@
   "/nl/blog/goede-voornemens-voor-het-nieuwe-jaar/": {
     "lastmod": "2026-11-28",
     "sig": "b4fb831b65f26f77f1241bbe777123d6df0bfc4a729f481e07675b59da5b7b1b"
+  },
+  "/nl/blog/goethe-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "7bdb339ae938c8547aa90ce4cc649443beb19e76f5fddb2f9b4fdddcf38f7c4f"
   },
   "/nl/blog/hoe-lang-duurt-het-om-een-gewoonte-aan-te-leren/": {
     "lastmod": "2026-11-28",
@@ -2458,6 +2526,10 @@
   "/nl/blog/stoppen-met-uitstellen/": {
     "lastmod": "2026-11-28",
     "sig": "c5722f358745d769e2b97dcf2234f783d86b529e763414f6b12158a78bdf5489"
+  },
+  "/nl/blog/victor-hugo-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "695fa77a4a1441536dbdbb623f0b62d70d3144c31931fcfa872bfcf6cc0d9722"
   },
   "/nl/blog/werken-affirmaties/": {
     "lastmod": "2026-11-28",
@@ -2665,7 +2737,7 @@
   },
   "/pt/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "f3952d43c1a1c2f3e72ff2b5785fc836d3d9bf12368c6a632d77d9bf89a3fa14"
+    "sig": "9bdced089652340343f1b5a8c9d39cca64ba1ad7c11fefc8430203b063ca122b"
   },
   "/pt/blog/afirmacoes-diarias/": {
     "lastmod": "2026-11-28",
@@ -2707,6 +2779,10 @@
     "lastmod": "2026-11-28",
     "sig": "7d108397ed56291f8848dc95b406d9856dcc993a86b5b2af193b7afd5a9285dc"
   },
+  "/pt/blog/frases-de-goethe/": {
+    "lastmod": "2026-11-28",
+    "sig": "848b2794ca3d302f36d5f51cbeeae70209f46217ec906df5d1f537f09a2d5a5f"
+  },
   "/pt/blog/frases-de-marco-aurelio/": {
     "lastmod": "2026-11-28",
     "sig": "ec039c31846b35d26cba838e78fe14fba1a4f09e9e820b3734d5e17d17d8ecaf"
@@ -2722,6 +2798,10 @@
   "/pt/blog/frases-de-rumi/": {
     "lastmod": "2026-11-28",
     "sig": "6f93ac6c5e72f71e66b37a4c70e8d7b3c5ab0ae55e6245d5b5ff60575f19d5e1"
+  },
+  "/pt/blog/frases-de-victor-hugo/": {
+    "lastmod": "2026-11-28",
+    "sig": "b75a9c4cac269ceb9925da3d9393553f83761d19b212c63f9c19daa2d46ee25c"
   },
   "/pt/blog/frases-motivacionais-curtas/": {
     "lastmod": "2026-11-28",
@@ -2957,7 +3037,7 @@
   },
   "/sv/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "255345bcde1667b9418a32f038c1c57fdf61a2191e2235fd9e79cc217a078e1d"
+    "sig": "e7607e730102ad2b66ffa903a1210e8a12f55e62876dab9ad5f7eeaa1510430c"
   },
   "/sv/blog/anvanda-mobilen-mindre/": {
     "lastmod": "2026-11-28",
@@ -3002,6 +3082,10 @@
   "/sv/blog/fungerar-affirmationer/": {
     "lastmod": "2026-11-28",
     "sig": "89b97bf11e129ba8d7cd292b357141e79524eb500c3c29659abab405c7fb6000"
+  },
+  "/sv/blog/goethe-citat/": {
+    "lastmod": "2026-11-28",
+    "sig": "15a241a0463b258c731a311b4d5c89303e0a6eaa330e6b3b6dd968fa0461c052"
   },
   "/sv/blog/halla-motivationen-uppe/": {
     "lastmod": "2026-11-28",
@@ -3058,6 +3142,10 @@
   "/sv/blog/sluta-tanka-for-mycket/": {
     "lastmod": "2026-11-28",
     "sig": "49309512ac161ca8c2b550b5b2b37d0f6ffb354d28acc6e9d4cf39dff134f925"
+  },
+  "/sv/blog/victor-hugo-citat/": {
+    "lastmod": "2026-11-28",
+    "sig": "9625c4f8054e83b7f2307689e21fc14412546b76c35a81cd9aafbacf83b80edd"
   },
   "/sv/god-morgon-halsningar/": {
     "lastmod": "2026-11-28",
@@ -3261,7 +3349,7 @@
   },
   "/zh-hant/blog/": {
     "lastmod": "2026-11-28",
-    "sig": "40be101d0436e6be824a372f26684a89fcb86475cfcdf3c6322b4a3cb3caf189"
+    "sig": "35ab66f18cb8b3d6d412a6af48442d44e537c143d82fcac404313cd67346a3b7"
   },
   "/zh-hant/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -3282,6 +3370,10 @@
   "/zh-hant/blog/feeling-trapped-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "503968e5a25f1481f228d535817bb000cfb12b8957fb1a614324f97f05c0025a"
+  },
+  "/zh-hant/blog/goethe-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "794bed3abe25676bb4d865964d4fa2eabbaa09bb4c58bf8217645a52af9c540c"
   },
   "/zh-hant/blog/how-long-does-it-take-to-form-a-habit/": {
     "lastmod": "2026-11-28",
@@ -3362,6 +3454,10 @@
   "/zh-hant/blog/short-motivational-quotes/": {
     "lastmod": "2026-11-28",
     "sig": "6436ba5788fb61ae4a782c9dda8aa12b4056cee6f4e4010c966ef17c3ace9794"
+  },
+  "/zh-hant/blog/victor-hugo-quotes/": {
+    "lastmod": "2026-11-28",
+    "sig": "628c589411d888f336f617f46455077a7bcca49ad811e8877aa33d2f4f67c115"
   },
   "/zh-hant/compare/": {
     "lastmod": "2026-11-26",

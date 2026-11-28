@@ -87,5 +87,91 @@
   ],
   "cardTitle": "Marcus Aurelius citat",
   "cardText": "En romersk kejsares anteckningar till sig själv, ordnade efter vad du kan behöva dem till."
+ },
+ "goethe": {
+  "title": "Goethe citat om att skapa, misstag och det långa perspektivet",
+  "description": "Goethe citat ur Faust, Maximer och reflexioner, hans dikter och hans romaner, med enkla ord: om vad du bär med dig, om att vara nybörjare, om att skapa något, om oro, om människorna du älskar, om stunden just nu och om det långa perspektivet. Vid varje citat står verket det kommer från.",
+  "ogTitle": "Goethe citat med enkla ord",
+  "ogDesc": "Rader ur Faust, Maximer och reflexioner, dikterna och romanerna, ordnade efter vad du kan behöva dem till.",
+  "heroAlt": "Böljande kullar som bleknar bort i morgondis ovanför en höstskog",
+  "h1": "Goethe citat",
+  "lede": "Goethe skrev dikter, pjäser, romaner och tusentals korta tänkespråk, och han fortsatte arbeta långt upp i åttioårsåldern. Här är hans rader med enkla ord, ordnade efter vad du kan behöva dem till, och vid varje rad står verket den kommer från.",
+  "keywords": "goethe citat, citat av goethe, johann wolfgang von goethe citat, goethe citat om livet, faust citat, goethe dikter",
+  "aboutH": "Vem Goethe var",
+  "about": [
+   "Johann Wolfgang von Goethe var en tysk poet, dramatiker, romanförfattare och naturforskare. Han föddes i Frankfurt 1749 och levde större delen av sitt liv i Weimar, där han dog 1832.",
+   "Han är mest känd för <em>Faust</em>, en pjäs han arbetade med i omkring sextio år, och för <em>Den unge Werthers lidanden</em>. Han lämnade också efter sig <em>Maximer och reflexioner</em>, hundratals korta anteckningar om livet, och <em>Tama xenier</em>, en samling korta rimmade tänkespråk."
+  ],
+  "sourceH": "Var raderna kommer ifrån",
+  "source": "Varje rad är vår egen översättning till enkel engelska av Goethes tyska, kontrollerad ord för ord mot originaltexten. Flera rader som delas på nätet som Goethes är inte hans. Den mest kända, om att börja med allt du kan göra eller drömmer om att kunna, kommer från John Ansters mycket fria engelska version av Faust från 1835, inte från Goethes tyska.",
+  "sourceTranslated": "Varje rad kontrollerades ord för ord mot Goethes tyska original och översattes därifrån. Flera rader som delas på nätet som Goethes är inte hans. Den mest kända, om att börja med allt du kan göra eller drömmer om att kunna, kommer från John Ansters mycket fria engelska version av Faust från 1835, inte från Goethes tyska.",
+  "sections": {
+   "know-what-you-bring": "Goethe återvände hela tiden till tanken att du tar reda på vad du går för genom att göra saker, inte genom att se inåt.",
+   "youre-allowed-to-be-a-beginner": "För alla som börjar med något. Hans mest kända rad om misstag kommer från Faust.",
+   "make-something": "Han skapade saker hela livet: dikter, pjäser, teorier om färger och om växter. De här handlar om glädjen i själva arbetet.",
+   "when-the-worry-wont-sit-down": "Korta rim, många från hans ålderdom, om att låta saker ordna sig.",
+   "love-your-people": "Om vänner, om kärlek och om människorna som har varit goda mot dig.",
+   "come-back-to-right-now": "Om dagen framför dig, och vad den ber om.",
+   "the-long-view": "Hans bild av ett gott liv: som en stjärna, utan hast men utan rast."
+  },
+  "faq": [
+   {
+    "q": "Vilket Goethe citat är bra att börja med?",
+    "a": "”{q:bf686e84}” är ett som många sparar. För ett kortare, prova ”{q:6819d5c0}”"
+   },
+   {
+    "q": "Sa Goethe ”Vad du än kan göra, eller drömmer att du kan, börja med det”?",
+    "a": "Nej. De orden finns inte i Goethes verk. De kommer från John Ansters mycket fria engelska version av <em>Faust</em> från 1835, och blev senare kända som Goethes. Varje rad på den här sidan har kontrollerats mot Goethes egen tyska."
+   },
+   {
+    "q": "Kan jag lägga ett Goethe citat på mobilen?",
+    "a": "Ja. Under varje rad lägger ”Gör den till bakgrundsbild” den på en bild för låsskärmen, gratis, och med ”Skicka den i ett kuvert” skickar du den till någon. Dailies, appen som den här webbplatsen handlar om, lägger en ny rad på din låsskärm varje dag."
+   }
+  ],
+  "cardTitle": "Goethe citat",
+  "cardText": "Om att skapa, om misstag och om det långa perspektivet, ur Faust, dikterna och maximerna."
+ },
+ "victor-hugo": {
+  "title": "Victor Hugo citat om hopp, kärlek och tunga tider",
+  "description": "Victor Hugo citat ur Samhällets olycksbarn, Havets arbetare, hans dikter och hans tal, med enkla ord: om tunga tider, om kärlek, om oro, om vad du bär med dig, om vad som kommer härnäst, om förlåtelse och om det långa perspektivet. Vid varje citat står verket det kommer från.",
+  "ogTitle": "Victor Hugo citat med enkla ord",
+  "ogDesc": "Rader ur Samhällets olycksbarn, Havets arbetare, dikterna och talen, ordnade efter vad du kan behöva dem till.",
+  "heroAlt": "Vågor som bryts över mörka klippor i solnedgången",
+  "h1": "Victor Hugo citat",
+  "lede": "Victor Hugo skrev Samhällets olycksbarn, ett helt bibliotek av dikter och tal under ett helt liv, och nästan allt av det återvänder till hoppet. Här är hans rader med enkla ord, ordnade efter vad du kan behöva dem till, och vid varje rad står verket den kommer från.",
+  "keywords": "victor hugo citat, citat av victor hugo, victor hugo citat kärlek, victor hugo citat om livet, samhällets olycksbarn citat, les misérables citat",
+  "aboutH": "Vem Victor Hugo var",
+  "about": [
+   "Victor Hugo var en fransk poet, romanförfattare och dramatiker. Han föddes i Besançon 1802 och dog i Paris 1885.",
+   "Han skrev <em>Samhällets olycksbarn</em> och <em>Ringaren i Notre Dame</em>, och många diktsamlingar. Han levde nästan tjugo år i exil på Kanalöarna, där han skrev <em>Havets arbetare</em>, och när han dog följde omkring två miljoner människor hans kista genom Paris."
+  ],
+  "sourceH": "Var raderna kommer ifrån",
+  "source": "Varje rad är vår egen översättning till enkel engelska av Hugos franska, kontrollerad ord för ord mot originaltexten. Några rader som delas på nätet som Hugos kommer från musikalen Les Misérables, inte från Hugo. Ingen av dem finns här.",
+  "sourceTranslated": "Varje rad kontrollerades ord för ord mot Hugos franska original och översattes därifrån. Några rader som delas på nätet som Hugos kommer från musikalen Les Misérables, inte från Hugo. Ingen av dem finns här.",
+  "sections": {
+   "youve-done-harder-things": "För sträckan som gör ont. Hugos favoritbild är lugnet strax efter stormen.",
+   "love-your-people": "Kärleken går genom allt han skrev, från Samhällets olycksbarn till hans brev.",
+   "when-the-worry-wont-sit-down": "Om rädsla, om tid och om hur stort nuet ser ut medan du står mitt i det.",
+   "know-what-you-bring": "Om värdet hos små saker och stillsamma människor.",
+   "decide-whats-next": "Om drömmar, och om människorna som säger ”Så här går det till.”",
+   "put-down-the-blame": "Hugo trodde på förlåtelse på samma sätt som han trodde på hopp: helt och fullt.",
+   "the-long-view": "Rader från hans ålderdom, om ett hjärta som inte förändras."
+  },
+  "faq": [
+   {
+    "q": "Vilket Victor Hugo citat är bra att börja med?",
+    "a": "”{q:e8d41d79}” är ett som många sparar. Om kärlek, prova ”{q:a3756c28}”"
+   },
+   {
+    "q": "Kommer de här från musikalen Les Misérables?",
+    "a": "Nej. Vissa rader som delas på nätet som Hugos kommer från musikalen, som skrevs ett sekel efter honom. Varje rad här kommer från Hugos egna böcker, dikter och tal, och verket står under varje rad."
+   },
+   {
+    "q": "Kan jag lägga ett Victor Hugo citat på mobilen?",
+    "a": "Ja. Under varje rad lägger ”Gör den till bakgrundsbild” den på en bild för låsskärmen, gratis, och med ”Skicka den i ett kuvert” skickar du den till någon. Dailies, appen som den här webbplatsen handlar om, lägger en ny rad på din låsskärm varje dag."
+   }
+  ],
+  "cardTitle": "Victor Hugo citat",
+  "cardText": "Hopp, kärlek och lugnet efter stormen, ur Samhällets olycksbarn, dikterna och talen."
  }
 }

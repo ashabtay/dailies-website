@@ -69,5 +69,73 @@
   ],
   "cardTitle": "Frases de Marco Aurélio",
   "cardText": "As notas de um imperador romano para si mesmo, agrupadas pelo momento em que você pode precisar delas."
+ },
+ "goethe": {
+  "title": "Frases de Goethe sobre criar, errar e o longo prazo",
+  "description": "Frases de Goethe do Fausto, das Máximas e reflexões, dos poemas e dos romances, em palavras simples: sobre o que você traz, sobre ser iniciante, sobre criar algo, sobre a preocupação, sobre as pessoas que você ama, sobre o momento presente e sobre o longo prazo. Cada uma diz de qual obra vem.",
+  "ogTitle": "Frases de Goethe, em palavras simples",
+  "ogDesc": "Frases do Fausto, das Máximas e reflexões, dos poemas e dos romances, agrupadas pelo momento em que você pode precisar delas.",
+  "heroAlt": "Colinas onduladas sumindo na névoa da manhã sobre um bosque de outono",
+  "h1": "Frases de Goethe",
+  "lede": "Goethe escreveu poemas, peças, romances e milhares de máximas curtas, e continuou trabalhando até bem depois dos oitenta anos. Aqui estão as frases dele em palavras simples, agrupadas pelo momento em que você pode precisar delas, e cada uma diz de qual obra vem.",
+  "keywords": "frases de goethe, frases de johann wolfgang von goethe, frases de goethe sobre a vida, frases do fausto, pensamentos de goethe, máximas e reflexões",
+  "aboutH": "Quem foi Goethe",
+  "about": [
+   "Johann Wolfgang von Goethe foi um poeta, dramaturgo, romancista e cientista alemão. Nasceu em Frankfurt em 1749 e passou a maior parte da vida em Weimar, onde morreu em 1832.",
+   "Ele é mais conhecido pelo <em>Fausto</em>, uma peça em que trabalhou por cerca de sessenta anos, e por <em>Os Sofrimentos do Jovem Werther</em>. Também deixou as <em>Máximas e reflexões</em>, centenas de notas curtas sobre a vida, e as <em>Xênias mansas</em>, uma coletânea de ditos curtos rimados."
+  ],
+  "sourceH": "De onde vêm estas frases",
+  "source": "Cada frase é a nossa própria tradução, para um inglês simples, do alemão de Goethe, conferida palavra por palavra com o texto original. Várias frases que circulam na internet como sendo de Goethe não são dele. A mais famosa, sobre começar o que quer que você possa fazer ou sonhar, vem da versão inglesa bem livre do Fausto feita por John Anster em 1835, e não do alemão de Goethe.",
+  "sourceTranslated": "Cada frase foi conferida palavra por palavra com o alemão original de Goethe e traduzida dele. Várias frases que circulam na internet como sendo de Goethe não são dele. A mais famosa, sobre começar o que quer que você possa fazer ou sonhar, vem da versão inglesa bem livre do Fausto feita por John Anster em 1835, e não do alemão de Goethe.",
+  "sections": {
+   "know-what-you-bring": "Goethe voltava sempre à ideia de que você descobre do que é capaz fazendo coisas, e não olhando para dentro.",
+   "youre-allowed-to-be-a-beginner": "Para quem está começando algo. A frase mais famosa dele sobre os erros vem do Fausto.",
+   "make-something": "Ele fez coisas a vida toda: poemas, peças, teorias sobre as cores e sobre as plantas. Estas falam do prazer do próprio trabalho.",
+   "when-the-worry-wont-sit-down": "Rimas curtas, muitas da velhice dele, sobre deixar as coisas se resolverem.",
+   "love-your-people": "Sobre os amigos, sobre o amor e sobre as pessoas que foram boas com você.",
+   "come-back-to-right-now": "Sobre o dia que está à sua frente, e o que ele pede.",
+   "the-long-view": "A imagem dele para uma vida boa: como uma estrela, sem pressa, mas sem descanso."
+  },
+  "faq": [
+   {"q": "Qual é uma boa frase de Goethe para começar?", "a": "“{q:bf686e84}” é uma que muita gente guarda. Para uma mais curta, experimente “{q:6819d5c0}”"},
+   {"q": "Goethe disse “Seja o que for que você possa fazer, ou sonhe que pode, comece”?", "a": "Não. Essas palavras não estão na obra de Goethe. Elas vêm da versão inglesa bem livre do <em>Fausto</em> feita por John Anster em 1835, e só depois ficaram famosas como sendo de Goethe. Cada frase desta página foi conferida com o alemão do próprio Goethe."},
+   {"q": "Posso colocar uma frase de Goethe no meu celular?", "a": "Sim. Embaixo de cada frase, “Transformar em papel de parede” coloca a frase numa imagem para a Tela Bloqueada, de graça, e “Enviar em um envelope” manda a frase para alguém. O Dailies, o app deste site, coloca uma frase nova na sua Tela Bloqueada todos os dias."}
+  ],
+  "cardTitle": "Frases de Goethe",
+  "cardText": "Sobre criar, sobre os erros e sobre o longo prazo, do Fausto, dos poemas e das Máximas."
+ },
+ "victor-hugo": {
+  "title": "Frases de Victor Hugo sobre esperança, amor e tempos difíceis",
+  "description": "Frases de Victor Hugo de Os miseráveis, de Os trabalhadores do mar, dos poemas e dos discursos, em palavras simples: sobre os tempos difíceis, sobre o amor, sobre a preocupação, sobre o que você traz, sobre o que vem depois, sobre o perdão e sobre o longo prazo. Cada uma diz de qual obra vem.",
+  "ogTitle": "Frases de Victor Hugo, em palavras simples",
+  "ogDesc": "Frases de Os miseráveis, de Os trabalhadores do mar, dos poemas e dos discursos, agrupadas pelo momento em que você pode precisar delas.",
+  "heroAlt": "Ondas quebrando sobre rochas escuras ao pôr do sol",
+  "h1": "Frases de Victor Hugo",
+  "lede": "Victor Hugo escreveu Os miseráveis, uma biblioteca de poemas e uma vida inteira de discursos, e quase tudo volta à esperança. Aqui estão as frases dele em palavras simples, agrupadas pelo momento em que você pode precisar delas, e cada uma diz de qual obra vem.",
+  "keywords": "frases de victor hugo, frases de os miseráveis, frases de victor hugo sobre o amor, frases de victor hugo sobre a vida, victor hugo frases",
+  "aboutH": "Quem foi Victor Hugo",
+  "about": [
+   "Victor Hugo foi um poeta, romancista e dramaturgo francês. Nasceu em Besançon em 1802 e morreu em Paris em 1885.",
+   "Ele escreveu <em>Os miseráveis</em> e <em>O corcunda de Notre-Dame</em>, e muitos livros de poemas. Passou quase vinte anos exilado nas Ilhas do Canal, onde escreveu <em>Os trabalhadores do mar</em>, e quando morreu, cerca de dois milhões de pessoas acompanharam o caixão dele pelas ruas de Paris."
+  ],
+  "sourceH": "De onde vêm estas frases",
+  "source": "Cada frase é a nossa própria tradução, para um inglês simples, do francês de Hugo, conferida palavra por palavra com o texto original. Algumas frases que circulam na internet como sendo de Hugo vêm do musical de Os miseráveis, e não de Hugo. Nenhuma delas está aqui.",
+  "sourceTranslated": "Cada frase foi conferida palavra por palavra com o francês original de Hugo e traduzida dele. Algumas frases que circulam na internet como sendo de Hugo vêm do musical de Os miseráveis, e não de Hugo. Nenhuma delas está aqui.",
+  "sections": {
+   "youve-done-harder-things": "Para o trecho que dói. A imagem preferida de Hugo é a calma logo depois da tempestade.",
+   "love-your-people": "O amor atravessa tudo o que ele escreveu, de Os miseráveis às cartas.",
+   "when-the-worry-wont-sit-down": "Sobre o medo, sobre o tempo e sobre como o presente parece grande enquanto você está nele.",
+   "know-what-you-bring": "Sobre o valor das coisas pequenas e das pessoas quietas.",
+   "decide-whats-next": "Sobre os sonhos, e sobre as pessoas que dizem “É assim que se faz.”",
+   "put-down-the-blame": "Hugo acreditava no perdão como acreditava na esperança: por inteiro.",
+   "the-long-view": "Frases da velhice dele, sobre um coração que não muda."
+  },
+  "faq": [
+   {"q": "Qual é uma boa frase de Victor Hugo para começar?", "a": "“{q:e8d41d79}” é uma que muita gente guarda. Para o amor, experimente “{q:a3756c28}”"},
+   {"q": "Estas frases são do musical de Os miseráveis?", "a": "Não. Algumas frases que circulam na internet como sendo de Hugo vêm do musical, que foi escrito um século depois dele. Cada frase daqui vem dos livros, poemas e discursos do próprio Hugo, e a obra aparece embaixo de cada uma."},
+   {"q": "Posso colocar uma frase de Victor Hugo no meu celular?", "a": "Sim. Embaixo de cada frase, “Transformar em papel de parede” coloca a frase numa imagem para a Tela Bloqueada, de graça, e “Enviar em um envelope” manda a frase para alguém. O Dailies, o app deste site, coloca uma frase nova na sua Tela Bloqueada todos os dias."}
+  ],
+  "cardTitle": "Frases de Victor Hugo",
+  "cardText": "Esperança, amor e a calma depois da tempestade, de Os miseráveis, dos poemas e dos discursos."
  }
 }
