@@ -59,7 +59,7 @@ Dated, sourced side-by-side comparisons of Dailies and other quote and affirmati
 
 ## Other languages
 
-The site is also in [Spanish](https://mydailies.app/es/), [Brazilian Portuguese](https://mydailies.app/pt/), [French](https://mydailies.app/fr/), [German](https://mydailies.app/de/), [Japanese](https://mydailies.app/ja/), [Italian](https://mydailies.app/it/), [Korean](https://mydailies.app/ko/), [Traditional Chinese](https://mydailies.app/zh-hant/), [Dutch](https://mydailies.app/nl/), [Swedish](https://mydailies.app/sv/) and [Arabic](https://mydailies.app/ar/).
+The site is also in [Spanish](https://mydailies.app/es/) (with a [Spain Spanish](https://mydailies.app/es-es/) edition), [Brazilian Portuguese](https://mydailies.app/pt/), [French](https://mydailies.app/fr/), [German](https://mydailies.app/de/), [Japanese](https://mydailies.app/ja/), [Italian](https://mydailies.app/it/), [Korean](https://mydailies.app/ko/), [Traditional Chinese](https://mydailies.app/zh-hant/), [Dutch](https://mydailies.app/nl/), [Swedish](https://mydailies.app/sv/) and [Arabic](https://mydailies.app/ar/).
 
 ## Optional
 

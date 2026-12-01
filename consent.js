@@ -322,9 +322,9 @@
   /* The banner speaks the page's language, read off <html lang>: es-MX on
      /es/, pt-BR on /pt/, fr-FR on /fr/, de-DE on /de/, ja on /ja/, it on /it/,
      ko on /ko/, zh-Hant-TW on /zh-hant/, nl on /nl/, sv on /sv/, ar on /ar/,
-     English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
+     es-ES on /es-es/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
      and the translated banners say so where they link to it. Same meaning in
-     all twelve; change one, change the others. */
+     all thirteen; change one, change the others. */
 
   var WORDS = {
     en: {
@@ -584,7 +584,14 @@
       save: 'حفظ الاختيارات'
     }
   };
-  var T = WORDS[(document.documentElement.lang || 'en').slice(0, 2)] || WORDS.en;
+  /* Spain Spanish (/es-es/): the Mexican banner with Spain's present perfect. */
+  WORDS['es-es'] = Object.assign({}, WORDS.es, {
+    askBody: 'Este sitio quiere medir cómo se usa y qué anuncio te ha traído hasta aquí. ' +
+      'No se guarda nada a menos que digas que sí, y la app es un tema aparte. Ambas cosas se ' +
+      'explican en la <a href="/cookies/" hreflang="en">Política de cookies</a> (en inglés).'
+  });
+  var HTML_LANG = (document.documentElement.lang || 'en').toLowerCase();
+  var T = WORDS[HTML_LANG] || WORDS[HTML_LANG.slice(0, 2)] || WORDS.en;
 
   var el = null, scrim = null, lastFocus = null;
 
