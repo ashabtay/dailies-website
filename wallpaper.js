@@ -13,7 +13,7 @@
      everything else  a download
 
    then shows the steps for setting it, and the App Store badge
-   (web-wallpaper and -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar).
+   (web-wallpaper and -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es).
 
    The picture is drawn here on a canvas, to the same layout as
    tools/play_pages.py draws the gallery's ready-made ones with Pillow (its
@@ -268,6 +268,8 @@
   var dateEl = root.querySelector('.wp-date'), timeEl = root.querySelector('.wp-time');
   var LOCALE = { en: 'en-US', es: 'es-MX', pt: 'pt-BR', fr: 'fr-FR', de: 'de-DE', ja: 'ja-JP',
                  it: 'it-IT', ko: 'ko-KR', 'zh-hant': 'zh-TW', nl: 'nl-NL', sv: 'sv-SE',
+                 // Spain's Lock Screen reads the 24-hour clock (21:05), as es-ES formats it.
+                 'es-es': 'es-ES',
                  // Western digits, as the app and the site write Arabic.
                  ar: 'ar-u-nu-latn' }[lang];
   function tick() {

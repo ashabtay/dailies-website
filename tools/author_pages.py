@@ -45,8 +45,10 @@ BACKGROUNDS = os.path.join(ROOT, "..", "dailies", "assets", "backgrounds")
 HERE = os.path.join(ROOT, "tools", "authors")
 SITE = "https://mydailies.app"
 LANGS = [l[0] for l in languages.LANGS]
+# quotes.db's column suffix per language. Spain Spanish reads the Spanish
+# columns: the app has one Spanish corpus for Mexico and Spain.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es"}
 TEMPLATE = "/blog/quotes-about-strength-to-keep-going/"
 # The hub card's icon, a line drawing like the other cards' (see the blog hub).
 ICON = {

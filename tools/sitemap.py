@@ -51,7 +51,8 @@ STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sitemap-state.
 BASE = "https://mydailies.app"
 
 # (url path, file that renders it) - in the order they should appear: every
-# English page, then every Spanish one, then every Portuguese one. The list
+# English page, then every Spanish one, then every Portuguese one, and so on in
+# the column order of languages.LANGS. The list
 # itself lives in languages.py, which is the one record of which page is a
 # translation of which; add a page there, not here.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -69,7 +70,8 @@ for _row in languages.PAGES:
                 for i, u in enumerate(_row) if u]
     if len(_present) > 1:
         for _code, _u in _present:
-            ALTERNATES[_u] = _present + [("x-default", _row[0])]
+            # x-default is the English, and a page with no English has none.
+            ALTERNATES[_u] = _present + ([("x-default", _row[0])] if _row[0] else [])
 
 
 def signature(path):

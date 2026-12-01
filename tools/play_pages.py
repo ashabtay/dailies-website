@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Builds the wallpaper pages and the words-of-encouragement pages, in all twelve
+Builds the wallpaper pages and the words-of-encouragement pages, in all thirteen
 languages, and everything they need:
 
     /motivational-wallpapers/        and its translations (see play_copy.WALL)
@@ -53,7 +53,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mydailies.app"
 LINES = json.load(open(os.path.join(ROOT, "tools/play/lines.json")))
 BGS = json.load(open(os.path.join(ROOT, "tools/play/backgrounds.json")))
-STORE = "https://apps.apple.com/us/app/dailies-motivational-quotes/id6804210416?pt=129347926&amp;ct={ct}&amp;mt=8"
+STORE = "https://apps.apple.com/{sf}/app/dailies-motivational-quotes/id6804210416?pt=129347926&amp;ct={ct}&amp;mt=8"
+# The App Store storefront each language's badge opens, where it is not the
+# US one every other language uses: Spain's pages open Spain's store.
+STOREFRONT = {"es-es": "es"}
 BADGE = {
     "en": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
     "es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
@@ -67,6 +70,7 @@ BADGE = {
     "nl": ("/img/app-store-badge-nl.svg", 156, "Download in de App Store"),
     "sv": ("/img/app-store-badge-sv.svg", 156, "Hämta i App Store"),
     "ar": ("/img/app-store-badge-ar.svg", 156, "تنزيل من App Store"),
+    "es-es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
 }
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
@@ -85,10 +89,12 @@ PLAY_ALT = {
     "nl": "Ontdek het op Google Play",
     "sv": "Ladda ned på Google Play",
     "ar": "احصل عليه من Google Play",
+    "es-es": "Disponible en Google Play",
 }
 
 
 def play_badge_file(lang):
+    lang = base(lang)
     return "/img/google-play-badge%s.png" % ("" if lang == "en" else "-" + lang)
 
 
@@ -107,13 +113,25 @@ DEVICE_SCRIPT = ("<script>/* Store badges: a phone sees its own store's, anythin
                  "else if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))"
                  "e.className+=' is-ios'})(navigator.userAgent,document.documentElement)</script>")
 HTML_LANG = {"en": "en", "es": "es-MX", "pt": "pt-BR", "fr": "fr-FR", "de": "de-DE", "ja": "ja",
-             "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "sv": "sv", "ar": "ar"}
+             "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "sv": "sv", "ar": "ar",
+             "es-es": "es-ES"}
 # Written right to left. languages.py gives <html> the same dir="rtl", so a
 # page this script writes is already what languages.py would leave.
 RTL = {"ar"}
+# Spain Spanish is the Mexican page in Spain's words (play_copy.py): its
+# lines, their authors, the background names and every picture are the
+# Spanish ones (quotes.db's Es columns), so it has no pictures of its own.
+SAME_AS = {"es-es": "es"}
+
+
+def base(lang):
+    """The language whose lines and pictures a page in `lang` shows."""
+    return SAME_AS.get(lang, lang)
+
+
 HUB = {"en": "guides", "es": "es/guias", "pt": "pt/guias", "fr": "fr/guides", "de": "de/anleitungen", "ja": "ja/guides",
        "it": "it/guide", "ko": "ko/guides", "zh-hant": "zh-hant/guides",
-       "nl": "nl/handleidingen", "sv": "sv/guider", "ar": "ar/guides"}
+       "nl": "nl/handleidingen", "sv": "sv/guider", "ar": "ar/guides", "es-es": "es-es/guias"}
 
 FONT_LATIN = os.path.join(ROOT, "tools/play/Lora-Regular.ttf")
 FONT_JA = "/System/Library/Fonts/ヒラギノ明朝 ProN.ttc"
@@ -313,7 +331,7 @@ def items_in(page, lang):
     """The page's lines that exist in `lang`. A few lines have no
     translation in some language (the app withdrew a doubtful one); that
     language's page leaves them out, and /e/ falls back to the English."""
-    return [it for it in items(page) if lang in it["text"]]
+    return [it for it in items(page) if base(lang) in it["text"]]
 
 
 def page_by_key(key):
@@ -321,7 +339,7 @@ def page_by_key(key):
 
 
 def author_of(it, lang):
-    return (it["author"] or {}).get(lang) or ""
+    return (it["author"] or {}).get(base(lang)) or ""
 
 
 def write_lines_js():
@@ -345,7 +363,7 @@ def write_lines_js():
                              "more": {l: page["copy"][l].get("more", "") for l in C.LANGS}}
     data = {
         "bg": [b["file"] for b in BGS],
-        "bgName": {l: [b["name"][l] for b in BGS] for l in C.LANGS},
+        "bgName": {l: [b["name"][base(l)] for b in BGS] for l in C.LANGS},
         "lines": lines, "sets": sets,
         "wall": sets["wallpapers"]["groups"], "enc": sets["encouragement"]["groups"],
         "wallUrl": C.WALL, "encUrl": C.ENC,
@@ -360,12 +378,19 @@ def write_lines_js():
 # ----------------------------------------------------------------- images
 
 def gallery_file(it, lang):
-    base = slugify(it["text"]["en"] if lang in EN_SLUG else it["text"][lang])
-    return "/img/wallpapers/%s/%s.jpg" % (lang, base)
+    lang = base(lang)
+    name = slugify(it["text"]["en"] if lang in EN_SLUG else it["text"][lang])
+    return "/img/wallpapers/%s/%s.jpg" % (lang, name)
 
 
 def write_images():
     for lang in C.LANGS:
+        if lang in SAME_AS:
+            # Its pictures are the other language's, share images included,
+            # so their titles must be the same words.
+            for page in C.PAGES:
+                assert page["copy"][lang]["og_title"] == page["copy"][base(lang)]["og_title"], (page["key"], lang)
+            continue
         os.makedirs(os.path.join(ROOT, "img/wallpapers", lang), exist_ok=True)
         for page in C.PAGES:
             if page["kind"] == "wall":
@@ -387,7 +412,7 @@ def gallery_pick(it, page):
 
 def og_file(page, lang):
     name = {"wallpapers": "og-wallpapers", "encouragement": "og-encouragement"}.get(page["key"], "og-" + page["key"])
-    return "/img/wallpapers/%s-%s.jpg" % (name, lang)
+    return "/img/wallpapers/%s-%s.jpg" % (name, base(lang))
 
 
 def rounded(im, r):
@@ -461,11 +486,12 @@ def chrome(lang):
 def badge(lang, ct, where):
     src, w, alt = BADGE[lang]
     token = ct if lang == "en" else ct + "-" + lang
+    sf = STOREFRONT.get(lang, "us")
     return ('<span class="store-badges">'
             '<a class="store-badge apple-badge" href="%s" data-download="%s"><img src="%s" width="%d" height="52" alt="%s"></a>'
             '<a class="store-badge play-badge" href="%s" data-download="%s"><img src="%s" width="%d" height="52" alt="%s"></a>'
             '</span>'
-            % (STORE.format(ct=token), where, src, w, esc(alt),
+            % (STORE.format(sf=sf, ct=token), where, src, w, esc(alt),
                PLAY.format(ct=token), where, play_badge_file(lang), play_badge_width(lang), esc(PLAY_ALT[lang])))
 
 
@@ -564,8 +590,8 @@ def page_wall(page, lang):
                       % (m, "true" if i == 0 else "false", esc(c["moods"][m])) for i, m in enumerate(page["groups"]))
     chips += '\n            <button type="button" class="pl-chip pl-chip-own" data-mood="own" aria-pressed="false">%s</button>' % esc(c["own"])
     swatches = "\n".join('            <button type="button" class="wp-sw" data-k="%d" aria-pressed="%s" aria-label="%s"><img src="/img/wallpapers/bg/thumb/%s" width="48" height="85" alt="" loading="lazy"></button>'
-                         % (i, "true" if i == first["k"] else "false", esc(b["name"][lang]), b["file"]) for i, b in enumerate(BGS))
-    still_alt = c["alt"].format(mood=c["moods"][first["mood"]], text=first["text"][lang])
+                         % (i, "true" if i == first["k"] else "false", esc(b["name"][base(lang)]), b["file"]) for i, b in enumerate(BGS))
+    still_alt = c["alt"].format(mood=c["moods"][first["mood"]], text=first["text"][base(lang)])
 
     gallery = []
     for mood in page["groups"]:
@@ -575,14 +601,14 @@ def page_wall(page, lang):
             sid = short(it["id"])
             a = author_of(it, lang)
             if gallery_pick(it, page):
-                alt = c["alt"].format(mood=c["moods"][mood], text=it["text"][lang]) + ((" (%s)" % a) if a else "")
+                alt = c["alt"].format(mood=c["moods"][mood], text=it["text"][base(lang)]) + ((" (%s)" % a) if a else "")
                 figs.append(
                     '          <li><a class="wp-pick" href="#maker" data-q="%s" data-k="%d"><img src="%s" width="540" height="1170" alt="%s" loading="lazy"></a>\n'
-                    '            %s</li>' % (sid, it["k"], gallery_file(it, lang), esc(alt), quote_html(it["text"][lang], a, lang)))
+                    '            %s</li>' % (sid, it["k"], gallery_file(it, lang), esc(alt), quote_html(it["text"][base(lang)], a, lang)))
             else:
                 more.append(
                     '          <li>%s<a class="wp-use" href="#maker" data-q="%s" data-k="%d">%s</a></li>'
-                    % (quote_html(it["text"][lang], a, lang), sid, it["k"], esc(c["use"])))
+                    % (quote_html(it["text"][base(lang)], a, lang), sid, it["k"], esc(c["use"])))
         gallery.append(f"""      <section class="wp-mood" id="{mood}">
         <h3>{esc(c["mood_h3"][mood])}</h3>
         <ul class="wp-grid">
@@ -601,7 +627,7 @@ def page_wall(page, lang):
                  "mainEntity": {"@type": "ItemList", "itemListElement": [
                      {"@type": "ListItem", "position": i + 1, "item": {
                          "@type": "ImageObject", "contentUrl": BASE + gallery_file(it, lang),
-                         "caption": it["text"][lang], "width": 540, "height": 1170,
+                         "caption": it["text"][base(lang)], "width": 540, "height": 1170,
                          "creditText": "Dailies", "creator": {"@type": "Organization", "name": "Dailies"},
                          # Google's image metadata fields. The Terms (English only) say these
                          # pictures may be shared for personal, non-commercial use; this page
@@ -736,7 +762,7 @@ def page_enc(page, lang):
         lis = []
         for it in [x for x in its if x["occ"] == occ]:
             lis.append('          <li>%s<button type="button" class="en-send" data-q="%s" data-k="%d" hidden>%s</button></li>'
-                       % (quote_html(it["text"][lang], author_of(it, lang), lang, c["name_ph"] if occ == "named" else None),
+                       % (quote_html(it["text"][base(lang)], author_of(it, lang), lang, c["name_ph"] if occ == "named" else None),
                           short(it["id"]), it["k"], esc(c["send"])))
         groups.append(f"""    <section class="en-group" id="{occ}">
       <h2>{esc(c["h2"][occ])}</h2>
@@ -769,7 +795,7 @@ def page_enc(page, lang):
 {chips}
         </div>
         <div class="en-stage">
-          <figure class="pl-card en-card"><img src="/img/wallpapers/bg/{BGS[first["k"]]["file"]}" width="1080" height="1920" alt="" fetchpriority="high"><blockquote class="pl-card-q"><p dir="auto">{esc(first["text"][lang])}</p>{('<cite>%s</cite>' % esc(a0)) if a0 else ''}</blockquote></figure>
+          <figure class="pl-card en-card"><img src="/img/wallpapers/bg/{BGS[first["k"]]["file"]}" width="1080" height="1920" alt="" fetchpriority="high"><blockquote class="pl-card-q"><p dir="auto">{esc(first["text"][base(lang)])}</p>{('<cite>%s</cite>' % esc(a0)) if a0 else ''}</blockquote></figure>
         </div>
         <div class="en-under">
           <div class="pl-linenav">

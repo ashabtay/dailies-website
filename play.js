@@ -7,7 +7,7 @@
    their name on it opens to the line. From there they can send one back,
    pass it on, make it a wallpaper, or read more lines like it, and every one
    of those ends on the App Store badge (campaign token web-envelope, with
-   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar), so App Store Connect shows what envelopes send.
+   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es), so App Store Connect shows what envelopes send.
 
    The lines live in play-lines.js (window.DailiesLines), written by
    tools/play_pages.py from the app's own quotes.db. This file needs it.
@@ -29,7 +29,7 @@
          back and the More link lead back to the same kind of lines
      to  the friend's name, 0-40 characters (needed for a line with {name})
      f   the sender's name, 0-40 characters
-     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl sv ar
+     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl sv ar es-es
      k   which background the card wears (an index into DailiesLines.bg)
 
    ---------------------------------------------------------------------------
@@ -49,7 +49,10 @@
 
   var D = window.DailiesLines;
   if (!D) return;
-  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar'];
+  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar', 'es-es'];
+  /* Spain Spanish shows the Mexican lines (quotes.db's Spanish), the Spanish
+     store badges and the Mexican words wherever Spain's are the same. */
+  var SAME_AS = { 'es-es': 'es' };
   var MAX_NAME = 40;
 
   function bgUrl(k) { return '/img/wallpapers/bg/' + D.bg[k]; }
@@ -339,13 +342,26 @@
       badgeAlt: 'تنزيل من App Store', privacy: 'الخصوصية', cookies: 'إعدادات ملفات تعريف الارتباط'
     }
   };
+  /* Spain: the Mexican words with Spain's (Mantén pulsado, the present
+     perfect for what has just happened, as the app's StringsEsEs). */
+  STRINGS['es-es'] = Object.assign({}, STRINGS.es, {
+    holdToSeal: 'Mantén pulsado para sellar', sealHint: 'Mantén pulsada la cera para sellarlo.',
+    msgRead: '{to}, he pensado en ti al leer esto.', msgReadNone: 'He pensado en ti al leer esto.', msgOwn: '{to}, he escrito algo para ti.', msgOwnNone: 'He escrito algo para ti.', subject: 'He pensado en ti',
+    wrote: '{from} ha escrito esto para ti.', wroteNoName: 'Alguien ha escrito esto para ti.',
+    picked: '{from} ha elegido esta frase para ti.', pickedNoName: 'Alguien ha elegido esta frase para ti.',
+    badTitle: 'Este sobre no ha llegado completo.',
+    badBody: 'Al enlace le falta algo. Pídele a quien te lo ha mandado que lo envíe de nuevo.'
+  });
   var lang = pickLang(document.documentElement.getAttribute('lang'));
   /* A language tag (zh-Hant-TW, it-IT, ko) to one of LANGS. Chinese is
      Traditional only when the tag says so (Hant, or Taiwan, Hong Kong or
-     Macau): the site has no Simplified pages, so Simplified falls to English. */
+     Macau): the site has no Simplified pages, so Simplified falls to English.
+     Spanish is Spain's only when the tag says Spain (es-ES), and Mexico's
+     for every other Spanish, as the app does. */
   function pickLang(tag) {
     var t = String(tag || '').toLowerCase(), c = t.slice(0, 2);
     if (c === 'zh') return /hant|-tw|-hk|-mo/.test(t) ? 'zh-hant' : 'en';
+    if (t.indexOf('es-es') === 0) return 'es-es';
     return LANGS.indexOf(c) === -1 ? 'en' : c;
   }
   function S() { return STRINGS[lang] || STRINGS.en; }
@@ -398,12 +414,12 @@
   function lineText(q, l, name) {
     var o = line(q);
     if (!o) return '';
-    var t = o.t[l] || o.t.en || o.t[Object.keys(o.t)[0]] || '';
+    var t = o.t[l] || o.t[SAME_AS[l]] || o.t.en || o.t[Object.keys(o.t)[0]] || '';
     return o.n ? t.replace('{name}', name || '') : t;
   }
   function lineAuthor(q, l) {
     var o = line(q);
-    return o && o.a ? (o.a[l] || o.a.en || o.a[Object.keys(o.a)[0]] || '') : '';
+    return o && o.a ? (o.a[l] || o.a[SAME_AS[l]] || o.a.en || o.a[Object.keys(o.a)[0]] || '') : '';
   }
 
   /* ------------------------------------------------------------- helpers */
@@ -443,8 +459,11 @@
 
   function ct(base) { return lang === 'en' ? base : base + '-' + lang; }
 
+  /* The App Store storefront: Spain's pages open Spain's store, every other
+     language the US one. */
   function storeUrl(base) {
-    return 'https://apps.apple.com/us/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=' +
+    return 'https://apps.apple.com/' + (lang === 'es-es' ? 'es' : 'us') +
+      '/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=' +
       ct(base) + '&mt=8';
   }
 
@@ -460,7 +479,8 @@
     en: 'Get it on Google Play', es: 'Disponible en Google Play', pt: 'Disponível no Google Play',
     fr: 'Disponible sur Google Play', de: 'Jetzt bei Google Play', ja: 'Google Play で手に入れよう',
     it: 'Disponibile su Google Play', ko: 'Google Play에서 다운로드', 'zh-hant': 'Google Play 立即下載',
-    nl: 'Ontdek het op Google Play', sv: 'Ladda ned på Google Play', ar: 'احصل عليه من Google Play'
+    nl: 'Ontdek het op Google Play', sv: 'Ladda ned på Google Play', ar: 'احصل عليه من Google Play',
+    'es-es': 'Disponible en Google Play'
   };
 
   /* Both stores' badges in the page's language, the same artwork and sizes
@@ -469,9 +489,9 @@
      which analytics.js reports as download_clicked. */
   function badge(base, where) {
     var wrap = h('span', 'store-badges');
-    var sfx = lang === 'en' ? '' : '-' + lang;
+    var art = SAME_AS[lang] || lang, sfx = art === 'en' ? '' : '-' + art;
     [['apple-badge', storeUrl(base), '/img/app-store-badge' + sfx + '.svg', S().badgeAlt,
-       { fr: 164, ja: 142, ko: 169, 'zh-hant': 142 }[lang] || 156],
+       { fr: 164, ja: 142, ko: 169, 'zh-hant': 142 }[art] || 156],
      ['play-badge', playUrl(base), '/img/google-play-badge' + sfx + '.png', PLAY_ALT[lang] || PLAY_ALT.en, 175]
     ].forEach(function (b) {
       var a = h('a', 'store-badge ' + b[0]);

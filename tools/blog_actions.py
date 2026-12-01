@@ -40,9 +40,11 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "..", "dailies", "assets", "quotes.db")
 
-# The site's languages, and each one's column suffix in quotes.db.
+# The site's languages, and each one's column suffix in quotes.db. Spain
+# Spanish quotes the same Spanish columns as Mexico (the app has one Spanish
+# corpus), so lines/blog-es-es.json is the Spanish file under Spain's name.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es"}
 
 WALL_MAX = 140   # the maker's own-words limit (wallpaper.js)
 ENV_MAX = 200    # the envelope's (play.js, MAX_OWN)
@@ -60,6 +62,7 @@ LABELS = {
     "nl": ("Maak er een achtergrond van", "Verstuur hem in een envelop"),
     "sv": ("Gör den till bakgrundsbild", "Skicka den i ett kuvert"),
     "ar": ("تحويلها إلى خلفية", "إرسالها في ظرف"),
+    "es-es": ("Hazla fondo de pantalla", "Envíala en un sobre"),
 }
 
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py
