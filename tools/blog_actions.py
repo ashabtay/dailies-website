@@ -26,8 +26,12 @@ It does two things, in every language:
        - it is longer than the maker or the envelope can hold (WALL_MAX and
          ENV_MAX characters), button by button.
 
-A quote that is not in quotes.db stops the run: the blog's own rule is that
-every quote is the database's, word for word.
+A quote that is not in quotes.db stops the run, before any page is written:
+the blog's own rule is that every quote is the database's, word for word.
+The one exception is tools/kept-lines.json: lines that were in quotes.db when
+their page was written and that the app has since removed, or whose
+translation it withdrew. They keep their place and their buttons until the
+page itself changes; the run lists how many it read from there.
 """
 import glob
 import html
@@ -39,6 +43,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "..", "dailies", "assets", "quotes.db")
+KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 
 # The site's languages, and each one's column suffix in quotes.db. Spain
 # Spanish quotes the same Spanish columns as Mexico (the app has one Spanish
@@ -109,6 +114,17 @@ def lookup(db):
     return out
 
 
+def kept():
+    """{lang: {text: (quoteId, source, author)}} from tools/kept-lines.json.
+    Spain reads the Spanish lines, as it reads the Spanish columns."""
+    lines = json.load(open(KEPT, encoding="utf-8"))["lines"]
+    out = {l: {} for l in COL}
+    for l in COL:
+        for qid, k in lines.get("es" if l == "es-es" else l, {}).items():
+            out[l][k["text"]] = (qid, k["sourceDbId"], k["author"])
+    return out
+
+
 def row(l, sid, text, wall, enc, fig):
     a, b = LABELS[l]
     links = []
@@ -125,9 +141,11 @@ def main():
     os.chdir(ROOT)
     db = sqlite3.connect(DB)
     known = lookup(db)
+    spare = kept()
+    from_kept = set()
     wall_url, enc_url = play_urls()
     lines = {l: {} for l in COL}
-    missing, changed, buttons = [], 0, 0
+    missing, writes, changed, buttons = [], [], 0, 0
 
     for path in pages():
         l = lang_of(path)
@@ -138,6 +156,10 @@ def main():
             nonlocal buttons
             text = html.unescape(m.group(1))
             hit = known[l].get(text)
+            if not hit:
+                hit = spare[l].get(text)
+                if hit:
+                    from_kept.add((l, hit[0]))
             if not hit:
                 missing.append((path, text))
                 return m.group(0)
@@ -155,13 +177,16 @@ def main():
 
         out = QUOTE.sub(put, body)
         if out != src:
-            open(path, "w", encoding="utf-8").write(out)
-            changed += 1
+            writes.append((path, out))
 
     if missing:
         for path, text in missing:
-            print("NOT IN quotes.db:", path, text[:80])
-        sys.exit(1)
+            print("NOT IN quotes.db or tools/kept-lines.json:", path, text[:80])
+        sys.exit("nothing written")
+
+    for path, out in writes:
+        open(path, "w", encoding="utf-8").write(out)
+        changed += 1
 
     os.makedirs("lines", exist_ok=True)
     for l, m in lines.items():
@@ -170,6 +195,8 @@ def main():
             f.write("\n")
     print("%d pages changed, %d quotes with buttons, %s" % (
         changed, buttons, ", ".join("%s %d" % (l, len(m)) for l, m in lines.items())))
+    if from_kept:
+        print("%d lines read from tools/kept-lines.json (no longer in quotes.db)" % len(from_kept))
 
 
 if __name__ == "__main__":

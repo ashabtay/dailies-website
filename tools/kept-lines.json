@@ -1,0 +1,834 @@
+{
+ "about": [
+  "Lines on published pages that the app's quotes.db no longer has, kept word for word as the pages carry them.",
+  "Every one was in quotes.db when its page was written (the db before dailies#477, 28 Nov 2026).",
+  "dailies#477 removed weak quotes from the app; dailies#478 withdrew doubtful translations after a full read ('why' is the read's note, from the app's tool/sources/<locale>/unsure-<locale>.json).",
+  "tools/author_pages.py and tools/blog_actions.py read quotes.db first and fall back to this file, so a rerun leaves the pages as they are. Taking a line off a page, or replacing it, is a page decision: make it on the page (and authors.json), then drop the entry here.",
+  "Keyed by site language, then quote id. Spain (es-es) reads es, as it reads the Spanish columns of quotes.db."
+ ],
+ "lines": {
+  "ar": {
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "كثيرًا ما أحزنني التفكير؛ أما العمل فلم يحزنني قط طوال حياتي.",
+    "author": "إليزابيث غاسكل",
+    "source": "الشمال والجنوب",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "معك في الأقل، ومعك في الأكثر، ومعك دائما!",
+    "author": "أمادو نيرفو",
+    "source": "بركة اللوتس",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "af6c82bf-e510-4681-86fe-7ca422f92396": {
+    "text": "نطمئن بالجنون نفسه تقريبًا الذي نقلق به؛ هكذا هي الطبيعة البشرية.",
+    "author": "فيكتور هوغو",
+    "source": "البؤساء",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"نطمئن بالجنون نفسه تقريبًا الذي نقلق به\" is a word-for-word calque (\"we reassure ourselves with the same madness almost which we worry with\"); the split \"نفسه تقريبًا الذي\" is clumsy and the line does not land. Suggested: نكاد نطمئن بالتهوّر نفسه الذي نقلق به؛ هكذا هي الطبيعة البشرية."
+   },
+   "bc295177-fcbf-40bc-a202-390715401781": {
+    "text": "لا أفعل شيئًا بلا بهجة: فالمواظبة والجهد المفرط يبهران حكمي ويحزنانه ويتعبانه.",
+    "author": "مونتين",
+    "source": "المقالات",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"يبهران حكمي\" puts French \"éblouit\" into Arabic word for word. \"يبهر\" is mostly read as \"impresses / amazes\", in a good sense, so \"persistence and excessive effort impress my judgment, sadden it and tire it\" reads oddly. The meaning is that they blur or blind the judgment. Suggested: لا أفعل شيئًا بلا بهجة: فالمواظبة والجهد المفرط يُغشيان حكمي ويحزنانه ويتعبانه."
+   },
+   "df64124b-17dc-4fb9-bbd0-e29477da6d8b": {
+    "text": "«ثمة أمور لا نستطيع فهمها.» لنواصل العيش فحسب، وسيسير كل شيء.",
+    "author": "يوهان فولفغانغ فون غوته",
+    "source": "الإكسينيا الوديعة",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"وسيسير كل شيء\" (literally \"and everything will walk/go\") is a word-for-word calque of \"es wird schon gehn\". On its own it reads unfinished in Arabic, because it never says the things will go well. Suggested: «ثمة أمور لا نستطيع فهمها.» لنواصل العيش فحسب، وستسير الأمور على ما يرام."
+   }
+  },
+  "de": {
+   "14be9b4c-3016-4d0a-aef7-d31288066aeb": {
+    "text": "Gesagt wird ein wenig vorausgehen, aber Getan soll ihm auf dem Fuße folgen.",
+    "author": "Charles Spurgeon",
+    "source": "Dictionary of Quotations",
+    "sourceDbId": "Gutenberg",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Gesagt wird ein wenig vorausgehen\": without quotation marks, \"Gesagt wird\" reads like the passive \"it is said\", so the personified \"Said\" and \"Done\" are lost at first reading. Marking them as names keeps the nice nod to \"Gesagt, getan\". Suggested: „Gesagt“ darf ein wenig vorausgehen, aber „Getan“ soll ihm auf dem Fuße folgen."
+   },
+   "16250199-54b1-4b75-a2df-713f8a37e049": {
+    "text": "Aller Hass weicht aus seinem Herzen in dem Maß, wie alle Klarheit in seinen Geist dringt.",
+    "author": "Victor Hugo",
+    "source": "Die Elenden",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"aus seinem Herzen ... in seinen Geist\" (\"from HIS heart ... into HIS mind\") refers to a character from the novel who is absent from the standalone line, so the reader has no referent. The English generalises to \"the heart\" and \"the mind\". Suggested: Aller Hass weicht aus dem Herzen in dem Maß, wie Klarheit in den Geist dringt."
+   },
+   "2fe01aa6-e834-4f27-9be5-03c0821701c2": {
+    "text": "Denn die Nacht heilt den Tag.",
+    "author": "Jules Michelet",
+    "source": "Unsere Söhne",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (truncated): \"Denn die Nacht heilt den Tag.\" starts with \"Denn\" ('For/Because'), a leftover connector from the surrounding text (orig \"C'est que\"); standalone it reads as a fragment. The English has no connector. Suggested: Die Nacht heilt den Tag."
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "Nachdenken hat mich schon oft traurig gemacht, Liebes; aber Tun noch nie in meinem ganzen Leben.",
+    "author": "Elizabeth Gaskell",
+    "source": "Norden und Süden",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "5adc9355-88bf-4c9f-8d03-05f11afdb9de": {
+    "text": "Ergreife an jedem Augenblick seine Neuheit, die keiner anderen gleicht, und bereite deine Freuden nicht vor.",
+    "author": "André Gide",
+    "source": "Die Früchte der Erde",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Ergreife an jedem Augenblick seine Neuheit\" (\"seize, at each moment, its newness\") is awkward. \"an\" is the wrong preposition here, and the line stumbles. \"von jedem Augenblick\" or a simpler phrasing would read naturally. Suggested: Ergreife in jedem Augenblick seine unvergleichliche Neuheit und bereite deine Freuden nicht vor."
+   },
+   "5c3ec3e3-bf22-452c-a8cd-6d9210e08aea": {
+    "text": "Sie möchten an einem Tag verschlingen, was sie in ihrem ganzen Leben kaum verdauen können.",
+    "author": "Baltasar Gracián",
+    "source": "Handorakel und Kunst der Weltklugheit",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (register): The line opens with 'Sie möchten an einem Tag verschlingen...'. With no antecedent, 'Sie' reads as formal 'you' addressing the reader ('You want to devour in one day...'). English: 'Some people'. Suggested: Manche möchten an einem Tag verschlingen, was sie in ihrem ganzen Leben kaum verdauen könnten."
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "Mit dir im Geringsten, mit dir im Größten, und immer mit dir!",
+    "author": "Amado Nervo",
+    "source": "Der Lotosteich",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "836423c1-8e52-4e62-a3a9-3a5bb1a416d2": {
+    "text": "Schau deine eigene Hand an. Nachdem sich die Faust schließt, öffnet sie sich immer wieder.",
+    "author": "Rumi",
+    "source": "Masnawi",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): Grammar: \"Nachdem sich die Faust schließt\" uses present tense after \"nachdem\", which requires the perfect (\"geschlossen hat\"). Suggested: Schau deine eigene Hand an. Wenn sich die Faust geschlossen hat, öffnet sie sich immer wieder."
+   },
+   "83a6e2ab-5fe9-47d3-80ea-1d6732e58034": {
+    "text": "Es gibt nur eine blinde und stoffliche Arbeit: die der Maschine; wo der Arm eines Menschen wirkt, da macht sich das Gehirn bemerkbar.",
+    "author": "Manuel González Prada",
+    "source": "Stunden des Kampfes",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"eine blinde und stoffliche Arbeit\" (a blind and material/substance-like work) is an odd literal rendering of \"material\"; the English \"blind and mindless\" means purely mechanical work. Suggested: Es gibt nur eine blinde, rein mechanische Arbeit: die der Maschine; wo der Arm eines Menschen wirkt, da macht sich auch der Geist bemerkbar."
+   },
+   "8f490f35-6047-4954-8e25-3b488271f773": {
+    "text": "Jeder Vergleich ist gehässig, und darum gibt es keinen Grund, irgendwen mit irgendwem zu vergleichen.",
+    "author": "Miguel de Cervantes",
+    "source": "Don Quijote",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"Jeder Vergleich ist gehässig\" uses \"gehässig\" (spiteful, malicious, said of people or remarks) for \"odiosa\" (odious, hateful); a comparison is not spiteful. German says \"verhasst\" or \"unangenehm\". Suggested: Jeder Vergleich ist verhasst, und darum gibt es keinen Grund, irgendwen mit irgendwem zu vergleichen."
+   },
+   "922e1422-4ea7-4ec6-8a09-cdbf79af4353": {
+    "text": "HERR, sei uns gnädig, denn auf dich harren wir; sei ihr Arm alle Morgen.",
+    "author": "Jesaja 33,2",
+    "source": "Die Bibel",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (bible): \"sei ihr Arm alle Morgen\" means \"be their arm every morning\": \"ihr\" (their) has no referent here and contradicts the English \"Be our strength\". Suggested: HERR, sei uns gnädig, denn auf dich harren wir; sei unser Arm alle Morgen."
+   },
+   "9f1161a3-f005-4325-806c-389a8f9495d3": {
+    "text": "Das Volk das im Finstern wandelt, sieht ein großes Licht.",
+    "author": "Jesaja 9,1",
+    "source": "Die Bibel",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): Missing comma before the relative clause: \"Das Volk das im Finstern wandelt\" should be \"Das Volk, das im Finstern wandelt\". Suggested: Das Volk, das im Finstern wandelt, sieht ein großes Licht."
+   },
+   "a36dac18-9167-4e9c-a481-04de5723f35e": {
+    "text": "Wir kennen dagegen Raupen, die sich ein Gefängnis bauen, gerade um Flügel zu bekommen.",
+    "author": "Amado Nervo",
+    "source": "Fülle",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"dagegen\" (\"on the other hand\") points back to a sentence the reader never sees. On its own the line opens with an unexplained contrast. The English drops it. Suggested: Wir kennen Raupen, die sich ein Gefängnis bauen, nur um Flügel zu bekommen."
+   }
+  },
+  "en": {
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "Thinking has, many a time, made me sad, darling; but doing never did in all my life.",
+    "author": "Elizabeth Gaskell",
+    "source": "North and South",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "With you in the least, with you in the most, and always with you!",
+    "author": "Amado Nervo",
+    "source": "The Lotus Pond",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   }
+  },
+  "es": {
+   "14be9b4c-3016-4d0a-aef7-d31288066aeb": {
+    "text": "Dicho irá un poco adelante, pero Hecho debe seguirle los talones.",
+    "author": "Charles Spurgeon",
+    "source": "Dictionary of Quotations",
+    "sourceDbId": "Gutenberg",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (idiom): \"seguirle los talones\" (\"follow his heels\") is not the Spanish idiom; the set phrase for following close behind is \"pisarle los talones\" (\"tread on his heels\"). Suggested: Dicho irá un poco adelante, pero Hecho debe pisarle los talones."
+   },
+   "16250199-54b1-4b75-a2df-713f8a37e049": {
+    "text": "Todo odio se va de su corazón a medida que toda claridad entra en su espíritu.",
+    "author": "Victor Hugo",
+    "source": "Los miserables",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"de su corazón ... en su espíritu\" (from his heart ... into his mind) refers to an unnamed character from the novel; standing alone the reader cannot tell whose heart. The English made it general. Suggested: El odio se va del corazón a medida que la claridad entra en el espíritu."
+   },
+   "22889f02-8939-4e29-82bf-aa1d3d651b3d": {
+    "text": "Ten buen ánimo y no dependas de otros para tu paz. Sostente con tus propios pies, sin que nadie te cargue.",
+    "author": "Marco Aurelio",
+    "source": "Meditaciones",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Sostente con tus propios pies\" (literally \"hold yourself up with your own feet\") is not the idiom; Spanish says \"sobre tus propios pies\" or \"valerse por sí mismo\". \"sin que nadie te cargue\" (\"without anyone carrying you\") is also a bit heavier than \"not held up by someone else\". Suggested: Ten buen ánimo y no dependas de otros para tu paz. Mantente en pie por tu cuenta, sin que nadie te sostenga."
+   },
+   "2fe01aa6-e834-4f27-9be5-03c0821701c2": {
+    "text": "Es que la noche repara el día.",
+    "author": "Jules Michelet",
+    "source": "Nuestros hijos",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Es que la noche repara el día\" keeps the French \"C'est que\" connective; shown alone, \"Es que...\" reads as an excuse or mid-conversation reply (\"It's just that...\"). The English rightly drops it. Suggested: La noche repara el día."
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "Pensar me ha entristecido muchas veces, querida; hacer, nunca en toda mi vida.",
+    "author": "Elizabeth Gaskell",
+    "source": "Norte y sur",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "3bd1dc91-5a23-4413-b887-0bdb8779df78": {
+    "text": "Sí, claro, es poca cosa; y todo es poca cosa si miramos por separado cada una de nuestras pequeñas victorias.",
+    "author": "Maurice Maeterlinck",
+    "source": "El doble jardín",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "671060db-bbe7-4367-ad17-59c54965a06f": {
+    "text": "Hay personas que dicen: «Así será»; y hay otras personas que dicen: «Así es como».",
+    "author": "Victor Hugo",
+    "source": "El Rin",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): «Así es como» (\"this is how\") is an incomplete phrase in Spanish that needs a continuation, so the punchline reads as cut off; French \"Voici comment\" is a complete answer. Suggested: Hay personas que dicen: «Así será»; y hay otras que dicen: «He aquí cómo»."
+   },
+   "7003a2fb-066a-45ee-a392-52f8b4e3e6a2": {
+    "text": "Busca los puntitos donde una acción pequeña lo cambia todo.",
+    "author": "Leo Babauta",
+    "source": "Zen Habits",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"los puntitos\" reads first as \"the little dots\", not places/spots; and \"lo cambia todo\" (changes everything) drops the \"can\" of the original. Suggested: Busca esos pequeños lugares donde una acción mínima puede cambiarlo todo."
+   },
+   "76828a55-eb85-462b-b8f3-423812fe09bc": {
+    "text": "Ponle atención a tu miedo. Casi siempre tiene sus razones. No lo superes: métete debajo de él.",
+    "author": "Derek Sivers",
+    "source": "sive.rs",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (idiom): The play on \"get over it / get under it\" is rendered literally as \"métete debajo de él\" (crawl underneath it), which makes no sense in Spanish; the point is to look at what lies beneath the fear. Suggested: Ponle atención a tu miedo. Casi siempre tiene sus razones. No le pases por encima: mira lo que hay debajo."
+   },
+   "7cc2ddbc-8f24-4da7-9df8-2253f33c5096": {
+    "text": "Hay que reconocer que, después de los afectos, los hábitos tienen su valor. Son un agua menuda que corre sin hacer ruido, pero que aún reverdece todo a su paso.",
+    "author": "Madame Swetchine",
+    "source": "Pensamientos",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"un agua menuda\" is a literal calque of French \"une petite eau\"; it is not idiomatic Spanish for a small stream (\"menuda\" = tiny/petty), so the image stumbles. Suggested: Hay que reconocer que, después de los afectos, los hábitos tienen su valor. Son un hilo de agua que corre sin hacer ruido, pero que reverdece todo a su paso."
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "¡Contigo en lo menos, contigo en lo más, y siempre contigo!",
+    "author": "Amado Nervo",
+    "source": "El estanque de los lotos",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "97904751-f636-4ffd-9ff0-6c0e428b6289": {
+    "text": "La costumbre es la gran fuerza que mueve.",
+    "author": "Fiódor Dostoievski",
+    "source": "Los hermanos Karamázov",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"la gran fuerza que mueve\" ('the great force that moves') feels unfinished: moves what? 'Motive-power' is better rendered as one term. Suggested: La costumbre es la gran fuerza motriz."
+   },
+   "9b985bce-8166-4f76-baf4-7385893426f3": {
+    "text": "Enamorarse es fácil. Seguir enamorado es más difícil. El entusiasmo es común. Aguantar es raro.",
+    "author": "Derek Sivers",
+    "source": "How to Live",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Aguantar es raro\" reads as \"putting up with things is weird\" (raro = weird as much as rare; aguantar = tolerate). Also \"Seguir enamorado\" is masculine, though generic. Suggested: Enamorarse es fácil. Mantener el amor es más difícil. El entusiasmo es común. La constancia es rara."
+   },
+   "af33c766-dcbf-4f3a-8f4a-c64f9bd11702": {
+    "text": "Nadie sabe mejor que tú lo que vale el esfuerzo.",
+    "author": "Henry James",
+    "source": "Retrato de una dama",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"lo que vale el esfuerzo\" reads as 'what effort is worth' (how much effort is worth), not 'what is worth an effort'. Suggested: Nadie sabe mejor que tú qué merece un esfuerzo."
+   },
+   "c79f1ea3-6215-4492-a1b9-9840eb74868e": {
+    "text": "El único límite para alcanzar el mañana serán nuestras dudas de hoy.",
+    "author": "Franklin D. Roosevelt",
+    "source": "Discurso del Día de Jefferson (no pronunciado)",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"alcanzar el mañana\" means \"reaching tomorrow\", but \"our realization of tomorrow\" means achieving what tomorrow could hold; the Spanish says doubts limit our getting to tomorrow, which is odd. Suggested: El único límite para lo que logremos mañana serán nuestras dudas de hoy."
+   }
+  },
+  "fr": {
+   "16eab45a-78e0-4050-ae10-b7dc922eebea": {
+    "text": "Lace tes chaussures et passe la porte.",
+    "author": "Leo Babauta",
+    "source": "Zen Habits",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Lace tes chaussures\" uses the rare verb lacer; it reads like the English word \"lace\" left in, and French says \"noue tes lacets\" or \"enfile tes chaussures\". The \"just\" (c'est tout, simply) is also lost. Suggested: Enfile tes chaussures et passe la porte, c'est tout."
+   },
+   "1af5b4a8-d058-467e-8b7b-6f3d8c98b517": {
+    "text": "Je vous remplacerai les années qu’ont dévorées la sauterelle, le jélek, le hasil et le gazam.",
+    "author": "Joël 2:25",
+    "source": "La Sainte Bible",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"le jélek, le hasil et le gazam\" are untranslated Hebrew insect names that a modern French reader will not understand. The English has only \"the swarming locust\". \"Je vous remplacerai les années\" (I will replace the years for you) is also odd. Suggested: Je vous rendrai les années qu'a dévorées la sauterelle."
+   },
+   "1dc3e6c2-c4c8-49d3-a8d1-b208d7abd261": {
+    "text": "Il est beau de louer l’Éternel, et de célébrer ton nom, ô Très-Haut ! D’annoncer le matin ta bonté, et ta fidélité pendant les nuits.",
+    "author": "Psaume 92:2-3",
+    "source": "La Sainte Bible",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (truncated): Adds a whole opening not in the English: \"Il est beau de louer l'Éternel, et de célébrer ton nom, ô Très-Haut !\" (It is good to praise the LORD and sing your name, O Most High). The English starts at \"proclaim your loving kindness\". Suggested: Il est beau d'annoncer le matin ta bonté, et ta fidélité pendant les nuits."
+   },
+   "23a660f8-4fb5-4255-9eec-6e0fa4a75275": {
+    "text": "Et quand tu auras atteint le sommet de la montagne, alors tu commenceras à gravir.",
+    "author": "Khalil Gibran",
+    "source": "Le Prophète",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"tu commenceras à gravir\" uses \"gravir\" (to climb, transitive) with no object, which sounds incomplete to a French reader; \"monter\" or \"grimper\" works on its own. Suggested: Et quand tu auras atteint le sommet de la montagne, alors tu commenceras à monter."
+   },
+   "302cbe00-9996-46c5-821f-63a15c7a90bb": {
+    "text": "À quoi bon veiller si longtemps et te chamailler avec le monde  ? Seules la sérénité et la droiture de l'esprit te procurent un gain final.",
+    "author": "Johann Wolfgang von Goethe",
+    "source": "Poèmes",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"te procurent un gain final\" (\"procure you a final gain\") is clunky French for \"endlichen Gewinn\" / \"any gain in the end\". Suggested: À quoi bon veiller si longtemps et te chamailler avec le monde ? Seules la sérénité et la droiture finissent par te rapporter quelque chose."
+   },
+   "76828a55-eb85-462b-b8f3-423812fe09bc": {
+    "text": "Écoute ta peur. Elle a souvent de bonnes raisons. Ne passe pas par-dessus. Passe par-dessous.",
+    "author": "Derek Sivers",
+    "source": "sive.rs",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (idiom): The wordplay \"Don't get over it. Get under it.\" (do not just move past the fear, look at what is beneath it) is rendered literally as \"Ne passe pas par-dessus. Passe par-dessous.\" (don't go over it, go under it), which reads as a physical direction and does not convey looking beneath the fear. Unsure whether a French reader gets the point. Suggested: Écoute ta peur. Elle a souvent de bonnes raisons. Ne cherche pas à la surmonter. Cherche ce qu'il y a dessous."
+   },
+   "7dc4c8f2-0cff-4219-8010-8ccddcdfe6de": {
+    "text": "La pensée vit dans le passé et dans l'avenir. Une fois libre des deux, le nœud se défait.",
+    "author": "Rûmî",
+    "source": "Mathnawî",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): Dangling modifier: in \"Une fois libre des deux, le nœud se défait\", \"libre\" grammatically attaches to \"le nœud\" (the knot is free of past and future), not to \"la pensée\" as the English means (\"once it [thought] is free of both\"). Suggested: La pensée vit dans le passé et dans l'avenir. Une fois qu'elle s'en libère, le nœud se défait."
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "Avec toi dans les petites choses, avec toi dans les grandes, et toujours avec toi  !",
+    "author": "Amado Nervo",
+    "source": "L'Étang des lotus",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "a36dac18-9167-4e9c-a481-04de5723f35e": {
+    "text": "Nous connaissons en revanche des chenilles qui, si elles se fabriquent une prison, c'est justement pour avoir des ailes.",
+    "author": "Amado Nervo",
+    "source": "Plénitude",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"en revanche\" (on the other hand) is carried over from the original's context, but the line is shown alone, so the contrast points at nothing. The English rightly drops it. Suggested: Nous connaissons des chenilles qui, si elles se fabriquent une prison, c'est justement pour avoir des ailes."
+   },
+   "c79f1ea3-6215-4492-a1b9-9840eb74868e": {
+    "text": "La seule limite à notre réalisation de demain, ce seront nos doutes d'aujourd'hui.",
+    "author": "Franklin D. Roosevelt",
+    "source": "Discours du Jefferson Day (non prononcé)",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"notre réalisation de demain\" (our realization of tomorrow) is a word-for-word calque that reads oddly in French; the usual rendering of this Roosevelt line uses the plural \"nos réalisations de demain\" (our achievements of tomorrow). Suggested: La seule limite à nos réalisations de demain, ce sont nos doutes d'aujourd'hui."
+   },
+   "f9b3ca1c-4d96-4ce6-a457-283f8b0cb9c9": {
+    "text": "Si tu délibères sur quelque chose depuis un moment, sors-le de ta tête et mets-le dans le monde.",
+    "author": "Derek Sivers",
+    "source": "sive.rs",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"mets-le dans le monde\" (put it in the world) is a calque of \"into the world\" and is not idiomatic French; it also brushes against \"mettre au monde\" (give birth). \"Délibères sur\" is also a bit stiff. Suggested: Si tu tournes quelque chose dans ta tête depuis un moment, sors-le de ta tête et fais-le exister dans le monde."
+   },
+   "fe54ad27-fd5c-4b0a-8f11-29620972034b": {
+    "text": "On erre tant qu'on cherche.",
+    "author": "Johann Wolfgang von Goethe",
+    "source": "Faust",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"On erre tant qu'on cherche\": the classic Faust rendering, but to a modern reader \"errer\" means \"to wander\", not \"to make mistakes\" (English \"People make mistakes\"); the sense is likely lost. Suggested: On se trompe tant qu'on cherche."
+   }
+  },
+  "it": {
+   "0d343628-6ef1-426d-8954-d4fbb4fc7ea2": {
+    "text": "L'amore è il fondo dell'essere umano.",
+    "author": "Victor Hugo",
+    "source": "La leggenda dei secoli",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"L'amore è il fondo dell'essere umano\" calques \"le fond de l'homme\". In Italian \"il fondo\" reads as the bottom (of a container) or the dregs, not the core, so the line comes out flat or odd. Suggested: L'amore è ciò che sta in fondo all'essere umano."
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "Pensare, tante volte, mi ha reso triste, tesoro; ma fare, mai in tutta la mia vita.",
+    "author": "Elizabeth Gaskell",
+    "source": "Nord e Sud",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "Con te nel meno, con te nel più, e sempre con te!",
+    "author": "Amado Nervo",
+    "source": "Lo stagno dei loti",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "8af8032c-f44a-4d29-a1dd-297ced647a4d": {
+    "text": "Ho la comprensione lenta e confusa; ma ciò che afferra una volta, lo tiene bene.",
+    "author": "Montaigne",
+    "source": "Saggi",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Ho la comprensione lenta e confusa; ma ciò che afferra una volta, lo tiene bene\" switches from \"I have\" to a third-person \"afferra/tiene\" (\"it/he grasps\"), so the reader has to work out that the subject is \"la comprensione\". Suggested: La mia comprensione è lenta e confusa; ma ciò che afferra una volta, lo tiene bene."
+   }
+  },
+  "ja": {
+   "1edb717d-7150-4fbf-8a2b-2ab2679cee89": {
+    "text": "必要に縛られて、ただ一つの暮らし方にしがみつくのは、存在してはいても、生きてはいない。",
+    "author": "モンテーニュ",
+    "source": "エセー",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): '...しがみつくのは、存在してはいても、生きてはいない' makes the nominalized action ('clinging to one routine') the subject of 'exists but does not live', which is grammatically off. The French says that doing this IS existing, not living ('c'est être, mais ce n'est pas vivre'). Suggested: 必要に縛られて、ただ一つの暮らし方にしがみつくのは、存在することではあっても、生きることではない。"
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "考えることで悲しくなったことは何度もある。でも、行動して悲しくなったことは、生涯で一度もない。",
+    "author": "エリザベス・ギャスケル",
+    "source": "北と南",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "369d4373-360e-4c3c-8eb6-104fd025ac5c": {
+    "text": "愛する人たちが人生にどこへ連れて行かれても、その人たちの多くは私たちとともに残る。",
+    "author": "セネカ",
+    "source": "倫理書簡集",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"その人たちの多くは私たちとともに残る\" = \"many of those people stay with us\" (a count of people), while the English means much OF each loved person (their influence, memory) stays. Also \"人生にどこへ連れて行かれても\" is awkward. Suggested: 人生が愛する人たちをどこへ連れて行っても、その人たちの多くの部分は、私たちの中に残り続ける。"
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "小さなことでも、大きなことでも、あなたとともに。そして、いつもあなたとともに！",
+    "author": "アマード・ネルボ",
+    "source": "蓮池",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "882a4aad-8985-4810-a0de-5912756f7731": {
+    "text": "かつて奮い起こした勇気が、今の勇気のいちばんよい部分になっていることが多い。",
+    "author": "スヴェチン夫人",
+    "source": "思索",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (byline): Unsure: Madame Swetchine is \"スヴェチン夫人\" here, but Japanese quotation collections seem to more often use \"スウェチン夫人\". Check which form is standard; this byline is used on all her rows in this chunk. Suggested: スウェチン夫人"
+   },
+   "954bbcbf-8fb3-4f9b-9f58-0077398c43d8": {
+    "text": "自分を信じ、自分を喜び、自分のした仕事を称えよう。",
+    "author": "セネカ",
+    "source": "心の平静について",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"自分を喜び\" (lit. \"rejoice yourself\") is not natural Japanese; 喜ぶ does not take 自分を in this sense. \"Take joy in yourself\" needs a different construction. Suggested: 自分を信じ、自分であることを喜び、自分のした仕事を称えよう。"
+   }
+  },
+  "ko": {
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "생각하는 것은 몇 번이고 나를 슬프게 했지만, 행동하는 것은 평생 한 번도 그러지 않았다.",
+    "author": "엘리자베스 개스켈",
+    "source": "남과 북",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "3709059d-7a11-4bd5-a9fe-475410a0535c": {
+    "text": "고칠 수 없는 일은 마음에 두지 말아야 한다. 이미 한 일은 한 일이다.",
+    "author": "윌리엄 셰익스피어",
+    "source": "Dictionary of Quotations",
+    "sourceDbId": "Gutenberg",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (idiom): \"이미 한 일은 한 일이다\" (what one has already done is what one has done) renders \"what is done is done\" word for word. In Korean it reads flat and a little odd, not as the familiar saying about letting the past go. Suggested: 고칠 수 없는 일은 마음에 두지 말아야 한다. 이미 끝난 일은 끝난 일이다."
+   },
+   "375ac9b3-c1e0-4fc0-988c-7c5e0903228f": {
+    "text": "겨울 속에서 자신의 봄을 부정할지라도, 내 안에 잠든 봄은 졸음 속에서 미소 지을 뿐 노여워하지 않는다.",
+    "author": "칼릴 지브란",
+    "source": "예언자",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): Wrong referent: the first clause says \"your spring\" (자신의 봄), but the second says \"내 안에 잠든 봄\" (\"the spring asleep in ME\"), so the spring seems to belong to the speaker, not the reader. Suggested: 겨울 속에서 자신의 봄을 부정할지라도, 자신 안에 잠든 봄은 졸음 속에서 미소 지을 뿐 노여워하지 않는다."
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "가장 작은 일에도 당신과 함께, 가장 큰 일에도 당신과 함께, 그리고 언제나 당신과 함께!",
+    "author": "아마도 네르보",
+    "source": "연꽃 연못",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "8eb3cdc9-9d01-4108-9d07-639fa543e6ea": {
+    "text": "기대가 일곱 번만이 아니라 일곱 번을 일흔 번까지 어긋났다 해도, 결코 희망을 놓지 마라.",
+    "author": "펠리시테 드 라므네",
+    "source": "한 신자의 말",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"일곱 번을 일흔 번까지\" (literally \"seven times up to seventy times\") garbles \"seventy times seven\"; a reader may take it as \"seven to seventy times\". The standard Korean echo of Matthew 18:22 is \"일흔 번씩 일곱 번\". Suggested: 기대가 일곱 번만이 아니라 일흔 번씩 일곱 번 어긋났다 해도, 결코 희망을 놓지 마라."
+   }
+  },
+  "nl": {
+   "01935fb5-b15a-4337-b197-9cbf297a21e1": {
+    "text": "Wees iemand van wie het gezelschap beter voelt dan elke vleierij.",
+    "author": "Marcus Aurelius",
+    "source": "Overpeinzingen",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"van wie het gezelschap beter voelt dan elke vleierij\" is an anglicism ('feels better'). In Dutch, company does not 'feel better'; it 'does you good' or 'is more pleasant'. Suggested: Wees iemand van wie het gezelschap meer goeddoet dan elke vleierij."
+   },
+   "0af35b07-5a75-4b6b-8f73-35f9ae12679d": {
+    "text": "Dit is gebeurd, en ik ben nog steeds in vrede: niet verpletterd door vandaag, niet bang voor morgen.",
+    "author": "Marcus Aurelius",
+    "source": "Overpeinzingen",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"ik ben nog steeds in vrede\" is a calque of 'at peace'. Dutch does not say a person 'is in vrede' (that suggests resting in peace); it says \"rustig\" or \"heb vrede\". Suggested: Dit is gebeurd, en ik ben nog steeds rustig: niet verpletterd door vandaag, niet bang voor morgen."
+   },
+   "1af5b4a8-d058-467e-8b7b-6f3d8c98b517": {
+    "text": "Alzo zal Ik ulieden de jaren vergelden, die de sprinkhaan, de kever, en de kruidworm, en de rups heeft afgegeten.",
+    "author": "Joël 2:25",
+    "source": "Statenvertaling",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (truncated): The Dutch keeps the verse's full list of insects, 'de kever, en de kruidworm, en de rups' (the beetle, the cankerworm and the caterpillar). The English names only 'the swarming locust', so the Dutch has extra text. Suggested: Alzo zal Ik ulieden de jaren vergelden, die de sprinkhaan heeft afgegeten."
+   },
+   "31255a96-e345-4e93-86e5-0a321ec48188": {
+    "text": "Geen twee van ons hebben dezelfde moeilijkheden, en dus mag van ons ook niet dezelfde oplossing worden verwacht.",
+    "author": "William James",
+    "source": "De verscheidenheid van religieuze ervaring",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Geen twee van ons\" is a calque of 'no two of us' and sounds odd in Dutch. \"en dus\" also adds a 'therefore' that the original does not have. Suggested: Niemand van ons heeft precies dezelfde moeilijkheden als een ander, en er mag ook niet worden verwacht dat we dezelfde oplossingen vinden."
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "Denken heeft me menigmaal verdrietig gemaakt, lieverd; maar doen nooit, in heel mijn leven niet.",
+    "author": "Elizabeth Gaskell",
+    "source": "Noord en Zuid",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "4b85dd99-db99-4139-a136-4b7af82a2937": {
+    "text": "Mijn God, zijn er niet genoeg echte kwalen, zonder er denkbeeldige bij te verzinnen?",
+    "author": "George Sand",
+    "source": "Brieven",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"echte kwalen\" means \"real ailments/illnesses\"; \"maux\" / \"troubles\" here is broader (hardships, ills), so the Dutch narrows it to sickness. Suggested: Mijn God, is er niet genoeg echte ellende, zonder er denkbeeldige bij te verzinnen?"
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "Met jou in het kleinste, met jou in het grootste, en altijd met jou!",
+    "author": "Amado Nervo",
+    "source": "De lotusvijver",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "a394fac6-2955-401e-9e68-a9740c6f604d": {
+    "text": "Je pusht en pusht en pusht, en op een dag sta je op precies het podium waarvan je vroeger droomde.",
+    "author": "Derek Sivers",
+    "source": "sive.rs",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): Same anglicism as the companion line: \"Je pusht en pusht en pusht\" with no object is awkward Dutch. Suggested: Je zet door en zet door en zet door, en op een dag sta je op precies het podium waarvan je vroeger droomde."
+   },
+   "bc9772f5-ba8f-41f5-8cfb-51914bb57876": {
+    "text": "Elke bloem speelt een hoofdrol; / Een worm kan een lichtje zijn.",
+    "author": "Victor Hugo",
+    "source": "Liederen van straten en bossen",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): Verse-break slash kept (\"hoofdrol; / Een worm\") with a capital mid-sentence. The English has none. Suggested: Elke bloem speelt een hoofdrol; een worm kan een lichtje zijn."
+   }
+  },
+  "pt": {
+   "0a0c7664-acb2-4766-9037-93faafe7bdb1": {
+    "text": "Uma coisa que nunca se mediu é o comprimento da esperança.",
+    "author": "Victor Hugo",
+    "source": "Pós-escrito da minha vida",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"o comprimento da esperança\" (\"the length of hope\") is a literal rendering of \"la longueur\" and sounds like a physical measurement; the English says \"how far hope can reach\". Unsure, but it lands poorly. Suggested: Uma coisa que nunca se mediu é até onde vai a esperança."
+   },
+   "1af5b4a8-d058-467e-8b7b-6f3d8c98b517": {
+    "text": "Restituir-vos-ei os anos que comeu o gafanhoto, a locusta, e o pulgão e a aruga.",
+    "author": "Joel 2:25",
+    "source": "Bíblia Sagrada",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (truncated): The English gives one insect (\"the swarming locust\"), but the translation lists four: \"o gafanhoto, a locusta, e o pulgão e a aruga\" (locust, locust, cankerworm, caterpillar). The insect list is longer than the English excerpt, and the obscure \"aruga\" may make a modern reader stumble. Suggested: Restituir-vos-ei os anos que comeu o gafanhoto."
+   },
+   "25652819-ea0a-47ac-b6a6-bec3a7efcbca": {
+    "text": "O mesmo passo de cavalo me parece ora rude, ora suave, e o mesmo caminho, agora mais curto, outra vez mais longo.",
+    "author": "Montaigne",
+    "source": "Ensaios",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"outra vez mais longo\" reads in Brazilian Portuguese as \"longer again\", not \"longer another time\"; the contrast with \"agora\" is lost. Suggested: O mesmo passo de cavalo me parece ora rude, ora suave, e o mesmo caminho ora mais curto, ora mais longo."
+   },
+   "2fe01aa6-e834-4f27-9be5-03c0821701c2": {
+    "text": "É que a noite repara o dia.",
+    "author": "Jules Michelet",
+    "source": "Nossos filhos",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): The line starts with \"É que\" (\"It's that...\"), carried over from the French \"C'est que\". On its own it reads like the second half of an explanation. The English drops it. Suggested: A noite repara o dia."
+   },
+   "30d827ab-cd80-45d4-b842-3caeba8c478d": {
+    "text": "Julgar você pelos seus fracassos é culpar as estações pela sua inconstância.",
+    "author": "Khalil Gibran",
+    "source": "O Profeta",
+    "sourceDbId": "modern",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"pelos seus fracassos\" means \"your failures\", so the next \"pela sua inconstância\" reads naturally as \"your inconstancy\". The original means the seasons' inconstancy. Suggested: Julgar você pelos seus fracassos é culpar as estações por serem inconstantes."
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "Pensar já me deixou triste muitas vezes, meu bem; mas agir, nunca, em toda a minha vida.",
+    "author": "Elizabeth Gaskell",
+    "source": "Norte e Sul",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "55b00173-258e-48e6-8236-bb7e27c3b56e": {
+    "text": "Nenhum trabalho é sem esperança.",
+    "author": "Joseph Roux",
+    "source": "Pensamentos",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Nenhum trabalho é sem esperança\" (\"no work is without hope\") copies the French structure, and \"ser sem\" is unidiomatic in Portuguese. A native reader would say \"não há ... sem\". Suggested: Não há trabalho sem esperança."
+   },
+   "64638b73-dc13-49ab-8391-7cde23c38659": {
+    "text": "Ver os outros conquistarem, sem inveja, os sucessos que você também busca é grandeza.",
+    "author": "Marie von Ebner-Eschenbach",
+    "source": "Aforismos",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): In \"Ver os outros conquistarem, sem inveja, os sucessos\", \"sem inveja\" sits next to \"conquistarem\", so it reads as the others winning without envy, not you watching without envy. Suggested: Ver, sem inveja, os outros conquistarem os sucessos que você também busca é grandeza."
+   },
+   "7daa9a94-6c2a-44e8-a4b6-cf7bac794cf7": {
+    "text": "Por mais vaidade que nos censurem, às vezes precisamos que nos assegurem do nosso mérito.",
+    "author": "Vauvenargues",
+    "source": "Reflexões e máximas",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Por mais vaidade que nos censurem\" (literally \"however much vanity they censure us\") is a calque of \"quelque vanité qu'on nous reproche\"; \"censurar\" does not take vanity as a direct object like that and the opening is hard to parse. Suggested: Por mais que nos acusem de vaidade, às vezes precisamos que nos assegurem do nosso mérito."
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "Com você no pouco, com você no muito, e sempre com você!",
+    "author": "Amado Nervo",
+    "source": "O lago dos lótus",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "9baa124d-7bdc-419e-aa72-7bd698fdd7bd": {
+    "text": "Mas qual é o seu dever? A exigência do dia.",
+    "author": "Johann Wolfgang von Goethe",
+    "source": "Máximas e reflexões",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): Opens with \"Mas\" (But), carried over from the German \"aber\" in its context; shown alone it refers to nothing. The English drops it. Suggested: Qual é o seu dever? A exigência do dia."
+   },
+   "aec202df-8c25-4ac7-9feb-4d8a283824ff": {
+    "text": "A solicitude no coração do homem o abate, mas uma boa palavra o alegra.",
+    "author": "Provérbios 12:25",
+    "source": "Bíblia Sagrada",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): Unsure: \"solicitude\" is archaic for 'anxiety', but today it means 'helpfulness/attentive care', so a modern reader gets 'helpfulness in a man's heart weighs him down'. Suggested: A ansiedade no coração do homem o abate, mas uma boa palavra o alegra."
+   },
+   "ba6c54e1-c3dc-4254-8a05-6dc977003dd9": {
+    "text": "Para cavar até o rio um novo canal na areia, são necessários muitos dias de cansaço. Está feito.",
+    "author": "Romain Rolland",
+    "source": "João Cristóvão",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "fafcd530-8635-4e49-8db5-dfcdafc1f948": {
+    "text": "Quando se tem altura, se tem confiança.",
+    "author": "Victor Hugo",
+    "source": "A arte de ser avô",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"Quando se tem altura\" reads as \"when you are tall\" (physical height) in Brazilian Portuguese; the original \"la hauteur\" means standing high/elevation. Suggested: Quando se está no alto, se tem confiança."
+   }
+  },
+  "sv": {
+   "1b1bc7a2-e5f4-4c24-89a2-a1c426dbe5e1": {
+    "text": "Vägen som ser så lång ut när man ser den i sin helhet är lätt att färdas, sedd som en rad enskilda steg.",
+    "author": "John Dewey",
+    "source": "Barnet och läroplanen",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"är lätt att färdas\" is off because \"färdas\" (to travel) is intransitive and does not take the road as its object. \"ser ... ser den\" also repeats the verb. Suggested: Vägen som ser så lång ut när man ser den i sin helhet är lätt att gå, om man tar den som en rad enskilda steg."
+   },
+   "1dc3e6c2-c4c8-49d3-a8d1-b208d7abd261": {
+    "text": "Det är gott att tacka HERREN och att lovsjunga ditt namn, du den Högste, att om morgonen förkunna din nåd, och när natten har kommit din trofasthet.",
+    "author": "Psaltaren 92:2-3",
+    "source": "Bibeln 1917",
+    "sourceDbId": "bible",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (truncated): The Swedish adds the whole first verse, \"Det är gott att tacka HERREN och att lovsjunga ditt namn, du den Högste\" (it is good to give thanks to the LORD and sing praise to your name, Most High), which the English line leaves out, so the line is roughly twice as long. Suggested: Det är gott att om morgonen förkunna din nåd, och när natten har kommit din trofasthet."
+   },
+   "22889f02-8939-4e29-82bf-aa1d3d651b3d": {
+    "text": "Var glad till sinnes, och lita inte på andra för din frid. Stå på egna ben, inte uppburen av någon annan.",
+    "author": "Marcus Aurelius",
+    "source": "Självbetraktelser",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"lita inte på andra för din frid\" is a calque of \"rely on others for\"; \"lita på\" means \"trust\", so it reads \"don't trust others for your peace\", which is unidiomatic. \"Var inte beroende av andra\" (don't depend on others) says what the English means. Suggested: Var glad till sinnes, och var inte beroende av andra för din frid. Stå på egna ben, inte uppburen av någon annan."
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "Att tänka har många gånger gjort mig ledsen, älskling; men att göra har aldrig gjort det i hela mitt liv.",
+    "author": "Elizabeth Gaskell",
+    "source": "Nord och syd",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "3d4a49b4-612c-4d4e-9bcf-a1a896af0378": {
+    "text": "Jag tror till och med att man aldrig gör något så nytt och friskt som vissa trötta dagar.",
+    "author": "Charles Péguy",
+    "source": "Victor-Marie, greve Hugo",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"så nytt och friskt som vissa trötta dagar\" is missing \"på\". Without it, the line compares what we do to the tired days themselves (\"as new as certain tired days\"), not what we do on those days. Suggested: Jag tror till och med att man aldrig gör något så nytt och friskt som på vissa trötta dagar."
+   },
+   "3dd0e53d-23f0-408e-a52a-c07fe1bcb119": {
+    "text": "Morgondagen är oviss. I dag ligger i dina händer. Lev nu.",
+    "author": "Seneca",
+    "source": "Om livets korthet",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"I dag ligger i dina händer\": 'i dag' is an adverb ('today', 'on this day') and cannot be the subject, so the sentence reads as 'Today [something] lies in your hands' with the subject missing. Suggested: Morgondagen är oviss. Dagen i dag ligger i dina händer. Lev nu."
+   },
+   "47ca0c51-5c71-4aa8-89c3-846631b5c78c": {
+    "text": "Det gäller början, resten ger sig självt.",
+    "author": "Ernst von Feuchtersleben",
+    "source": "Själens dietetik",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"resten ger sig självt\" usually means \"the rest is self-evident / goes without saying\", not \"the rest takes care of itself\" (gibt sich von selbst). Suggested: Det är början som gäller, resten kommer av sig självt."
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "Med dig i det minsta, med dig i det största, och alltid med dig!",
+    "author": "Amado Nervo",
+    "source": "Lotusdammen",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "d0c1feb6-7c03-49f8-a246-f20bf69ffc0e": {
+    "text": "Hur vi använder i dag avgör hur vi kommer att kunna använda i morgon.",
+    "author": "Wallace D. Wattles",
+    "source": "Vad är sanning?",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): In \"Hur vi använder i dag avgör hur vi kommer att kunna använda i morgon\", \"i dag\" and \"i morgon\" read as adverbs (\"today\", \"tomorrow\"), so both verbs \"använder\" (use) lose their objects. The line reads as \"how we use, today, decides how we can use, tomorrow\". It needs nouns: \"dagen\" (the day) and \"morgondagen\" (tomorrow). Suggested: Hur vi använder dagen i dag avgör hur vi kommer att kunna använda morgondagen."
+   },
+   "f23f8d90-efd5-4179-8718-6580156edced": {
+    "text": "Visserligen brukar de nyheter som oroar oss gå alldeles utmärkt.",
+    "author": "Marcel Proust",
+    "source": "Den återfunna tiden",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"de nyheter som oroar oss\": Swedish \"nyheter\" primarily means news, so the line reads \"the news that worries us usually goes fine\", not \"the new things that alarm us\" (nouveautés). Suggested: Visserligen brukar det nya som oroar oss gå alldeles utmärkt."
+   }
+  },
+  "zh-hant": {
+   "1867ad63-fba9-4cda-93f3-e6afaf9e9e9b": {
+    "text": "讓一切發生在你身上：美與恐懼。只管走下去：沒有一種感受是最終的。",
+    "author": "萊納·瑪利亞·里爾克",
+    "source": "時辰祈禱書",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (meaning): \"沒有一種感受是最終的\" follows the English \"No feeling is final\", but the German orig says \"Kein Gefühl ist das fernste\" (no feeling is the farthest/most remote). The English is the well-known free Barrows/Macy rendering, so this is also an English slip against orig. Unsure whether to keep the famous reading, so flagging. Suggested: 讓一切發生在你身上：美與恐懼。只管走下去：沒有一種感受是最遙遠的。"
+   },
+   "3170e8b5-fa4c-4526-87cd-db80121cb963": {
+    "text": "親愛的，思考讓我難過過許多次；可行動，這輩子從沒讓我難過。",
+    "author": "伊莉莎白·蓋斯凱爾",
+    "source": "北與南",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "47ca0c51-5c71-4aa8-89c3-846631b5c78c": {
+    "text": "關鍵在於開頭，其餘的會自然而然。",
+    "author": "恩斯特·馮·福伊希特斯萊本",
+    "source": "靈魂養生法",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): 其餘的會自然而然 ('the rest will naturally') breaks off after an adverb with no verb, so the sentence is grammatically incomplete. Suggested: 關鍵在於開頭，其餘的自然會水到渠成。"
+   },
+   "82d38d66-c2a1-41a5-adc8-c77d26c09f84": {
+    "text": "最少時與你同在，最多時與你同在，永遠與你同在！",
+    "author": "阿馬多·內爾沃",
+    "source": "蓮池",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "9baa124d-7bdc-419e-aa72-7bd698fdd7bd": {
+    "text": "那麼，你的責任是什麼？是今天對你的要求。",
+    "author": "歌德",
+    "source": "格言與反思",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (truncated): The line opens with \"那麼，\" (\"so then\"), from the German aber, which follows on from a previous sentence. The English drops it. Also, \"今天對你的要求\" narrows \"the demand of the day\" to literally today. Suggested: 你的責任是什麼？是每一天對你的要求。"
+   },
+   "a36dac18-9167-4e9c-a481-04de5723f35e": {
+    "text": "我們卻知道，有些毛毛蟲之所以給自己造一座牢籠，恰恰是為了長出翅膀。",
+    "author": "阿馬多·內爾沃",
+    "source": "圓滿",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): The line opens with a connective carried over from the surrounding passage in the original (\"卻\" = \"however\", from \"en cambio\"), which the English drops; shown alone on a Lock Screen it points back to a sentence the reader never saw. \"我們卻知道\" reads as \"we, however, know\". Suggested: 我們知道，有些毛毛蟲之所以給自己造一座牢籠，恰恰是為了長出翅膀。"
+   },
+   "a926049e-bbcf-4f64-b256-320976da78d8": {
+    "text": "即使全世界都對你喊叫，你也可以活得深深平靜。",
+    "author": "馬可·奧理略",
+    "source": "沉思錄",
+    "sourceDbId": "gutenberg-primary",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (sense): \"活得深深平靜\" (live deeply-deeply calm) is an odd collocation: 深深 normally modifies a verb (深深感動), not 平靜 after 活得, so the line stumbles. \"對你喊叫\" (shout at you) is also weaker than \"shouts against you\". Suggested: 即使全世界都對你大聲反對，你的內心依然可以保持深深的平靜。"
+   },
+   "bc9772f5-ba8f-41f5-8cfb-51914bb57876": {
+    "text": "每一朵花都是主角； / 一條蟲也可以是一道光。",
+    "author": "維克多·雨果",
+    "source": "街頭與林間之歌",
+    "sourceDbId": "native-voices",
+    "gone": "translation withdrawn in dailies#478 (full read)",
+    "why": "Full read 29 Nov 2026 (language): A stray verse-break marker \" / \" was copied from the French (\"都是主角； / 一條蟲\"). It shows as a literal slash. Suggested: 每一朵花都是主角；一條蟲也可以是一道光。"
+   }
+  }
+ }
+}

@@ -37,7 +37,9 @@
      w     optional: "open when" key - hard, doubt, night, win, friend.
            Older links only: neither the app nor the web composer below
            sends it any more, but a link that carries it still shows it.
-     l     optional: the sender's app language, en or es
+     l     optional: the sender's language, en, es or es-es (the app sends
+           en or es; this page's composer sends es-es from Spain). Spanish
+           is shown as Spain's or Mexico's by the reader: see LANG below.
      b     optional: the sender's background, by the app's id
            (mtn_peak_dawn), when it is one of the bundled photographs
      c     optional: the sender's background when it is a flat color, #rrggbb
@@ -65,8 +67,8 @@
      with a `dailies:consent-ready` event once the opening has finished.
 
    The pure functions (decode, encode, validate, textSize, personalize,
-   ordinal, lookFor, messageFor) are exposed on window.DailiesEnvelope for
-   /sealed/test.html.
+   ordinal, lookFor, messageFor, readerLang, pageLang) are exposed on
+   window.DailiesEnvelope for /sealed/test.html.
    ========================================================================= */
 (function () {
   'use strict';
@@ -79,6 +81,8 @@
   var PLAY_URL = 'https://play.google.com/store/apps/details?id=com.ashabtay.dailies&referrer=' +
     encodeURIComponent('utm_source=mydailies.app&utm_medium=web&utm_campaign=web-app-envelope');
   var GET_URL = '/get/?c=web-app-envelope';
+  // Spain's readers get Spain's App Store, as everywhere else on the site.
+  var APP_URL_ES_ES = APP_URL.replace('apps.apple.com/us/', 'apps.apple.com/es/');
 
   var MAX_NAME = 40;
   var MAX_TEXT = 600;
@@ -263,6 +267,43 @@
       message: '{to}, pensé en ti cuando leí esto.'
     }
   };
+  /* Spain: the Mexican words with Spain's (Mantén pulsado, the present
+     perfect for what has just happened), as the app's StringsEsEs and the
+     site's play.js. The house lines stay the Spanish column of LINES. */
+  STRINGS['es-es'] = Object.assign({}, STRINGS.es, {
+    label: 'Alguien ha pensado en ti',
+    sealAria: 'Mantén pulsado el sello para romperlo',
+    picked: '{from} ha elegido esta frase para ti.',
+    badTitle: 'Este sobre no ha sobrevivido al viaje.',
+    badBody: 'Pídele a quien te lo ha mandado que lo envíe de nuevo, o descarga la app y sella uno tú.',
+    holdToSeal: 'Mantén pulsado para sellar',
+    sealHint: 'Mantén pulsada la cera para sellarlo.',
+    needNames: 'Escribe los dos nombres y mantén pulsada la cera para sellarlo.',
+    message: '{to}, he pensado en ti al leer esto.'
+  });
+  /* Spain Spanish reads Mexico's Spanish wherever it has nothing of its own
+     (the house lines' column). */
+  var SAME_AS = { 'es-es': 'es' };
+
+  /* The reader's language from a browser tag and the page's path: Spanish is
+     Spain's only when the tag says Spain (es-ES) or the page is under
+     /es-es/, and Mexico's for every other Spanish, as the app and play.js
+     do. Anything else is English. */
+  function readerLang(tag, path) {
+    var t = String(tag || '').toLowerCase();
+    if (/^\/es-es(\/|$)/.test(String(path || '')) || t.indexOf('es-es') === 0) return 'es-es';
+    return t.indexOf('es') === 0 ? 'es' : 'en';
+  }
+
+  /* The language the page speaks: the sender's, else the reader's. Spanish
+     is one language with two sets of words, so a Spanish envelope (the app
+     writes `es` from Mexico and Spain alike) is shown in the reader's
+     Spanish when the reader reads Spanish. */
+  function pageLang(sent, reader) {
+    var l = sent || reader;
+    if ((SAME_AS[l] || l) === 'es' && (SAME_AS[reader] || reader) === 'es') return reader;
+    return l;
+  }
 
   /* ====================================================== pure functions */
 
@@ -342,7 +383,7 @@
     if (typeof obj.w === 'string' && WHEN_KEYS.indexOf(obj.w) !== -1) env.w = obj.w;
     if (obj.l !== undefined && obj.l !== null) {
       if (typeof obj.l !== 'string') return { error: 'field' };
-      if (obj.l === 'en' || obj.l === 'es') env.l = obj.l;
+      if (obj.l === 'en' || obj.l === 'es' || obj.l === 'es-es') env.l = obj.l;
     }
     // The sender's look. Decoration, so a bad value drops the field and
     // never the envelope.
@@ -559,6 +600,8 @@
     textSize: textSize,
     personalize: personalize,
     ordinal: ordinal,
+    readerLang: readerLang,
+    pageLang: pageLang,
     lookFor: lookFor,
     gradientCss: gradientCss,
     GRADIENTS: GRADIENTS,
@@ -595,11 +638,11 @@
   var AUTO = params.get('auto'); // debug: 1 opens, compose opens the composer
   var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var PLATFORM = platformGuess();
-  var LANG = (ENV && ENV.l) || ((navigator.language || '').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+  var LANG = pageLang(ENV && ENV.l, readerLang(navigator.language, location.pathname));
   var S = STRINGS[LANG];
   var shownAt = Date.now();
 
-  document.documentElement.lang = LANG;
+  document.documentElement.lang = LANG === 'es-es' ? 'es-ES' : LANG;
   document.title = S.title;
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
@@ -680,7 +723,7 @@
   // Play on Android. A computer goes to /get/, which offers both badges.
   function wireGetApp(a) {
     var store = PLATFORM === 'android' ? 'google_play' : PLATFORM === 'ios' ? 'app_store' : 'get_page';
-    a.href = store === 'google_play' ? PLAY_URL : store === 'app_store' ? APP_URL : GET_URL;
+    a.href = store === 'google_play' ? PLAY_URL : store === 'app_store' ? (LANG === 'es-es' ? APP_URL_ES_ES : APP_URL) : GET_URL;
     a.addEventListener('click', function () {
       cta('get_app', { store: store });
       $all('.get-note').forEach(function (n) { n.hidden = false; });
@@ -1311,7 +1354,7 @@
   }
 
   function houseLines() {
-    var col = LANG === 'es' ? 2 : 1;
+    var col = (SAME_AS[LANG] || LANG) === 'es' ? 2 : 1;
     return LINES.map(function (l) { return { id: l[0], p: l[col], t: null, a: null }; });
   }
 

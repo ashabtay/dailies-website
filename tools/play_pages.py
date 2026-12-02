@@ -70,7 +70,7 @@ BADGE = {
     "nl": ("/img/app-store-badge-nl.svg", 156, "Download in de App Store"),
     "sv": ("/img/app-store-badge-sv.svg", 156, "Hämta i App Store"),
     "ar": ("/img/app-store-badge-ar.svg", 156, "تنزيل من App Store"),
-    "es-es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
+    "es-es": ("/img/app-store-badge-es-es.svg", 156, "Consíguelo en el App Store"),
 }
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
