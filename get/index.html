@@ -137,7 +137,7 @@ p{color:var(--text-dim); font-size:17px; line-height:1.5; margin:0 0 28px}
     sv: { line: 'Vissa dagar behöver du en knuff. Andra dagar ett skratt, mer fokus eller lov att vara snällare mot dig själv.', alt: 'Hämta i App Store', w: 156, play: 'Ladda ned på Google Play' },
     ar: { line: 'بعض الأيام تحتاج إلى دفعة، وبعضها إلى ضحكة، أو تركيز أفضل، أو إذن بقليل من اللطف بالنفس.', alt: 'تنزيل من App Store', w: 156, play: 'احصل عليه من Google Play' },
     /* Spain: the Mexican line in Spain's words, on the Spanish badges. */
-    'es-es': { line: 'Hay días en que necesitas un empujón. Hay días en que necesitas reírte, concentrarte mejor o darte permiso para ser más amable contigo.', alt: 'Descárgalo en el App Store', w: 156, play: 'Disponible en Google Play', art: 'es' }
+    'es-es': { line: 'Hay días en que necesitas un empujón. Hay días en que necesitas reírte, concentrarte mejor o darte permiso para ser más amable contigo.', alt: 'Consíguelo en el App Store', w: 156, play: 'Disponible en Google Play', art: 'es' }
   };
   /* Chinese is Traditional only when the browser says so (Hant, or Taiwan,
      Hong Kong or Macau); Simplified has no page of its own and stays English.
@@ -154,7 +154,7 @@ p{color:var(--text-dim); font-size:17px; line-height:1.5; margin:0 0 28px}
   document.getElementById('line').textContent = S.line;
   var badge = document.getElementById('badge');
   var art = S.art || lang;
-  badge.src = '/img/app-store-badge' + (art === 'en' ? '' : '-' + art) + '.svg';
+  badge.src = '/img/app-store-badge' + (lang === 'es-es' ? '-es-es' : art === 'en' ? '' : '-' + art) + '.svg';
   badge.alt = S.alt;
   badge.width = S.w;
   var playBadge = document.getElementById('playBadge');

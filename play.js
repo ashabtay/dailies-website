@@ -51,7 +51,8 @@
   if (!D) return;
   var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar', 'es-es'];
   /* Spain Spanish shows the Mexican lines (quotes.db's Spanish), the Spanish
-     store badges and the Mexican words wherever Spain's are the same. */
+     Google Play badge, Apple's Spain badge and the Mexican words wherever
+     Spain's are the same. */
   var SAME_AS = { 'es-es': 'es' };
   var MAX_NAME = 40;
 
@@ -345,6 +346,7 @@
   /* Spain: the Mexican words with Spain's (Mantén pulsado, the present
      perfect for what has just happened, as the app's StringsEsEs). */
   STRINGS['es-es'] = Object.assign({}, STRINGS.es, {
+    badgeAlt: 'Consíguelo en el App Store',
     holdToSeal: 'Mantén pulsado para sellar', sealHint: 'Mantén pulsada la cera para sellarlo.',
     msgRead: '{to}, he pensado en ti al leer esto.', msgReadNone: 'He pensado en ti al leer esto.', msgOwn: '{to}, he escrito algo para ti.', msgOwnNone: 'He escrito algo para ti.', subject: 'He pensado en ti',
     wrote: '{from} ha escrito esto para ti.', wroteNoName: 'Alguien ha escrito esto para ti.',
@@ -490,7 +492,8 @@
   function badge(base, where) {
     var wrap = h('span', 'store-badges');
     var art = SAME_AS[lang] || lang, sfx = art === 'en' ? '' : '-' + art;
-    [['apple-badge', storeUrl(base), '/img/app-store-badge' + sfx + '.svg', S().badgeAlt,
+    var appleSfx = lang === 'es-es' ? '-es-es' : sfx;
+    [['apple-badge', storeUrl(base), '/img/app-store-badge' + appleSfx + '.svg', S().badgeAlt,
        { fr: 164, ja: 142, ko: 169, 'zh-hant': 142 }[art] || 156],
      ['play-badge', playUrl(base), '/img/google-play-badge' + sfx + '.png', PLAY_ALT[lang] || PLAY_ALT.en, 175]
     ].forEach(function (b) {
