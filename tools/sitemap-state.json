@@ -444,12 +444,20 @@
     "sig": "79410955a9c05590ba4db94f8499d4fba5d9ff743591be021216830a8ceda6a2"
   },
   "/compare/": {
-    "lastmod": "2026-11-26",
-    "sig": "01985eb5edefc0ddb8e9757d1a43268fb77fc4e713d14ff5c8506332eff5c55c"
+    "lastmod": "2026-12-03",
+    "sig": "fb64907c7825189a548c7730b40afcd4ecd81b777815ed7705ca841c639c7594"
+  },
+  "/compare/best-affirmation-apps/": {
+    "lastmod": "2026-12-03",
+    "sig": "a2752f0f5f173c2e943fa4f38ad5d4cae50f767bedfc21a63ba6fab291879e96"
+  },
+  "/compare/best-bible-verse-widget-apps/": {
+    "lastmod": "2026-12-03",
+    "sig": "08da43bcb548f50b387c326af9e376f01934844d83fcf00d08f99e2241f16719"
   },
   "/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-11-28",
-    "sig": "e4566f1a813acbff03c81f3f66b46570ced2a34b46ffa1daac1e02f107822ab0"
+    "lastmod": "2026-12-03",
+    "sig": "57a81679b8b6107390dc7bebdfc3492778d5302582e1d4f704c42ec054279589"
   },
   "/compare/dailies-vs-daily-quote/": {
     "lastmod": "2026-11-28",
@@ -512,8 +520,8 @@
     "sig": "87dd43570df85f54360a2bfcb2b3a5e41f49e9672923b4217eb204af7852922d"
   },
   "/de/anleitungen/affirmationen-auf-dem-iphone-sperrbildschirm/": {
-    "lastmod": "2026-11-26",
-    "sig": "13a77577414ab4fbd6ce6d18874b5de89d8769a10f875e8f4cc9861c692b187e"
+    "lastmod": "2026-12-03",
+    "sig": "cfadff688cd060d5003230cc04e513fc5f631f786c4ed1b17e1566f84a83bf9c"
   },
   "/de/anleitungen/android-benachrichtigungen-kommen-spaet/": {
     "lastmod": "2026-11-26",
@@ -524,8 +532,8 @@
     "sig": "3ff3aec81e360cbdc8260c570be94c654b131772f09e5775a249f3c8e234b8a0"
   },
   "/de/anleitungen/bibelvers-auf-dem-iphone-sperrbildschirm/": {
-    "lastmod": "2026-11-26",
-    "sig": "f7a78f86b3d10dca841befdc4a7515bd23bbb87963edbecf3de062247c04f8ab"
+    "lastmod": "2026-12-03",
+    "sig": "92a0a79d125731f41ca663e195fe134b2153c3209857523d5d5934a2807b7bd6"
   },
   "/de/anleitungen/fokus-sperrbildschirm-iphone/": {
     "lastmod": "2026-11-26",
@@ -752,12 +760,20 @@
     "sig": "1d11a75c3a8aa5b233826826783c2387ad97807c00bd2a7b0bb9dc038b5ab038"
   },
   "/de/vergleich/": {
-    "lastmod": "2026-11-26",
-    "sig": "b3303b9e900825a8933b6a98a81303dc34e50ce01a588bfe92316965646b8e41"
+    "lastmod": "2026-12-03",
+    "sig": "bb2be847a04da0e7e8885c3cdc149f0b0a74dcd22602ec3df67bb2313d58f803"
+  },
+  "/de/vergleich/beste-affirmations-apps/": {
+    "lastmod": "2026-12-03",
+    "sig": "4d678f6862952e634be684af7fc1b8e18292aed3c0ac986834c6f9a025dcfd2e"
   },
   "/de/vergleich/beste-apps-fuer-motivationszitate/": {
-    "lastmod": "2026-11-28",
-    "sig": "6e5a3f29dad0203ef5f0c6c20d426e0c7d011a0670542821c87ca58c62d6a7b6"
+    "lastmod": "2026-12-03",
+    "sig": "4ad8c9c1bfa7d154a67817515e5b8408ad86ebb07f3dc4ad2798b9f03651a742"
+  },
+  "/de/vergleich/beste-bibelvers-widget-apps/": {
+    "lastmod": "2026-12-03",
+    "sig": "edaecc2a2fb8d99db8c1dce82fa571c716e72d045832d63e8cc30d2b6b3cef97"
   },
   "/de/vergleich/dailies-vs-daily-quote/": {
     "lastmod": "2026-11-28",
@@ -936,8 +952,8 @@
     "sig": "18e37a6d5c84fac470b25e61ef3906f19eff773cf3aca8575803220f0f81db28"
   },
   "/es-es/comparar/": {
-    "lastmod": "2026-12-01",
-    "sig": "62ff44e336c5223f97894e342aa491fff3202693191edc5455da99ff8bfd82fb"
+    "lastmod": "2026-12-03",
+    "sig": "8b937b011a64363485c27e62048dec53e9996bbfd7a185f6caf6e461a59f43c8"
   },
   "/es-es/comparar/dailies-vs-daily-quote/": {
     "lastmod": "2026-12-01",
@@ -983,9 +999,17 @@
     "lastmod": "2026-12-01",
     "sig": "d2112ae0b282dc16e5b98ac9a0965595dcfb8428d096a698888c04a978404419"
   },
+  "/es-es/comparar/mejores-apps-de-afirmaciones/": {
+    "lastmod": "2026-12-03",
+    "sig": "0180d77296f39128f4d918cf1a048ba02eacf15b71784e3f68045c4e9a6f7d05"
+  },
   "/es-es/comparar/mejores-apps-de-frases-motivadoras/": {
-    "lastmod": "2026-12-01",
-    "sig": "8296f9f9b53520d92284220dced9c3d2d94693a9d5c7076625fe6416e9df776e"
+    "lastmod": "2026-12-03",
+    "sig": "595292fc320446b1577b22d4e2a3c2e280f10e4861351fdd841d9ef594990d89"
+  },
+  "/es-es/comparar/mejores-apps-de-versiculos-biblicos/": {
+    "lastmod": "2026-12-03",
+    "sig": "0abb8c1b3ec503d9fda021540d06d92d52ab407cf2d066c8fe2d2cb79eb93c3b"
   },
   "/es-es/fondos-de-pantalla-motivadores/": {
     "lastmod": "2026-12-01",
@@ -1020,8 +1044,8 @@
     "sig": "6c40da0b5bfd2713a3c3e1dbe0a09cee723ac53a8808de58d05fdc82eb100177"
   },
   "/es-es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-01",
-    "sig": "48730ad2aa29051c243e23ea45f3eb1fcb18b7318294449abfa4e9da26eab158"
+    "lastmod": "2026-12-03",
+    "sig": "b295a2eaa6aa33001e643697aaafd30e9d33a2c4ebeb7847494d5f9d0ea064d7"
   },
   "/es-es/guias/anadir-un-widget-a-la-pantalla-de-inicio/": {
     "lastmod": "2026-12-01",
@@ -1096,8 +1120,8 @@
     "sig": "1405efc58bf5ffe3c13dd229261e7210707432e2379f9e767c693e4cca5ee588"
   },
   "/es-es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-01",
-    "sig": "28d84963ab14de68326a58d8425a1d7c14b8347eff3c143e3fac2d662d86ace2"
+    "lastmod": "2026-12-03",
+    "sig": "286a0b02d37a17bf5f8acd80a0f95f04b47f0af946e2fad255abd5fb481d0146"
   },
   "/es-es/guias/widget-de-frases-aesthetic-iphone/": {
     "lastmod": "2026-12-01",
@@ -1244,8 +1268,8 @@
     "sig": "9379c0123c70857e25850d3f52cc5c2b3056e02cf5f603f71af6b5740e53708b"
   },
   "/es/comparar/": {
-    "lastmod": "2026-11-26",
-    "sig": "fca40f7eeba03061e4e403e5c38c287bef777b5e8d458fae42f8e2f472494289"
+    "lastmod": "2026-12-03",
+    "sig": "6d1af5c3ab697446a6b019fbf48517b2ad847a4b7e9fc405e575bcf4cadd09af"
   },
   "/es/comparar/dailies-vs-daily-quote/": {
     "lastmod": "2026-11-28",
@@ -1291,9 +1315,17 @@
     "lastmod": "2026-11-28",
     "sig": "ee87aed00d5b95e119b35df0b0f58f41d81e703b8f0587bf5f326311d1ed0ab9"
   },
+  "/es/comparar/mejores-apps-de-afirmaciones/": {
+    "lastmod": "2026-12-03",
+    "sig": "4d4164c86d9b7478c18ff6c1880adff7a8c022cd48c8fe0eb84a4e19e1146ef4"
+  },
   "/es/comparar/mejores-apps-de-frases-motivadoras/": {
-    "lastmod": "2026-11-28",
-    "sig": "04fef82c76f056c105be892b3679018000cb75450b024cfc89a3dc0d68cfd966"
+    "lastmod": "2026-12-03",
+    "sig": "d52622fc3e98baf3e9308331d79e3e456818913338d63e191da95a38304f8594"
+  },
+  "/es/comparar/mejores-apps-de-versiculos-biblicos/": {
+    "lastmod": "2026-12-03",
+    "sig": "dd066efda3f1f4642365bc3b8f84cf78730c0b18bdb4289355cb15bce2909adc"
   },
   "/es/fondos-de-pantalla-motivadores/": {
     "lastmod": "2026-11-26",
@@ -1328,8 +1360,8 @@
     "sig": "77aea7552486777584c3eb84761cdf866ac94d86f9759e34bff6136e28602a20"
   },
   "/es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "7c71d37afbed1614695c51487b066f397df2570137051e019fccbca4cfeea35b"
+    "lastmod": "2026-12-03",
+    "sig": "803b20960bd8cfbbe063f09d0a2d99d3511c3412cce2bbbc50915d80e8a38ccd"
   },
   "/es/guias/agregar-un-widget-a-la-pantalla-de-inicio/": {
     "lastmod": "2026-11-26",
@@ -1404,8 +1436,8 @@
     "sig": "83a68dd7a697d51398e27d9e5c64ed36884a94fc5e1fe5c6edc00308aca93d82"
   },
   "/es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "f313da4b0f400431abb7551f6d8c484b768977eafeb876a1f0bf59bfebd7545f"
+    "lastmod": "2026-12-03",
+    "sig": "c785003351fc02cbc749b3aa719fa0e78d620c541de42195736b086da5aa19cd"
   },
   "/es/guias/widget-de-frases-aesthetic-iphone/": {
     "lastmod": "2026-11-26",
@@ -1748,16 +1780,16 @@
     "sig": "b83b2fbdea27eab90b3cdffe00383bf476561c23ec96f7f8e04ac5c5ba0f7f75"
   },
   "/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-11-26",
-    "sig": "ceeff92c8d3993d441cb60a4fc8c3c9e1cba413a3f12bb61e018dc97694ca7cb"
+    "lastmod": "2026-12-03",
+    "sig": "47a96a48395a0d1409325678e9d5e70ef4746e4a6f5e8c14805c79342b7dccc5"
   },
   "/guides/android-notifications-delayed/": {
     "lastmod": "2026-11-26",
     "sig": "e19ecc24960c876309a9857d35e306e585f907eceee883195bd5796900f320c7"
   },
   "/guides/bible-verse-on-iphone-lock-screen/": {
-    "lastmod": "2026-11-26",
-    "sig": "f55f900578f85d4a28c9a14ca0856f2b9bc8de875b8fe5b1f2b899716f912554"
+    "lastmod": "2026-12-03",
+    "sig": "afa2b026925f346184e3f24ae7023f4278ada6efc47d2bb24778fa0a1723d16a"
   },
   "/guides/change-or-delete-lock-screen-iphone/": {
     "lastmod": "2026-11-26",
@@ -1960,8 +1992,8 @@
     "sig": "09c1b36a1504daedfd0bf22dd21f78ebf5d1f51bbe5befda5179167232d27f9a"
   },
   "/it/confronto/": {
-    "lastmod": "2026-11-26",
-    "sig": "ba6b3d5f10818bd9d955315fa23ca2ae8de25663f378fb5536764f76bfdc06f1"
+    "lastmod": "2026-12-03",
+    "sig": "3b3908d7240013401858a0525ae551301699072fdb12bf61148be9f2835ecc89"
   },
   "/it/confronto/dailies-vs-daily-quote/": {
     "lastmod": "2026-11-28",
@@ -2007,9 +2039,17 @@
     "lastmod": "2026-11-28",
     "sig": "0bead8d174954c6dfeca73290d7630f3be9eb326c03532c8dcb2dae1c3b3efe6"
   },
+  "/it/confronto/migliori-app-di-affermazioni/": {
+    "lastmod": "2026-12-03",
+    "sig": "be54209a3cd95cb5c5f39c6a9eb6ab5d7811230f1e6c337f0c9b62760dec11f9"
+  },
   "/it/confronto/migliori-app-di-frasi-motivazionali/": {
-    "lastmod": "2026-11-28",
-    "sig": "9d2a5cf07603164b1d35dcec26788735d7fe234e8d50fe1497b7b81a5fe52666"
+    "lastmod": "2026-12-03",
+    "sig": "f7a9521a74020f174d13497c33f1e449870cddf9e1a235360ee87f6ec003a3c8"
+  },
+  "/it/confronto/migliori-app-di-versetti-biblici/": {
+    "lastmod": "2026-12-03",
+    "sig": "87a2eb185bfcb3cf646f139c93f2c7676bc66e6064589bfa249952e06d8e6318"
   },
   "/it/frasi-d-amore-da-dedicare/": {
     "lastmod": "2026-11-26",
@@ -2036,8 +2076,8 @@
     "sig": "4e50586f459731d2271b93b0e8a8b022734256bf81325f892be0f8276b06f7ec"
   },
   "/it/guide/affermazioni-sulla-schermata-di-blocco-dell-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "a75f21b7c6f631eb76a5f02921ae078eb9526caaf8ea2e997087751d16885565"
+    "lastmod": "2026-12-03",
+    "sig": "0d4cbcaec868fbeed0110b1909453605e7ab7df77e87965cdfe9787e5e189bef"
   },
   "/it/guide/aggiungere-un-widget-alla-schermata-home/": {
     "lastmod": "2026-11-26",
@@ -2116,8 +2156,8 @@
     "sig": "829a90c7aff4636be32a85e447f563dc2d4d526f14fff211dad8e168ab115bc8"
   },
   "/it/guide/versetto-biblico-sulla-schermata-di-blocco-dell-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "32fbf4de0619ae6adda6c166e0a492f7cbb5469aa92434a92eb5eeae6f52fb7e"
+    "lastmod": "2026-12-03",
+    "sig": "787f20d2ba4323cf8ef3c397ac05793ed2128af4ed306fa238c3d598bccdeb62"
   },
   "/it/guide/widget-di-frasi-aesthetic-iphone/": {
     "lastmod": "2026-11-26",
@@ -2260,12 +2300,16 @@
     "sig": "b0922fb75566212f44fff938f5cb9c95e82a7a5d5c0b87a7c47b117b79def1f1"
   },
   "/ja/compare/": {
-    "lastmod": "2026-11-26",
-    "sig": "32d947bbb1a16f3809ded05ea3972770e148437bcfb269ae7629022ab7e1d5cc"
+    "lastmod": "2026-12-03",
+    "sig": "876c3efefedb2126ef018ff21ea16718172146585a0241d8618b9bf348409c08"
+  },
+  "/ja/compare/best-affirmation-apps/": {
+    "lastmod": "2026-12-03",
+    "sig": "a5009c5855660e4a1eda7423b416ca89cb3e6909b58d732198b17ae882bbb0a6"
   },
   "/ja/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-11-28",
-    "sig": "3f3dba0bab55d88d59044807432867cf6bbbf1ba86cd3daf4d26998dfa68ee2e"
+    "lastmod": "2026-12-03",
+    "sig": "3682041aaf3eec30542c944b36e5cac42de0b8674dc4e3a0a387d8e0e3896e24"
   },
   "/ja/compare/dailies-vs-daily-quote/": {
     "lastmod": "2026-11-28",
@@ -2336,8 +2380,8 @@
     "sig": "cfc8f697896c3cc761052d0a322c107262bc75c2f7ce1442c8b06e8a434fe930"
   },
   "/ja/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-11-26",
-    "sig": "80189bdaba048c8ce5f5cf80dee25a0035c6558f32288c739be3b6f96b0326f9"
+    "lastmod": "2026-12-03",
+    "sig": "23790ed6bf2b491aa6a0a029f61f3ca2e6df7b11c0ee56f6e8042407782e83a2"
   },
   "/ja/guides/android-notifications-delayed/": {
     "lastmod": "2026-11-26",
@@ -3200,8 +3244,8 @@
     "sig": "e614f1decb30a964a574d81cf3d9928c6eb44b5c833b37984387b5043c8d6946"
   },
   "/pt/comparar/": {
-    "lastmod": "2026-11-26",
-    "sig": "1a12196e69e8e4d035ad2c0dae329cd82ffedc05678ef7a3ab7cce2bff5b77e7"
+    "lastmod": "2026-12-03",
+    "sig": "3ea5e9d8de60dc72274d5d1be27073a7fc97674185a75642b4c948357e0c4240"
   },
   "/pt/comparar/dailies-vs-daily-quote/": {
     "lastmod": "2026-11-28",
@@ -3247,9 +3291,17 @@
     "lastmod": "2026-11-28",
     "sig": "a2152286fddd30ed3cca505eb567ef179cbedf181e120e0b3ca0a6ce7504d5df"
   },
+  "/pt/comparar/melhores-apps-de-afirmacoes/": {
+    "lastmod": "2026-12-03",
+    "sig": "a7920891965d0d71d016b746273992075ca6d6b9ee2eebf9f2b93e9247943526"
+  },
   "/pt/comparar/melhores-apps-de-frases-motivacionais/": {
-    "lastmod": "2026-11-28",
-    "sig": "fd4ae5f34530fe0999c8a576b755482c106b671ecbcac10558743af56aaf8998"
+    "lastmod": "2026-12-03",
+    "sig": "68606ebe82864e58258fcfa29301e692a2cfc9f623f859fdc98dc6e227ccd13a"
+  },
+  "/pt/comparar/melhores-apps-de-versiculos-biblicos/": {
+    "lastmod": "2026-12-03",
+    "sig": "e0f06e7c97b3c2572b5c79ca1be34e51b1f56cb57f5b8f6073ece31046f7dabf"
   },
   "/pt/frases-de-amor-para-enviar/": {
     "lastmod": "2026-11-26",
@@ -3288,8 +3340,8 @@
     "sig": "123b81f47650cab10592af6a9199ff773648138e0511299d83babe1e73a6f267"
   },
   "/pt/guias/afirmacoes-na-tela-bloqueada-do-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "a7cfceea27a594b8b995b51924f03de2a4c2b256f8d4b24f7b331d77bc46fe00"
+    "lastmod": "2026-12-03",
+    "sig": "2db54fab44bd67b1661b6733f44be4980576f56c2d756f7d4ef00ca3a11b4e5c"
   },
   "/pt/guias/ativar-notificacoes-de-um-app-no-iphone/": {
     "lastmod": "2026-11-26",
@@ -3356,8 +3408,8 @@
     "sig": "6afd0550a9505fb233120895b510dd6748245733a1d113b0da10896e9ce67fc4"
   },
   "/pt/guias/versiculo-biblico-na-tela-bloqueada-do-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "6073dbca71cc7eedc52f849d3beff90cf8cb0dbc5e675c117b81f8606a75053c"
+    "lastmod": "2026-12-03",
+    "sig": "ecfec1a68f73d00b517cad189923e5a607266c924471e34df45d1af55dd6f530"
   },
   "/pt/guias/widget-de-frases-aesthetic-iphone/": {
     "lastmod": "2026-11-26",
@@ -3816,12 +3868,16 @@
     "sig": "628c589411d888f336f617f46455077a7bcca49ad811e8877aa33d2f4f67c115"
   },
   "/zh-hant/compare/": {
-    "lastmod": "2026-11-26",
-    "sig": "3fb20ac0029b283981bc556caa804806acf8392c34f6c85212584e89b8bfb638"
+    "lastmod": "2026-12-03",
+    "sig": "da9340189f7e1fc7aa14c86f662fc9ca9809303c13522613f484edf7f69d7f9b"
+  },
+  "/zh-hant/compare/best-affirmation-apps/": {
+    "lastmod": "2026-12-03",
+    "sig": "9cd2f7b268255f9028ea6723aabd68508bffe295aa39ee69d9e21a2dbeec89b4"
   },
   "/zh-hant/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-11-28",
-    "sig": "1c284a634c91ab322e9951832de7fdebb2c055e75776b90cd1b9bd61c93f5e4f"
+    "lastmod": "2026-12-03",
+    "sig": "05a246a44c5ee0d6a631f24b3f02f6a9e2ec44244b6e2c147364407a0e376b5f"
   },
   "/zh-hant/compare/dailies-vs-daily-quote/": {
     "lastmod": "2026-11-28",
@@ -3892,8 +3948,8 @@
     "sig": "56cbfe2fea206f9009f3d7064fbb024167cf2cb2c433b83567b87b59b33fab78"
   },
   "/zh-hant/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-11-26",
-    "sig": "bfe9bdf17e6c32aeb9dc59ffdf187e58e912049078e0f23cfed6922ba6327e26"
+    "lastmod": "2026-12-03",
+    "sig": "7476d2369d0431d79618e81e0d23e395d2d707b2fb50fbdd38c37318d8d706b6"
   },
   "/zh-hant/guides/android-notifications-delayed/": {
     "lastmod": "2026-11-26",
