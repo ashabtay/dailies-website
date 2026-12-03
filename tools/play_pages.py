@@ -55,8 +55,11 @@ LINES = json.load(open(os.path.join(ROOT, "tools/play/lines.json")))
 BGS = json.load(open(os.path.join(ROOT, "tools/play/backgrounds.json")))
 STORE = "https://apps.apple.com/{sf}/app/dailies-motivational-quotes/id6804210416?pt=129347926&amp;ct={ct}&amp;mt=8"
 # The App Store storefront each language's badge opens, where it is not the
-# US one every other language uses: Spain's pages open Spain's store.
-STOREFRONT = {"es-es": "es"}
+# US one every other language uses: Spain's pages open Spain's store and the
+# Japanese pages Japan's, whose listing has the Japanese name, text and
+# screenshots (a computer shows the storefront in the link; a phone opens its
+# own country's store either way).
+STOREFRONT = {"es-es": "es", "ja": "jp"}
 BADGE = {
     "en": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
     "es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
@@ -75,7 +78,13 @@ BADGE = {
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
 # width is read off the file.
-PLAY = "https://play.google.com/store/apps/details?id=com.ashabtay.dailies&amp;referrer=utm_source%3Dmydailies.app%26utm_medium%3Dweb%26utm_campaign%3D{ct}"
+PLAY = "https://play.google.com/store/apps/details?id=com.ashabtay.dailies{hl}&amp;referrer=utm_source%3Dmydailies.app%26utm_medium%3Dweb%26utm_campaign%3D{ct}"
+# hl= asks Google Play's web page for the listing in the page's language
+# instead of whatever the browser or Google account says. The Play app on a
+# phone uses the phone's language either way. Latin American Spanish is
+# es-419, Spain's plain es; Traditional Chinese is Taiwan's zh-TW.
+PLAY_HL = {"en": "en", "es": "es-419", "es-es": "es", "pt": "pt-BR", "fr": "fr", "de": "de", "ja": "ja",
+           "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "sv": "sv", "ar": "ar"}
 PLAY_ALT = {
     "en": "Get it on Google Play",
     "es": "Disponible en Google Play",
@@ -492,7 +501,7 @@ def badge(lang, ct, where):
             '<a class="store-badge play-badge" href="%s" data-download="%s"><img src="%s" width="%d" height="52" alt="%s"></a>'
             '</span>'
             % (STORE.format(sf=sf, ct=token), where, src, w, esc(alt),
-               PLAY.format(ct=token), where, play_badge_file(lang), play_badge_width(lang), esc(PLAY_ALT[lang])))
+               PLAY.format(hl="&amp;hl=" + PLAY_HL[lang], ct=token), where, play_badge_file(lang), play_badge_width(lang), esc(PLAY_ALT[lang])))
 
 
 def head(lang, title, desc, url, og_title, og_desc, og_img, og_alt, extra_fonts="", extra_css=""):

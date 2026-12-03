@@ -461,19 +461,27 @@
 
   function ct(base) { return lang === 'en' ? base : base + '-' + lang; }
 
-  /* The App Store storefront: Spain's pages open Spain's store, every other
-     language the US one. */
+  /* The App Store storefront: Spain's pages open Spain's store and the
+     Japanese pages Japan's, every other language the US one
+     (tools/play_pages.py STOREFRONT). */
+  var STOREFRONT = { 'es-es': 'es', ja: 'jp' };
   function storeUrl(base) {
-    return 'https://apps.apple.com/' + (lang === 'es-es' ? 'es' : 'us') +
+    return 'https://apps.apple.com/' + (STOREFRONT[lang] || 'us') +
       '/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=' +
       ct(base) + '&mt=8';
   }
 
   /* The Google Play listing, with the campaign in Play's install referrer:
      one URL-encoded value that Play Console's acquisition reports read
-     utm_* out of. The campaign is the same token the App Store link carries. */
+     utm_* out of. The campaign is the same token the App Store link carries.
+     hl= asks Play's web page for the page's language (play_pages.py PLAY_HL). */
+  var PLAY_HL = {
+    en: 'en', es: 'es-419', 'es-es': 'es', pt: 'pt-BR', fr: 'fr', de: 'de', ja: 'ja',
+    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', sv: 'sv', ar: 'ar'
+  };
   function playUrl(base) {
-    return 'https://play.google.com/store/apps/details?id=com.ashabtay.dailies&referrer=' +
+    return 'https://play.google.com/store/apps/details?id=com.ashabtay.dailies' +
+      (PLAY_HL[lang] ? '&hl=' + PLAY_HL[lang] : '') + '&referrer=' +
       encodeURIComponent('utm_source=mydailies.app&utm_medium=web&utm_campaign=' + ct(base));
   }
 
