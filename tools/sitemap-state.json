@@ -188,8 +188,8 @@
     "sig": "3fe63d4d2e2002dc39abbfc422e63616d8b3b88361e2be15410d1f036d364b1d"
   },
   "/ar/guides/": {
-    "lastmod": "2026-11-28",
-    "sig": "b7e4f7bf88d4d8c93cdfbd302005a6cee5ad48a2c6ce65ca66ff235838860e42"
+    "lastmod": "2026-12-03",
+    "sig": "8e03585c180685c58cd6664157175393c3c93d988705e98419fa703f3873b592"
   },
   "/ar/guides/add-a-widget-on-android/": {
     "lastmod": "2026-11-28",
@@ -204,8 +204,8 @@
     "sig": "6d115ff8b7da37af6a671facd14af6de95d46e2659899c3b91ed1d4c05964687"
   },
   "/ar/guides/aesthetic-quote-widget-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "46ccdb6ba46d1bc5e02579d1ae233789c1b10f71c5cf43ee1996878a85ddca7b"
+    "lastmod": "2026-12-03",
+    "sig": "340add561cf46bc6b322b64daad3c525c5159da9a83088a8f46be32cfe09daf6"
   },
   "/ar/guides/affirmations-on-iphone-lock-screen/": {
     "lastmod": "2026-11-28",
@@ -227,33 +227,53 @@
     "lastmod": "2026-11-28",
     "sig": "dae8d3732d5532e634e3b3c851a6979c692bbc3620a43f1189c59c288025a82b"
   },
+  "/ar/guides/clear-widgets-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "a3eb809166d9b6da36f05e1bbafa619990fc68038ce1bf15962c707d41dec5bc"
+  },
   "/ar/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-11-28",
     "sig": "e1613c16f8bb987bcc14d7d6fbcd8f1f4643dc9cb142f555d4e7d5b5d9825a57"
   },
   "/ar/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "c7915fd31af37294de7f38a15e6df89da7d7b8856a3c01c9c87befe136e0cb3d"
+    "lastmod": "2026-12-03",
+    "sig": "9536bc30bf85d95ffeb29cb9fe0c8261d61c42266c453e6414ee5be64d92a092"
   },
   "/ar/guides/funny-daily-quotes-iphone/": {
     "lastmod": "2026-11-28",
     "sig": "c04c9bd7eeeed1a6fbd9f36e172a85b0d1e44ce1da67cdbe0abd987c11c3d399"
+  },
+  "/ar/guides/hide-notification-previews-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "d54b909dc6810a69a5204cd97f66d13a5744a9420a000ba8a51006e90c61374c"
+  },
+  "/ar/guides/iphone-focus-notifications/": {
+    "lastmod": "2026-12-03",
+    "sig": "3b1d358e59dfb2a30e926dd67bca3f773d9750abd94991537cb3b8512839488f"
   },
   "/ar/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-28",
     "sig": "7a15a76e9468201e0e4201d09f20bd8721b4f5c7a59189d83c05549e4ceb6da5"
   },
   "/ar/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-11-28",
-    "sig": "2a11c2c970a441bd045b06abc3742030d8f443ab40f9a9a9bbd0d3ca365b6db2"
+    "lastmod": "2026-12-03",
+    "sig": "9e03543ece78c79c84ab3c4e3ab2b9f59ee9e1de684fcc583a4fb669c8544efc"
   },
   "/ar/guides/iphone-notification-center/": {
-    "lastmod": "2026-11-28",
-    "sig": "3459f5b2ef21ee4744e6ad49085433d451d8059077a4722126efa9eb67f84335"
+    "lastmod": "2026-12-03",
+    "sig": "3e99ad7528050280f68e03685c37bc5afac233c3e3b9deff41f35c83a064ff7f"
+  },
+  "/ar/guides/iphone-notification-summary/": {
+    "lastmod": "2026-12-03",
+    "sig": "7f06426638104da6f1c475358bfc816a1f197d637a8cef5cb80f6dbb2cb75503"
   },
   "/ar/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-11-28",
-    "sig": "d3c526f61290ab80d8e2c9991a160a8c3469fffc894ad6af871f6d491a7abd99"
+    "lastmod": "2026-12-03",
+    "sig": "3421b70c9c216b64b9df49618e49d086cc58304d32c7f8a8fecc1fe522a69c81"
+  },
+  "/ar/guides/iphone-standby/": {
+    "lastmod": "2026-12-03",
+    "sig": "589846f60977489e8577fd5cb3d81ee75524c36b01e8d17646eb435fdc570d03"
   },
   "/ar/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-11-28",
@@ -280,8 +300,8 @@
     "sig": "ab8ee8d602e0147f0ac7c5761147b9417f5186a94686daceb1756eae8f74b8d2"
   },
   "/ar/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "48c3b197b1715b2195abc6f80771ffce29f42210dd18918c712368bb8f64b823"
+    "lastmod": "2026-12-03",
+    "sig": "9837a941e556db9fc092133a2aedef9b42f36cfd280ae8d40a0e735bfdf9966b"
   },
   "/ar/help/": {
     "lastmod": "2026-11-28",
@@ -512,12 +532,12 @@
     "sig": "5f320924fbd0d0e6e47527a2fb2a337bf855af847eee6220dc0851a277a5b09b"
   },
   "/de/anleitungen/": {
-    "lastmod": "2026-11-26",
-    "sig": "73c948565f124c3dbb7c34ce488e395ab868eed40137c61915a037f389ed5abd"
+    "lastmod": "2026-12-03",
+    "sig": "bb216f045d7cf5ed671ae2494fecfee2c2eca1c5863a7483606e226f932700ff"
   },
   "/de/anleitungen/aesthetic-zitat-widget-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "e1738492e46fb0790be785d12e5f19467a64d97d029408d18db63ae22fb49b59"
+    "lastmod": "2026-12-03",
+    "sig": "0f080234f217091b8c8c1d9162981d5f90bfcd93fdf577f90a1bcc0ab956c2ad"
   },
   "/de/anleitungen/affirmationen-auf-dem-iphone-sperrbildschirm/": {
     "lastmod": "2026-12-03",
@@ -528,20 +548,28 @@
     "sig": "2d428a5443226f1405d331882bcc5159eb4158d9e29dd0e4d28d88347669b965"
   },
   "/de/anleitungen/bannerstil-mitteilungen-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "fc0c106d8625c2c5663dea0153655ab2afc9be6d56cbffda046986e17127b938"
+    "lastmod": "2026-12-03",
+    "sig": "37bdbd43013aa2cc457811a622a9b41ee55bc42db8dff2bfd710133053a688d9"
   },
   "/de/anleitungen/bibelvers-auf-dem-iphone-sperrbildschirm/": {
     "lastmod": "2026-12-03",
     "sig": "adf12df1755eb56fe7c99675d6d9a27cda6e7251e20e4929fee2aa8c12a570da"
   },
+  "/de/anleitungen/fokus-mitteilungen-erlauben-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "88ca5ec5acf2f4c768cfd0f913f684b7b10e5ca92f7fdd7fc48d9d092b1399ef"
+  },
   "/de/anleitungen/fokus-sperrbildschirm-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "c02aa286fb464d9d7f424a8f7400286e6831d2488c759c8d647f0d475acdebbb"
+    "lastmod": "2026-12-03",
+    "sig": "e766a07282b76d1555883777467324c777abd464a32b51722527ae7c72e4f6d5"
+  },
+  "/de/anleitungen/geplante-uebersicht-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "e14ae2d22ec2b2121f1dda53cba82a78dad68fa81c5a6ffca6591b87a2dfcf53"
   },
   "/de/anleitungen/iphone-mitteilungen-kommen-nicht-an/": {
-    "lastmod": "2026-11-26",
-    "sig": "4799dba034f60d4d025ec1509b0a628f019e36aaf0e1061b530167d6f20d243e"
+    "lastmod": "2026-12-03",
+    "sig": "b8f77a0c9fe465989b21ac7db332b5f499a21be0a32624557ba5bb5b8bb24373"
   },
   "/de/anleitungen/iphone-sperrbildschirm-aendern-oder-loeschen/": {
     "lastmod": "2026-11-26",
@@ -552,8 +580,8 @@
     "sig": "6741bc5fbbc97719bf981979d330034bb614fdb7cc5c214df21f65019a66f180"
   },
   "/de/anleitungen/iphone-sperrbildschirm-ideen/": {
-    "lastmod": "2026-11-26",
-    "sig": "7c4cbc7e0f634c082439340061ad8ae715d88a303e8a2f899f0faaafc1cdfd28"
+    "lastmod": "2026-12-03",
+    "sig": "ec4a465316bc3a9f030c0f75bd2aef4379afc577383af0595869a0963c8562a9"
   },
   "/de/anleitungen/iphone-widget-aktualisiert-nicht/": {
     "lastmod": "2026-11-26",
@@ -564,20 +592,32 @@
     "sig": "ef2b2acd9d7d777dd46888c0d495c7afda5becfeaf5776ca0438486540a60459"
   },
   "/de/anleitungen/mitteilungen-fuer-eine-app-aktivieren-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "a11e2c275b0f282cf015ae504dacf59cc86ce5dfad4ef9327de7e8503cb84150"
+    "lastmod": "2026-12-03",
+    "sig": "af2edc18abc640296e5a1399bcef2ca1ddb5420625621393703b939d7667c6d4"
   },
   "/de/anleitungen/mitteilungszentrale-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "2df69b718a5e3877615e7d094fa146ee164e1b66b807e674c0abe94cf557e41d"
+    "lastmod": "2026-12-03",
+    "sig": "79b2002685f04cdbb1525b44d82fe79ff0edbc652c31029827a3d50033efcfd9"
   },
   "/de/anleitungen/motivierende-sprueche-zu-zufaelligen-zeiten/": {
     "lastmod": "2026-11-26",
     "sig": "750101cd2a5b1d400271b829f69f3be7d4ce3cf811044e2e6132586530015e58"
   },
   "/de/anleitungen/neues-iphone-einrichten/": {
-    "lastmod": "2026-11-26",
-    "sig": "3a458c2f40b07faca179e9e9965ab2985a98ccf9a98c3f6ce01cdbf989043d14"
+    "lastmod": "2026-12-03",
+    "sig": "ecc1e2c256d9046a55905dfbbadedec0cb083a122775e555963c163e6bbe2fd2"
+  },
+  "/de/anleitungen/standby-modus-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "d2acf7853713d9e368724df8b5e09a55cb37a9a0bfcfe09b5656e5d059e6ba3b"
+  },
+  "/de/anleitungen/transparente-widgets-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "014d1b4958d1adeed754beca05654f3a6b9c110fa48a959f1f9ab1d3c31bf762"
+  },
+  "/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "e508d9dbdecba291a073aa68266f05b18a9df36555e56055d45ddbde055f356a"
   },
   "/de/anleitungen/weihnachtliche-sperrbildschirm-ideen/": {
     "lastmod": "2026-11-26",
@@ -829,7 +869,7 @@
   },
   "/es-es/ayuda/": {
     "lastmod": "2026-12-03",
-    "sig": "1d85e24e39ac2b49263fa59a83d72700669111c24b77f5da2e5f32fb28c4db48"
+    "sig": "e1c0b2ab94dd581eeed81dc50f43a602d8233f23f68d58b992e722140f5c8120"
   },
   "/es-es/blog/": {
     "lastmod": "2026-12-03",
@@ -1037,11 +1077,11 @@
   },
   "/es-es/guias/": {
     "lastmod": "2026-12-03",
-    "sig": "f8d395bd2b9747e0a56772ff6621cd8fa060cd6dd5300c833e6006a857f42e1c"
+    "sig": "ad05c5f5c217b922eb09b63eb33633ba4d8513a69f62cafaf7e5d175529d72fc"
   },
   "/es-es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "a58320e5d93a5079479be056699bfbe07b63740a8bd5e5ed4fa7ab7e5543bacc"
+    "sig": "f1ebd7f504a65e57f73e187d666f6a40934854307c6e67a01e9a91a30fd3e149"
   },
   "/es-es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-03",
@@ -1065,19 +1105,19 @@
   },
   "/es-es/guias/centro-de-notificaciones-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "0cb7adf47789187cdde89932193f50582d1e8bf5707b56f25e2caa51ece91794"
+    "sig": "72e0ab8c09940a04926bce6514a8f15d884cdf2c56e35a0517fa02fe691369fc"
   },
   "/es-es/guias/concentracion-pantalla-de-bloqueo-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "c9b14fce1e603242709f45ec8c1859e697e79ebc6a0b10b4d94208a7ff34d19d"
+    "sig": "0fb40634cbc2ee819660939371669bcc5c0e124b2aa56dbe406643d213c30088"
   },
   "/es-es/guias/configurar-un-iphone-nuevo/": {
     "lastmod": "2026-12-03",
-    "sig": "5ddb685a283f37fc9018674ee872b4ba81834fd2b09a21b335d364bfa2be9ab6"
+    "sig": "17b924cb0a9cbf2f3870420901697a87965b8e97fba452a11bac683545f075cd"
   },
   "/es-es/guias/estilo-de-tira-de-notificaciones-del-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "72027d894f4d71b6bddf77184ad649c420410e83ca981dcf6b8ebe7618a8e821"
+    "sig": "a9e1ab1d6783687100dc4dd83b4152bdf20a195e00413b048b507db64c74fa59"
   },
   "/es-es/guias/fondo-de-pantalla-con-frases-en-el-iphone/": {
     "lastmod": "2026-12-03",
@@ -1099,6 +1139,10 @@
     "lastmod": "2026-12-03",
     "sig": "6d39ad0c5a251946f0add581b0e016f9ca2c3d5f6471652c7b63a040ad96683f"
   },
+  "/es-es/guias/iconos-y-widgets-transparentes-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "15d4c807238c34863c8b2259b35158abc7bbb3f298f47c3c7e8ae489fb1a40ab"
+  },
   "/es-es/guias/ideas-de-pantalla-de-bloqueo-navidena/": {
     "lastmod": "2026-12-03",
     "sig": "c9109a014890a1405e5bbbdb51a356999ccc82463749e7ee28e62090bbc80d18"
@@ -1107,17 +1151,33 @@
     "lastmod": "2026-12-03",
     "sig": "b51eb6618f7916b45e068a3bac518b41738573db4d2e7432deb612f2185ea09c"
   },
+  "/es-es/guias/modo-en-reposo-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "b660dabab648b084809dcf55577c54a1171a6f0312e337fda7dbef38b957d591"
+  },
   "/es-es/guias/no-me-llegan-las-notificaciones-del-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "803584db78c5aec473030366c2bd510e0c8f180b4be7c59f4ac96ef4a9321363"
+    "sig": "efee71d4e59d89d3c6c829dad45e0f2ff565d8f7c24004dcd5705b91bf9e3891"
   },
   "/es-es/guias/notificaciones-de-android-llegan-tarde/": {
     "lastmod": "2026-12-03",
     "sig": "eac37cda36f7c183273be10e49dba219565652650abe80161a4574400861c057"
   },
+  "/es-es/guias/notificaciones-en-modo-concentracion-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "d7d962da355368946b3e348cb8761ef890d2ac89aa6240d4d3d68a6eaebe3b33"
+  },
+  "/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "1e2d42fa0aa5d0b4795b39b19f36214176cdaff5de23061261e2ada00643421e"
+  },
   "/es-es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-03",
     "sig": "e99d7a9f861becff90533133141bc13e3fc6c9c5bf3a37b0ad00415ad64ece93"
+  },
+  "/es-es/guias/resumen-de-notificaciones-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "823595ec989aff8e3e6d693122d5e2672e6499e88996d12822474e31e1fa1083"
   },
   "/es-es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-03",
@@ -1125,7 +1185,7 @@
   },
   "/es-es/guias/widget-de-frases-aesthetic-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "e92f104cf7375a1cf120592dce55e6dc4c1b100f30af19a8c4a2ce76cc08334a"
+    "sig": "b131e4b534529343ee3d6f3b5ff388e00722cc715c249df06694a00b1d10703c"
   },
   "/es-es/guias/widget-del-iphone-no-se-actualiza/": {
     "lastmod": "2026-12-03",
@@ -1352,12 +1412,12 @@
     "sig": "032c703ea79f6dfd452a3546b78f5ca360bd86c26848f2d921350e8ba95309b4"
   },
   "/es/guias/": {
-    "lastmod": "2026-11-26",
-    "sig": "e6c643bed8cc63698e380c1767c313455fe40df387f17f11132c736b08a2239f"
+    "lastmod": "2026-12-03",
+    "sig": "235b46adc0f91052630956fa4350c13f5cf74865755c6323f20f2aa78ec837eb"
   },
   "/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "3ab15472cd6096d628e5cff0105ded2d4e4781731ffecdeb3f7f7dee1b6430ab"
+    "lastmod": "2026-12-03",
+    "sig": "9d615303f13faa94d0fce6fb719a1cc2a03312346711b9038a58182aa60d11a6"
   },
   "/es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-03",
@@ -1380,20 +1440,20 @@
     "sig": "5bb139c7be41dd708549de5fccba1a015a981c286c19674954f8fb6bd7f7c46c"
   },
   "/es/guias/centro-de-notificaciones-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "60c600eab1e7d6dfb9779b1838addc14a09b9c09351579eea4859f88be6e83f8"
+    "lastmod": "2026-12-03",
+    "sig": "8be9d6d2941c2e7a46439113d8e01b49262e420789cd95c55aa481a08d297aa4"
   },
   "/es/guias/concentracion-pantalla-de-bloqueo-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "10de50539b82703303ee56fc1d93e8b382b48a4736443262afad93fe6a7584fd"
+    "lastmod": "2026-12-03",
+    "sig": "fbd888daa0f5fdc409b810f0d5abe3fe87c6308f7b16066ebee97e04bfd24c05"
   },
   "/es/guias/configurar-un-iphone-nuevo/": {
     "lastmod": "2026-11-26",
     "sig": "14bf9df87a0324caa23e19a064b6765e6a75fe30a4009493b8d8dc34a02eb434"
   },
   "/es/guias/estilo-de-tira-de-notificaciones-del-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "a08db106dbca980a7edd0b49ac1dd153b8300f187c8234bd003c5e4ae14971d0"
+    "lastmod": "2026-12-03",
+    "sig": "3b6fbca966b54a1c666fde1ac0f492bb1532ac1094311040097d0dbc06405591"
   },
   "/es/guias/fondo-de-pantalla-con-frases-en-el-iphone/": {
     "lastmod": "2026-11-26",
@@ -1415,6 +1475,10 @@
     "lastmod": "2026-11-26",
     "sig": "c5446cc32daaea78c32c1a7909b98956a8639e5e745a6d914207dc65468a1b9c"
   },
+  "/es/guias/iconos-y-widgets-transparentes-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "75db7bd42f6a4f9d2415ce29ec516b00fce92add95e0fd4c5aaf4e3aa1a689c8"
+  },
   "/es/guias/ideas-de-pantalla-de-bloqueo-navidena/": {
     "lastmod": "2026-11-26",
     "sig": "7b95758fc54ebc8196aed9a85a5ae27967c5a687b4a6e035aef32395f9426c25"
@@ -1423,25 +1487,41 @@
     "lastmod": "2026-11-26",
     "sig": "2f7f008132fd4761ae3ea48f7f715857ef68c056f20704ac8e1dec70aaf69b38"
   },
+  "/es/guias/modo-en-espera-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "b2e2fe8743c81c522c61d8bc1dc277e6a5ad77588e25a8eb185b25304ff6a0e7"
+  },
   "/es/guias/no-me-llegan-las-notificaciones-del-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "48cc4e501d88e0d6471c46fd215a28f73f0222659c10686c96e7379b5d473ec4"
+    "lastmod": "2026-12-03",
+    "sig": "4928cba8a71aa88c49d9419725c701f272487a9a30836b6a0242fd6657e82896"
   },
   "/es/guias/notificaciones-de-android-llegan-tarde/": {
     "lastmod": "2026-11-26",
     "sig": "d7e6c61bbd35f600760f235785fd4810c6d8bb492087882e48ff88c793111d60"
   },
+  "/es/guias/notificaciones-en-modo-enfoque-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "3eb98306be14320f5ec60cbef8ef3282e428100a4f142fd3a19eaae6ebde5f40"
+  },
+  "/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "388d7a2a2425bab8b6f2902c0e5f0a1c47a8fa4eb1b9119c3cef04a92a69f28a"
+  },
   "/es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "b0c75366344201f87e103cd345f08a4e7008f26d9044de536e6af4dd629c94c3"
+  },
+  "/es/guias/resumen-de-notificaciones-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "cc6cd439a94878c696fea8a29f1244714bd8810e38cc8ba3b918a90a340b7b82"
   },
   "/es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-03",
     "sig": "057a6c7ad6d9bd34caaf8699efcb77d96c6364cc55bff32c66391567496a7af7"
   },
   "/es/guias/widget-de-frases-aesthetic-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "2c022057d438bf4fe0d31aa732e2f9c37e8f3e5c45821342e1f8b95553892a15"
+    "lastmod": "2026-12-03",
+    "sig": "c6ae51e10e23980fa5b092a329280895ebecb3e1f21a6eaff4c9ed3d46c87f7a"
   },
   "/es/guias/widget-del-iphone-no-se-actualiza/": {
     "lastmod": "2026-11-26",
@@ -1652,12 +1732,12 @@
     "sig": "73d6a6c17b8ce08c0a97a25615457413b6c50881024e1e5a1236b9aaeefd254f"
   },
   "/fr/guides/": {
-    "lastmod": "2026-11-26",
-    "sig": "2d48bc66fed1963e598d1c65b65293ccbf2e3e39f47498d5ceb45e3c56915ae0"
+    "lastmod": "2026-12-03",
+    "sig": "12689d05ed0653defb4a4756cceb6c352cb1c08b6af4cd1fd379dfae96135a04"
   },
   "/fr/guides/activer-les-notifications-d-une-app-sur-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "60bd50a6abd1e9efebe9177e004b21e09ae852cf73ed6f36bb0d929973b64a0b"
+    "lastmod": "2026-12-03",
+    "sig": "aa44d1658875717e499716cbbeffbe3bb1de0b576b2998d4153a6da6f8296653"
   },
   "/fr/guides/affirmations-sur-l-ecran-verrouille-de-l-iphone/": {
     "lastmod": "2026-11-26",
@@ -1676,8 +1756,8 @@
     "sig": "4a98d01d675adf31bb0f1f5bba66497cd76d8e80ac65d97d6801a4c068f7140c"
   },
   "/fr/guides/centre-de-notifications-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "bf1c32fa2d9f90fa29c76ac1e34820dc34be86d2bc0a1cf0eacd7ec3eef28a3d"
+    "lastmod": "2026-12-03",
+    "sig": "4a6f7316cc89f1b35e76a62b5b2eabebec6648b2dde6785abd286b7457436c05"
   },
   "/fr/guides/changer-ou-supprimer-l-ecran-verrouille-iphone/": {
     "lastmod": "2026-11-26",
@@ -1700,8 +1780,8 @@
     "sig": "2b612d4bb18cc6280eabd8d004c1fed77ad285709058a34cb5fa8eaf2147aef3"
   },
   "/fr/guides/concentration-ecran-verrouille-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "53e597a5c0fdf759e63ac69f71d9a161934926585544270278bca5d16f484003"
+    "lastmod": "2026-12-03",
+    "sig": "cd4c6e6d8e01db47d34ffbb1949d1c8148a1869d9a8d02ddfd76b4d2dacb4823"
   },
   "/fr/guides/configurer-un-nouvel-iphone/": {
     "lastmod": "2026-11-26",
@@ -1711,6 +1791,10 @@
     "lastmod": "2026-11-26",
     "sig": "556f336153c1aa2795e8ffe836fbb748b32e922a656cfc952943ceffe56ad8f6"
   },
+  "/fr/guides/icones-et-widgets-transparents-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "ee5e6b5476aa00e6281ca7098cad14ed4f5550a1d3593f8215b4dc588f74ad4c"
+  },
   "/fr/guides/idees-d-ecran-verrouille-de-noel/": {
     "lastmod": "2026-11-26",
     "sig": "4e08157453b2d3337f18fd4e62f5674ab7263fadc97c60ba676fbc715f051ae7"
@@ -1719,29 +1803,45 @@
     "lastmod": "2026-11-26",
     "sig": "f12ee6815701f4b58132304f7c40dcd583a1cd46a14a187aef3c880aba2bd7ca"
   },
+  "/fr/guides/masquer-l-apercu-des-notifications-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "82b885977ed8f3c17b3df009ee44f3ea24888924e150da0aa13c144f5f4b4040"
+  },
+  "/fr/guides/mode-veille-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "4ede417ee1057911382eb08b8c23dc66dee3a89af0244a1c00370acde6971e29"
+  },
   "/fr/guides/notifications-android-en-retard/": {
     "lastmod": "2026-11-26",
     "sig": "ca82150b01a37ad0de098f2029e4fa69e2924f5994d286924c07a411b0e96d5d"
   },
+  "/fr/guides/notifications-en-mode-concentration-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "f337861e0dfda68939d6ffdcba01f49f416948575f6e91f6fb5973dbbbc85405"
+  },
   "/fr/guides/notifications-iphone-ne-fonctionnent-pas/": {
-    "lastmod": "2026-11-26",
-    "sig": "60fdf37b1d934342488174ab64484f0da927b8f4a3cab5d85bc7def58ae56269"
+    "lastmod": "2026-12-03",
+    "sig": "77ac779285dee10687a8829e6f695ad1ae5095035d1e6d123d5158a0841f8ad3"
   },
   "/fr/guides/personnaliser-l-ecran-verrouille-de-l-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "09bd4d9eebb2cf49ad625f9522909a553b70c16f1cea0a71a3cdc67e0fa9e99e"
   },
+  "/fr/guides/resume-programme-des-notifications-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "c80da5f43d04ade2d6660162237d7a229beae1afb630074506fd879bacb870b8"
+  },
   "/fr/guides/style-des-bannieres-de-notifications-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "8dc6d1b3956f475dbfa2a42bf0b1cbaf80850dc98e93cbb4055ace654b69ffae"
+    "lastmod": "2026-12-03",
+    "sig": "01f924ba012bbc26c914b6d37e0243ecc90a2cb7b79412e4845d50e64ebfedde"
   },
   "/fr/guides/verset-biblique-sur-l-ecran-verrouille-de-l-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "02dfbce3a478acb336a5a93870da3242774a00fc284e33a19c45af693595ff57"
   },
   "/fr/guides/widget-de-citations-esthetique-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "c25226333b74a2658118b3e3884cc886fe32bb20ffc0bf9c718751dcd496dc19"
+    "lastmod": "2026-12-03",
+    "sig": "2553455d9dde8be66793b00d7179c2c3b9e9aa2dd2b3f139fda6be6c4cbead29"
   },
   "/fr/guides/widget-iphone-ne-se-met-pas-a-jour/": {
     "lastmod": "2026-11-26",
@@ -1760,8 +1860,8 @@
     "sig": "c1cb1992d2afeb7d91da0eab933415582b1f429ac696159d34f904a681e31abc"
   },
   "/guides/": {
-    "lastmod": "2026-11-26",
-    "sig": "1442c2a3fb22085028cbdc45ddb95e201834edc7bdcc2aae8aa2710302f616ec"
+    "lastmod": "2026-12-03",
+    "sig": "46ad09f673b67f1946e73f2b11ba3576f462404ad924ff8f4c3805dc70bb8d05"
   },
   "/guides/add-a-widget-on-android/": {
     "lastmod": "2026-11-26",
@@ -1776,8 +1876,8 @@
     "sig": "fbb20a9a62554f2763b6fe405d4feab8b0e84bbb78264d3b87e95bbe2edaa9be"
   },
   "/guides/aesthetic-quote-widget-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "4d54dac8b3637d1440a1797cff6b423336fe7eb36491d638e2b68aa43d69a8a5"
+    "lastmod": "2026-12-03",
+    "sig": "5360ccad3ccb0edd4411c2ad9ae5777d56af853ecce3abd68698929735e46134"
   },
   "/guides/affirmations-on-iphone-lock-screen/": {
     "lastmod": "2026-12-03",
@@ -1799,33 +1899,53 @@
     "lastmod": "2026-11-26",
     "sig": "da102e48662cc8c0d40f98c12093a21bd5a66e18f7b930db92ba081a7ed700a7"
   },
+  "/guides/clear-widgets-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "82da321e7716a77f7941d8e4c057f88708f0eb6e2bdcaa1b70669f9771639a6b"
+  },
   "/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-11-26",
     "sig": "6bb4d13f9b3a46cfda18c2f7e21a4c505baf9fa1855dd8c81b49a7a993e52da5"
   },
   "/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "1083a8b5081227f319d6fb339f206797b89ad29e59c6e222178cdad969c08025"
+    "lastmod": "2026-12-03",
+    "sig": "a8a4f81b34b718050665b52ce5811e91a19d7d04ee245e1440ce038ba038245b"
   },
   "/guides/funny-daily-quotes-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "7e6c21e1d9f527e7a3e53a24548713cbc1ff5288109a434e3d3b026ce5e7275b"
+  },
+  "/guides/hide-notification-previews-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "694acd71dce420f3a0ebe1b30863833844b773612da8039d00aa256ead3acf65"
+  },
+  "/guides/iphone-focus-notifications/": {
+    "lastmod": "2026-12-03",
+    "sig": "0efe7e5700a2da652a88ba6dbbc703bf1ccddb90d71eefbfdb7ef31c71f10b55"
   },
   "/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-26",
     "sig": "44fd11d7ffe0afc52f2f6dd5c4ce9121fa815f799abb60e721dd9f5ce3ec988c"
   },
   "/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-11-26",
-    "sig": "1d9a1039cb45dabc2ae3b880d8a17a27b89af145c274f49693be4cd4c0423e0b"
+    "lastmod": "2026-12-03",
+    "sig": "b00ffbe31789d0d92e2b4f524dec95efa46d9aa719e1b6b523bff6cae9fe499d"
   },
   "/guides/iphone-notification-center/": {
-    "lastmod": "2026-11-26",
-    "sig": "c9af933331f3d1d2c0059a0cb9e65a74206adbd3585f07daee797d4bb551f0a5"
+    "lastmod": "2026-12-03",
+    "sig": "c6ecb9c9c0efed4aa952ed78521af3746e8b551c23075e8aa9f1d81259c108d0"
+  },
+  "/guides/iphone-notification-summary/": {
+    "lastmod": "2026-12-03",
+    "sig": "86b58d966db913a2f532728dd8b559ca2e2be1e68bb69543cf7c3ec314d8aba1"
   },
   "/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-11-26",
-    "sig": "334864b1e793530122925e2a77c5fb00ec4a0afd7cc29ed7516fea65f5dd4023"
+    "lastmod": "2026-12-03",
+    "sig": "1d68d64f458518005f35ddd74598be7a24fde17399266396ddf5d3eafbce1293"
+  },
+  "/guides/iphone-standby/": {
+    "lastmod": "2026-12-03",
+    "sig": "bf8772ecb1b3313e31c191931ba49e1a9fe9d30d53fe134a2cef9ac99d3ed23c"
   },
   "/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-11-26",
@@ -1852,8 +1972,8 @@
     "sig": "972592bd3f8e5376381c7eca8811f8dc7b2fe539dcdc8dd64997ca49216a9417"
   },
   "/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "f2c1fadc13697b55916cf113c71d8ff2cccbaf72370f3e7ccedc2e086a717f62"
+    "lastmod": "2026-12-03",
+    "sig": "455786ea809b796b42d716fd931c025689dbf2adb2b66c85fbbb17d0e9bf6b69"
   },
   "/help/": {
     "lastmod": "2026-11-28",
@@ -1868,8 +1988,8 @@
     "sig": "74b3b96d475dedb212de6e52b78dc5b674a6a7c382c8a9e50495f7976c12fffe"
   },
   "/it/aiuto/": {
-    "lastmod": "2026-11-28",
-    "sig": "1b2e169f1c899531f4e39b7ffd5f2d4635cbaed97c54c2fcf1dbe170fe470cc3"
+    "lastmod": "2026-12-03",
+    "sig": "3befb4bbbd1b35a58300c49cede2161fd7bbf0468963ee6cbcfa161ae6972f69"
   },
   "/it/blog/": {
     "lastmod": "2026-11-28",
@@ -2072,8 +2192,8 @@
     "sig": "70ecbe113afc4374c17d3672c2fd486f5f54aeb9f0ff1ff9dc59fdd314b12b0e"
   },
   "/it/guide/": {
-    "lastmod": "2026-11-26",
-    "sig": "530d060154d17862dd7eebd1936a2045e6442745e65deec334e8f225082be002"
+    "lastmod": "2026-12-03",
+    "sig": "eee3704c8eabc81c74b60d1e5b3d7a03317831f2a5d25ff6a38748d79bdb2190"
   },
   "/it/guide/affermazioni-sulla-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-12-03",
@@ -2092,20 +2212,20 @@
     "sig": "d58468526443b6e06f80a35c9d110b24ee3dc61ca00bf2353e08b23e4958a810"
   },
   "/it/guide/attivare-le-notifiche-di-un-app-su-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "ca094f90fc050569aa63b2a54594c359d892495954a1e37ab7067f6346fe2a56"
+    "lastmod": "2026-12-03",
+    "sig": "68670f08d3d2d0c93a4d0916d278485c1e076f8e815b785af54636275227ae39"
   },
   "/it/guide/cambiare-o-eliminare-la-schermata-di-blocco-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "fdf83786592eb28b240e4c046db9a0f968cd575b234b595b04969054609ea8c7"
   },
   "/it/guide/centro-notifiche-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "c4452d404283de4afda19725ea54c72492799e5d681b63542e2f7a764d946f06"
+    "lastmod": "2026-12-03",
+    "sig": "9a437ab849663755df24ed50dbcb2a0babe44d15011bd97eae698c2a59b97a23"
   },
   "/it/guide/configurare-un-nuovo-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "5a44dba606b5eceaf703c1d7b3ab51e99aa4938c56d2027b830f757be7906404"
+    "lastmod": "2026-12-03",
+    "sig": "5cb5394a58c65861c23e82e9803fcc895310e97620c5c4160e19e0940680e7c8"
   },
   "/it/guide/frasi-divertenti-ogni-giorno-iphone/": {
     "lastmod": "2026-11-26",
@@ -2116,16 +2236,16 @@
     "sig": "fd762fa20949c3e84e784b81f5cfb330767ebd8ea3a1c6f15d98fbd20fac6c79"
   },
   "/it/guide/frasi-sulla-schermata-di-blocco-dell-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "3623d9e3769ffb93ac5ea3e034a9786751880b7526e45745e90d978f15dba655"
+    "lastmod": "2026-12-03",
+    "sig": "c85408cef1f456df6c0037e2337f24da68c87597f77ca3a3cea4ddc03312fda4"
   },
   "/it/guide/frasi-sulla-schermata-home-di-android/": {
     "lastmod": "2026-11-26",
     "sig": "c64a46287258bbfc9829b6325bc7f319c24f11eec57650a4a2e2b35267cadfc5"
   },
   "/it/guide/full-immersion-schermata-di-blocco-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "af88a6af812e96c414ba3085aaebccd6b2305083b2b27522c0e1c8e18a0bf44b"
+    "lastmod": "2026-12-03",
+    "sig": "4dbaee194a20e5d5da8664cf2c123c6f68b4aa508e5b5f30c7f497668d9129b5"
   },
   "/it/guide/idee-per-la-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-11-26",
@@ -2135,37 +2255,57 @@
     "lastmod": "2026-11-26",
     "sig": "3f975cbcc286d56143202d4b12ef29b769c4dee4c27f09a293c47c5731861f2a"
   },
+  "/it/guide/modalita-standby-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "e0841bb0d6b81c9609b44b6e4d2b221d425becde56cd08f516bc954f873528e4"
+  },
+  "/it/guide/nascondere-anteprime-notifiche-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "4a5673b93f11e4b2d5b398d43a2540190c7f3f9e7c81174dd3654428569bb04b"
+  },
   "/it/guide/notifiche-android-in-ritardo/": {
     "lastmod": "2026-11-26",
     "sig": "d3ebd5dbfecc6d5b75dc64c3446120239f9ee8fb62633d166ce1fd8319557224"
   },
+  "/it/guide/notifiche-durante-full-immersion-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "8d9f2b54e3cba810032f92bcb3dcb7a6a59bb9c8dfca69e69b080901955bd1aa"
+  },
   "/it/guide/notifiche-iphone-non-arrivano/": {
-    "lastmod": "2026-11-26",
-    "sig": "201a9e66452e00731e5494527eb96b830dcdf1399d1f781d1a65afcf893215f5"
+    "lastmod": "2026-12-03",
+    "sig": "4f04c0441d0ae25653e570e782686283e389ce0ee29d1c1efb336db0421a7a94"
   },
   "/it/guide/personalizzare-la-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "0bd4a9e8e9d02b3e8fc52b3d2444012bdff1e613316d480a2444a6a9ccb47d52"
+  },
+  "/it/guide/riepilogo-notifiche-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "d66050fe383107ecbd0c2d1d213d5387a51855270ca5e221acc8fdea274f5fbd"
   },
   "/it/guide/sfondo-con-frasi-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "fe811da19c4f24cba5de5475c7de3f9cac6a2f2ef57b5ff8e7477cb9ebc538db"
   },
   "/it/guide/stile-dei-banner-delle-notifiche-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "bbab07962f7e32a3e5039cd5f5c9afd1e688ca8297afe3429d918b49e92dbcba"
+    "lastmod": "2026-12-03",
+    "sig": "aa7f29b48f04ff1fcbde124491c0ee0494b90c52f38af60bf27be21b854c767e"
   },
   "/it/guide/versetto-biblico-sulla-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "173dfa207585d28390950e240b3e0a95a361ea558e71e2b4c4b2429fee2cc3d4"
+    "sig": "cefa3c6abedd13a228b7ef1161b291dcfca6cda0f3ce7e0c93ceb4a20825303c"
   },
   "/it/guide/widget-di-frasi-aesthetic-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "c4f378e6dcab6b487a4402480116ada988b1dcfc02615a1c9b9264a8ee4e6734"
+    "lastmod": "2026-12-03",
+    "sig": "aadccddb8c5a2e4316e86d482de748de187219367093288b00c151d2352caae8"
   },
   "/it/guide/widget-iphone-non-si-aggiorna/": {
     "lastmod": "2026-11-26",
     "sig": "f91bb0ab3cde44dff0c015455d6405af988b6b4ffb2c5b32b5b9c65e95dcea33"
+  },
+  "/it/guide/widget-trasparenti-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "d4aeacaacfdee376a6c07ba33fdfd08675ea0cf7c49d64379aa0a6639739de5e"
   },
   "/it/parole-di-incoraggiamento/": {
     "lastmod": "2026-11-26",
@@ -2361,7 +2501,7 @@
   },
   "/ja/guides/": {
     "lastmod": "2026-12-03",
-    "sig": "f3d29dcb3dc7f403fd12eb7b380964f22912c17f81fa873b24a6a39c6774a212"
+    "sig": "a5b8bc1bf0a161a4e99b5181a11848657a30fdae2285e6ff298dda86cdb3c8f3"
   },
   "/ja/guides/add-a-widget-on-android/": {
     "lastmod": "2026-12-03",
@@ -2377,7 +2517,7 @@
   },
   "/ja/guides/aesthetic-quote-widget-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "018db462f9a93330faca9961bb7b5802c64a506e94e8b12f43b3e16bfd95474b"
+    "sig": "b69d5bd105ed23d9d6145c896ba183a11307d3a053a0a9143da161867951d76b"
   },
   "/ja/guides/affirmations-on-iphone-lock-screen/": {
     "lastmod": "2026-12-03",
@@ -2399,17 +2539,29 @@
     "lastmod": "2026-12-03",
     "sig": "3c9aafba22376d407ff50c1031345301a80e165d0a7d50d492d7fa883ed313ca"
   },
+  "/ja/guides/clear-widgets-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "b3b4e3811ff9c657e5c2b0be3679948d8c2d44e8804f7a09f42a2fee57c0e08d"
+  },
   "/ja/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-12-03",
     "sig": "cbe068e2cb4e75e6c2984752cbaf8a42fbe09c4d37112e60a1a4f91632864b1a"
   },
   "/ja/guides/focus-lock-screen-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "68c73900cbacd922dc5efb2f036d7eab20636887dad1cf31a72d7f37c2dcf856"
+    "sig": "979534deaa46a07ea7b2f72712d35ac799114b5e4a1829118f9f079540f365ed"
   },
   "/ja/guides/funny-daily-quotes-iphone/": {
     "lastmod": "2026-12-03",
     "sig": "acbcaa17598a0af18ce296d46255e90a0161c7e5f9abbfa3ca439c3ee479d245"
+  },
+  "/ja/guides/hide-notification-previews-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "e79ef0bd5962086d2ead9941c86a7a32ad6e069210d338b74cd164b247aeab9c"
+  },
+  "/ja/guides/iphone-focus-notifications/": {
+    "lastmod": "2026-12-03",
+    "sig": "4de00062b079c811db0560fa0b10d6c40b2d149fea7160bcc0428bdb9a9777fd"
   },
   "/ja/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-12-03",
@@ -2417,19 +2569,27 @@
   },
   "/ja/guides/iphone-notification-banner-style/": {
     "lastmod": "2026-12-03",
-    "sig": "6071dc3b7ea804a27fe8707583dd5ea4f099423a2bfa0b60f9ec8b607f940a0a"
+    "sig": "12edbf83bae631467616173937fde6ab14314e4d0fe2566e22aff3c02c521596"
   },
   "/ja/guides/iphone-notification-center/": {
     "lastmod": "2026-12-03",
-    "sig": "76cdb7580f9425a19466f954f385b993b57ea32e7b2694dbb69289b7de5c199e"
+    "sig": "fe3a9f8262605bdf62e70ecf7784b2e3bb6e7db6774feddd317815ab52dfa842"
+  },
+  "/ja/guides/iphone-notification-summary/": {
+    "lastmod": "2026-12-03",
+    "sig": "e927408fa1280691dfe2c5f72ba27dfecdf94816663558ea96b4917b90a46a9e"
   },
   "/ja/guides/iphone-notifications-not-working/": {
     "lastmod": "2026-12-03",
-    "sig": "8936d22f0f062a2cfddf06aacc5bb8da7f80cc566eddd693646b52941eda7962"
+    "sig": "8868bcb2962239f2a8555b03a310fe8f38e52a864184bb3d30a976c50af2fce1"
+  },
+  "/ja/guides/iphone-standby/": {
+    "lastmod": "2026-12-03",
+    "sig": "fe640e49061a01b6b8e31c58ecde76be4a3b75714a4e5c6bd174ebf3a88bf329"
   },
   "/ja/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-12-03",
-    "sig": "f7b1f33938a5114abb1d6c4a52401506f73bb6e6474c964ddecd4935bc1b5d76"
+    "sig": "0ec07a7e9548ddfb99d0f1b779c93d5caea7b79ae3d2d2edb08e5f00925016ae"
   },
   "/ja/guides/motivational-quotes-at-random-times/": {
     "lastmod": "2026-12-03",
@@ -2453,7 +2613,7 @@
   },
   "/ja/guides/turn-on-notifications-iphone/": {
     "lastmod": "2026-12-03",
-    "sig": "d55f74c595d7bb6cbacd6d08cd11081ab6b13d21bc8a0a0f734355f61f126b87"
+    "sig": "e6e88d62b6de752dea71a09eb865466a87fe342239de899af174c9654c362ca1"
   },
   "/ja/help/": {
     "lastmod": "2026-12-03",
@@ -2664,8 +2824,8 @@
     "sig": "5d13b4a7cafd77cec7c496fe35399996933f0d017a81715d3e1a54acdfe42182"
   },
   "/ko/guides/": {
-    "lastmod": "2026-11-26",
-    "sig": "d6dc4b40ca578688ace1cf5290984a01a38158ee1b85ec1adbe1a916d58824cf"
+    "lastmod": "2026-12-03",
+    "sig": "6d12e5f763569e8808f3aeefe0198b60a8303a6ca2350aebad6cb7cb48dad49d"
   },
   "/ko/guides/add-a-widget-on-android/": {
     "lastmod": "2026-11-26",
@@ -2676,12 +2836,12 @@
     "sig": "c0772a4d584a8a5e899de48c70d406417f673995705124ae36f2a471fc8bbfd1"
   },
   "/ko/guides/add-widgets-on-ipad/": {
-    "lastmod": "2026-11-26",
-    "sig": "a2d7ba482877bde5cbab6b73d88b80aedce1bb16e955dbc65377ebe808d8163d"
+    "lastmod": "2026-12-03",
+    "sig": "4527e46de939e0c35ca195202bb497951822688bdbed9c2d3fcd8efc63f4e085"
   },
   "/ko/guides/aesthetic-quote-widget-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "a0b28d2bee3295eb7452bdb1d62f8e5dafaff8018736f084cb17797f1e36a436"
+    "lastmod": "2026-12-03",
+    "sig": "27c7e04de52dfabdfabe57cdb808707c1a40377ac18047047fa95462c3a11163"
   },
   "/ko/guides/affirmations-on-iphone-lock-screen/": {
     "lastmod": "2026-11-26",
@@ -2703,33 +2863,53 @@
     "lastmod": "2026-11-26",
     "sig": "90f3d07dce861078f4038a94cb6cc48a0cf8177cdf90315672922ac1ca99e991"
   },
+  "/ko/guides/clear-widgets-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "f834b344e2222db8a0e709a215af2bcfc4ef403f1f87850341ef6c23173c785e"
+  },
   "/ko/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-11-26",
     "sig": "c4c71d98e6c4f7bedebfc236ab7631afc57a34a77a555abb98a3b1792c4e941c"
   },
   "/ko/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "0eb1094b8be72e12bb4b58df0771187d501413b9616830fe074b1e31e5e2649e"
+    "lastmod": "2026-12-03",
+    "sig": "026d83eb8abea188fce33914cd5da571af1d2e94c2e0b55608ea68c560ffbe62"
   },
   "/ko/guides/funny-daily-quotes-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "c55225b25c3c9c7e42ab83c5cc2f89986632c567a795c82c13e067123991fe7a"
+  },
+  "/ko/guides/hide-notification-previews-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "2dc9c04aa370d69640216ed85995d4176f0c00f90c72a4566b5baf1989b0fb4d"
+  },
+  "/ko/guides/iphone-focus-notifications/": {
+    "lastmod": "2026-12-03",
+    "sig": "b334bf8a88124ea5ad3a6bd6eb7d337c469c0bee3c2d0f35cd737ad478bc2e63"
   },
   "/ko/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-26",
     "sig": "860e7c413fc6c0fb4b9a4cd2b07dd660d5c8b39c26212bb780efd1e42e956d9c"
   },
   "/ko/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-11-26",
-    "sig": "5f79a4b7727dd4f83537d021d49a97ba9bbdbde01e91586c188c89500f08b3cc"
+    "lastmod": "2026-12-03",
+    "sig": "9b4e3e4e4a7dd18ee22f5654158799d4c2be3eaa3af68b8585beab4e4ef1aee8"
   },
   "/ko/guides/iphone-notification-center/": {
-    "lastmod": "2026-11-26",
-    "sig": "85d3419e9a5bd9c5d9077cc9199f947658bff64f0b4a69f5d5008a2d490aa5c3"
+    "lastmod": "2026-12-03",
+    "sig": "22e28df0adbf9f3ff9abbb98fb4c4366c9addfbe9380c9e8874ab2f0321dfb31"
+  },
+  "/ko/guides/iphone-notification-summary/": {
+    "lastmod": "2026-12-03",
+    "sig": "ca38f9d646c00a368c37f07fd43f19cae46aec1767069ac8f98a07a2b864d0fe"
   },
   "/ko/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-11-26",
-    "sig": "abaff48b34a9f564d1bc4bc6071316e79141f2a46a4ab049954294a596f9881b"
+    "lastmod": "2026-12-03",
+    "sig": "60b75a2e292491c477363c146e3fb22413cea7ec6583186c2945c87b446b8b1f"
+  },
+  "/ko/guides/iphone-standby/": {
+    "lastmod": "2026-12-03",
+    "sig": "159a83c37ccf365bef626e1cd1cb644b90d5b55d615f6890094ef14bea1a1fe4"
   },
   "/ko/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-11-26",
@@ -2756,8 +2936,8 @@
     "sig": "1cc7807664e3b70c329774d8f965329e98b373a644734ab49cdd6509f44d4d3a"
   },
   "/ko/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "d5ef972c060efe1caafc91e238449e4104249f7d896851fc4a3c4fe4a97079ac"
+    "lastmod": "2026-12-03",
+    "sig": "3b75f41d082921aec3b6fb40a08f35f003e1a77638d0c38dc3b58999ec91da50"
   },
   "/ko/help/": {
     "lastmod": "2026-11-28",
@@ -2928,16 +3108,16 @@
     "sig": "764d731ff0b3c484af2950fa50c07255d6948f4938d1615db2687d5353455334"
   },
   "/nl/handleidingen/": {
-    "lastmod": "2026-11-28",
-    "sig": "6c866347aca6eaf9326895df5d1e65f9fe41b1c89e3aa04326633126170b0667"
+    "lastmod": "2026-12-03",
+    "sig": "d35878f30aa11f1a76aa187be046a97c90aa786b84a8800ac55398f255dc4c4c"
   },
   "/nl/handleidingen/achtergrond-met-quote-iphone/": {
     "lastmod": "2026-11-28",
     "sig": "dda3c42ed869bd2f9bd3423a2c9a7d7fa8e80c8b507f51ec1e584f9c526d0a4d"
   },
   "/nl/handleidingen/aesthetic-quote-widget-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "9848fe91750345377f2c40cf9cdecaa7c5c9d8367559b9d2369c8ac30dd81b36"
+    "lastmod": "2026-12-03",
+    "sig": "6b62f605a989eab884b469b813a7dafcd596cb38c90756750e9e135666b27029"
   },
   "/nl/handleidingen/affirmaties-op-je-iphone-vergrendelscherm/": {
     "lastmod": "2026-11-28",
@@ -2948,24 +3128,32 @@
     "sig": "6b1628bcbbd693d8ef55031197ba858b9113e1d1b60acefc8acffc9dba32c3fa"
   },
   "/nl/handleidingen/bannerstijl-meldingen-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "947288b7cd4c93d669d4ff3832bffbf138077ddab9c7d3f26ceafa30eb2356f7"
+    "lastmod": "2026-12-03",
+    "sig": "8eae184053a72c3ef5101e746ed471f26ce2c6e6c855c57b4933da0ce3c69041"
   },
   "/nl/handleidingen/bijbeltekst-op-iphone-vergrendelscherm/": {
     "lastmod": "2026-11-28",
     "sig": "deecf554b69cd24173acfe3611fe056e0f3baec8d88f4f60108004591613e69c"
   },
+  "/nl/handleidingen/doorzichtige-widgets-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "87ee49df83064b666e0aed2ab9445220106b0a70084c04dc4eb860f1983920a8"
+  },
   "/nl/handleidingen/focus-vergrendelscherm-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "0f56713c0dd291d12ddada7f2939c7527b0dc64336fe84d04ff1a484f2cd1bbb"
+    "lastmod": "2026-12-03",
+    "sig": "5a81be10bf2e5251c4e1bda934e18b82c5697471331ecafb3f78d2944c845f47"
+  },
+  "/nl/handleidingen/gepland-overzicht-meldingen-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "9e698000cbfbeb8c035cb113eaf55a5c95f5ab2bd05e9a76790340eeddc6ef7e"
   },
   "/nl/handleidingen/grappige-quotes-elke-dag-iphone/": {
     "lastmod": "2026-11-28",
     "sig": "218f599156c24dadae4ab92b9609780912bdb35856e0a0bd6e27874634a77ac2"
   },
   "/nl/handleidingen/iphone-meldingen-komen-niet-binnen/": {
-    "lastmod": "2026-11-28",
-    "sig": "e5beada7d6db5f1718b141002c2c620be1ce96b1006a014a1214286873aa784e"
+    "lastmod": "2026-12-03",
+    "sig": "355fa78fda4a905eb95a8fbca5cf075c071fef1676ade659b8e144a2ade60113"
   },
   "/nl/handleidingen/iphone-vergrendelscherm-aanpassen/": {
     "lastmod": "2026-11-28",
@@ -2988,20 +3176,28 @@
     "sig": "d0559a13a8dff9bd6a19884f083b9bd724121fc1969d6821782da1e909426efd"
   },
   "/nl/handleidingen/meldingen-aanzetten-voor-een-app-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "abbd485d6d5e5818b9870fa367c92f43da92ee6f1a10986987b0504a21c35835"
+    "lastmod": "2026-12-03",
+    "sig": "4797be9967f2f14a78a03470c8b824c408fcdb2f01fde57f26d8059919c5dda9"
+  },
+  "/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "eb16194c27d1cb308f92fd27048c0aaad66ec73817231ea11871e4944cbb3b8e"
+  },
+  "/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "8f9c1ddffed92ec1110d7b78ac98f505a215cbaa4f2ac998da8ebbde7fa21870"
   },
   "/nl/handleidingen/meldingencentrum-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "c8040d7445515b67ea56887143a52f6f84deddc3f437ebb3792a917dc54067fb"
+    "lastmod": "2026-12-03",
+    "sig": "649b1a19e1e4c5a75ae8d3d8f35c030d462fc1c1455d471cf99ac5cbf92f0cd4"
   },
   "/nl/handleidingen/motiverende-quotes-op-willekeurige-momenten/": {
     "lastmod": "2026-11-28",
     "sig": "88be88a1293585ca2922a69bc92749d6758e98f8ad3be428b96775f9e3dd25c1"
   },
   "/nl/handleidingen/nieuwe-iphone-instellen/": {
-    "lastmod": "2026-11-28",
-    "sig": "e3a388f35ab369f9a95444663e279a6518888c763f71ed7acf977a36c80605e6"
+    "lastmod": "2026-12-03",
+    "sig": "c150d82e4d2ab621c582cb1a99f9abd1d83445dbbaa69cfca06b6ce22aaf16be"
   },
   "/nl/handleidingen/quotes-op-je-android-startscherm/": {
     "lastmod": "2026-11-28",
@@ -3010,6 +3206,10 @@
   "/nl/handleidingen/quotes-op-je-iphone-vergrendelscherm/": {
     "lastmod": "2026-11-28",
     "sig": "85e6f6ff8b869520d6f57f7381e099ce1cb0d2fe9355912033a828dafc8cf870"
+  },
+  "/nl/handleidingen/stand-by-modus-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "a1580526d188d93e6683644bbb96fbc707d21ab91d75717ccc41acc1ebb04eec"
   },
   "/nl/handleidingen/widget-toevoegen-aan-beginscherm/": {
     "lastmod": "2026-11-28",
@@ -3324,8 +3524,8 @@
     "sig": "3c3b36cfe73db12919800d41016f5066e4eee4d06e20bf710eefee753a3e95ad"
   },
   "/pt/guias/": {
-    "lastmod": "2026-11-26",
-    "sig": "0acf6e357b3b1d5258be25f0d72417f8c98efd85a31e82473f7c8751c997ee37"
+    "lastmod": "2026-12-03",
+    "sig": "b91ccb9c2055763b1f3a824194b34c9d46d65e1756df00bb4ab7f12d0adbeeaa"
   },
   "/pt/guias/adicionar-um-widget-na-tela-de-inicio/": {
     "lastmod": "2026-11-26",
@@ -3344,24 +3544,24 @@
     "sig": "934f84ff40192055ec31682f025f6c8fd5cbe59ba59bee54bad11c9bfd1f1d13"
   },
   "/pt/guias/ativar-notificacoes-de-um-app-no-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "1516a0cc0a45031393158f91a4008469fb1e01d671202f967a52767c9549df9d"
+    "lastmod": "2026-12-03",
+    "sig": "c84c4e76d99682dc8aeb3330f62c20327992ca923e6c1041439f81e538cf4376"
   },
   "/pt/guias/central-de-notificacoes-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "4e78888015ae7fff8d33fcbcd060f999a4a78fd1338dd8c12260db331775e945"
+    "lastmod": "2026-12-03",
+    "sig": "f6ac2377343e4071c8d799c13b3d06962e27b07c1ab880cad60b5b72ba1cef62"
   },
   "/pt/guias/configurar-um-iphone-novo/": {
     "lastmod": "2026-11-26",
     "sig": "f9cd4f7b0f3e4e30e4210b5239f1436903b929c592849895c7a8187984bbd38c"
   },
   "/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "1c61cfae541bd9b0761a6a24d185f55d30bb155e0034f54a8ff66f707ae9023a"
+    "lastmod": "2026-12-03",
+    "sig": "d5d1cfd38fe15f08d66063476ee4098558dc96f411d0d2f76d88213ef518c470"
   },
   "/pt/guias/foco-tela-bloqueada-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "82116d6e4530a56199ece48d58b8e2e27645a5535990e780c1dd8c554d132333"
+    "lastmod": "2026-12-03",
+    "sig": "50fc0fd0d09c532bbcc7d3de3dd57b2ce1c61af945638d243894ce8a85fc2fbe"
   },
   "/pt/guias/frases-engracadas-todo-dia-iphone/": {
     "lastmod": "2026-11-26",
@@ -3379,6 +3579,10 @@
     "lastmod": "2026-11-26",
     "sig": "ec1accce26efe4c610c8f7ee21d3dfdc102b946e82bbf91a170d367e1b4daa50"
   },
+  "/pt/guias/icones-e-widgets-transparentes-no-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "b66d10244f6f4bb54ef99a8e54e691a11280b43858e15fe368e683d4bff5bee5"
+  },
   "/pt/guias/ideias-de-tela-bloqueada-de-natal/": {
     "lastmod": "2026-11-26",
     "sig": "356bada2abb7087e9365fad7cba639f117de96153316683ec995163f5186606c"
@@ -3386,6 +3590,10 @@
   "/pt/guias/ideias-para-a-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "1139d16f16c4f0f6c79d5e6816ea567e56d776fbd966860af8cdbfe9a0c6c968"
+  },
+  "/pt/guias/modo-em-espera-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "6dbdb852a8c1353948b6e5c91f19c0ad1ccfa05e62fcecce6be87a7ef08400ad"
   },
   "/pt/guias/mudar-ou-apagar-a-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-11-26",
@@ -3396,8 +3604,16 @@
     "sig": "c3f6c04bf227c129abd9c20dd587b7ae3b7aa2f417eb958cf0b400bc140f83e8"
   },
   "/pt/guias/notificacoes-do-iphone-nao-chegam/": {
-    "lastmod": "2026-11-26",
-    "sig": "53a25f7064c6145fd0141879fafe5fa6fff8d478022d61b1b99d75a9ebe06381"
+    "lastmod": "2026-12-03",
+    "sig": "142e2e764970966284876f3209205e3aaca82d7fb6aa1164ea845c09a27c23d0"
+  },
+  "/pt/guias/notificacoes-no-modo-foco-do-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "d2d85e66a5dfa6d42ba1c302d6dd18ce8ade87cc4bfb3ecd1a21a90841465af6"
+  },
+  "/pt/guias/ocultar-conteudo-das-notificacoes-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "0db3bc27fd9cf34a705e52fbf8817012966859c1c0c91d0cc224b725113e326b"
   },
   "/pt/guias/papel-de-parede-com-frases-no-iphone/": {
     "lastmod": "2026-11-26",
@@ -3407,13 +3623,17 @@
     "lastmod": "2026-11-26",
     "sig": "7fadb3da596773fef74ad9596e3e8ca2230f5deb463c42877bd236b0fd5c61ff"
   },
+  "/pt/guias/resumo-de-notificacoes-do-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "d6864ba7c129d1ab118b56739936bdb39b2051477a1d17d994554106f26ae847"
+  },
   "/pt/guias/versiculo-biblico-na-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-12-03",
     "sig": "85533b5696abd7aa255703debe126560c58015f5274c0b4c50cf86ce778d5dd6"
   },
   "/pt/guias/widget-de-frases-aesthetic-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "05d9b0d549be7e6e24171bacd0a3af6210e4e13e12cbdc861309a7fd9d1de34c"
+    "lastmod": "2026-12-03",
+    "sig": "61b10c219b08609ac1d6586b339d569eb2cbe5f3cbe35863267e33d2dec10591"
   },
   "/pt/guias/widget-do-iphone-nao-atualiza/": {
     "lastmod": "2026-11-26",
@@ -3556,12 +3776,12 @@
     "sig": "540694c545ec61817401497d494ca5f7a5a559b6681eda155289cde39f130217"
   },
   "/sv/guider/": {
-    "lastmod": "2026-11-28",
-    "sig": "8df62b876c0d9ae388f0c810b310d790ba4216e293538c9e677a68570322343d"
+    "lastmod": "2026-12-03",
+    "sig": "f8010981d9aceea24a60f2965a5f438084d49f63bd57784463717dacdf82c6d9"
   },
   "/sv/guider/aesthetic-citat-widget-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "aa09ee94eac14797111b353525fc918de4700f646432f1302da0c189ae2ec754"
+    "lastmod": "2026-12-03",
+    "sig": "0b90394f876bed0688a0da80d04e86a4e95632618b2c63826f336fbfbaf35a3c"
   },
   "/sv/guider/affirmationer-pa-iphone-laskarmen/": {
     "lastmod": "2026-11-28",
@@ -3584,36 +3804,44 @@
     "sig": "bfad7f6cea1804e56e49183caee653859ba43397a1e33e505554a40db77e1f8d"
   },
   "/sv/guider/bannerstil-notiser-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "44a7ce4339160a5246a63dc4f7c1406214e9768938256d0f7c9cb4aff40e0b07"
+    "lastmod": "2026-12-03",
+    "sig": "e788daecba035ba2ee4c4ebad6a20e605d8ee02cc0a92fa0fa6e5dd833722fc1"
   },
   "/sv/guider/bibelvers-pa-iphone-laskarmen/": {
-    "lastmod": "2026-11-28",
-    "sig": "f52da2c244a32829912c319faf2d70d4127634b58bc9f81157866478496275fe"
+    "lastmod": "2026-12-03",
+    "sig": "f00debf43ce5a0407cc410f77983a93053bdd8cd7f09c4d23d85c38489651a26"
   },
   "/sv/guider/citat-pa-android-startskarmen/": {
     "lastmod": "2026-11-28",
     "sig": "d19e13009ccde064097f0a389b0df8c6f6afe356494c7135e562957b5460af20"
   },
   "/sv/guider/citat-pa-iphone-laskarmen/": {
-    "lastmod": "2026-11-28",
-    "sig": "1ebfc29e1eda3d8aae9dd949af4d2b7dc504de60dff6a44322c27fe87ccd13ee"
+    "lastmod": "2026-12-03",
+    "sig": "23abea5e979a9dd6bb06e0c190d38ad15d22144e3a37bc72d44b116a114a35c1"
+  },
+  "/sv/guider/dolja-notiser-pa-laskarmen-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "dd943b46b1b9dc744d99667e5218a49290cb71ca4a033134bb239e8dfeedec9e"
   },
   "/sv/guider/fokus-laskarm-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "9af7503061e13b87f1e81e287f701048dccc2c314799d72bf757cfcce13c0873"
+    "lastmod": "2026-12-03",
+    "sig": "e6c3ca70708b482e86f67cd2a4cd01e501680e766f206821eb4f3352cf8f4920"
+  },
+  "/sv/guider/genomskinliga-widgetar-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "c6eb713d9ce0eab6c5c5ca89e1947fc21efe9589fd7da30562b1c3c1a758c0ce"
   },
   "/sv/guider/ideer-for-julig-laskarm/": {
-    "lastmod": "2026-11-28",
-    "sig": "f6bc393993bb955a8d4904d057da81c2277904bb32e4d2ecd58c9752e7dccfbe"
+    "lastmod": "2026-12-03",
+    "sig": "32bbafd4574bd591c714f2adfb32011592f97fd24d997101a34bb1d517125d76"
   },
   "/sv/guider/iphone-laskarm-ideer/": {
     "lastmod": "2026-11-28",
     "sig": "d32d7f29dd01151927b5655ec4b28ab8fbe1f6cc02d77c76a6dd0e206ea2a45b"
   },
   "/sv/guider/iphone-notiser-fungerar-inte/": {
-    "lastmod": "2026-11-28",
-    "sig": "be2036310740ae1e7236568f3993c47c17cdf423c6c13afadcf9f81b6e44f544"
+    "lastmod": "2026-12-03",
+    "sig": "236c1cc240d0f2ed791c776bce70fad23e9d367c505c958617ec3522a5c53e3c"
   },
   "/sv/guider/iphone-widget-uppdateras-inte/": {
     "lastmod": "2026-11-28",
@@ -3624,36 +3852,48 @@
     "sig": "ddb2f99cc26c5d48caf8bc7f31083c8eb0040b2ff69233129081c84156643b4d"
   },
   "/sv/guider/lagga-till-widget-pa-hemskarmen/": {
-    "lastmod": "2026-11-28",
-    "sig": "a7243cbd480f6b01ec9dcc0db487aa393aabe4dc74c6ae83fb8cad9e2ea7cde2"
+    "lastmod": "2026-12-03",
+    "sig": "232f6688a662a99a44e7b4f367880a0b23376477796b13d5d11247b718144f05"
   },
   "/sv/guider/lagga-till-widgets-pa-ipad/": {
-    "lastmod": "2026-11-28",
-    "sig": "d56acc9c5b612809efcfd7c9123224cc742d3cfac58f7d92e524a093c9050286"
+    "lastmod": "2026-12-03",
+    "sig": "7671d8b1acb5092f2264701e7b0716522231f48ae7c0e34c4de063186a5e0bdd"
   },
   "/sv/guider/motiverande-citat-pa-slumpmassiga-tider/": {
     "lastmod": "2026-11-28",
     "sig": "270c7f2c5e58f3f8cfb6aa32f20bc19c0cdd51e2d39e90b1005666ca8e24f021"
   },
   "/sv/guider/notiscenter-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "bd18608e737336204ec950846fd945002d6680a909f03e6e0a3521916733dd9a"
+    "lastmod": "2026-12-03",
+    "sig": "9dbbadea82999d35c1402774860aa9a49d05aab8b3346092382f6767755ee078"
+  },
+  "/sv/guider/notissammanfattning-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "869332624a64ffe3b859bf7637daff941bf7a9cce60d7d98a8ee1f9b3fdf38ee"
   },
   "/sv/guider/roliga-citat-varje-dag-iphone/": {
     "lastmod": "2026-11-28",
     "sig": "f3b5d888645c3fff82104d95db41020b0bb6e1e4ccf1793f0c60327bfcd10916"
   },
   "/sv/guider/sla-pa-notiser-for-en-app-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "96dbb8771ca2cbf2c286e29dbf871ae37c6901ad38d2f97f4bf10c4ee10a8450"
+    "lastmod": "2026-12-03",
+    "sig": "f70bd378df9079f983476f60767bad73ebb8f6f26b7557d7538a246cd13df07b"
   },
   "/sv/guider/stalla-in-ny-iphone/": {
-    "lastmod": "2026-11-28",
-    "sig": "b85c6b4605d401da85e1fdb4c65791180f3815f8cad60e7681e9237141f94577"
+    "lastmod": "2026-12-03",
+    "sig": "350d23ffd9a394a6293b647c50f2b4226cd7550ab03cf0c46922ae0c7b368256"
+  },
+  "/sv/guider/standby-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "51d7f1c9549dcbd7165712c10696c2a32fa557eb0b0395d8e27c5ca41c15bf0b"
+  },
+  "/sv/guider/tillata-notiser-i-fokus-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "c45598fd6c927ec10bd2e7cb5305229b2869fd793e6ce701cda6dd92ac9049d2"
   },
   "/sv/hjalp/": {
-    "lastmod": "2026-11-28",
-    "sig": "8f966514812b68f7b6432ca803bbd5b0ee585d2a491e32d45915e1796375d728"
+    "lastmod": "2026-12-03",
+    "sig": "167c32497a056bef18c55899747a90346e56c12bbd0f21c7ae40411dd10612d5"
   },
   "/sv/inspirerande-citat-laskarm/": {
     "lastmod": "2026-11-28",
@@ -3800,8 +4040,8 @@
     "sig": "e497a994cfd1040967aa4de66ce34ca9d30cdf0cde76316150d0e2c6328771e5"
   },
   "/zh-hant/blog/how-to-use-your-phone-less/": {
-    "lastmod": "2026-11-28",
-    "sig": "13eb9e5715240c9d5f3052a48d86f5708403c74d485a2c1684b47306aa2c72ae"
+    "lastmod": "2026-12-03",
+    "sig": "e343431cd02e122b63080daaf77773307517c6cd4a0037f9347b34efd9771dd8"
   },
   "/zh-hant/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-11-28",
@@ -3928,8 +4168,8 @@
     "sig": "f632bb535d070d262bde86cd5eaf2a2afb9742e0fd4880826ce7477ac22748e5"
   },
   "/zh-hant/guides/": {
-    "lastmod": "2026-11-26",
-    "sig": "ff91e4843d40b794db83fb507c6a5804809b9d2f1c283ca99696da451423f732"
+    "lastmod": "2026-12-03",
+    "sig": "8093f22de3f07196bc1d84e5731ada5bc13faf3b2e4d86e39355144ed1f8ae00"
   },
   "/zh-hant/guides/add-a-widget-on-android/": {
     "lastmod": "2026-11-26",
@@ -3944,8 +4184,8 @@
     "sig": "0f1b176b45b1e56ff675cf3b06a627856aa98f0579b4905162aebe76c27707fc"
   },
   "/zh-hant/guides/aesthetic-quote-widget-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "31fa0cd2f00a5f3e198c025c7eb238028c40525c975a3d2753147ce95c364078"
+    "lastmod": "2026-12-03",
+    "sig": "f5754d3b067c590d242b363e17ca5af5337cffa0bfdec03cb91e61cb018c1417"
   },
   "/zh-hant/guides/affirmations-on-iphone-lock-screen/": {
     "lastmod": "2026-12-03",
@@ -3967,33 +4207,53 @@
     "lastmod": "2026-11-26",
     "sig": "f3cb0f17398489029369879ed8bb0372a5a104c091b49556cbd114e870a71bac"
   },
+  "/zh-hant/guides/clear-widgets-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "3ca48441ae9fa325782ea3e82d3e552345663cb4670990e73faa26cf0dc59215"
+  },
   "/zh-hant/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-11-26",
     "sig": "05647e7d3f2be76340419affeb7c6c6a7e0e2ca6c7ca9093fbe0cdf1b572d5e9"
   },
   "/zh-hant/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "277a1a661246fe789752202b0712b84d8a53b6f6ed27c829b6e0a00b2f150948"
+    "lastmod": "2026-12-03",
+    "sig": "5eac5ca5471b0acf4711705d917cd3fe3e0424642ced472b7e83535ebdd7de2a"
   },
   "/zh-hant/guides/funny-daily-quotes-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "7319fe4672bcbeb7645602395765b6ec243701abda6282bd139f8e900a1e0f46"
+  },
+  "/zh-hant/guides/hide-notification-previews-iphone/": {
+    "lastmod": "2026-12-03",
+    "sig": "77e39952630321a9a90fab3a8cbc3e4e263fc42424947ae2dfda8f4bd00c5a60"
+  },
+  "/zh-hant/guides/iphone-focus-notifications/": {
+    "lastmod": "2026-12-03",
+    "sig": "510449d41557ed4abc1e4eea56532372fde489127649617eefff010626ac1d5e"
   },
   "/zh-hant/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-26",
     "sig": "9f155614e30907d09dbca8d1aa9444522ddf111fbb74431aad8ba5ea20af8d4f"
   },
   "/zh-hant/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-11-26",
-    "sig": "311e156a50b9456d06149252daa0906d40320d4d17c9d07062e7242bbf71acde"
+    "lastmod": "2026-12-03",
+    "sig": "8fea210911a62b568399f26179b1b5187151848e02542e5d9072f35a9b7653a7"
   },
   "/zh-hant/guides/iphone-notification-center/": {
-    "lastmod": "2026-11-26",
-    "sig": "78d7af16be5a63bb2d3de67715c4b22135eef20c469169bcdbb91c8d0b6035a7"
+    "lastmod": "2026-12-03",
+    "sig": "ef7919a0ffc496bd77d081495bee8849de201af0728652a3b3f9b47b10b34582"
+  },
+  "/zh-hant/guides/iphone-notification-summary/": {
+    "lastmod": "2026-12-03",
+    "sig": "fa88e3ef95b665fc30af8ec225179ac13adaa1121dfe336ac481050c4888ba2b"
   },
   "/zh-hant/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-11-26",
-    "sig": "d6e72c8749f58726e8f9b8abf75e9ffb56e05430aa8a8fdce24cbe458c6fc4c7"
+    "lastmod": "2026-12-03",
+    "sig": "086f5358f194b0ebad18a0385f792fbd46fe13ef82aa31888fedc107a3ae78d8"
+  },
+  "/zh-hant/guides/iphone-standby/": {
+    "lastmod": "2026-12-03",
+    "sig": "e9587feb21cca0263eae5f24d159ff27e690e8692da04b04b8f51c4991d241d7"
   },
   "/zh-hant/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-11-26",
@@ -4004,8 +4264,8 @@
     "sig": "96832168c7edfc423751c77732718db5ae7708cbc8cb3ca1aa533f7ca2bc399d"
   },
   "/zh-hant/guides/new-iphone-setup/": {
-    "lastmod": "2026-11-26",
-    "sig": "e4f40352047a31959a776677e2689a3091cac628f2cd94dd4ab307ba51671699"
+    "lastmod": "2026-12-03",
+    "sig": "5e242401b203d87cc8ac2d4ca3c706bd5ca83a7849fcf55442a89df50d24dc9b"
   },
   "/zh-hant/guides/quote-wallpaper-iphone/": {
     "lastmod": "2026-11-26",
@@ -4020,8 +4280,8 @@
     "sig": "9fd1bcc0fdd06ff4d9c1fff2582cf25717351593c00387e0a44f80677ff34f16"
   },
   "/zh-hant/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "8c377f2066bad9915d65fcedf8353983877cfdbf41de500499f20fb7af174b38"
+    "lastmod": "2026-12-03",
+    "sig": "05e0c2dde4909e6bbbc2c547d928d6ac035b2117914eab4ef0ed74c30f68149b"
   },
   "/zh-hant/help/": {
     "lastmod": "2026-11-28",
