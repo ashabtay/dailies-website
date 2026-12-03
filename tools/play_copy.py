@@ -2280,7 +2280,7 @@ _ES_ES = {
     "Abre <strong>Configuración &rarr; Fondo de pantalla</strong> y toca <strong>Agregar fondo de pantalla nuevo</strong>.":
         "Abre <strong>Ajustes &rarr; Fondo de pantalla</strong> y toca <strong>Añadir nuevo fondo de pantalla</strong>.",
     "Toca <strong>Agregar</strong> y luego <strong>Usar como par de fondos</strong>, o <strong>Personalizar pantalla de inicio</strong> para tener algo más tranquilo detrás de tus apps.":
-        "Toca <strong>Añadir</strong> y luego <strong>Usar como par de fondos</strong>, o <strong>Personalizar pantalla de inicio</strong> para tener algo más tranquilo detrás de tus apps.",
+        "Toca <strong>Añadir</strong> y luego <strong>Definir como pareja de fondos</strong>, o <strong>Personalizar pantalla de inicio</strong> para tener algo más tranquilo detrás de tus apps.",
     "1080 por 2340 píxeles, la forma alargada de la pantalla de un celular actual. Tu celular ajusta la imagen, y las palabras quedan lejos del reloj.":
         "1080 por 2340 píxeles, la forma alargada de la pantalla de un móvil actual. Tu móvil ajusta la imagen, y las palabras quedan lejos del reloj.",
     "No. Las palabras están en la mitad de abajo de la imagen, debajo del reloj y de la fila de widgets de la pantalla de bloqueo. Si agrandaste mucho el reloj, hazlo más pequeño mientras personalizas la pantalla de bloqueo.":
