@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/guides/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/guides/focus-lock-screen-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -272,7 +272,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/guides/iphone-notifications-not-working/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/guides/turn-on-notifications-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -416,7 +416,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/guides/iphone-notification-banner-style/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/guides/iphone-notification-center/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -449,6 +449,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/guides/iphone-notification-summary/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/guides/hide-notification-previews-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/guides/iphone-focus-notifications/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/guides/iphone-standby/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/guides/clear-widgets-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/guides/add-a-widget-on-android/</loc>
@@ -560,7 +650,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/guides/aesthetic-quote-widget-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -1588,7 +1678,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -1660,7 +1750,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -1696,7 +1786,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -1822,7 +1912,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -1840,7 +1930,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -1858,7 +1948,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/centro-de-notificaciones-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -1873,6 +1963,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es/guias/modo-en-espera-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/agregar-un-widget-en-android/</loc>
@@ -1984,7 +2164,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -2986,7 +3166,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -3058,7 +3238,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -3094,7 +3274,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -3220,7 +3400,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -3238,7 +3418,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -3256,7 +3436,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/central-de-notificacoes-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -3271,6 +3451,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pt/guias/modo-em-espera-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/adicionar-um-widget-no-android/</loc>
@@ -3382,7 +3652,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -4382,7 +4652,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -4454,7 +4724,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/concentration-ecran-verrouille-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -4490,7 +4760,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/notifications-iphone-ne-fonctionnent-pas/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -4616,7 +4886,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/activer-les-notifications-d-une-app-sur-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -4634,7 +4904,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/style-des-bannieres-de-notifications-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -4652,7 +4922,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/centre-de-notifications-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -4667,6 +4937,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/fr/guides/mode-veille-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/ajouter-un-widget-sur-android/</loc>
@@ -4778,7 +5138,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/guides/widget-de-citations-esthetique-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -5750,7 +6110,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -5822,7 +6182,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/fokus-sperrbildschirm-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -5858,7 +6218,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/iphone-mitteilungen-kommen-nicht-an/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -5984,7 +6344,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/mitteilungen-fuer-eine-app-aktivieren-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -6002,7 +6362,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/bannerstil-mitteilungen-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -6020,7 +6380,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/mitteilungszentrale-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -6035,6 +6395,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/de/anleitungen/standby-modus-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/de/anleitungen/transparente-widgets-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/widget-hinzufuegen-android/</loc>
@@ -6146,7 +6596,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/anleitungen/aesthetic-zitat-widget-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -7429,6 +7879,96 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/ja/guides/iphone-notification-summary/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ja/guides/hide-notification-previews-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ja/guides/iphone-focus-notifications/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ja/guides/iphone-standby/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ja/guides/clear-widgets-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/ja/guides/add-a-widget-on-android/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/add-a-widget-on-android/"/>
@@ -8523,7 +9063,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -8595,7 +9135,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/full-immersion-schermata-di-blocco-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -8631,7 +9171,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/notifiche-iphone-non-arrivano/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -8757,7 +9297,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/attivare-le-notifiche-di-un-app-su-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -8775,7 +9315,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/stile-dei-banner-delle-notifiche-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -8793,7 +9333,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/centro-notifiche-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -8808,6 +9348,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/it/guide/riepilogo-notifiche-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/it/guide/modalita-standby-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/it/guide/widget-trasparenti-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/aggiungere-un-widget-su-android/</loc>
@@ -8919,7 +9549,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/guide/widget-di-frasi-aesthetic-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -9915,7 +10545,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -9987,7 +10617,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/focus-lock-screen-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -10023,7 +10653,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/iphone-notifications-not-working/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -10149,7 +10779,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/turn-on-notifications-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -10167,7 +10797,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/iphone-notification-banner-style/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -10185,7 +10815,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/iphone-notification-center/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -10200,6 +10830,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ko/guides/iphone-notification-summary/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ko/guides/hide-notification-previews-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ko/guides/iphone-focus-notifications/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ko/guides/iphone-standby/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ko/guides/clear-widgets-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/add-a-widget-on-android/</loc>
@@ -10311,7 +11031,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/guides/aesthetic-quote-widget-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -11283,7 +12003,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -11355,7 +12075,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/focus-lock-screen-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -11391,7 +12111,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/iphone-notifications-not-working/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -11517,7 +12237,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/turn-on-notifications-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -11535,7 +12255,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/iphone-notification-banner-style/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -11553,7 +12273,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/iphone-notification-center/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -11568,6 +12288,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/zh-hant/guides/iphone-notification-summary/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/zh-hant/guides/iphone-focus-notifications/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/zh-hant/guides/iphone-standby/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/zh-hant/guides/clear-widgets-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/add-a-widget-on-android/</loc>
@@ -11679,7 +12489,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/guides/aesthetic-quote-widget-iphone/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -12664,7 +13474,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -12736,7 +13546,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/focus-vergrendelscherm-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -12772,7 +13582,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/iphone-meldingen-komen-niet-binnen/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -12898,7 +13708,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/meldingen-aanzetten-voor-een-app-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -12916,7 +13726,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/bannerstijl-meldingen-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -12934,7 +13744,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/meldingencentrum-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -12949,6 +13759,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/widget-toevoegen-android/</loc>
@@ -13060,7 +13960,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/handleidingen/aesthetic-quote-widget-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -14032,7 +14932,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -14104,7 +15004,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/fokus-laskarm-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -14140,7 +15040,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/iphone-notiser-fungerar-inte/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -14266,7 +15166,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/sla-pa-notiser-for-en-app-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -14284,7 +15184,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/bannerstil-notiser-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -14302,7 +15202,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/notiscenter-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -14317,6 +15217,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/sv/guider/notissammanfattning-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/sv/guider/standby-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/lagga-till-widget-android/</loc>
@@ -14428,7 +15418,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/guider/aesthetic-citat-widget-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -15400,7 +16390,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/"/>
@@ -15472,7 +16462,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/focus-lock-screen-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/focus-lock-screen-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/concentracion-pantalla-de-bloqueo-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/foco-tela-bloqueada-iphone/"/>
@@ -15508,7 +16498,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/iphone-notifications-not-working/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notifications-not-working/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/no-me-llegan-las-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-do-iphone-nao-chegam/"/>
@@ -15634,7 +16624,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/turn-on-notifications-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/turn-on-notifications-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ativar-notificacoes-de-um-app-no-iphone/"/>
@@ -15652,7 +16642,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/iphone-notification-banner-style/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-banner-style/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/estilo-de-tira-de-notificaciones-del-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/"/>
@@ -15670,7 +16660,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/iphone-notification-center/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/central-de-notificacoes-iphone/"/>
@@ -15685,6 +16675,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ar/guides/iphone-notification-summary/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ar/guides/hide-notification-previews-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ar/guides/iphone-focus-notifications/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ar/guides/iphone-standby/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ar/guides/clear-widgets-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/add-a-widget-on-android/</loc>
@@ -15796,7 +16876,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/guides/aesthetic-quote-widget-iphone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/aesthetic-quote-widget-iphone/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/widget-de-frases-aesthetic-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/widget-de-frases-aesthetic-iphone/"/>
@@ -17053,6 +18133,96 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-center/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/centro-de-notificaciones-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-center/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/resumo-de-notificacoes-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/resume-programme-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/geplante-uebersicht-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/riepilogo-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/gepland-overzicht-meldingen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/notissammanfattning-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-notification-summary/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/resumen-de-notificaciones-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-notification-summary/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/ocultar-conteudo-das-notificacoes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/masquer-l-apercu-des-notifications-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/nascondere-anteprime-notifiche-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/dolja-notiser-pa-laskarmen-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/hide-notification-previews-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/hide-notification-previews-iphone/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/notificaciones-en-modo-enfoque-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/notificacoes-no-modo-foco-do-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/notifications-en-mode-concentration-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/fokus-mitteilungen-erlauben-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/notifiche-durante-full-immersion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/tillata-notiser-i-fokus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-focus-notifications/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/notificaciones-en-modo-concentracion-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-focus-notifications/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es-es/guias/modo-en-reposo-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/modo-en-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/modo-em-espera-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/mode-veille-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/standby-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/modalita-standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/stand-by-modus-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/standby-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/iphone-standby/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/modo-en-reposo-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/iphone-standby/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/"/>
   </url>
   <url>
     <loc>https://mydailies.app/es-es/guias/anadir-un-widget-en-android/</loc>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6804210416">
+<title>아이폰 투명 위젯, 투명 아이콘 만드는 방법과 되돌리는 방법 | Dailies</title>
+<meta name="description" content="아이폰 홈 화면의 투명과 틴트 모양은 모든 아이콘과 위젯을 유리처럼 비치게 하거나 한 가지 색으로 바꿔요. 켜는 방법, 투명 위젯 꼼수의 원리, 그리고 원래 색으로 되돌리는 방법.">
+<link rel="canonical" href="https://mydailies.app/ko/guides/clear-widgets-iphone/">
+<link rel="alternate" hreflang="en" href="https://mydailies.app/guides/clear-widgets-iphone/">
+<link rel="alternate" hreflang="es" href="https://mydailies.app/es/guias/iconos-y-widgets-transparentes-iphone/">
+<link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/guias/icones-e-widgets-transparentes-no-iphone/">
+<link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/guides/icones-et-widgets-transparents-iphone/">
+<link rel="alternate" hreflang="de" href="https://mydailies.app/de/anleitungen/transparente-widgets-iphone/">
+<link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/guides/clear-widgets-iphone/">
+<link rel="alternate" hreflang="it" href="https://mydailies.app/it/guide/widget-trasparenti-iphone/">
+<link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/guides/clear-widgets-iphone/">
+<link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/guides/clear-widgets-iphone/">
+<link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/handleidingen/doorzichtige-widgets-iphone/">
+<link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/guider/genomskinliga-widgetar-iphone/">
+<link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/guides/clear-widgets-iphone/">
+<link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/guias/iconos-y-widgets-transparentes-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://mydailies.app/guides/clear-widgets-iphone/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="iPhone에서 투명 위젯을 만드는 방법과 되돌리는 방법">
+<meta property="og:description" content="투명, 틴트, 다크: 위젯을 비치게 하거나 한 가지 색으로 바꾸는 홈 화면 모양, 그리고 원래 색으로 되돌리는 방법.">
+<meta property="og:url" content="https://mydailies.app/ko/guides/clear-widgets-iphone/">
+<meta property="og:image" content="https://mydailies.app/img/guides/clear-widgets-iphone-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="옅은 저녁 하늘 아래 고요한 호수, 어두운 소나무 숲과 물 위에 낮게 깔린 안개">
+<meta property="og:site_name" content="Dailies">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191c1d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3ecdc" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@300;400;500;600;700&family=Courier+Prime:wght@400&display=swap">
+<link rel="stylesheet" href="/doc.css">
+<script>/* Store badges: a phone sees its own store's, anything else sees both. */(function(u,e){if(/Android/i.test(u))e.className+=' is-android';else if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))e.className+=' is-ios'})(navigator.userAgent,document.documentElement)</script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/ko/"><img src="/icon.png" alt=""> Dailies</a>
+    <div class="nav-links">
+      <a href="/ko/blog/">블로그</a>
+      <a href="/ko/guides/">가이드</a>
+      <a href="/ko/help/">도움말</a>
+      <details class="lang"><summary aria-label="언어: 한국어"><span class="lang-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang-name">한국어</span><svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></span></summary><div class="lang-menu"><a href="/guides/clear-widgets-iphone/" hreflang="en" lang="en">English</a><a href="/fr/guides/icones-et-widgets-transparents-iphone/" hreflang="fr" lang="fr-FR">Français</a><a href="/de/anleitungen/transparente-widgets-iphone/" hreflang="de" lang="de-DE">Deutsch</a><a href="/it/guide/widget-trasparenti-iphone/" hreflang="it" lang="it">Italiano</a><a href="/nl/handleidingen/doorzichtige-widgets-iphone/" hreflang="nl" lang="nl">Nederlands</a><a href="/sv/guider/genomskinliga-widgetar-iphone/" hreflang="sv" lang="sv">Svenska</a><a href="/es/guias/iconos-y-widgets-transparentes-iphone/" hreflang="es" lang="es-MX">Español (Latinoamérica)</a><a href="/es-es/guias/iconos-y-widgets-transparentes-iphone/" hreflang="es-ES" lang="es-ES">Español (España)</a><a href="/pt/guias/icones-e-widgets-transparentes-no-iphone/" hreflang="pt" lang="pt-BR">Português</a><a href="/ja/guides/clear-widgets-iphone/" hreflang="ja" lang="ja">日本語</a><a href="/ko/guides/clear-widgets-iphone/" hreflang="ko" lang="ko" aria-current="true">한국어</a><a href="/zh-hant/guides/clear-widgets-iphone/" hreflang="zh-Hant" lang="zh-Hant-TW">繁體中文</a><a href="/ar/guides/clear-widgets-iphone/" hreflang="ar" lang="ar">العربية</a></div></details><script>(function(d){var l=d.currentScript.previousElementSibling;d.addEventListener('click',function(e){if(l.open&&!l.contains(e.target))l.open=false});d.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.open){l.open=false;l.querySelector('summary').focus()}})})(document);</script>
+      <a class="btn btn-primary" href="/ko/#get">Dailies 받기</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <header class="doc-head">
+    <div class="wrap">
+      <div class="eyebrow">가이드</div>
+      <h1>iPhone에서 투명 위젯을 만드는 방법과 되돌리는 방법</h1>
+      <p class="lede">iPhone은 홈 화면의 모든 앱 아이콘과 위젯을 투명하게 만들어, 배경화면이 유리처럼 비쳐 보이게 할 수 있어요. 모두 한 가지 색으로 물들이거나, 밤에 맞게 어둡게 할 수도 있어요. 이것이 홈 화면 모양이고, 모든 것에 한꺼번에 적용돼요. 모양을 고르는 방법, 각 모양이 위젯에 하는 일, 위젯 하나만 투명하게 만드는 예전 꼼수, 그리고 위젯이 갑자기 투명하거나 회색이 되었을 때 원래 색을 되찾는 방법을 알려 드릴게요.</p>
+      <p class="doc-meta"><span><a href="/ko/about/">Amit Shabtay</a>(Dailies 개발자)</span> <span>단계 작성일: 2026년 12월 3일</span></p>
+    </div>
+  </header>
+
+  <div class="wrap"><figure class="post-hero"><img src="/img/guides/clear-widgets-iphone.jpg" width="1080" height="608" alt="옅은 저녁 하늘 아래 고요한 호수, 어두운 소나무 숲과 물 위에 낮게 깔린 안개" fetchpriority="high"></figure></div>
+
+  <div class="wrap doc">
+    <aside class="toc">
+      <div class="toc-label">이 페이지의 내용</div>
+      <a href="#looks">홈 화면 모양</a>
+      <a href="#clear">위젯을 투명하게</a>
+      <a href="#widgets">위젯에 일어나는 일</a>
+      <a href="#one">위젯 하나만 투명하게</a>
+      <a href="#undo">되돌리기</a>
+      <a href="#glass">Liquid Glass 슬라이더</a>
+      <a href="#dailies">Dailies의 경우</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </aside>
+
+    <div class="prose">
+
+      <section id="looks">
+        <h2>홈 화면 모양</h2>
+        <p>아이콘과 위젯이 저마다의 색으로 보이는 평소 모양 말고도, 홈 화면에는 세 가지 모양이 더 있어요.</p>
+        <div class="table-scroll">
+          <table>
+            <tr><th>모양</th><th>아이콘</th><th>위젯</th></tr>
+            <tr><td><strong>다크</strong></td><td>어두운 바탕 위의 어두운 버전</td><td>앱에 어두운 디자인이 있다면 그 디자인</td></tr>
+            <tr><td><strong>투명</strong></td><td>유리처럼 비치고, 뒤로 배경화면이 보임</td><td>배경이 빠지고 그 자리를 유리가 채움. 색이 바램</td></tr>
+            <tr><td><strong>틴트</strong></td><td>모두 내가 고른 한 가지 색</td><td>색이 빠지고 같은 틴트가 덧입혀짐</td></tr>
+          </table>
+        </div>
+        <p>투명과 틴트에는 각각 <strong>라이트</strong>, <strong>다크</strong>, 그리고 하루 중 시간을 따르는 <strong>자동</strong>이 있어요. 모양은 홈 화면 전체에 하나뿐인 설정이에요. 모든 아이콘과 위젯이 같은 모양을 따르고, 위젯 하나만 다른 모양으로 둘 수는 없어요.</p>
+      </section>
+
+      <section id="clear">
+        <h2>위젯을 투명하게 만들기</h2>
+        <ol>
+          <li><strong>홈 화면의 빈 곳을 길게 터치하세요.</strong> 아이콘이 흔들리기 시작할 때까지요.</li>
+          <li><strong>화면 위쪽의 편집 버튼을 탭한 다음, 사용자화를 탭하세요.</strong></li>
+          <li><strong>투명을 탭하세요.</strong> 아이콘과 위젯이 바로 투명해지니, 배경화면과 어울리는지 보면서 판단할 수 있어요.</li>
+          <li><strong>라이트, 다크, 자동 중에서 고르세요.</strong> 라이트는 옅은 유리, 다크는 연기 같은 유리가 되고, 자동은 하루 중 시간에 따라 둘 사이를 오가요.</li>
+          <li><strong>화면의 빈 곳을 탭하세요.</strong> 패널이 닫히고 아이콘이 흔들림을 멈춰요.</li>
+        </ol>
+        <p>유리 대신 한 가지 색을 원한다면 3단계에서 <strong>틴트</strong>를 탭하고, 슬라이더로 색과 그 세기를 고르거나 스포이드로 배경화면의 색을 가져오세요. 같은 패널에는 아이콘을 크게 하는 버튼도 있는데, 크게 하면 앱 이름이 사라져요.</p>
+        <p>투명은 하늘, 물, 부드러운 그러데이션처럼 차분한 배경화면에서 가장 예뻐요. 복잡한 사진 위에서는 유리가 뒤의 모든 디테일을 비춰서 위젯의 글자를 읽기 어려워져요.</p>
+      </section>
+
+      <section id="widgets">
+        <h2>위젯에 일어나는 일</h2>
+        <p>투명 모양에서 iOS는 모든 위젯의 배경을 빼고 그 자리에 자체 유리를 넣은 다음, 남은 것의 색을 바래게 해요. 그림도 마찬가지예요. 틴트에서는 같은 일을 내가 고른 틴트 색으로 해요. 그래서 사진 위젯은 회색이 되고, 알록달록한 캘린더는 창백해지고, 그림을 중심으로 디자인된 위젯은 반쯤 비어 보일 수 있어요.</p>
+        <p>앱은 이 모양에 맞춰 디자인할 수 있고, 잘 만든 앱은 그렇게 해요. 그런 앱의 위젯은 유리 속에서도 잘 읽혀요. 하지만 홈 화면이 투명이나 틴트인 동안 원래 색 그대로 남을 수 있는 앱은 없어요. 유리보다 위젯 하나가 더 중요하다면, 그 색을 되찾는 방법은 평소 모양으로 돌아가는 것뿐이에요.</p>
+      </section>
+
+      <section id="one">
+        <h2>위젯 하나만 투명하게</h2>
+        <p>iOS에 투명 모양이 생기기 전에는 꼼수로 위젯 하나를 투명해 보이게 만들었고, 지금도 그 방법을 제공하는 앱이 있어요. 비어 있는 홈 화면 페이지의 스크린샷을 찍으면, 앱이 위젯이 놓일 자리 뒤에 있는 배경화면 조각을 오려 내요. 위젯은 그 조각을 배경으로 보여 주기 때문에 배경화면 속으로 사라진 것처럼 보여요.</p>
+        <p>잘 되긴 하지만 걸리는 점이 세 가지 있어요. 위젯을 옮기거나 배경화면을 바꾸는 순간 착시가 깨져서 다시 해야 해요. 배경화면의 확대 효과를 꺼 두어야 해요. 그렇지 않으면 iPhone을 기울일 때 조각이 어긋나요. 그리고 주변의 아이콘에는 아무런 효과가 없어요. 내장된 투명 모양에는 이런 문제가 하나도 없지만, 모든 위젯에 한꺼번에 적용돼요.</p>
+      </section>
+
+      <section id="undo">
+        <h2>되돌리기: 원래 색 되찾기</h2>
+        <p>아이콘과 위젯이 갑자기 투명해지거나, 회색이 되거나, 한 가지 색이 되었다면 홈 화면 모양이 바뀐 거예요. 실수로 바뀌는 경우가 많아요.</p>
+        <ol>
+          <li><strong>홈 화면의 빈 곳을 길게 터치하세요.</strong> 아이콘이 흔들릴 때까지요.</li>
+          <li><strong>편집 버튼을 탭한 다음, 사용자화를 탭하세요.</strong></li>
+          <li><strong>평소 모양을 탭하세요.</strong> 줄의 첫 번째에 있는, 아이콘이 저마다의 색으로 보이는 모양이에요. 어둡게 두고 싶다면 <strong>다크</strong>를 탭하세요.</li>
+          <li><strong>화면의 빈 곳을 탭해 마무리하세요.</strong></li>
+        </ol>
+        <p>모든 아이콘과 위젯이 한꺼번에 원래 색으로 돌아와요. 독, 폴더, 제어 센터처럼 iPhone의 나머지 부분의 유리가 여전히 너무 투명하거나 너무 진해 보인다면, 그건 다른 설정이에요. 아래의 Liquid Glass 슬라이더예요.</p>
+      </section>
+
+      <section id="glass">
+        <h2>Liquid Glass 슬라이더</h2>
+        <p>iOS 27에는 비슷하게 들리는 설정이 하나 더 있어요. <strong>설정</strong>, <strong>화면 모드</strong>, <strong>Liquid Glass</strong>예요. 이 슬라이더는 시스템 전체의 유리를 바꿔요. 왼쪽 끝은 아주 투명하고, 오른쪽 끝은 완전히 틴트가 들어가요. 독, 폴더, 제어 센터, 알림, 앱 안의 버튼이 모두 바뀌어요. 아이콘과 위젯은 바뀌지 않아요. 그건 홈 화면 모양이 하는 일이에요.</p>
+        <p>슬라이더가 흐리게 비활성화되어 있다면 손쉬운 사용 설정에서 <strong>투명도 줄이기</strong>나 <strong>대비 증가</strong>가 켜져 있는 거예요. 슬라이더를 쓰려면 꺼야 해요. iOS 26에서는 같은 설정이 설정, 디스플레이 및 밝기에 있었고, 투명과 틴트 중에서 고르는 방식이었어요.</p>
+      </section>
+
+      <section id="dailies">
+        <h2>Dailies의 경우</h2>
+        <p><a href="/ko/">Dailies</a> 홈 화면 위젯은 하루 글귀 뒤에 사진을 두고, 효과를 골랐다면 그 위에서 효과가 움직여요. 평소 모양에서는 이 모두가 보여요. 투명이나 틴트에서는 iOS가 Dailies 위젯도 다른 위젯과 똑같이 그려요. 글귀는 그대로 남아 잘 읽히지만, 사진은 색을 잃고 효과는 멈춰요.</p>
+        <p>유리 아이콘들 사이의 조용한 유리 속 글귀를 좋아하는 사람도 있어요. 사진을 되찾고 싶다면 위에서처럼 평소 모양이나 다크를 고르세요. 사진과 효과를 고르는 방법은 <a href="/ko/guides/aesthetic-quote-widget-iphone/">iPhone 홈 화면에 감성 명언 위젯을 만드는 방법</a>에 있어요.</p>
+        <blockquote><p>어떤 색안경도 감정만큼 사물을 바꾸어 보이게 하지는 못한다.</p><cite>발타사르 그라시안, 『크리티콘』</cite></blockquote>
+      </section>
+
+      <section id="faq">
+        <h2>자주 묻는 질문</h2>
+        <div class="faq">
+          <details open><summary>iPhone에서 위젯을 투명하게 만들려면 어떻게 하나요?</summary>
+            <div class="details-body">
+              <p>홈 화면의 빈 곳을 길게 터치하고, 편집 버튼과 사용자화를 탭한 다음, 투명을 탭하세요. 라이트, 다크, 자동 중에서 고르세요. 모든 아이콘과 위젯이 한꺼번에 투명해져요.</p>
+            </div></details>
+
+          <details><summary>위젯이 갑자기 투명해진 이유는 무엇인가요?</summary>
+            <div class="details-body">
+              <p>홈 화면 모양이 투명으로 되어 있어요. 홈 화면을 길게 터치하고, 편집 버튼과 사용자화를 탭한 다음, 줄의 첫 번째에 있는 평소 모양을 고르면 원래 색이 돌아와요.</p>
+            </div></details>
+
+          <details><summary>위젯 하나만 투명하게 만들 수 있나요?</summary>
+            <div class="details-body">
+              <p>설정으로는 안 돼요. 투명 모양은 모든 아이콘과 위젯에 적용돼요. 일부 앱은 스크린샷에서 배경화면 조각을 오려 위젯의 배경으로 써서 투명한 것처럼 보이게 하지만, 위젯을 옮기거나 배경화면을 바꾸면 깨져요.</p>
+            </div></details>
+
+          <details><summary>사진 위젯이 회색이 된 이유는 무엇인가요?</summary>
+            <div class="details-body">
+              <p>투명과 틴트 모양에서는 iOS가 사진을 포함해 모든 위젯의 색을 바래게 해요. 홈 화면의 사용자화 패널에서 평소 모양이나 다크를 고르면 사진이 다시 색을 되찾아요.</p>
+            </div></details>
+
+          <details><summary>투명 아이콘과 Liquid Glass 설정은 무엇이 다른가요?</summary>
+            <div class="details-body">
+              <p>홈 화면의 사용자화 패널에 있는 투명 모양은 아이콘과 위젯을 바꿔요. 설정의 화면 모드에 있는 Liquid Glass 슬라이더는 독, 제어 센터, 알림처럼 시스템의 나머지 부분의 유리를 바꿔요.</p>
+            </div></details>
+
+        </div>
+      </section>
+
+      <section id="more">
+        <h2>더 읽어 보기</h2>
+        <ul>
+          <li><a href="/ko/guides/aesthetic-quote-widget-iphone/">iPhone 홈 화면에 감성 명언 위젯을 만드는 방법</a></li>
+          <li><a href="/ko/guides/add-a-widget-to-your-home-screen/">홈 화면에 위젯을 추가하는 방법</a></li>
+          <li><a href="/ko/guides/iphone-widget-not-updating/">iPhone 위젯이 업데이트되지 않나요? 이유와 해결 방법</a></li>
+          <li><a href="/ko/guides/iphone-standby/">iPhone 스탠바이 사용법: 켜기, 위젯, 시계, 야간 모드</a></li>
+        </ul>
+      </section>
+
+    </div>
+  </div>
+
+  <section class="strip">
+    <div class="wrap strip-in">
+      <h2>좋은 글귀로 오늘을 시작하세요.</h2>
+      <p class="lede">한 번만 설정하면 나머지는 Dailies가 알아서 해요.</p>
+      <span class="store-badges"><a class="store-badge apple-badge" href="https://apps.apple.com/us/app/dailies-motivational-quotes/id6804210416?pt=129347926&amp;ct=web-guides-ko&amp;mt=8" data-download="page"><img src="/img/app-store-badge-ko.svg" width="169" height="52" alt="App Store에서 다운로드하기"></a><a class="store-badge play-badge" href="https://play.google.com/store/apps/details?id=com.ashabtay.dailies&amp;hl=ko&amp;referrer=utm_source%3Dmydailies.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-guides-ko" data-download="page"><img src="/img/google-play-badge-ko.png" width="175" height="52" alt="Google Play에서 다운로드"></a></span>
+    </div>
+  </section>
+
+  <div class="wrap"><footer>
+    <span>&copy; 2026 Dailies</span>
+    <div class="social">
+      <a href="https://www.tiktok.com/@mydailies.app" aria-label="TikTok" title="TikTok" rel="me noopener" target="_blank"><svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="/img/social.svg#tiktok"/></svg></a>
+      <a href="https://www.instagram.com/mydailies.app/" aria-label="Instagram" title="Instagram" rel="me noopener" target="_blank"><svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="/img/social.svg#instagram"/></svg></a>
+      <a href="https://www.facebook.com/mydailiesapp" aria-label="Facebook" title="Facebook" rel="me noopener" target="_blank"><svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="/img/social.svg#facebook"/></svg></a>
+      <a href="https://www.youtube.com/@mydailiesapp" aria-label="YouTube" title="YouTube" rel="me noopener" target="_blank"><svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="/img/social.svg#youtube"/></svg></a>
+      <a href="https://www.pinterest.com/mydailiesapp/" aria-label="Pinterest" title="Pinterest" rel="me noopener" target="_blank"><svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="/img/social.svg#pinterest"/></svg></a>
+      <a href="https://www.linkedin.com/company/mydailiesapp/" aria-label="LinkedIn" title="LinkedIn" rel="me noopener" target="_blank"><svg width="16" height="16" fill="currentColor" aria-hidden="true"><use href="/img/social.svg#linkedin"/></svg></a>
+    </div>
+    <nav>
+      <a href="/ko/">홈</a>
+      <a href="/ko/compare/">비교</a>
+      <a href="/ko/about/">소개</a>
+      <a href="/press/" hreflang="en">보도 자료</a>
+      <a href="/terms/" hreflang="en">이용 약관</a>
+      <a href="/privacy/" hreflang="en">개인정보 처리방침</a>
+      <a href="/cookies/" hreflang="en">쿠키 정책</a>
+      <a href="#" data-cookie-settings>쿠키 설정</a>
+    </nav>
+  </footer></div>
+</main>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"iPhone에서 위젯을 투명하게 만드는 방법","description":"홈 화면 모양을 투명으로 바꿔 모든 아이콘과 위젯이 비치게 하는 방법이에요.","totalTime":"PT1M","datePublished":"2026-12-03","dateModified":"2026-12-03","author":{"@type":"Person","name":"Amit Shabtay","url":"https://mydailies.app/about/"},"supply":[{"@type":"HowToSupply","name":"iPhone"}],"step":[
+{"@type":"HowToStep","name":"홈 화면의 빈 곳을 길게 터치하세요","text":"아이콘이 흔들리기 시작할 때까지요."},
+{"@type":"HowToStep","name":"화면 위쪽의 편집 버튼을 탭한 다음, 사용자화를 탭하세요","text":"화면 위쪽의 편집 버튼을 탭한 다음, 사용자화를 탭하세요."},
+{"@type":"HowToStep","name":"투명을 탭하세요","text":"아이콘과 위젯이 바로 투명해지니, 배경화면과 어울리는지 보면서 판단할 수 있어요."},
+{"@type":"HowToStep","name":"라이트, 다크, 자동 중에서 고르세요","text":"라이트는 옅은 유리, 다크는 연기 같은 유리가 되고, 자동은 하루 중 시간에 따라 둘 사이를 오가요."},
+{"@type":"HowToStep","name":"화면의 빈 곳을 탭하세요","text":"패널이 닫히고 아이콘이 흔들림을 멈춰요."}
+]}
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"iPhone에서 위젯을 투명하게 만들려면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"홈 화면의 빈 곳을 길게 터치하고, 편집 버튼과 사용자화를 탭한 다음, 투명을 탭하세요. 라이트, 다크, 자동 중에서 고르세요. 모든 아이콘과 위젯이 한꺼번에 투명해져요."}},
+{"@type":"Question","name":"위젯이 갑자기 투명해진 이유는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"홈 화면 모양이 투명으로 되어 있어요. 홈 화면을 길게 터치하고, 편집 버튼과 사용자화를 탭한 다음, 줄의 첫 번째에 있는 평소 모양을 고르면 원래 색이 돌아와요."}},
+{"@type":"Question","name":"위젯 하나만 투명하게 만들 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"설정으로는 안 돼요. 투명 모양은 모든 아이콘과 위젯에 적용돼요. 일부 앱은 스크린샷에서 배경화면 조각을 오려 위젯의 배경으로 써서 투명한 것처럼 보이게 하지만, 위젯을 옮기거나 배경화면을 바꾸면 깨져요."}},
+{"@type":"Question","name":"사진 위젯이 회색이 된 이유는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"투명과 틴트 모양에서는 iOS가 사진을 포함해 모든 위젯의 색을 바래게 해요. 홈 화면의 사용자화 패널에서 평소 모양이나 다크를 고르면 사진이 다시 색을 되찾아요."}},
+{"@type":"Question","name":"투명 아이콘과 Liquid Glass 설정은 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"홈 화면의 사용자화 패널에 있는 투명 모양은 아이콘과 위젯을 바꿔요. 설정의 화면 모드에 있는 Liquid Glass 슬라이더는 독, 제어 센터, 알림처럼 시스템의 나머지 부분의 유리를 바꿔요."}}
+]}
+</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://mydailies.app/ko/"},{"@type":"ListItem","position":2,"name":"가이드","item":"https://mydailies.app/ko/guides/"},{"@type":"ListItem","position":3,"name":"iPhone에서 위젯을 투명하게 만드는 방법","item":"https://mydailies.app/ko/guides/clear-widgets-iphone/"}]}
+</script>
+
+<script src="/analytics.js"></script>
+<script src="/consent.js"></script>
+</body>
+</html>
