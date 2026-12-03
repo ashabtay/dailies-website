@@ -475,7 +475,10 @@
      one URL-encoded value that Play Console's acquisition reports read
      utm_* out of. The campaign is the same token the App Store link carries.
      hl= asks Play's web page for the page's language (play_pages.py PLAY_HL). */
-  var PLAY_HL = { ja: 'ja' };
+  var PLAY_HL = {
+    en: 'en', es: 'es-419', 'es-es': 'es', pt: 'pt-BR', fr: 'fr', de: 'de', ja: 'ja',
+    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', sv: 'sv', ar: 'ar'
+  };
   function playUrl(base) {
     return 'https://play.google.com/store/apps/details?id=com.ashabtay.dailies' +
       (PLAY_HL[lang] ? '&hl=' + PLAY_HL[lang] : '') + '&referrer=' +
