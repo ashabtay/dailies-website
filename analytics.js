@@ -98,7 +98,9 @@
      `href` rides along so that if the buttons ever point somewhere other than
      the App Store listing, the data says when. The buttons on the document
      pages all report `location: page`; the page itself is already on the
-     event's URL. */
+     event's URL. The app card near the top of a guide (tools/app_card.py)
+     reports `location: guide_card`, so its taps read apart from the badges
+     at the bottom of the same page. */
 
   /* `store` says which badge: every download spot carries both stores' badges
      (a phone sees only its own, by the script in <head>), and both
