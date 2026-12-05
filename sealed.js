@@ -157,6 +157,8 @@
       title: 'An envelope for you',
       label: 'Someone thought of you',
       forName: 'For {to}',
+      forYou: 'For you',
+      youWord: 'you',
       sealedBy: 'Sealed by {from}',
       sealedA11y: 'An envelope for {to}, sealed by {from}',
       openIt: 'Open it',
@@ -215,6 +217,8 @@
       title: 'Un sobre para ti',
       label: 'Alguien pensó en ti',
       forName: 'Para {to}',
+      forYou: 'Para ti',
+      youWord: 'ti',
       sealedBy: 'Sellado por {from}',
       sealedA11y: 'Un sobre para {to}, sellado por {from}',
       openIt: 'Ábrelo',
@@ -392,6 +396,9 @@
     var m = cleanNote(obj.m);
     if (m) env.m = m;
     if (typeof obj.i === 'string' && PHOTO_ID.test(obj.i)) env.i = obj.i;
+    // Addressed to nobody in particular: "For you", and `to` is only a
+    // placeholder for a page that does not know this.
+    if (obj.y === true) env.y = true;
     return env;
   }
 
@@ -819,9 +826,10 @@
 
   /* "For Dana", in the hand, shrunk for a long name so it stays on the
      paper (and ellipsized past that). */
-  function paintName(el, to) {
-    fill(el, S.forName, { to: to });
-    var n = chars(S.forName.replace('{to}', '').trim()) + 1 + chars(to);
+  function paintName(el, to, anyone) {
+    if (anyone) text(el, S.forYou);
+    else fill(el, S.forName, { to: to });
+    var n = anyone ? chars(S.forYou) : chars(S.forName.replace('{to}', '').trim()) + 1 + chars(to);
     var size = Math.max(5.5, Math.min(9.5, 84 / (0.37 * n)));
     el.style.setProperty('--nfs', size.toFixed(2) + 'cqw');
   }
@@ -854,10 +862,10 @@
   var LOOK = PHOTO ? { src: PHOTO, color: null } : lookFor(ENV);
 
   fill($('#sealedBy'), S.sealedBy, { from: ENV.from });
-  fill($('#sealedA11y'), S.sealedA11y, { to: ENV.to, from: ENV.from });
+  fill($('#sealedA11y'), S.sealedA11y, { to: ENV.y ? S.youWord : ENV.to, from: ENV.from });
   $('#seal').setAttribute('aria-label', S.sealAria);
 
-  paintName($('.env-for', env), ENV.to);
+  paintName($('.env-for', env), ENV.to, ENV.y);
   // The sender's own line, or, on an older link, its "open when".
   paintNote($('.env-note', env), ENV.m || (ENV.w ? S.when[ENV.w] : null));
   paintStamp($('.stamp', env));
@@ -1371,7 +1379,8 @@
     // Sending one back starts with the sender's name, and it can be changed
     // to send this one to someone else.
     toInput.value = mode === 'back' ? ENV.from : '';
-    fromInput.value = ENV.to;
+    // An envelope "For you" knows nothing to sign with.
+    fromInput.value = ENV.y ? '' : ENV.to;
     noteInput.value = '';
     ownInput.value = '';
     miniCard.classList.remove('writing');
