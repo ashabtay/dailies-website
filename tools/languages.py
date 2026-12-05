@@ -19,7 +19,7 @@ ever hand-maintained in thirty places:
      sv, ar (with dir="rtl") or es-ES.
   2. The hreflang block in <head>, right after the canonical link: one
      <link rel="alternate"> per language the page exists in, plus x-default
-     (the English, when the page has one). Only real translations get one. A Spanish page that merely
+     (the English, or the page's first language when it has no English). Only real translations get one. A Spanish page that merely
      links to the English Terms is not their alternate, and saying it was
      would tell Google to show the wrong page to Spanish searchers.
   3. The language menu in the nav, just before the Get Dailies pill: the
@@ -1271,9 +1271,8 @@ def alternates(row):
     lines = ['<link rel="alternate" hreflang="%s" href="%s%s">\n' % (HREFLANG.get(code, code), BASE, url)
              for code, url in present]
     # x-default is the English; a page with no English (a Spanish-only post in
-    # Mexico's and Spain's words) has none.
-    if row[0]:
-        lines.append('<link rel="alternate" hreflang="x-default" href="%s%s">\n' % (BASE, row[0]))
+    # Mexico's and Spain's words) falls back to its first language, the Mexican.
+    lines.append('<link rel="alternate" hreflang="x-default" href="%s%s">\n' % (BASE, row[0] or present[0][1]))
     return "".join(lines)
 
 

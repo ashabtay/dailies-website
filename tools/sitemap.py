@@ -70,8 +70,8 @@ for _row in languages.PAGES:
                 for i, u in enumerate(_row) if u]
     if len(_present) > 1:
         for _code, _u in _present:
-            # x-default is the English, and a page with no English has none.
-            ALTERNATES[_u] = _present + ([("x-default", _row[0])] if _row[0] else [])
+            # x-default is the English, or the first language when there is none.
+            ALTERNATES[_u] = _present + [("x-default", _row[0] or _present[0][1])]
 
 
 def signature(path):

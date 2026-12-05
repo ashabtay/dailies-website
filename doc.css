@@ -274,7 +274,7 @@ td strong{color:var(--text)}
    shown at column width so its words can actually be read. */
 .shot-zoom{margin:26px 0; max-width:560px; display:flex; flex-direction:column; gap:9px}
 .shot-zoom.narrow{max-width:400px}
-.shot-zoom img{width:100%; height:auto; border-radius:18px; border:1px solid var(--rule-soft); background:var(--ground-deep)}
+.shot-zoom img, .shot-zoom video{width:100%; height:auto; border-radius:18px; border:1px solid var(--rule-soft); background:var(--ground-deep)}
 .shot-zoom figcaption{font-size:13.5px; line-height:1.45; color:var(--text-faint); text-wrap:pretty}
 
 .shot-aside{display:grid; grid-template-columns:186px minmax(0,1fr); gap:clamp(18px,2.4vw,30px); align-items:start; margin-bottom:20px}
