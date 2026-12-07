@@ -22,6 +22,11 @@
                                           null or anything fails)
      window.DailiesSeal.apply(root, name) points every wax <img> under root
                                           (the halves of a seal) at it
+
+   A rare envelope's wax is the same picture in another color: tone "gold"
+   or "black" maps each pixel's brightness through that wax's own ramp, so
+   the relief, the light and the pressed initial all stay. url() and apply()
+   take the tone as a last argument; anything else is the red wax.
    ========================================================================= */
 (function () {
   'use strict';
@@ -171,34 +176,80 @@
     return out;
   }
 
+  /* Brightness (0..1) to color, for each rare wax. The red wax's body sits
+     around .2 to .38, its highlights above. */
+  var TONES = {
+    gold: [[0, 26, 14, 3], [.12, 66, 38, 8], [.2, 118, 78, 20], [.27, 170, 122, 40], [.33, 208, 162, 70],
+      [.4, 234, 200, 116], [.52, 250, 232, 172], [.75, 255, 250, 230], [1, 255, 255, 250]],
+    black: [[0, 5, 5, 7], [.12, 13, 13, 16], [.22, 26, 26, 31], [.32, 44, 44, 52], [.42, 80, 80, 92],
+      [.65, 190, 190, 202], [1, 255, 255, 255]]
+  };
+  function toneOf(t) { return TONES[t] ? t : null; }
+
+  function tint(cv, tone) {
+    var ramp = TONES[tone], cx = cv.getContext('2d');
+    var img = cx.getImageData(0, 0, cv.width, cv.height), px = img.data;
+    for (var p = 0; p < px.length; p += 4) {
+      if (!px[p + 3]) continue;
+      var l = (0.299 * px[p] + 0.587 * px[p + 1] + 0.114 * px[p + 2]) / 255;
+      var j = 1;
+      while (j < ramp.length - 1 && ramp[j][0] < l) j++;
+      var a = ramp[j - 1], b = ramp[j];
+      var f = Math.min(1, Math.max(0, (l - a[0]) / (b[0] - a[0])));
+      px[p] = a[1] + (b[1] - a[1]) * f;
+      px[p + 1] = a[2] + (b[2] - a[2]) * f;
+      px[p + 2] = a[3] + (b[3] - a[3]) * f;
+    }
+    cx.putImageData(img, 0, 0);
+    return cv;
+  }
+
+  function toUrl(cv) {
+    return new Promise(function (resolve) {
+      if (cv.toBlob) cv.toBlob(function (b) { resolve(b ? URL.createObjectURL(b) : cv.toDataURL('image/png')); }, 'image/png');
+      else resolve(cv.toDataURL('image/png'));
+    });
+  }
+
   var cache = {};
   var blankImage = null;
+  var plainImage = null;
 
-  function url(initial) {
-    if (!initial) return Promise.resolve(PLAIN);
-    if (cache[initial]) return cache[initial];
-    cache[initial] = Promise.all([
-      blankImage || (blankImage = loadImage(BLANK)),
-      document.fonts && document.fonts.load ? document.fonts.load('100px ' + FONT, initial).catch(function () {}) : null
-    ]).then(function (r) {
-      var cv = press(initial, r[0]);
-      return new Promise(function (resolve) {
-        if (cv.toBlob) cv.toBlob(function (b) { resolve(b ? URL.createObjectURL(b) : cv.toDataURL('image/png')); }, 'image/png');
-        else resolve(cv.toDataURL('image/png'));
+  function url(initial, tone) {
+    tone = toneOf(tone);
+    if (!initial && !tone) return Promise.resolve(PLAIN);
+    var key = (initial || '') + '|' + (tone || '');
+    if (cache[key]) return cache[key];
+    var made;
+    if (initial) {
+      made = Promise.all([
+        blankImage || (blankImage = loadImage(BLANK)),
+        document.fonts && document.fonts.load ? document.fonts.load('100px ' + FONT, initial).catch(function () {}) : null
+      ]).then(function (r) { return press(initial, r[0]); });
+    } else {
+      made = (plainImage || (plainImage = loadImage(PLAIN))).then(function (im) {
+        var cv = document.createElement('canvas');
+        cv.width = cv.height = SIZE;
+        cv.getContext('2d').drawImage(im, 0, 0, SIZE, SIZE);
+        return cv;
       });
-    }).catch(function () { delete cache[initial]; return PLAIN; });
-    return cache[initial];
+    }
+    cache[key] = made.then(function (cv) {
+      return toUrl(tone ? tint(cv, tone) : cv);
+    }).catch(function () { delete cache[key]; return PLAIN; });
+    return cache[key];
   }
 
   /* Points every wax picture under root at this name's seal. The plain
      seal shows until the pressed one is ready (a few frames). */
-  function apply(root, name) {
+  function apply(root, name, tone) {
     var initial = initialOf(name);
+    tone = toneOf(tone);
     var imgs = Array.prototype.slice.call((root || document).querySelectorAll('img[src$="seal.webp"], img[data-wax]'));
     imgs.forEach(function (im) { im.setAttribute('data-wax', ''); });
-    var want = initial || '';
+    var want = (initial || '') + '|' + (tone || '');
     imgs.forEach(function (im) { im.setAttribute('data-initial', want); });
-    return url(initial).then(function (u) {
+    return url(initial, tone).then(function (u) {
       imgs.forEach(function (im) {
         if (im.getAttribute('data-initial') === want && im.getAttribute('src') !== u) im.src = u;
       });

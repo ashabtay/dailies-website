@@ -245,6 +245,26 @@
     ]).then(summary, function (e) { show(false, 'short: crypto threw', String(e)); summary(); });
   }
 
+  // ---- rare wax
+  var tone1 = E.waxTone(good), tone2 = E.waxTone(JSON.parse(JSON.stringify(good)));
+  eq('waxTone is the same for the same envelope', tone1, tone2);
+  show(tone1 === null || tone1 === 'gold' || tone1 === 'black', 'waxTone is red, gold or black');
+  eq('waxTone of nothing', E.waxTone(null), null);
+  (function () {
+    var n = 4000, gold = 0, black = 0;
+    for (var k = 0; k < n; k++) {
+      var t = E.waxTone({ to: 'Dana' + k, from: 'Amit', t: 'You are doing better than you think.', n: 1 });
+      if (t === 'gold') gold++; else if (t === 'black') black++;
+    }
+    show(gold > n * 0.012 && gold < n * 0.04, 'gold is rare (about 1 in 40)', gold + ' of ' + n);
+    show(black > n * 0.012 && black < n * 0.04, 'black is rare (about 1 in 40)', black + ' of ' + n);
+  })();
+  ['en', 'es', 'es-es'].forEach(function (l) {
+    ['rareGold', 'rareBlack', 'replyHint', 'sendIt', 'sealedGold', 'sealedBlack'].forEach(function (k) {
+      show(typeof E.STRINGS[l][k] === 'string' && E.STRINGS[l][k].length > 0, l + ' has ' + k);
+    });
+  });
+
   // ---- every listed background is really on the site (over http only)
   if (location.protocol.indexOf('http') === 0 && window.fetch) {
     Promise.all(E.BACKGROUNDS.concat(['house']).map(function (b) {

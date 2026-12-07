@@ -172,6 +172,12 @@
       },
       postmark: 'No. {n}',
       picked: '{from} picked this one for you.',
+      rareGold: 'A gold seal. They don’t come often.',
+      rareBlack: 'A black seal. They don’t come often.',
+      replyHint: 'Hold the wax to send one back to {from}.',
+      sendIt: 'Send it',
+      sealedGold: 'You sealed a gold one.',
+      sealedBlack: 'You sealed a black one.',
       thread: 'Your {ord} envelope with {from}',
       threadNo: 'Envelope No. {n} with {from}',
       ordinals: ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'],
@@ -215,6 +221,12 @@
     },
     es: {
       title: 'Un sobre para ti',
+      rareGold: 'Un sello dorado. No llegan a menudo.',
+      rareBlack: 'Un sello negro. No llegan a menudo.',
+      replyHint: 'Mantén presionada la cera para enviarle uno a {from}.',
+      sendIt: 'Envíalo',
+      sealedGold: 'Sellaste uno dorado.',
+      sealedBlack: 'Sellaste uno negro.',
       label: 'Alguien pensó en ti',
       forName: 'Para {to}',
       forYou: 'Para ti',
@@ -283,6 +295,9 @@
     holdToSeal: 'Mantén pulsado para sellar',
     sealHint: 'Mantén pulsada la cera para sellarlo.',
     needNames: 'Escribe los dos nombres y mantén pulsada la cera para sellarlo.',
+    replyHint: 'Mantén pulsada la cera para enviarle uno a {from}.',
+    sealedGold: 'Has sellado uno dorado.',
+    sealedBlack: 'Has sellado uno negro.',
     message: '{to}, he pensado en ti al leer esto.'
   });
   /* Spain Spanish reads Mexico's Spanish wherever it has nothing of its own
@@ -593,6 +608,20 @@
     return S.message.split('{to}').join(to) + '\n' + link;
   }
 
+  /* Now and then an envelope's wax is gold or black instead of red. Nobody
+     picks it: it falls out of the envelope itself (who, for whom, the line,
+     the thread count), so every reload of the link agrees, and so does a
+     reply sealed here. About 1 in 40 each. */
+  var RARE_PER_1000 = 25;
+  function waxTone(e) {
+    if (!e || typeof e.t !== 'string') return null;
+    var s = [e.to, e.from, e.t, e.n || 1].join('\u0001');
+    var h = 0x811c9dc5;
+    for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+    var k = h % 1000;
+    return k < RARE_PER_1000 ? 'gold' : k < 2 * RARE_PER_1000 ? 'black' : null;
+  }
+
   function platformGuess() {
     var ua = navigator.userAgent || '';
     if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
@@ -613,6 +642,7 @@
     gradientCss: gradientCss,
     GRADIENTS: GRADIENTS,
     messageFor: messageFor,
+    waxTone: waxTone,
     openBox: openBox,
     openBytes: openBytes,
     sealBox: sealBox,
@@ -694,7 +724,8 @@
       // The sender's own photo: shown, or named but not fetched or opened.
       photo: ENV.i ? (PHOTO ? 'shown' : 'failed') : null,
       // The wax: the sender's initial, or the quote mark.
-      seal: window.DailiesSeal && window.DailiesSeal.initialOf(ENV.from) ? 'initial' : 'mark'
+      seal: window.DailiesSeal && window.DailiesSeal.initialOf(ENV.from) ? 'initial' : 'mark',
+      wax: TONE || 'red'
     };
   }
 
@@ -860,6 +891,9 @@
   sealed.hidden = false;
 
   var LOOK = PHOTO ? { src: PHOTO, color: null } : lookFor(ENV);
+  // The wax, and a debug override (?wax=gold|black|red) to see each.
+  var WAX_Q = params.get('wax');
+  var TONE = WAX_Q === 'gold' || WAX_Q === 'black' ? WAX_Q : WAX_Q === 'red' ? null : waxTone(ENV);
 
   fill($('#sealedBy'), S.sealedBy, { from: ENV.from });
   fill($('#sealedA11y'), S.sealedA11y, { to: ENV.y ? S.youWord : ENV.to, from: ENV.from });
@@ -873,7 +907,20 @@
   // The sender's initial pressed into the wax (the quote mark when their
   // name does not start with a letter). Nothing new travels in the link:
   // the initial comes from the name the envelope already carries.
-  if (window.DailiesSeal) window.DailiesSeal.apply(env, ENV.from);
+  if (window.DailiesSeal) window.DailiesSeal.apply(env, ENV.from, TONE);
+
+  // The envelope kept on the opened page: the same name, line and stamp.
+  var keepEnv = $('#keepEnv');
+  paintName($('.env-for', keepEnv), ENV.to, ENV.y);
+  paintNote($('.env-note', keepEnv), ENV.m || (ENV.w ? S.when[ENV.w] : null));
+  paintStamp($('.stamp', keepEnv));
+  if (TONE && window.DailiesSeal) {
+    var rare = $('#rare');
+    rare.classList.add(TONE);
+    text($('#rareText'), TONE === 'gold' ? S.rareGold : S.rareBlack);
+    window.DailiesSeal.url(window.DailiesSeal.initialOf(ENV.from), TONE).then(function (u) { $('.rare-wax', rare).src = u; });
+    rare.hidden = false;
+  }
 
   buildCard($('#letterCard'), ENV.t, ENV.a);
   buildCard($('#card'), ENV.t, ENV.a);
@@ -1108,7 +1155,6 @@
     var halves = $all('.seal-half', seal);
     var flap = $('.env-flap', env);
     var flapIn = $('.flap-in', env);
-    var body = $all('.env-back, .env-pocket, .env-front', env);
     var letter = $('.letter', env);
     var inside = $('.env-inside', env);
     var chrome = $all('.sealed-copy', sealed);
@@ -1157,35 +1203,29 @@
       sparkles.dust(ec.x, ec.r.top + 6, { count: 26, jitter: ec.r.width * 0.32, jitterY: 6, dy: -90, size: 20, life: 1.7 });
       anim(letter, [{ transform: 'translateY(0)' }, { transform: 'translateY(-46%)' }],
         { duration: 560, easing: ease, fill: 'forwards' });
-      return wait(140).then(function () {
-        return Promise.all([
-          anim(flap, [
-            { transform: 'perspective(900px) rotateX(180deg)', opacity: 1 },
-            { transform: 'perspective(900px) rotateX(180deg) translateY(-40px)', opacity: 0 }
-          ], { duration: 480, easing: 'ease-in', fill: 'forwards' })
-        ].concat(body.map(function (b) {
-          return anim(b, [
-            { transform: 'translateY(0)', opacity: 1 },
-            { transform: 'translateY(90px)', opacity: 0 }
-          ], { duration: 480, easing: 'ease-in', fill: 'forwards' });
-        })));
-      });
+      // The envelope stays: it is kept, under the letter.
+      return wait(600);
     }).then(function () {
       // 4. The letter becomes the card: measure both, swap, and glide.
       inside.style.clipPath = 'none';
       var from = letter.getBoundingClientRect();
+      var fromEnv = env.getBoundingClientRect();
       opened.hidden = false;
       opened.classList.add('arriving');
       var card = $('#card');
       var to = card.getBoundingClientRect();
+      var toEnv = keepEnv.getBoundingClientRect();
       sealed.classList.add('gone');
-      var dx = (from.left + from.width / 2) - (to.left + to.width / 2);
-      var dy = (from.top + from.height / 2) - (to.top + to.height / 2);
-      var s = from.width / to.width;
-      return anim(card, [
-        { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + s + ')' },
-        { transform: 'none' }
-      ], { duration: 520, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      function glide(el, a, b, ms) {
+        var dx = (a.left + a.width / 2) - (b.left + b.width / 2);
+        var dy = (a.top + a.height / 2) - (b.top + b.height / 2);
+        return anim(el, [
+          { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + (a.width / b.width) + ')' },
+          { transform: 'none' }
+        ], { duration: ms, easing: 'cubic-bezier(.2,.8,.2,1)' });
+      }
+      glide(keepEnv, fromEnv, toEnv, 620);
+      return glide(card, from, to, 560);
     }).then(function () {
       // 5. A twinkle as the card settles.
       var cr = $('#card').getBoundingClientRect();
@@ -1203,6 +1243,7 @@
     // A beat to read the line before anything else asks for attention.
     setTimeout(releaseConsent, reduceMotion ? 1200 : 1600);
     if (AUTO === 'compose') openComposer('back');
+    else showReply();
   }
 
   // The whole envelope is a tap target for pointers; keyboard and screen
@@ -1284,6 +1325,46 @@
     openComposer('back');
   });
 
+  /* ================================================= the reply, in place */
+  /* Under the letter, the composer's small envelope, already addressed back
+     to the sender and signed with the reader's name, a house line standing
+     in it: one hold on the wax seals it, and then the ways to send it come
+     up. Only when both names are known; a "For you" envelope keeps the Send
+     one back button and the full composer. */
+
+  var INLINE = false;
+  function dock(inline) {
+    if (inline === INLINE) return;
+    INLINE = inline;
+    var stage = $('#miniStage');
+    if (inline) $('#replySlot').appendChild(stage);
+    else sheet.insertBefore(stage, $('#sealHint'));
+    $('#reply').hidden = !inline;
+    $('#sendBack').hidden = inline;
+  }
+
+  function showReply() {
+    if (ENV.y || !validName(ENV.to) || !validName(ENV.from)) return;
+    dock(true);
+    initComposer('back');
+    cta('reply_shown');
+  }
+
+  function paintReply() {
+    var say = $('#replySay');
+    var done = !!(C && C.sealed);
+    if (done) text(say, C.tone === 'gold' ? S.sealedGold : C.tone === 'black' ? S.sealedBlack : S.sealedTitle);
+    else fill(say, S.replyHint, { from: ENV.from });
+    say.classList.toggle('ready', !done);
+    $('#replyChange').hidden = done;
+    $('#replySend').hidden = !done;
+  }
+
+  $('#replyChange').addEventListener('click', function () { $('#changeLine').click(); });
+  $('#replySend').addEventListener('click', function () {
+    if (C && C.sealed) { cta('reply_send_again'); showSheet(false); }
+  });
+
   /* ============================================================ composer */
   /* The app's composer, small: the letter stands in an open envelope, the
      names are typed under it, and the wax on the flap's tip is the one way
@@ -1319,12 +1400,12 @@
     fitHoldText();
   }
 
-  /* "Hold to seal" round the lower edge of the wax, never more than about
-     two thirds of the way round, as the app sets it. */
+  /* "Hold to seal" round the lower edge of the wax, shrunk to fit the lower
+     half of the ring that it is set along. */
   function fitHoldText() {
     text(holdText, S.holdToSeal.toUpperCase());
     try {
-      var most = Math.PI * 60.3 * 1.15;
+      var most = Math.PI * 60.3 * 0.97; // the arc is half the ring; past it the words are cut
       var len = holdText.getComputedTextLength();
       if (len > most) {
         var k = most / len;
@@ -1367,6 +1448,12 @@
   }
 
   function openComposer(mode) {
+    dock(false);
+    initComposer(mode);
+    showSheet(true);
+  }
+
+  function initComposer(mode) {
     paintMini();
     var lines = houseLines();
     // Start somewhere fresh, never on the line that just arrived.
@@ -1391,7 +1478,9 @@
     $('#copyBtn .lbl').textContent = S.copy;
     paintComposer();
     cta('composer_opened', { mode: mode });
+  }
 
+  function showSheet(focusChange) {
     scrim.hidden = false;
     sheet.hidden = false;
     document.documentElement.classList.add('sheet-open');
@@ -1402,7 +1491,7 @@
       });
     });
     lastFocus = document.activeElement;
-    setTimeout(function () {
+    if (focusChange) setTimeout(function () {
       var f = $('#changeLine');
       try { f.focus({ preventScroll: true }); } catch (e) {}
     }, reduceMotion ? 0 : 380);
@@ -1461,6 +1550,7 @@
     var say = $('#sealHint');
     text(say, ok ? S.sealHint : C.own && !line.text ? S.ownHint : S.needNames);
     say.classList.toggle('ready', ok);
+    if (INLINE) paintReply();
     // The wax arriving, with a glint.
     if (ok && !was && !C.sealed) {
       setTimeout(function () {
@@ -1610,6 +1700,10 @@
     C.sealed = true;
     C.built = built;
     C.step = 'sealed';
+    // Its wax, as its reader will see it: now and then gold or black.
+    C.tone = waxTone(JSON.parse(built.json));
+    if (window.DailiesSeal) window.DailiesSeal.apply(mini, currentFrom(), C.tone);
+    text($('.dest-title'), C.tone === 'gold' ? S.sealedGold : C.tone === 'black' ? S.sealedBlack : S.sealedTitle);
     cta('web_sealed', { mode: C.own ? 'own' : 'line', how: how === 'hold' ? 'hold' : 'key' });
     try { if (navigator.vibrate) navigator.vibrate(20); } catch (e) {}
 
@@ -1646,6 +1740,11 @@
     holdArc.style.strokeDashoffset = '100';
     holdText.parentNode.style.opacity = '';
     sheet.setAttribute('data-step', 'sealed');
+    if (INLINE) {
+      paintReply();
+      // The wax lands here first; then the ways to send it come up.
+      setTimeout(function () { if (C && C.sealed && sheet.hidden) showSheet(false); }, reduceMotion ? 300 : 1300);
+    }
 
     var delay = held ? 0 : 640;
     var ms = $('.seal', mini);
@@ -1683,6 +1782,9 @@
   $('#editBtn').addEventListener('click', function () {
     if (!C) return;
     cta('edit');
+    // Changing it means the whole composer, so the envelope goes back up
+    // into the sheet.
+    dock(false);
     C.sealed = false;
     C.step = 'compose';
     sheet.setAttribute('data-step', 'compose');
