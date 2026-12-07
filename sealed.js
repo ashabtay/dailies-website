@@ -172,6 +172,7 @@
       },
       postmark: 'No. {n}',
       picked: '{from} picked this one for you.',
+      fromName: 'From {from}',
       thread: 'Your {ord} envelope with {from}',
       threadNo: 'Envelope No. {n} with {from}',
       ordinals: ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'],
@@ -215,6 +216,7 @@
     },
     es: {
       title: 'Un sobre para ti',
+      fromName: 'De {from}',
       label: 'Alguien pensó en ti',
       forName: 'Para {to}',
       forYou: 'Para ti',
@@ -843,6 +845,28 @@
     el.hidden = false;
   }
 
+  /* The opened letter, addressed and signed by hand: "For Dana" (or "For
+     you"), the sender's short line, and "From Amit". Each shrinks for a long
+     name, the way the envelope's own writing does. */
+  function handSize(el, n, max, min) {
+    var size = Math.max(min, Math.min(max, 84 / (0.37 * n)));
+    return size.toFixed(2) + 'cqw';
+  }
+  function signCard(card, e) {
+    var to = $('.qc-to', card), from = $('.qc-from', card), note = $('.qc-note', card);
+    if (e.y) text(to, S.forYou);
+    else fill(to, S.forName, { to: e.to });
+    to.style.setProperty('--tfs', handSize(to, chars(to.textContent), 9.5, 6));
+    fill(from, S.fromName, { from: e.from });
+    from.style.setProperty('--ffs', handSize(from, chars(from.textContent), 9, 6));
+    if (e.m) {
+      text(note, e.m);
+      note.style.setProperty('--mfs', handSize(note, chars(e.m), 7, 4.2));
+      note.hidden = false;
+    } else note.hidden = true;
+    $all('.qc.signed').forEach(function (c) { c.classList.toggle('noted', !!e.m); });
+  }
+
   function paintPostmark(pm, n) {
     if (n >= 2) {
       text($('.pm-n', pm), S.postmark.replace('{n}', String(n)));
@@ -881,6 +905,7 @@
   paintLook($('#card'), LOOK);
 
   fill($('#picked'), S.picked, { from: ENV.from });
+  signCard($('#card'), ENV);
   if (ENV.n && ENV.n >= 2) {
     var th = $('#thread');
     if (ENV.n <= 10) fill(th, S.thread.replace('{ord}', ordinal(ENV.n, LANG)), { from: ENV.from });
