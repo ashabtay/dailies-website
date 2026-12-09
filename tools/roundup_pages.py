@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Writes the "best ... apps" roundups that are not the original one: the Bible
-verse widget apps and the affirmation apps, in every language they exist in.
+verse widget apps, the affirmation apps and the by-year list, in every
+language they exist in.
 
 Run it from the root of this repo, then languages.py and sitemap.py:
 
@@ -31,9 +32,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mydailies.app"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import languages  # noqa: E402
-from roundups import affirmations, bible  # noqa: E402
+from roundups import affirmations, bible, year  # noqa: E402
 
-TOPICS = [bible, affirmations]
+TOPICS = [bible, affirmations, year]
 TEMPLATE_ROW = "/compare/best-motivational-quote-apps/"
 CODES = [c for c, *_ in languages.LANGS]
 
