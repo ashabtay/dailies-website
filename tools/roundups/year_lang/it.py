@@ -67,31 +67,31 @@ PAGE = dict(
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>L’idea più semplice di questa lista, di Ultabit, e su App Store dal 2012: una frase del giorno scelta a mano, con un promemoria per leggerla e una raccolta da sfogliare quando ne vuoi di più. Funziona su iPhone, iPad e Apple Watch, in inglese, ed è gratis con la pubblicità. Il suo extra a pagamento è insolito: Siri legge le frasi ad alta voce quando glielo chiedi. L’ultima versione nella sua scheda è datata 31 maggio 2024.</p>
-        <p><strong>Ideale per:</strong> chi vuole una bella frase ogni mattina e niente da configurare. <a href="/it/confronto/dailies-vs-daily-quote/">Dailies vs Daily Quote</a> parla di una frase uguale per tutti contro temi tutti tuoi.</p>
+        <p><strong>Ideale per:</strong> chi vuole una bella frase ogni mattina e niente da configurare.</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>L’app di Sumit Kataria è un intero scaffale del benessere, con le frasi in prima fila. Accanto ai promemoria quotidiani con una frase e ai widget con le frasi offre discorsi e video motivazionali, affermazioni, suoni per dormire, meditazioni, un tracker delle abitudini e un timer per la concentrazione. Funziona su iPhone, iPad, Apple Watch e Android, in inglese.</p>
-        <p><strong>Ideale per:</strong> chi vorrebbe un’unica app per frasi, sonno e concentrazione. <a href="/it/confronto/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a> confronta una cassetta degli attrezzi con un attrezzo solo.</p>
+        <p><strong>Ideale per:</strong> chi vorrebbe un’unica app per frasi, sonno e concentrazione.</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>Anche questa è di Monkey Taps, ed è l’app di affermazioni più grande al mondo. Invece della frase di qualcun altro, te ne dà una su di te, in prima persona, da ripetere: valgo abbastanza, so affrontare le cose difficili. Le frasi arrivano come promemoria durante la giornata e restano nei widget della schermata Home e della schermata di blocco, e funziona anche su Mac.</p>
-        <p><strong>Ideale per:</strong> chi cerca proprio la pratica delle affermazioni. Ad alcune persone un’affermazione forte risulta difficile da dire in una giornata storta; <a href="/it/confronto/dailies-vs-i-am/">Dailies vs I am</a> parla di questa differenza.</p>
+        <p><strong>Ideale per:</strong> chi cerca proprio la pratica delle affermazioni. Ad alcune persone un’affermazione forte risulta difficile da dire in una giornata storta.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Un’app di affermazioni con una particolarità: registri le affermazioni con la tua voce, sopra la musica, e le riascolti. È una sessione più che un’occhiata, qualche minuto con le cuffie, e registra i minuti di consapevolezza nell’app Salute.</p>
-        <p><strong>Ideale per:</strong> chi troverà il tempo di ascoltare ogni giorno. <a href="/it/confronto/dailies-vs-thinkup/">Dailies vs ThinkUp</a> confronta l’impegno che ciascuna ti chiede.</p>
+        <p><strong>Ideale per:</strong> chi troverà il tempo di ascoltare ogni giorno.</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>Video e audio invece di testo: discorsi e talk motivazionali ordinati in playlist, con nuovi contenuti ogni giorno. Niente in questa lista riproduce quello che un bel discorso può fare prima di un allenamento, e niente ti chiede più tempo.</p>
-        <p><strong>Ideale per:</strong> chi si lascia trascinare da una voce e ha qualche minuto e un paio di cuffie. <a href="/it/confronto/dailies-vs-motivate/">Dailies vs Motivate</a> parla del guardare contro il dare un’occhiata.</p>
+        <p><strong>Ideale per:</strong> chi si lascia trascinare da una voce e ha qualche minuto e un paio di cuffie.</p>
       </section>
 
       <section id="every-day">

@@ -67,31 +67,31 @@ PAGE = dict(
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>A ideia mais simples desta lista, da Ultabit, e na App Store desde 2012: uma frase do dia escolhida a dedo, com um lembrete para ler e uma coleção para explorar quando você quiser mais. Roda no iPhone, no iPad e no Apple Watch, em inglês, e é gratuito com anúncios. O extra pago dele é incomum: a Siri lê frases em voz alta quando você pede. A versão mais recente na página dele é de 31 de maio de 2024.</p>
-        <p><strong>Melhor para:</strong> quem quer uma boa frase toda manhã e nada para configurar. <a href="/pt/comparar/dailies-vs-daily-quote/">Dailies vs Daily Quote</a> fala de uma frase para todo mundo ou dos seus próprios temas.</p>
+        <p><strong>Melhor para:</strong> quem quer uma boa frase toda manhã e nada para configurar.</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>O app de Sumit Kataria é uma prateleira inteira de bem-estar com as frases na frente. Ao lado dos lembretes diários de frases e dos widgets de frases, ele traz discursos e vídeos motivacionais, afirmações, sons para dormir, meditações, um registro de hábitos e um timer de foco. Roda no iPhone, no iPad, no Apple Watch e no Android, em inglês.</p>
-        <p><strong>Melhor para:</strong> quem gostaria de um app só para frases, sono e foco. <a href="/pt/comparar/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a> compara uma caixa de ferramentas com uma ferramenta.</p>
+        <p><strong>Melhor para:</strong> quem gostaria de um app só para frases, sono e foco.</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>Também da Monkey Taps, e o maior app de afirmações do mundo. Em vez da frase de outra pessoa, ele te dá uma frase sobre você, em primeira pessoa, para repetir: <em>Eu sou suficiente. Eu dou conta de coisas difíceis.</em> As frases chegam como lembretes ao longo do dia e ficam em widgets da Tela de Início e da Tela Bloqueada, e ele também roda no Mac.</p>
-        <p><strong>Melhor para:</strong> quem quer a afirmação como prática. Algumas pessoas acham difícil dizer uma afirmação forte num dia ruim; <a href="/pt/comparar/dailies-vs-i-am/">Dailies vs I am</a> fala dessa diferença.</p>
+        <p><strong>Melhor para:</strong> quem quer a afirmação como prática. Algumas pessoas acham difícil dizer uma afirmação forte num dia ruim.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Um app de afirmações com uma diferença: você grava as afirmações com a sua própria voz, com música de fundo, e ouve depois. É uma sessão, não uma olhada rápida, minutos com fones de ouvido, e ele registra minutos de mindfulness no app Saúde da Apple.</p>
-        <p><strong>Melhor para:</strong> quem vai separar um tempo para ouvir todo dia. <a href="/pt/comparar/dailies-vs-thinkup/">Dailies vs ThinkUp</a> compara o esforço que cada um pede de você.</p>
+        <p><strong>Melhor para:</strong> quem vai separar um tempo para ouvir todo dia.</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>Vídeo e áudio em vez de texto: discursos e palestras motivacionais organizados em playlists, com novos acrescentados todo dia. Nada nesta lista reproduz o que um bom discurso faz antes de um treino, e nada nela pede mais do seu tempo.</p>
-        <p><strong>Melhor para:</strong> quem sente o efeito de uma voz e tem alguns minutos e fones de ouvido. <a href="/pt/comparar/dailies-vs-motivate/">Dailies vs Motivate</a> fala de assistir em vez de bater o olho.</p>
+        <p><strong>Melhor para:</strong> quem sente o efeito de uma voz e tem alguns minutos e fones de ouvido.</p>
       </section>
 
       <section id="every-day">

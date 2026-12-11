@@ -67,31 +67,31 @@ PAGE = dict(
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>このリストでいちばんシンプルな考え方のアプリで、開発は Ultabit、App Store には2012年からあります。人の手で選んだ今日の名言をひとつ、読むよう知らせるリマインダーと、もっと読みたいときに見て回れるコレクション。iPhone、iPad、Apple Watch で動き、言語は英語、広告つきで無料です。有料の追加機能は少し変わっていて、頼めば Siri が名言を読み上げてくれます。ページにある最新バージョンの日付は、2024年5月31日です。</p>
-        <p><strong>向いている人：</strong>毎朝ひとつのいい一文がほしくて、何も設定したくない人。<a href="/ja/compare/dailies-vs-daily-quote/">Dailies vs Daily Quote</a> は、みんなにひとつの名言か、自分のトピックか、についてのページです。</p>
+        <p><strong>向いている人：</strong>毎朝ひとつのいい一文がほしくて、何も設定したくない人。</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>Sumit Kataria のアプリは、名言を入り口にした、心と体のケアの道具がそろった棚のようなものです。毎日の名言リマインダーと名言のウィジェットに加えて、やる気を引き出すスピーチや動画、アファメーション、睡眠サウンド、瞑想、習慣トラッカー、集中タイマーがあります。iPhone、iPad、Apple Watch、Android で動き、言語は英語です。</p>
-        <p><strong>向いている人：</strong>名言、睡眠、集中をひとつのアプリにまとめたい人。<a href="/ja/compare/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a> では、道具箱とひとつの道具を比べています。</p>
+        <p><strong>向いている人：</strong>名言、睡眠、集中をひとつのアプリにまとめたい人。</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>こちらも Monkey Taps のアプリで、世界最大のアファメーションアプリです。誰かほかの人の一文ではなく、自分についての一文を、一人称で、くり返すためにくれます。たとえば「私はこのままで十分」「難しいことにも向き合える」。言葉は1日を通してリマインダーで届き、ホーム画面とロック画面のウィジェットに表示され、Mac でも動きます。</p>
-        <p><strong>向いている人：</strong>アファメーションこそが続けたい習慣だという人。つらい日には強いアファメーションを口にしにくいと感じる人もいます。<a href="/ja/compare/dailies-vs-i-am/">Dailies vs I am</a> は、その違いについてのページです。</p>
+        <p><strong>向いている人：</strong>アファメーションこそが続けたい習慣だという人。つらい日には強いアファメーションを口にしにくいと感じる人もいます。</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>ひとひねりあるアファメーションアプリです。アファメーションを自分の声で、音楽にのせて録音し、それを聴き返します。ちらりと見るものではなくセッションで、イヤホンをつけて数分。マインドフルネスの時間を Apple のヘルスケアに記録します。</p>
-        <p><strong>向いている人：</strong>毎日聴く時間をつくれる人。<a href="/ja/compare/dailies-vs-thinkup/">Dailies vs ThinkUp</a> では、それぞれがどれだけの手間を求めるかを比べています。</p>
+        <p><strong>向いている人：</strong>毎日聴く時間をつくれる人。</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>テキストではなく動画と音声です。スピーチややる気を引き出すトークがプレイリストに整理され、毎日新しいものが加わります。トレーニング前にいいスピーチがしてくれることを再現できるアプリは、このリストにほかにありません。そして、これほど時間を求めるアプリもほかにありません。</p>
-        <p><strong>向いている人：</strong>声に心を動かされ、数分の時間とイヤホンがある人。<a href="/ja/compare/dailies-vs-motivate/">Dailies vs Motivate</a> は、観ることと、ちらりと見ることの違いについてのページです。</p>
+        <p><strong>向いている人：</strong>声に心を動かされ、数分の時間とイヤホンがある人。</p>
       </section>
 
       <section id="every-day">
