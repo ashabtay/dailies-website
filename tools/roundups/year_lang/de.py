@@ -67,31 +67,31 @@ PAGE = dict(
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>Die einfachste Idee auf dieser Liste, von Ultabit, und seit 2012 im App Store: ein von Hand ausgewähltes Zitat des Tages, mit einer Erinnerung, es zu lesen, und einer Sammlung zum Stöbern, wenn du mehr willst. Die App läuft auf iPhone, iPad und Apple Watch, auf Englisch, und ist mit Werbung kostenlos nutzbar. Ihr bezahltes Extra ist ungewöhnlich: Siri liest dir Zitate vor, wenn du darum bittest. Die neueste Version im Eintrag ist vom 31. Mai 2024.</p>
-        <p><strong>Am besten für:</strong> alle, die jeden Morgen einen guten Satz wollen und nichts einstellen möchten. In <a href="/de/vergleich/dailies-vs-daily-quote/">Dailies vs Daily Quote</a> geht es um ein Zitat für alle gegenüber deinen eigenen Themen.</p>
+        <p><strong>Am besten für:</strong> alle, die jeden Morgen einen guten Satz wollen und nichts einstellen möchten.</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>Die App von Sumit Kataria ist ein ganzes Regal rund ums Wohlbefinden, mit den Zitaten ganz vorn. Neben täglichen Zitat-Erinnerungen und Zitat-Widgets bietet sie motivierende Reden und Videos, Affirmationen, Schlafklänge, Meditationen, einen Gewohnheitstracker und einen Fokus-Timer. Sie läuft auf iPhone, iPad, Apple Watch und Android, auf Englisch.</p>
-        <p><strong>Am besten für:</strong> alle, die eine App für Zitate, Schlaf und Fokus möchten. <a href="/de/vergleich/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a> vergleicht einen Werkzeugkasten mit einem einzelnen Werkzeug.</p>
+        <p><strong>Am besten für:</strong> alle, die eine App für Zitate, Schlaf und Fokus möchten.</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>Ebenfalls von Monkey Taps, und die größte Affirmations-App der Welt. Statt des Satzes eines anderen Menschen gibt sie dir einen über dich selbst, in der ersten Person, zum Wiederholen: Ich bin genug, ich schaffe auch Schweres. Die Sätze kommen als Erinnerungen über den Tag verteilt und stehen in Widgets auf Home-Bildschirm und Sperrbildschirm, und die App läuft auch auf dem Mac.</p>
-        <p><strong>Am besten für:</strong> alle, für die Affirmationen genau die Übung sind, die sie wollen. Manchen fällt eine starke Affirmation an einem schlechten Tag schwer; um diesen Unterschied geht es in <a href="/de/vergleich/dailies-vs-i-am/">Dailies vs I am</a>.</p>
+        <p><strong>Am besten für:</strong> alle, für die Affirmationen genau die Übung sind, die sie wollen. Manchen fällt eine starke Affirmation an einem schlechten Tag schwer.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Eine Affirmations-App mit einem Dreh: Du nimmst die Affirmationen mit deiner eigenen Stimme auf, über Musik, und hörst sie dir wieder an. Das ist eine Sitzung und kein kurzer Blick, ein paar Minuten mit Kopfhörern, und die App trägt Achtsamkeitsminuten in Apple Health ein.</p>
-        <p><strong>Am besten für:</strong> alle, die sich jeden Tag Zeit zum Zuhören nehmen. <a href="/de/vergleich/dailies-vs-thinkup/">Dailies vs ThinkUp</a> vergleicht, wie viel Aufwand jede von dir verlangt.</p>
+        <p><strong>Am besten für:</strong> alle, die sich jeden Tag Zeit zum Zuhören nehmen.</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>Video und Audio statt Text: Reden und motivierende Vorträge, in Playlists sortiert, jeden Tag kommen neue dazu. Nichts sonst auf dieser Liste kann ersetzen, was eine gute Rede vor dem Training bewirkt, und nichts sonst verlangt so viel von deiner Zeit.</p>
-        <p><strong>Am besten für:</strong> alle, die eine Stimme bewegt und die ein paar Minuten und Kopfhörer haben. In <a href="/de/vergleich/dailies-vs-motivate/">Dailies vs Motivate</a> geht es um Anschauen gegenüber kurzem Hinsehen.</p>
+        <p><strong>Am besten für:</strong> alle, die eine Stimme bewegt und die ein paar Minuten und Kopfhörer haben.</p>
       </section>
 
       <section id="every-day">

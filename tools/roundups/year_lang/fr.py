@@ -67,31 +67,31 @@ PAGE = dict(
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>L’idée la plus simple de cette liste, signée Ultabit, et sur l’App Store depuis 2012&nbsp;: une citation du jour choisie à la main, avec un rappel pour aller la lire et une collection à parcourir quand tu en veux plus. Elle tourne sur iPhone, iPad et Apple Watch, en anglais, et elle est gratuite avec de la publicité. Son option payante sort de l’ordinaire&nbsp;: Siri lit des citations à voix haute quand tu le lui demandes. La dernière version sur sa fiche date du 31 mai 2024.</p>
-        <p><strong>Idéale pour&nbsp;:</strong> les personnes qui veulent une bonne phrase chaque matin et rien à configurer. <a href="/fr/comparer/dailies-vs-daily-quote/">Dailies vs Daily Quote</a> oppose une citation pour tout le monde à tes propres thèmes.</p>
+        <p><strong>Idéale pour&nbsp;:</strong> les personnes qui veulent une bonne phrase chaque matin et rien à configurer.</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>L’app de Sumit Kataria est tout un rayon bien-être, avec les citations en vitrine. À côté des rappels de citation quotidiens et des widgets de citations, elle propose des discours et des vidéos de motivation, des affirmations, des sons pour dormir, des méditations, un suivi d’habitudes et un minuteur de concentration. Elle tourne sur iPhone, iPad, Apple Watch et Android, en anglais.</p>
-        <p><strong>Idéale pour&nbsp;:</strong> les personnes qui aimeraient une seule app pour les citations, le sommeil et la concentration. <a href="/fr/comparer/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a> compare une boîte à outils et un seul outil.</p>
+        <p><strong>Idéale pour&nbsp;:</strong> les personnes qui aimeraient une seule app pour les citations, le sommeil et la concentration.</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>Elle aussi éditée par Monkey Taps, et la plus grande app d’affirmations au monde. Au lieu de la phrase de quelqu’un d’autre, elle te donne une phrase sur toi, à la première personne, à répéter&nbsp;: <em>Je suis capable de choses difficiles</em>, <em>Je fais face</em>. Les phrases arrivent en rappels au fil de la journée et restent dans des widgets pour l’écran d’accueil et l’écran verrouillé, et l’app tourne aussi sur Mac.</p>
-        <p><strong>Idéale pour&nbsp;:</strong> les personnes pour qui l’affirmation est justement la pratique qu’elles recherchent. Certaines personnes ont du mal à prononcer une affirmation forte un mauvais jour&nbsp;; <a href="/fr/comparer/dailies-vs-i-am/">Dailies vs I am</a> parle de cette différence.</p>
+        <p><strong>Idéale pour&nbsp;:</strong> les personnes pour qui l’affirmation est justement la pratique qu’elles recherchent. Certaines personnes ont du mal à prononcer une affirmation forte un mauvais jour.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Une app d’affirmations avec une particularité&nbsp;: tu enregistres les affirmations avec ta propre voix, sur de la musique, et tu les réécoutes. C’est une séance plutôt qu’un coup d’œil, quelques minutes avec un casque sur les oreilles, et elle enregistre des minutes de pleine conscience dans l’app Santé.</p>
-        <p><strong>Idéale pour&nbsp;:</strong> les personnes qui prendront le temps d’écouter chaque jour. <a href="/fr/comparer/dailies-vs-thinkup/">Dailies vs ThinkUp</a> compare l’effort que chacune te demande.</p>
+        <p><strong>Idéale pour&nbsp;:</strong> les personnes qui prendront le temps d’écouter chaque jour.</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>De la vidéo et de l’audio plutôt que du texte&nbsp;: des discours et des conférences de motivation rangés en playlists, avec de nouveaux ajoutés chaque jour. Rien d’autre dans cette liste ne reproduit ce qu’un bon discours peut faire avant une séance de sport, et rien d’autre ne demande autant de ton temps.</p>
-        <p><strong>Idéale pour&nbsp;:</strong> les personnes qu’une voix touche, et qui ont quelques minutes et un casque. <a href="/fr/comparer/dailies-vs-motivate/">Dailies vs Motivate</a> parle de regarder plutôt que de jeter un coup d’œil.</p>
+        <p><strong>Idéale pour&nbsp;:</strong> les personnes qu’une voix touche, et qui ont quelques minutes et un casque.</p>
       </section>
 
       <section id="every-day">

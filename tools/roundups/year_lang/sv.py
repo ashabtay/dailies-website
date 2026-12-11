@@ -67,31 +67,31 @@ PAGE = dict(
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>Den enklaste idén på listan, från Ultabit, och i App Store sedan 2012: ett handplockat dagens citat, med en påminnelse om att läsa det och en samling att bläddra i när du vill ha mer. Den finns för iPhone, iPad och Apple Watch, på engelska, och är gratis med reklam. Dess betalda tillägg är ovanligt: Siri läser upp citat när du ber om det. Den senaste versionen på appens sida är daterad den 31 maj 2024.</p>
-        <p><strong>Passar bäst för:</strong> dig som vill ha en bra rad varje morgon och inget att ställa in. <a href="/sv/jamfor/dailies-vs-daily-quote/">Dailies vs Daily Quote</a> handlar om ett citat för alla jämfört med dina egna ämnen.</p>
+        <p><strong>Passar bäst för:</strong> dig som vill ha en bra rad varje morgon och inget att ställa in.</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>Sumit Katarias app är en hel hylla med välmående, med citaten längst fram. Bredvid dagliga citatpåminnelser och citatwidgetar rymmer den motiverande tal och videor, affirmationer, sömnljud, meditationer, en vanespårare och en fokustimer. Den finns för iPhone, iPad, Apple Watch och Android, på engelska.</p>
-        <p><strong>Passar bäst för:</strong> dig som vill ha en app för citat, sömn och fokus. <a href="/sv/jamfor/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a> jämför en verktygslåda med ett verktyg.</p>
+        <p><strong>Passar bäst för:</strong> dig som vill ha en app för citat, sömn och fokus.</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>Också från Monkey Taps, och den största affirmationsappen i världen. I stället för någon annans mening ger den dig en om dig själv, i första person, att upprepa: jag räcker till, jag klarar svåra saker. Raderna kommer som påminnelser under dagen och visas i widgetar på hemskärmen och låsskärmen, och appen finns även för Mac.</p>
-        <p><strong>Passar bäst för:</strong> dig som vill att affirmationer ska vara själva övningen. En del tycker att en stark affirmation är svår att säga en dålig dag; <a href="/sv/jamfor/dailies-vs-i-am/">Dailies vs I am</a> handlar om den skillnaden.</p>
+        <p><strong>Passar bäst för:</strong> dig som vill att affirmationer ska vara själva övningen. En del tycker att en stark affirmation är svår att säga en dålig dag.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>En affirmationsapp med en twist: du spelar in affirmationerna med din egen röst, till musik, och lyssnar på dem. Det är ett pass snarare än en snabb blick, några minuter med hörlurar på, och appen loggar mindfulnessminuter i appen Hälsa.</p>
-        <p><strong>Passar bäst för:</strong> dig som tar dig tid att lyssna varje dag. <a href="/sv/jamfor/dailies-vs-thinkup/">Dailies vs ThinkUp</a> jämför vilken insats var och en kräver av dig.</p>
+        <p><strong>Passar bäst för:</strong> dig som tar dig tid att lyssna varje dag.</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>Video och ljud i stället för text: tal och motiverande föredrag sorterade i spellistor, med nya som läggs till varje dag. Inget annat på listan kan återskapa vad ett bra tal kan göra före ett träningspass, och inget annat på den kräver mer av din tid.</p>
-        <p><strong>Passar bäst för:</strong> dig som berörs av en röst och har några minuter och hörlurar. <a href="/sv/jamfor/dailies-vs-motivate/">Dailies vs Motivate</a> handlar om att titta jämfört med att ta en blick.</p>
+        <p><strong>Passar bäst för:</strong> dig som berörs av en röst och har några minuter och hörlurar.</p>
       </section>
 
       <section id="every-day">

@@ -96,31 +96,31 @@ PAGES = {
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>The simplest idea on this list, from Ultabit, and on the App Store since 2012: one hand-picked quote of the day, with a reminder to read it and a collection to browse when you want more. It runs on iPhone, iPad and Apple Watch, in English, and it is free with ads. Its paid extra is unusual: Siri reads quotes aloud when you ask. The latest version on its listing is dated 31 May 2024.</p>
-        <p><strong>Best for:</strong> people who want one good line each morning and nothing to configure. <a href="/compare/dailies-vs-daily-quote/">Dailies vs Daily Quote</a> is about one quote for everyone versus topics of your own.</p>
+        <p><strong>Best for:</strong> people who want one good line each morning and nothing to configure.</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>Sumit Kataria&rsquo;s app is a whole wellbeing shelf with quotes at the front. Next to daily quote reminders and quote widgets it carries motivational speeches and videos, affirmations, sleep sounds, meditations, a habit tracker and a focus timer. It runs on iPhone, iPad, Apple Watch and Android, in English.</p>
-        <p><strong>Best for:</strong> people who would like one app for quotes, sleep and focus. <a href="/compare/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a> compares a toolbox with one tool.</p>
+        <p><strong>Best for:</strong> people who would like one app for quotes, sleep and focus.</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>Also from Monkey Taps, and the biggest affirmation app in the world. Instead of somebody else&rsquo;s sentence, it hands you one about yourself, in the first person, to be repeated: I am enough, I handle hard things. The lines arrive as reminders through the day and sit on Home Screen and Lock Screen widgets, and it runs on a Mac too.</p>
-        <p><strong>Best for:</strong> people for whom affirmation is the practice they want. Some readers find a strong affirmation hard to say on a bad day; <a href="/compare/dailies-vs-i-am/">Dailies vs I am</a> is about that difference.</p>
+        <p><strong>Best for:</strong> people for whom affirmation is the practice they want. Some readers find a strong affirmation hard to say on a bad day.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>An affirmation app with a twist: you record the affirmations in your own voice, over music, and listen back. It is a session rather than a glance, minutes with headphones on, and it logs mindful minutes to Apple Health.</p>
-        <p><strong>Best for:</strong> people who will make time to listen every day. <a href="/compare/dailies-vs-thinkup/">Dailies vs ThinkUp</a> compares the effort each one asks of you.</p>
+        <p><strong>Best for:</strong> people who will make time to listen every day.</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>Video and audio rather than text: speeches and motivational talks sorted into playlists, with new ones added daily. Nothing on this list reproduces what a good speech can do before a workout, and nothing on it asks more of your time.</p>
-        <p><strong>Best for:</strong> people who are moved by a voice and have a few minutes and headphones. <a href="/compare/dailies-vs-motivate/">Dailies vs Motivate</a> is about watching versus glancing.</p>
+        <p><strong>Best for:</strong> people who are moved by a voice and have a few minutes and headphones.</p>
       </section>
 
       <section id="every-day">

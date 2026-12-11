@@ -80,7 +80,7 @@ PAGES["en"] = dict(
 
       <section id="widgetsmith">
         <h2>Widgetsmith</h2>
-        <p>Not a Bible app at all, but the widget maker many people use for exactly this. You type the verse in, choose its font, colors, border and theme, and put it on the Home Screen or the Lock Screen. It stays exactly as you wrote it until you change it. <a href="/compare/dailies-vs-widgetsmith/">Dailies vs Widgetsmith</a> goes into the differences.</p>
+        <p>Not a Bible app at all, but the widget maker many people use for exactly this. You type the verse in, choose its font, colors, border and theme, and put it on the Home Screen or the Lock Screen. It stays exactly as you wrote it until you change it.</p>
         <p><strong>Best for:</strong> one verse you want to carry for a season, styled to match your wallpaper.</p>
       </section>
 
@@ -211,7 +211,7 @@ _page(c, dict(
 
       <section id="widgetsmith">
         <h2>Widgetsmith</h2>
-        <p>No es una app de la Biblia, sino el creador de widgets que mucha gente usa justo para esto. Escribes el versículo, eliges su tipografía, colores, borde y tema, y lo pones en la pantalla de inicio o en la pantalla de bloqueo. Se queda tal como lo escribiste hasta que lo cambies. <a href="%(ws)s">Dailies vs Widgetsmith</a> entra en las diferencias.</p>
+        <p>No es una app de la Biblia, sino el creador de widgets que mucha gente usa justo para esto. Escribes el versículo, eliges su tipografía, colores, borde y tema, y lo pones en la pantalla de inicio o en la pantalla de bloqueo. Se queda tal como lo escribiste hasta que lo cambies.</p>
         <p><strong>Ideal para:</strong> un versículo que quieres llevar contigo durante una temporada, con el estilo de tu fondo de pantalla.</p>
       </section>
 
@@ -225,7 +225,7 @@ _page(c, dict(
         <h2>Cómo elegir</h2>
         <p>Empieza por lo que quieres después del versículo. Si es el resto del capítulo, YouVersion o Bible Widget te llevan ahí. Si es una oración o una palabra de ánimo, Bible Widgets. Si no es nada, y solo quieres el versículo a la vista, Widgetsmith para uno que elegiste tú, o Dailies para uno nuevo a lo largo del día.</p>
         <p>Las cinco se pueden probar gratis. Instalar dos durante dos semanas y quedarte con la que sigues mirando es una muy buena forma de decidir.</p>
-      </section>""" % dict(ws=u(c, "/compare/dailies-vs-widgetsmith/"), guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
+      </section>""" % dict(guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
     faq_h2="Preguntas",
     faq=[
         ("¿Cuál es el mejor widget de versículos bíblicos para iPhone?",
@@ -311,7 +311,7 @@ _page(c, dict(
 
       <section id="widgetsmith">
         <h2>Widgetsmith</h2>
-        <p>Não é um app da Bíblia, mas o criador de widgets que muita gente usa exatamente para isso. Você digita o versículo, escolhe a fonte, as cores, a borda e o tema, e coloca na Tela de Início ou na Tela Bloqueada. Ele fica do jeito que você escreveu até você mudar. <a href="%(ws)s">Dailies vs Widgetsmith</a> entra nas diferenças.</p>
+        <p>Não é um app da Bíblia, mas o criador de widgets que muita gente usa exatamente para isso. Você digita o versículo, escolhe a fonte, as cores, a borda e o tema, e coloca na Tela de Início ou na Tela Bloqueada. Ele fica do jeito que você escreveu até você mudar.</p>
         <p><strong>Melhor para:</strong> um versículo que você quer levar consigo por uma temporada, com o estilo do seu papel de parede.</p>
       </section>
 
@@ -325,7 +325,7 @@ _page(c, dict(
         <h2>Como escolher</h2>
         <p>Comece pelo que você quer depois do versículo. Se é o resto do capítulo, o YouVersion ou o Bible Widget levam você até lá. Se é uma oração ou uma palavra de ânimo, o Bible Widgets. Se não é nada, e você só quer o versículo à vista, o Widgetsmith para um que você escolheu, ou o Dailies para um novo ao longo do dia.</p>
         <p>Dá para experimentar os cinco de graça. Instalar dois por duas semanas e ficar com o que você ainda olha é um jeito perfeitamente bom de decidir.</p>
-      </section>""" % dict(ws=u(c, "/compare/dailies-vs-widgetsmith/"), guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
+      </section>""" % dict(guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
     faq_h2="Perguntas",
     faq=[
         ("Qual é o melhor widget de versículos bíblicos para iPhone?",
@@ -411,7 +411,7 @@ _page(c, dict(
 
       <section id="widgetsmith">
         <h2>Widgetsmith</h2>
-        <p>Gar keine Bibel-App, sondern der Widget-Baukasten, den viele genau dafür nutzen. Du tippst den Vers ein, wählst Schrift, Farben, Rahmen und Design und legst ihn auf den Home-Bildschirm oder den Sperrbildschirm. Er bleibt genau so, wie du ihn geschrieben hast, bis du ihn änderst. <a href="%(ws)s">Dailies vs Widgetsmith</a> geht auf die Unterschiede ein.</p>
+        <p>Gar keine Bibel-App, sondern der Widget-Baukasten, den viele genau dafür nutzen. Du tippst den Vers ein, wählst Schrift, Farben, Rahmen und Design und legst ihn auf den Home-Bildschirm oder den Sperrbildschirm. Er bleibt genau so, wie du ihn geschrieben hast, bis du ihn änderst.</p>
         <p><strong>Am besten für:</strong> einen Vers, den du eine Zeit lang bei dir tragen willst, passend zu deinem Hintergrundbild.</p>
       </section>
 
@@ -425,7 +425,7 @@ _page(c, dict(
         <h2>Wie du wählst</h2>
         <p>Fang bei dem an, was du nach dem Vers willst. Ist es der Rest des Kapitels, bringen dich YouVersion oder Bible Widget dorthin. Ist es ein Gebet oder ein ermutigendes Wort, Bible Widgets. Ist es gar nichts, und du willst nur den Vers vor Augen haben, Widgetsmith für einen, den du selbst gewählt hast, oder Dailies für einen neuen über den Tag.</p>
         <p>Alle fünf kannst du kostenlos ausprobieren. Zwei für vierzehn Tage zu installieren und die zu behalten, auf die du dann noch schaust, ist eine völlig gute Art, dich zu entscheiden.</p>
-      </section>""" % dict(ws=u(c, "/compare/dailies-vs-widgetsmith/"), guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
+      </section>""" % dict(guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
     faq_h2="Fragen",
     faq=[
         ("Was ist das beste Bibelvers-Widget fürs iPhone?",
@@ -511,7 +511,7 @@ _page(c, dict(
 
       <section id="widgetsmith">
         <h2>Widgetsmith</h2>
-        <p>Non è un’app della Bibbia, ma lo strumento per creare widget che molte persone usano proprio per questo. Scrivi il versetto, scegli carattere, colori, bordo e tema e lo metti sulla schermata Home o sulla schermata di blocco. Resta esattamente come l’hai scritto finché non lo cambi. <a href="%(ws)s">Dailies vs Widgetsmith</a> entra nelle differenze.</p>
+        <p>Non è un’app della Bibbia, ma lo strumento per creare widget che molte persone usano proprio per questo. Scrivi il versetto, scegli carattere, colori, bordo e tema e lo metti sulla schermata Home o sulla schermata di blocco. Resta esattamente come l’hai scritto finché non lo cambi.</p>
         <p><strong>Ideale per:</strong> un versetto da portare con te per un periodo, abbinato al tuo sfondo.</p>
       </section>
 
@@ -525,7 +525,7 @@ _page(c, dict(
         <h2>Come scegliere</h2>
         <p>Parti da cosa vuoi dopo il versetto. Se è il resto del capitolo, YouVersion o Bible Widget ti ci portano. Se è una preghiera o una parola di incoraggiamento, Bible Widgets. Se non è niente, e vuoi solo il versetto sotto gli occhi, Widgetsmith per uno scelto da te, oppure Dailies per uno nuovo durante la giornata.</p>
         <p>Tutte e cinque si possono provare gratis. Installarne due per un paio di settimane e tenere quella che guardi ancora è un ottimo modo per decidere.</p>
-      </section>""" % dict(ws=u(c, "/compare/dailies-vs-widgetsmith/"), guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
+      </section>""" % dict(guide=u(c, "/guides/bible-verse-on-iphone-lock-screen/")),
     faq_h2="Domande",
     faq=[
         ("Qual è il miglior widget di versetti biblici per iPhone?",

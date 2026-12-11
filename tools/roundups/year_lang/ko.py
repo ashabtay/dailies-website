@@ -67,31 +67,31 @@ PAGE = dict(
       <section id="daily-quote">
         <h2>Daily Quote</h2>
         <p>이 목록에서 가장 단순한 아이디어로, Ultabit이 만들었고 2012년부터 App Store에 있었어요. 직접 고른 오늘의 글귀 하나를 보여 주고, 읽으러 오라고 알려 주며, 더 읽고 싶을 때 둘러볼 수 있는 모음이 있어요. iPhone, iPad, Apple Watch에서 영어로 실행되고, 광고와 함께 무료로 쓸 수 있어요. 유료 추가 기능이 독특한데, 요청하면 Siri가 글귀를 소리 내어 읽어 줘요. 페이지에 있는 최신 버전의 날짜는 2024년 5월 31일이에요.</p>
-        <p><strong>이런 분께 좋아요:</strong> 매일 아침 좋은 한 줄을 받고, 설정할 것은 아무것도 없기를 원하는 사람. <a href="/ko/compare/dailies-vs-daily-quote/">Dailies vs Daily Quote</a>는 모두를 위한 글귀 하나와 나만의 주제의 차이에 관한 글이에요.</p>
+        <p><strong>이런 분께 좋아요:</strong> 매일 아침 좋은 한 줄을 받고, 설정할 것은 아무것도 없기를 원하는 사람.</p>
       </section>
 
       <section id="motivational-quotes-daily">
         <h2>Motivational Quotes Daily</h2>
         <p>Sumit Kataria의 앱은 맨 앞에 글귀를 둔 웰빙 선반 전체예요. 매일 글귀 알림과 글귀 위젯 옆에 동기 부여 연설과 영상, 확언, 수면 사운드, 명상, 습관 트래커, 집중 타이머가 있어요. iPhone, iPad, Apple Watch, Android에서 영어로 실행돼요.</p>
-        <p><strong>이런 분께 좋아요:</strong> 글귀, 수면, 집중을 앱 하나로 해결하고 싶은 사람. <a href="/ko/compare/dailies-vs-motivational-quotes-daily/">Dailies vs Motivational Quotes Daily</a>에서 도구 상자와 도구 하나를 비교해요.</p>
+        <p><strong>이런 분께 좋아요:</strong> 글귀, 수면, 집중을 앱 하나로 해결하고 싶은 사람.</p>
       </section>
 
       <section id="i-am">
         <h2>I am</h2>
         <p>역시 Monkey Taps가 만든, 세계 최대의 확언 앱이에요. 다른 사람의 문장 대신, 나에 대한 1인칭 문장을 건네고 되뇌게 해요. 나는 충분하다, 나는 어려운 일을 해낸다 같은 문장이에요. 이 문장들은 하루 동안 알림으로 도착하고 홈 화면과 잠금 화면 위젯에 머물며, Mac에서도 실행돼요.</p>
-        <p><strong>이런 분께 좋아요:</strong> 확언이 바로 원하는 연습인 사람. 힘든 날에는 강한 확언을 입에 올리기 어렵다고 느끼는 사람도 있어요. <a href="/ko/compare/dailies-vs-i-am/">Dailies vs I am</a>은 그 차이에 관한 글이에요.</p>
+        <p><strong>이런 분께 좋아요:</strong> 확언이 바로 원하는 연습인 사람. 힘든 날에는 강한 확언을 입에 올리기 어렵다고 느끼는 사람도 있어요.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>한 가지 반전이 있는 확언 앱이에요. 확언을 내 목소리로 음악 위에 녹음하고 다시 들어요. 한 번의 눈길이 아니라 헤드폰을 끼고 몇 분을 보내는 세션이고, 마음챙김 시간을 Apple 건강 앱에 기록해요.</p>
-        <p><strong>이런 분께 좋아요:</strong> 매일 시간을 내서 들을 사람. <a href="/ko/compare/dailies-vs-thinkup/">Dailies vs ThinkUp</a>에서 각 앱이 얼마나 수고를 요구하는지 비교해요.</p>
+        <p><strong>이런 분께 좋아요:</strong> 매일 시간을 내서 들을 사람.</p>
       </section>
 
       <section id="motivate">
         <h2>Motivate</h2>
         <p>글이 아니라 영상과 오디오예요. 연설과 동기 부여 강연이 재생목록으로 정리되어 있고, 매일 새 콘텐츠가 올라와요. 운동 전에 좋은 연설이 해 주는 일을 이 목록의 다른 앱은 따라 하지 못하고, 이 목록에서 시간을 가장 많이 요구하는 앱도 이 앱이에요.</p>
-        <p><strong>이런 분께 좋아요:</strong> 목소리에 마음이 움직이고, 몇 분의 시간과 헤드폰이 있는 사람. <a href="/ko/compare/dailies-vs-motivate/">Dailies vs Motivate</a>는 보는 것과 한 번 눈길 주는 것의 차이에 관한 글이에요.</p>
+        <p><strong>이런 분께 좋아요:</strong> 목소리에 마음이 움직이고, 몇 분의 시간과 헤드폰이 있는 사람.</p>
       </section>
 
       <section id="every-day">

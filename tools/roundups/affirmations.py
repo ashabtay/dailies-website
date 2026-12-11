@@ -62,25 +62,25 @@ PAGES["en"] = dict(
       <section id="i-am">
         <h2>I am</h2>
         <p>The biggest affirmation app there is, made by Monkey Taps, with 742,000 ratings. It hands you a sentence about yourself, in the first person, to read or say: I am enough, I can handle hard things. The lines come by category, on Home Screen and Lock Screen widgets and in reminders spread through the day. It runs on more devices than anything else here and speaks fourteen languages.</p>
-        <p><strong>Best for:</strong> the safe, well-reviewed choice for an affirmation habit that lives on your phone. <a href="/compare/dailies-vs-i-am/">Dailies vs I am</a> is about the difference between an affirmation and a quote.</p>
+        <p><strong>Best for:</strong> the safe, well-reviewed choice for an affirmation habit that lives on your phone.</p>
       </section>
 
       <section id="mantra">
         <h2>Mantra</h2>
         <p>Made by Broftware House: more than a thousand &ldquo;I am&rdquo; affirmations in over thirty categories, and the parts of a practice around them. You can write your own and keep collections, record your voice and play it on repeat, follow manifestation and guided affirmation sessions with ambient sound, and theme it all with hundreds of backgrounds, videos and fonts. Reminders come by day and at bedtime. It runs on iPhone, iPad and Apple Watch in ten languages; its listing describes no widget.</p>
-        <p><strong>Best for:</strong> people who want affirmations to be a practice rather than a glance. <a href="/compare/dailies-vs-mantra/">Dailies vs Mantra</a> goes into it.</p>
+        <p><strong>Best for:</strong> people who want affirmations to be a practice rather than a glance.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Precise Wellness&rsquo;s app turns affirmations into something you listen to. Pick them from an expert-approved list or write your own, record them in your own voice, set them over music and play them in a loop, ideally with headphones. It logs your practice to Apple Health as mindful minutes. The free version records up to three affirmations; Premium lifts the limit. English only, with no widget on its listing.</p>
-        <p><strong>Best for:</strong> people who will make a few minutes a day to listen. <a href="/compare/dailies-vs-thinkup/">Dailies vs ThinkUp</a> compares the effort each asks of you.</p>
+        <p><strong>Best for:</strong> people who will make a few minutes a day to listen.</p>
       </section>
 
       <section id="innertune">
         <h2>Innertune</h2>
         <p>Also built for listening, and for the background. It builds playlists for what you are working on, such as sleep, racing thoughts or self-doubt, read by a professional voice or your own, over beats for focus, relaxation or sleep, with a night mode for falling asleep to. Premium opens AI-personalized playlists, more voices and offline downloads. English only, and on Apple&rsquo;s side iPhone only.</p>
-        <p><strong>Best for:</strong> people who would rather hear affirmations than read them, while doing something else. <a href="/compare/dailies-vs-innertune/">Dailies vs Innertune</a> is about listening versus glancing.</p>
+        <p><strong>Best for:</strong> people who would rather hear affirmations than read them, while doing something else.</p>
       </section>
 
       <section id="dailies">
@@ -91,7 +91,7 @@ PAGES["en"] = dict(
 
       <section id="choose">
         <h2>How to choose</h2>
-        <p>Ask first whether you want to read or to listen. Reading fits into a glance at the Lock Screen while you wait for the kettle: I am, Mantra or Dailies. Listening takes minutes and headphones, and gives more back: ThinkUp or Innertune. Then ask whether saying &ldquo;I am confident&rdquo; helps or grates. If it grates, <a href="/blog/do-affirmations-work/">do affirmations work?</a> explains why that happens, and a quote may do the job better.</p>
+        <p>Ask first whether you want to read or to listen. Reading fits into a glance at the Lock Screen while you wait for the kettle: I am, Mantra or Dailies. Listening takes minutes and headphones, and gives more back: ThinkUp or Innertune. Then ask whether saying &ldquo;I am confident&rdquo; helps or grates. If it grates, a quote may do the job better.</p>
         <p>All five are free to try. Installing two for a fortnight and keeping the one you still use is a perfectly good way to decide.</p>
       </section>""",
     faq_h2="Questions",
@@ -105,7 +105,7 @@ PAGES["en"] = dict(
         ("Is there a free affirmation app?",
          "All five are free to download, each with a paid tier. ThinkUp&rsquo;s free version records up to three affirmations. Dailies has no ads at any tier, free or paid."),
         ("Do affirmations actually work?",
-         "They work best when you believe them. Research by Joanne Wood found that strong positive statements can backfire for people who feel low, so modest, specific lines tend to help more than big claims. <a href=\"/blog/do-affirmations-work/\">Do affirmations work?</a> goes through the evidence."),
+         "They work best when you believe them. Research by Joanne Wood found that strong positive statements can backfire for people who feel low, so modest, specific lines tend to help more than big claims."),
     ],
     sources="""      <section id="sources">
         <h2>Sources</h2>
@@ -134,9 +134,7 @@ def _toc(short, glance, choose, faq):
 
 
 def _links(c):
-    return dict(iam=u(c, "/compare/dailies-vs-i-am/"), mantra=u(c, "/compare/dailies-vs-mantra/"),
-                thinkup=u(c, "/compare/dailies-vs-thinkup/"), innertune=u(c, "/compare/dailies-vs-innertune/"),
-                guide=u(c, "/guides/affirmations-on-iphone-lock-screen/"), blog=u(c, "/blog/do-affirmations-work/"))
+    return dict(guide=u(c, "/guides/affirmations-on-iphone-lock-screen/"))
 
 
 def _srcs(c):
@@ -189,25 +187,25 @@ _page(c, dict(
       <section id="i-am">
         <h2>I am</h2>
         <p>La app de afirmaciones más grande que hay, hecha por Monkey Taps, con 742 mil calificaciones. Te da una oración sobre ti, en primera persona, para leerla o decirla: Soy suficiente, Puedo con lo difícil. Las frases llegan por categoría, en widgets de la pantalla de inicio y de la pantalla de bloqueo y en recordatorios repartidos durante el día. Funciona en más dispositivos que cualquier otra de esta lista y habla catorce idiomas.</p>
-        <p><strong>Ideal para:</strong> la opción segura y bien calificada para un hábito de afirmaciones que vive en tu celular. <a href="%(iam)s">Dailies vs I am</a> trata de la diferencia entre una afirmación y una frase.</p>
+        <p><strong>Ideal para:</strong> la opción segura y bien calificada para un hábito de afirmaciones que vive en tu celular.</p>
       </section>
 
       <section id="mantra">
         <h2>Mantra</h2>
         <p>Hecha por Broftware House: más de mil afirmaciones de &laquo;yo soy&raquo; en más de treinta categorías, y todo lo que rodea a una práctica. Puedes escribir las tuyas y armar colecciones, grabar tu voz y escucharla en bucle, seguir sesiones de manifestación y de afirmaciones guiadas con sonido ambiental, y darle estilo con cientos de fondos, videos y tipografías. Los recordatorios llegan de día y antes de dormir. Funciona en iPhone, iPad y Apple Watch, en diez idiomas; su ficha no describe ningún widget.</p>
-        <p><strong>Ideal para:</strong> quien quiere que las afirmaciones sean una práctica y no un vistazo. <a href="%(mantra)s">Dailies vs Mantra</a> entra en eso.</p>
+        <p><strong>Ideal para:</strong> quien quiere que las afirmaciones sean una práctica y no un vistazo.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>La app de Precise Wellness convierte las afirmaciones en algo que escuchas. Las eliges de una lista aprobada por expertos o escribes las tuyas, las grabas con tu propia voz, les pones música y las reproduces en bucle, de preferencia con audífonos. Registra tu práctica en Apple Health como minutos de atención plena. La versión gratis graba hasta tres afirmaciones; Premium quita el límite. Solo en inglés y sin widget en su ficha.</p>
-        <p><strong>Ideal para:</strong> quienes van a hacerse unos minutos al día para escuchar. <a href="%(thinkup)s">Dailies vs ThinkUp</a> compara el esfuerzo que te pide cada una.</p>
+        <p><strong>Ideal para:</strong> quienes van a hacerse unos minutos al día para escuchar.</p>
       </section>
 
       <section id="innertune">
         <h2>Innertune</h2>
         <p>También hecha para escuchar, y para el fondo. Arma listas para lo que estás trabajando, como el sueño, los pensamientos acelerados o las dudas sobre ti, leídas por una voz profesional o por la tuya, sobre ritmos para concentrarte, relajarte o dormir, con un modo nocturno para escucharlas al dormir. Premium abre listas personalizadas con IA, más voces y descargas sin conexión. Solo en inglés y, en Apple, solo para iPhone.</p>
-        <p><strong>Ideal para:</strong> quien prefiere oír las afirmaciones a leerlas, mientras hace otra cosa. <a href="%(innertune)s">Dailies vs Innertune</a> trata de escuchar frente a echar un vistazo.</p>
+        <p><strong>Ideal para:</strong> quien prefiere oír las afirmaciones a leerlas, mientras hace otra cosa.</p>
       </section>
 
       <section id="dailies">
@@ -218,7 +216,7 @@ _page(c, dict(
 
       <section id="choose">
         <h2>Cómo elegir</h2>
-        <p>Pregúntate primero si quieres leer o escuchar. Leer cabe en un vistazo a la pantalla de bloqueo mientras esperas que hierva el agua: I am, Mantra o Dailies. Escuchar lleva minutos y audífonos, y te devuelve más: ThinkUp o Innertune. Luego pregúntate si decir &laquo;tengo confianza en mí&raquo; te ayuda o te choca. Si te choca, <a href="%(blog)s">¿Funcionan las afirmaciones?</a> explica por qué pasa, y quizá una frase haga mejor el trabajo.</p>
+        <p>Pregúntate primero si quieres leer o escuchar. Leer cabe en un vistazo a la pantalla de bloqueo mientras esperas que hierva el agua: I am, Mantra o Dailies. Escuchar lleva minutos y audífonos, y te devuelve más: ThinkUp o Innertune. Luego pregúntate si decir &laquo;tengo confianza en mí&raquo; te ayuda o te choca. Si te choca, quizá una frase haga mejor el trabajo.</p>
         <p>Las cinco se pueden probar gratis. Instalar dos durante dos semanas y quedarte con la que sigues usando es una muy buena forma de decidir.</p>
       </section>""" % _links(c),
     faq_h2="Preguntas",
@@ -232,7 +230,7 @@ _page(c, dict(
         ("¿Hay una app de afirmaciones gratis?",
          "Las cinco se descargan gratis, cada una con un nivel de pago. La versión gratis de ThinkUp graba hasta tres afirmaciones. Dailies no tiene anuncios en ningún nivel, gratis o de pago."),
         ("¿De verdad funcionan las afirmaciones?",
-         "Funcionan mejor cuando te las crees. Un estudio de Joanne Wood encontró que las afirmaciones positivas muy fuertes pueden salir al revés en personas que se sienten mal, así que las frases modestas y concretas suelen ayudar más que las grandes promesas. <a href=\"%s\">¿Funcionan las afirmaciones?</a> repasa la evidencia." % u(c, "/blog/do-affirmations-work/")),
+         "Funcionan mejor cuando te las crees. Un estudio de Joanne Wood encontró que las afirmaciones positivas muy fuertes pueden salir al revés en personas que se sienten mal, así que las frases modestas y concretas suelen ayudar más que las grandes promesas."),
     ],
     sources=_sources("Fuentes",
         "Las calificaciones, el número de calificaciones, los dispositivos, los idiomas y las funciones se leyeron en la ficha de cada app en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026: %s, %s, %s y %s. El widget de I am para la pantalla de bloqueo se describe a partir de %s, y la presencia de cada app en Google Play se revisó el mismo día. Las cuatro páginas de comparación enlazadas arriba tienen los precios de cada app con la fecha en que se leyeron. Dailies se describe a partir de la versión publicada, con palabras y no con cifras. Las mejores apps de frases motivadoras tienen <a href=\"%s\">su propia comparativa</a>, y hay más comparaciones en la <a href=\"%s\">página de comparativas</a>." % (
@@ -287,25 +285,25 @@ _page(c, dict(
       <section id="i-am">
         <h2>I am</h2>
         <p>O maior app de afirmações que existe, feito pela Monkey Taps, com 742 mil avaliações. Ele te dá uma frase sobre você, em primeira pessoa, para ler ou dizer: <em>Eu sou suficiente. Eu dou conta de coisas difíceis.</em> As frases chegam por categoria, em widgets da Tela de Início e da Tela Bloqueada e em lembretes espalhados pelo dia. Roda em mais aparelhos do que qualquer outro desta lista e fala catorze idiomas.</p>
-        <p><strong>Melhor para:</strong> a escolha segura e bem avaliada para um hábito de afirmações que mora no seu celular. <a href="%(iam)s">Dailies vs I am</a> fala da diferença entre uma afirmação e uma frase.</p>
+        <p><strong>Melhor para:</strong> a escolha segura e bem avaliada para um hábito de afirmações que mora no seu celular.</p>
       </section>
 
       <section id="mantra">
         <h2>Mantra</h2>
         <p>Feito pela Broftware House: mais de mil afirmações de &ldquo;eu sou&rdquo; em mais de trinta categorias, e tudo o que envolve uma prática. Dá para escrever as suas e montar coleções, gravar a sua voz e ouvir em repetição, seguir sessões de manifestação e de afirmações guiadas com som ambiente, e dar o seu estilo com centenas de fundos, vídeos e fontes. Os lembretes chegam durante o dia e na hora de dormir. Roda no iPhone, iPad e Apple Watch, em dez idiomas; a página dele não descreve nenhum widget.</p>
-        <p><strong>Melhor para:</strong> quem quer que as afirmações sejam uma prática, e não uma olhada rápida. <a href="%(mantra)s">Dailies vs Mantra</a> entra nisso.</p>
+        <p><strong>Melhor para:</strong> quem quer que as afirmações sejam uma prática, e não uma olhada rápida.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>O app da Precise Wellness transforma afirmações em algo que você escuta. Você escolhe numa lista aprovada por especialistas ou escreve as suas, grava com a sua própria voz, coloca música e toca em repetição, de preferência com fones de ouvido. Ele registra a sua prática no app Saúde como minutos de mindfulness. A versão gratuita grava até três afirmações; o Premium tira o limite. Só em inglês, e sem widget na página dele.</p>
-        <p><strong>Melhor para:</strong> quem vai reservar alguns minutos por dia para escutar. <a href="%(thinkup)s">Dailies vs ThinkUp</a> compara o esforço que cada um pede.</p>
+        <p><strong>Melhor para:</strong> quem vai reservar alguns minutos por dia para escutar.</p>
       </section>
 
       <section id="innertune">
         <h2>Innertune</h2>
         <p>Também feito para escutar, e para tocar ao fundo. Ele monta playlists para o que você está trabalhando, como sono, pensamentos acelerados ou insegurança, lidas por uma voz profissional ou pela sua, sobre batidas para foco, relaxamento ou sono, com um modo noturno para ouvir na hora de dormir. O Premium libera playlists personalizadas por IA, mais vozes e downloads offline. Só em inglês e, na Apple, só para iPhone.</p>
-        <p><strong>Melhor para:</strong> quem prefere ouvir as afirmações a ler, enquanto faz outra coisa. <a href="%(innertune)s">Dailies vs Innertune</a> fala de escutar versus dar uma olhada.</p>
+        <p><strong>Melhor para:</strong> quem prefere ouvir as afirmações a ler, enquanto faz outra coisa.</p>
       </section>
 
       <section id="dailies">
@@ -316,7 +314,7 @@ _page(c, dict(
 
       <section id="choose">
         <h2>Como escolher</h2>
-        <p>Pergunte primeiro se você quer ler ou escutar. Ler cabe numa olhada para a Tela Bloqueada enquanto a água ferve: I am, Mantra ou Dailies. Escutar leva minutos e fones de ouvido, e devolve mais: ThinkUp ou Innertune. Depois pergunte se dizer &ldquo;eu tenho confiança em mim&rdquo; ajuda ou incomoda. Se incomoda, <a href="%(blog)s">Afirmações funcionam?</a> explica por que isso acontece, e talvez uma frase faça melhor esse papel.</p>
+        <p>Pergunte primeiro se você quer ler ou escutar. Ler cabe numa olhada para a Tela Bloqueada enquanto a água ferve: I am, Mantra ou Dailies. Escutar leva minutos e fones de ouvido, e devolve mais: ThinkUp ou Innertune. Depois pergunte se dizer &ldquo;eu tenho confiança em mim&rdquo; ajuda ou incomoda. Se incomoda, talvez uma frase faça melhor esse papel.</p>
         <p>Dá para experimentar os cinco de graça. Instalar dois por duas semanas e ficar com o que você ainda usa é um jeito perfeitamente bom de decidir.</p>
       </section>""" % _links(c),
     faq_h2="Perguntas",
@@ -330,7 +328,7 @@ _page(c, dict(
         ("Existe um app de afirmações gratuito?",
          "Os cinco são gratuitos para baixar, cada um com um plano pago. A versão gratuita do ThinkUp grava até três afirmações. O Dailies não tem anúncios em nenhum plano, gratuito ou pago."),
         ("Afirmações funcionam mesmo?",
-         "Funcionam melhor quando você acredita nelas. Uma pesquisa de Joanne Wood mostrou que afirmações positivas muito fortes podem ter o efeito contrário em quem está se sentindo mal, então frases modestas e concretas costumam ajudar mais do que grandes promessas. <a href=\"%s\">Afirmações funcionam?</a> passa pelas evidências." % u(c, "/blog/do-affirmations-work/")),
+         "Funcionam melhor quando você acredita nelas. Uma pesquisa de Joanne Wood mostrou que afirmações positivas muito fortes podem ter o efeito contrário em quem está se sentindo mal, então frases modestas e concretas costumam ajudar mais do que grandes promessas."),
     ],
     sources=_sources("Fontes",
         "Notas, número de avaliações, aparelhos, idiomas e recursos foram lidos na página de cada app na App Store dos Estados Unidos em 3 de dezembro de 2026: %s, %s, %s e %s. O widget do I am para a Tela Bloqueada é descrito a partir do %s, e a presença de cada app no Google Play foi conferida no mesmo dia. As quatro páginas de comparação acima trazem os preços de cada app com a data em que foram lidos. O Dailies é descrito a partir da versão publicada, com palavras e não com números. Os melhores apps de frases motivacionais têm <a href=\"%s\">uma comparação só deles</a>, e há mais comparações na <a href=\"%s\">página de comparações</a>." % (
@@ -385,25 +383,25 @@ _page(c, dict(
       <section id="i-am">
         <h2>I am</h2>
         <p>Die größte Affirmations-App überhaupt, von Monkey Taps, mit 742.000 Bewertungen. Sie gibt dir einen Satz über dich selbst, in der Ich-Form, zum Lesen oder Sagen: Ich bin genug, ich schaffe auch Schweres. Die Sätze kommen nach Kategorien, in Widgets für Home-Bildschirm und Sperrbildschirm und in Erinnerungen über den Tag verteilt. Sie läuft auf mehr Geräten als jede andere hier und spricht vierzehn Sprachen.</p>
-        <p><strong>Am besten für:</strong> die sichere, gut bewertete Wahl für eine Affirmations-Gewohnheit auf dem Handy. Um den Unterschied zwischen einer Affirmation und einem Zitat geht es in <a href="%(iam)s">Dailies vs I am</a>.</p>
+        <p><strong>Am besten für:</strong> die sichere, gut bewertete Wahl für eine Affirmations-Gewohnheit auf dem Handy.</p>
       </section>
 
       <section id="mantra">
         <h2>Mantra</h2>
         <p>Von Broftware House: mehr als tausend „Ich bin“-Affirmationen in über dreißig Kategorien, und alles, was zu einer Übung dazugehört. Du kannst eigene schreiben und Sammlungen anlegen, deine Stimme aufnehmen und in Schleife hören, Manifestations- und geführten Affirmations-Sitzungen mit Umgebungsklängen folgen und alles mit Hunderten Hintergründen, Videos und Schriften gestalten. Erinnerungen kommen tagsüber und vor dem Schlafen. Sie läuft auf iPhone, iPad und Apple Watch, in zehn Sprachen; ihr Eintrag beschreibt kein Widget.</p>
-        <p><strong>Am besten für:</strong> alle, für die Affirmationen eine Übung sein sollen und kein flüchtiger Blick. <a href="%(mantra)s">Dailies vs Mantra</a> geht darauf ein.</p>
+        <p><strong>Am besten für:</strong> alle, für die Affirmationen eine Übung sein sollen und kein flüchtiger Blick.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Die App von Precise Wellness macht Affirmationen zu etwas, das du hörst. Du wählst sie aus einer von Fachleuten geprüften Liste oder schreibst eigene, nimmst sie mit deiner eigenen Stimme auf, legst Musik darunter und spielst sie in Schleife ab, am besten mit Kopfhörern. Deine Übung landet als Achtsamkeitsminuten in Apple Health. Die kostenlose Version nimmt bis zu drei Affirmationen auf; Premium hebt die Grenze auf. Nur auf Englisch und ohne Widget in ihrem Eintrag.</p>
-        <p><strong>Am besten für:</strong> alle, die sich jeden Tag ein paar Minuten zum Zuhören nehmen. <a href="%(thinkup)s">Dailies vs ThinkUp</a> vergleicht, wie viel Aufwand jede von dir verlangt.</p>
+        <p><strong>Am besten für:</strong> alle, die sich jeden Tag ein paar Minuten zum Zuhören nehmen.</p>
       </section>
 
       <section id="innertune">
         <h2>Innertune</h2>
         <p>Ebenfalls zum Hören gemacht, und für den Hintergrund. Die App stellt Playlists für das zusammen, woran du gerade arbeitest, etwa Schlaf, kreisende Gedanken oder Selbstzweifel, gesprochen von einer professionellen Stimme oder deiner eigenen, über Beats für Konzentration, Entspannung oder Schlaf, mit einem Nachtmodus zum Einschlafen. Premium schaltet KI-personalisierte Playlists, mehr Stimmen und Offline-Downloads frei. Nur auf Englisch und bei Apple nur fürs iPhone.</p>
-        <p><strong>Am besten für:</strong> alle, die Affirmationen lieber hören als lesen, während sie etwas anderes tun. Um Zuhören gegen Hinschauen geht es in <a href="%(innertune)s">Dailies vs Innertune</a>.</p>
+        <p><strong>Am besten für:</strong> alle, die Affirmationen lieber hören als lesen, während sie etwas anderes tun.</p>
       </section>
 
       <section id="dailies">
@@ -414,7 +412,7 @@ _page(c, dict(
 
       <section id="choose">
         <h2>Wie du wählst</h2>
-        <p>Frag dich zuerst, ob du lesen oder hören willst. Lesen passt in einen Blick auf den Sperrbildschirm, während das Wasser kocht: I am, Mantra oder Dailies. Hören braucht Minuten und Kopfhörer und gibt dafür mehr zurück: ThinkUp oder Innertune. Dann frag dich, ob „Ich bin selbstbewusst“ dir hilft oder dich stört. Wenn es stört, erklärt <a href="%(blog)s">Funktionieren Affirmationen?</a>, warum das passiert, und vielleicht macht ein Zitat den Job besser.</p>
+        <p>Frag dich zuerst, ob du lesen oder hören willst. Lesen passt in einen Blick auf den Sperrbildschirm, während das Wasser kocht: I am, Mantra oder Dailies. Hören braucht Minuten und Kopfhörer und gibt dafür mehr zurück: ThinkUp oder Innertune. Dann frag dich, ob „Ich bin selbstbewusst“ dir hilft oder dich stört. Wenn es stört, macht vielleicht ein Zitat den Job besser.</p>
         <p>Alle fünf kannst du kostenlos ausprobieren. Zwei für vierzehn Tage zu installieren und die zu behalten, die du dann noch nutzt, ist eine völlig gute Art, dich zu entscheiden.</p>
       </section>""" % _links(c),
     faq_h2="Fragen",
@@ -428,7 +426,7 @@ _page(c, dict(
         ("Gibt es eine kostenlose Affirmations-App?",
          "Alle fünf lassen sich kostenlos laden, jede mit einer Bezahlstufe. Die kostenlose Version von ThinkUp nimmt bis zu drei Affirmationen auf. Dailies hat in keiner Stufe Werbung, ob kostenlos oder bezahlt."),
         ("Funktionieren Affirmationen wirklich?",
-         "Am besten, wenn du sie glaubst. Forschung von Joanne Wood hat gezeigt, dass starke positive Sätze bei Menschen, denen es schlecht geht, nach hinten losgehen können, darum helfen bescheidene, konkrete Sätze oft mehr als große Behauptungen. <a href=\"%s\">Funktionieren Affirmationen?</a> geht die Belege durch." % u(c, "/blog/do-affirmations-work/")),
+         "Am besten, wenn du sie glaubst. Forschung von Joanne Wood hat gezeigt, dass starke positive Sätze bei Menschen, denen es schlecht geht, nach hinten losgehen können, darum helfen bescheidene, konkrete Sätze oft mehr als große Behauptungen."),
     ],
     sources=_sources("Quellen",
         "Bewertungen, Zahl der Bewertungen, Geräte, Sprachen und Funktionen stammen aus dem Eintrag jeder App im US-App-Store vom 3. Dezember 2026: %s, %s, %s und %s. Das Sperrbildschirm-Widget von I am ist nach %s beschrieben, und die Präsenz jeder App bei Google Play wurde am selben Tag geprüft. Die vier oben verlinkten Vergleichsseiten nennen die Preise jeder App mit dem Datum, an dem sie abgelesen wurden. Dailies wird anhand der aktuellen Version beschrieben, in Worten statt in Zahlen. Die besten Apps für Motivationszitate haben <a href=\"%s\">einen eigenen Vergleich</a>, und weitere Vergleiche stehen auf der <a href=\"%s\">Vergleichsseite</a>." % (
@@ -483,25 +481,25 @@ _page(c, dict(
       <section id="i-am">
         <h2>I am</h2>
         <p>L’app di affermazioni più grande che ci sia, fatta da Monkey Taps, con 742 mila valutazioni. Ti dà una frase su di te, in prima persona, da leggere o da dire: valgo abbastanza, so affrontare le cose difficili. Le frasi arrivano per categoria, nei widget della schermata Home e della schermata di blocco e in promemoria distribuiti durante la giornata. Funziona su più dispositivi di qualsiasi altra in questa lista e parla quattordici lingue.</p>
-        <p><strong>Ideale per:</strong> la scelta sicura e ben valutata per un’abitudine di affermazioni che vive sul telefono. <a href="%(iam)s">Dailies vs I am</a> parla della differenza tra un’affermazione e una frase.</p>
+        <p><strong>Ideale per:</strong> la scelta sicura e ben valutata per un’abitudine di affermazioni che vive sul telefono.</p>
       </section>
 
       <section id="mantra">
         <h2>Mantra</h2>
         <p>Fatta da Broftware House: più di mille affermazioni &laquo;io sono&raquo; in oltre trenta categorie, e tutto quello che serve a una pratica. Puoi scriverne di tue e creare raccolte, registrare la tua voce e riascoltarla in loop, seguire sessioni di manifestazione e di affermazioni guidate con suoni ambientali, e personalizzare tutto con centinaia di sfondi, video e caratteri. I promemoria arrivano di giorno e prima di dormire. Funziona su iPhone, iPad e Apple Watch, in dieci lingue; la sua scheda non descrive nessun widget.</p>
-        <p><strong>Ideale per:</strong> chi vuole che le affermazioni siano una pratica e non un’occhiata. <a href="%(mantra)s">Dailies vs Mantra</a> ne parla.</p>
+        <p><strong>Ideale per:</strong> chi vuole che le affermazioni siano una pratica e non un’occhiata.</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>L’app di Precise Wellness trasforma le affermazioni in qualcosa da ascoltare. Le scegli da un elenco approvato da esperti o scrivi le tue, le registri con la tua voce, ci metti sotto la musica e le riproduci in loop, meglio se con le cuffie. Registra la tua pratica in Salute come minuti di consapevolezza. La versione gratuita registra fino a tre affermazioni; Premium toglie il limite. Solo in inglese, e nessun widget nella sua scheda.</p>
-        <p><strong>Ideale per:</strong> chi si prende qualche minuto al giorno per ascoltare. <a href="%(thinkup)s">Dailies vs ThinkUp</a> confronta l’impegno che ti chiede ognuna.</p>
+        <p><strong>Ideale per:</strong> chi si prende qualche minuto al giorno per ascoltare.</p>
       </section>
 
       <section id="innertune">
         <h2>Innertune</h2>
         <p>Anche questa è fatta per ascoltare, e per il sottofondo. Crea playlist per ciò su cui stai lavorando, come il sonno, i pensieri che corrono o i dubbi su di te, lette da una voce professionale o dalla tua, sopra basi per concentrarti, rilassarti o dormire, con una modalità notte da ascoltare mentre ti addormenti. Premium sblocca playlist personalizzate con l’IA, più voci e download offline. Solo in inglese e, su Apple, solo per iPhone.</p>
-        <p><strong>Ideale per:</strong> chi preferisce sentire le affermazioni piuttosto che leggerle, mentre fa altro. <a href="%(innertune)s">Dailies vs Innertune</a> parla di ascoltare contro dare un’occhiata.</p>
+        <p><strong>Ideale per:</strong> chi preferisce sentire le affermazioni piuttosto che leggerle, mentre fa altro.</p>
       </section>
 
       <section id="dailies">
@@ -512,7 +510,7 @@ _page(c, dict(
 
       <section id="choose">
         <h2>Come scegliere</h2>
-        <p>Chiediti prima se vuoi leggere o ascoltare. Leggere sta in un’occhiata alla schermata di blocco mentre aspetti che salga il caffè: I am, Mantra o Dailies. Ascoltare richiede minuti e cuffie, e restituisce di più: ThinkUp o Innertune. Poi chiediti se dire &laquo;ho fiducia in me&raquo; ti aiuta o ti stona. Se ti stona, <a href="%(blog)s">Le affermazioni funzionano?</a> spiega perché succede, e forse una frase fa meglio il lavoro.</p>
+        <p>Chiediti prima se vuoi leggere o ascoltare. Leggere sta in un’occhiata alla schermata di blocco mentre aspetti che salga il caffè: I am, Mantra o Dailies. Ascoltare richiede minuti e cuffie, e restituisce di più: ThinkUp o Innertune. Poi chiediti se dire &laquo;ho fiducia in me&raquo; ti aiuta o ti stona. Se ti stona, forse una frase fa meglio il lavoro.</p>
         <p>Tutte e cinque si possono provare gratis. Installarne due per un paio di settimane e tenere quella che usi ancora è un ottimo modo per decidere.</p>
       </section>""" % _links(c),
     faq_h2="Domande",
@@ -526,7 +524,7 @@ _page(c, dict(
         ("Esiste un’app di affermazioni gratuita?",
          "Tutte e cinque si scaricano gratis, ognuna con un livello a pagamento. La versione gratuita di ThinkUp registra fino a tre affermazioni. Dailies non ha pubblicità a nessun livello, gratuito o a pagamento."),
         ("Le affermazioni funzionano davvero?",
-         "Funzionano meglio quando ci credi. Una ricerca di Joanne Wood ha trovato che le frasi positive molto forti possono avere l’effetto opposto su chi si sente giù, quindi frasi modeste e concrete di solito aiutano più delle grandi promesse. <a href=\"%s\">Le affermazioni funzionano?</a> ripercorre le prove." % u(c, "/blog/do-affirmations-work/")),
+         "Funzionano meglio quando ci credi. Una ricerca di Joanne Wood ha trovato che le frasi positive molto forti possono avere l’effetto opposto su chi si sente giù, quindi frasi modeste e concrete di solito aiutano più delle grandi promesse."),
     ],
     sources=_sources("Fonti",
         "Valutazioni, numero di valutazioni, dispositivi, lingue e funzioni sono stati letti dalla scheda di ogni app sull’App Store statunitense il 3 dicembre 2026: %s, %s, %s e %s. Il widget di I am per la schermata di blocco è descritto dalla %s, e la presenza di ogni app su Google Play è stata verificata lo stesso giorno. Le quattro pagine di confronto linkate sopra riportano i prezzi di ogni app con la data in cui sono stati letti. Dailies è descritta dalla versione attuale, a parole e non con le cifre. Le migliori app di frasi motivazionali hanno <a href=\"%s\">un confronto tutto loro</a>, e altri confronti sono nella <a href=\"%s\">pagina dei confronti</a>." % (
@@ -581,25 +579,25 @@ _page(c, dict(
       <section id="i-am">
         <h2>I am</h2>
         <p>Monkey Taps が作る、いちばん大きなアファメーションアプリで、評価は74.2万件です。誰かほかの人の一文ではなく、自分についての一文を、一人称で、読んだり口にしたりするためにくれます。たとえば「私はこのままで十分」「難しいことにも向き合える」。言葉はカテゴリごとに届き、ホーム画面とロック画面のウィジェットや、1日に散らばったリマインダーに表示されます。この中でいちばん多くのデバイスで動き、14の言語に対応しています。</p>
-        <p><strong>向いている人：</strong>スマートフォンの中でアファメーションの習慣を続けたい人にとって、安心できる評価の高い選択です。<a href="%(iam)s">Dailies vs I am</a> は、アファメーションと名言の違いについてのページです。</p>
+        <p><strong>向いている人：</strong>スマートフォンの中でアファメーションの習慣を続けたい人にとって、安心できる評価の高い選択です。</p>
       </section>
 
       <section id="mantra">
         <h2>Mantra</h2>
         <p>Broftware House が作るアプリです。30を超えるカテゴリに、1000を超える「私は」のアファメーションがあり、練習のための機能もそろっています。自分で書いてコレクションにまとめる、声を録音してくり返し聴く、環境音つきのマニフェステーションやガイドつきアファメーションのセッションに沿う、数百の背景や動画、フォントで見た目を整える、といったことができます。リマインダーは日中と寝る前に届きます。iPhone、iPad、Apple Watch で、10の言語で使えます。ページにはウィジェットの記載がありません。</p>
-        <p><strong>向いている人：</strong>アファメーションを、ちらりと見るものではなく練習にしたい人。<a href="%(mantra)s">Dailies vs Mantra</a> で詳しく比べています。</p>
+        <p><strong>向いている人：</strong>アファメーションを、ちらりと見るものではなく練習にしたい人。</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Precise Wellness のアプリで、アファメーションを聴くものに変えてくれます。専門家が選んだリストから選ぶか自分で書き、自分の声で録音して音楽をのせ、くり返し再生します。イヤホンを使うのがおすすめとされています。練習の時間は、ヘルスケアにマインドフルネスの時間として記録されます。無料版で録音できるのは3つまでで、Premium にすると上限がなくなります。英語のみで、ページにウィジェットの記載はありません。</p>
-        <p><strong>向いている人：</strong>毎日数分、聴く時間をとれる人。<a href="%(thinkup)s">Dailies vs ThinkUp</a> では、それぞれが求める手間を比べています。</p>
+        <p><strong>向いている人：</strong>毎日数分、聴く時間をとれる人。</p>
       </section>
 
       <section id="innertune">
         <h2>Innertune</h2>
         <p>こちらも聴くためのアプリで、流しっぱなしにする使い方が中心です。睡眠、止まらない考えごと、自分への疑いなど、取り組みたいことに合わせてプレイリストを作り、プロの声か自分の声で、集中やリラックス、睡眠のためのビートにのせて読み上げます。眠りにつくときのためのナイトモードもあります。Premium では、AI によるパーソナライズされたプレイリスト、より多くの声、オフラインでのダウンロードが使えます。英語のみで、Apple のデバイスでは iPhone だけに対応しています。</p>
-        <p><strong>向いている人：</strong>ほかのことをしながら、アファメーションを読むより聴きたい人。<a href="%(innertune)s">Dailies vs Innertune</a> は、聴くことと、ひと目見ることの違いについてのページです。</p>
+        <p><strong>向いている人：</strong>ほかのことをしながら、アファメーションを読むより聴きたい人。</p>
       </section>
 
       <section id="dailies">
@@ -610,7 +608,7 @@ _page(c, dict(
 
       <section id="choose">
         <h2>選び方</h2>
-        <p>まず、読みたいのか聴きたいのかを考えてみてください。読むなら、お湯が沸くのを待つあいだにロック画面をちらりと見るだけで足ります。I am、Mantra、Dailies のどれかです。聴くなら数分とイヤホンが必要ですが、そのぶん多くを返してくれます。ThinkUp か Innertune です。そのうえで、「私は自信がある」と言うことが助けになるのか、違和感があるのかを考えてみてください。違和感があるなら、<a href="%(blog)s">アファメーションは効果がある？</a> にその理由が書いてあります。名言のほうが合うかもしれません。</p>
+        <p>まず、読みたいのか聴きたいのかを考えてみてください。読むなら、お湯が沸くのを待つあいだにロック画面をちらりと見るだけで足ります。I am、Mantra、Dailies のどれかです。聴くなら数分とイヤホンが必要ですが、そのぶん多くを返してくれます。ThinkUp か Innertune です。そのうえで、「私は自信がある」と言うことが助けになるのか、違和感があるのかを考えてみてください。違和感があるなら、名言のほうが合うかもしれません。</p>
         <p>5つとも無料で試せます。2週間ほどふたつを入れておき、まだ使っているほうを残す。それで十分にいい決め方です。</p>
       </section>""" % _links(c),
     faq_h2="よくある質問",
@@ -624,7 +622,7 @@ _page(c, dict(
         ("無料のアファメーションアプリはありますか？",
          "5つとも無料でダウンロードでき、それぞれに有料プランがあります。ThinkUp の無料版で録音できるのは3つまでです。Dailies は無料でも有料でも、どのプランにも広告がありません。"),
         ("アファメーションは本当に効果がありますか？",
-         "信じられるときに、いちばんよく効きます。Joanne Wood の研究では、強い肯定の言葉は、気分が落ちている人には逆効果になりうることがわかりました。だから、大きな宣言より、控えめで具体的な一文のほうが助けになりやすいのです。<a href=\"%s\">アファメーションは効果がある？</a> で根拠をまとめています。" % u(c, "/blog/do-affirmations-work/")),
+         "信じられるときに、いちばんよく効きます。Joanne Wood の研究では、強い肯定の言葉は、気分が落ちている人には逆効果になりうることがわかりました。だから、大きな宣言より、控えめで具体的な一文のほうが助けになりやすいのです。"),
     ],
     sources=_sources("出典",
         "評価、評価の件数、対応デバイス、言語、機能は、2026年12月3日に各アプリの米国 App Store のページ（%s、%s、%s、%s）で確認しました。I am のロック画面ウィジェットは %s をもとに説明しており、各アプリが Google Play にあるかどうかも同じ日に確認しました。上でリンクした4つの比較ページには、各アプリの価格を確認した日付つきで載せています。Dailies は現行バージョンをもとに、数値ではなく言葉で説明しています。おすすめの名言アプリには <a href=\"%s\">別の比較ページ</a> があり、ほかの比較は <a href=\"%s\">比較ページ</a> にあります。" % (
@@ -679,25 +677,25 @@ _page(c, dict(
       <section id="i-am">
         <h2>I am</h2>
         <p>目前最大的肯定語 App，出自 Monkey Taps，有74.2萬則評分。它給你的是一句關於你自己、以第一人稱寫成的話，用來讀或說出口：我已經足夠，我能面對困難的事。句子依類別送來，出現在主畫面和鎖定畫面小工具上，也會分散在一天的提醒裡。它支援的裝置比這份清單上任何一個都多，並提供十四種語言。</p>
-        <p><strong>最適合：</strong>想在手機上養成肯定語習慣的人，這是穩當又評價高的選擇。<a href="%(iam)s">Dailies vs I am</a> 談的是肯定語和句子之間的差異。</p>
+        <p><strong>最適合：</strong>想在手機上養成肯定語習慣的人，這是穩當又評價高的選擇。</p>
       </section>
 
       <section id="mantra">
         <h2>Mantra</h2>
         <p>由 Broftware House 開發：超過三十個類別、一千多句「我是」的肯定語，以及一套練習需要的功能。你可以自己寫並整理成收藏、錄下自己的聲音重複播放、跟著有環境音的顯化與肯定語引導練習，還能用數百種背景、影片和字型調整外觀。提醒會在白天和睡前送達。支援 iPhone、iPad 和 Apple Watch，共十種語言；頁面上沒有說明任何小工具。</p>
-        <p><strong>最適合：</strong>希望肯定語是一種練習，而不只是看一眼的人。<a href="%(mantra)s">Dailies vs Mantra</a> 有更詳細的比較。</p>
+        <p><strong>最適合：</strong>希望肯定語是一種練習，而不只是看一眼的人。</p>
       </section>
 
       <section id="thinkup">
         <h2>ThinkUp</h2>
         <p>Precise Wellness 的這個 App，把肯定語變成用聽的。你可以從專家認可的清單裡挑，或自己寫，用自己的聲音錄下來，配上音樂，再循環播放，最好戴著耳機。練習時間會以正念分鐘數記錄到「健康」App。免費版最多錄三句肯定語；Premium 會取消上限。只有英文，頁面上也沒有小工具。</p>
-        <p><strong>最適合：</strong>每天願意花幾分鐘好好聽的人。<a href="%(thinkup)s">Dailies vs ThinkUp</a> 比較了兩者各要你付出多少力氣。</p>
+        <p><strong>最適合：</strong>每天願意花幾分鐘好好聽的人。</p>
       </section>
 
       <section id="innertune">
         <h2>Innertune</h2>
         <p>同樣是用聽的，而且適合放在背景。它會依你正在處理的事建立播放清單，例如睡眠、停不下來的念頭或自我懷疑，由專業人聲或你自己的聲音朗讀，配上專注、放鬆或睡眠用的節拍，還有入睡時用的夜間模式。Premium 開放 AI 個人化播放清單、更多人聲和離線下載。只有英文，在 Apple 裝置上只支援 iPhone。</p>
-        <p><strong>最適合：</strong>一邊做別的事，比起讀更想聽肯定語的人。<a href="%(innertune)s">Dailies vs Innertune</a> 談的是用聽的和看一眼的差別。</p>
+        <p><strong>最適合：</strong>一邊做別的事，比起讀更想聽肯定語的人。</p>
       </section>
 
       <section id="dailies">
@@ -708,7 +706,7 @@ _page(c, dict(
 
       <section id="choose">
         <h2>怎麼選</h2>
-        <p>先問自己想讀還是想聽。讀的話，在等水燒開時看一眼鎖定畫面就夠了：I am、Mantra 或 Dailies。聽的話需要幾分鐘和一副耳機，但回報更多：ThinkUp 或 Innertune。接著再問，說出「我很有自信」對你是幫助，還是讓你彆扭。如果會彆扭，<a href="%(blog)s">肯定語有用嗎？</a>說明了為什麼會這樣，也許一句別人的話更能幫上忙。</p>
+        <p>先問自己想讀還是想聽。讀的話，在等水燒開時看一眼鎖定畫面就夠了：I am、Mantra 或 Dailies。聽的話需要幾分鐘和一副耳機，但回報更多：ThinkUp 或 Innertune。接著再問，說出「我很有自信」對你是幫助，還是讓你彆扭。如果會彆扭，也許一句別人的話更能幫上忙。</p>
         <p>五個都可以免費試用。裝兩個用上兩個星期，留下你還在用的那一個，就是很好的決定方式。</p>
       </section>""" % _links(c),
     faq_h2="常見問題",
@@ -722,7 +720,7 @@ _page(c, dict(
         ("有免費的肯定語 App 嗎？",
          "五個都可以免費下載，各有付費方案。ThinkUp 的免費版最多錄三句肯定語。Dailies 無論免費或付費，任何方案都沒有廣告。"),
         ("肯定語真的有用嗎？",
-         "在你相信它的時候最有用。Joanne Wood 的研究發現，太強烈的正面句子對心情低落的人可能適得其反，所以低調而具體的句子，通常比宏大的宣言更有幫助。<a href=\"%s\">肯定語有用嗎？</a>整理了相關證據。" % u(c, "/blog/do-affirmations-work/")),
+         "在你相信它的時候最有用。Joanne Wood 的研究發現，太強烈的正面句子對心情低落的人可能適得其反，所以低調而具體的句子，通常比宏大的宣言更有幫助。"),
     ],
     sources=_sources("資料來源",
         "評分、評分數、支援裝置、語言和功能，皆於2026年12月3日讀自各 App 的美國 App Store 頁面：%s、%s、%s 和 %s。I am 的鎖定畫面小工具依據%s描述，各 App 是否上架 Google Play 也在同一天確認。上面連結的四個比較頁，列有各 App 的價格與讀取日期。Dailies 依目前發行的版本描述，用文字而不用數字。最好用的名言 App 有<a href=\"%s\">自己的比較頁</a>，更多比較請見<a href=\"%s\">比較頁面</a>。" % (
