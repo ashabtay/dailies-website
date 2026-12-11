@@ -32,9 +32,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mydailies.app"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import languages  # noqa: E402
-from roundups import affirmations, bible, year  # noqa: E402
+from roundups import affirmations, bible, widgets, year  # noqa: E402
 
-TOPICS = [bible, affirmations, year]
+TOPICS = [bible, affirmations, year, widgets]
 TEMPLATE_ROW = "/compare/best-motivational-quote-apps/"
 CODES = [c for c, *_ in languages.LANGS]
 
