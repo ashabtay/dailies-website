@@ -31,7 +31,6 @@ PAGES["en"] = dict(
          ("dailies", "Dailies"), ("choose", "How to choose"), ("faq", "Questions")],
     body="""
       <section id="disclosure">
-        <div class="callout plain"><p>This page is written by the person who makes Dailies, one of the five, so read it as a maker&rsquo;s comparison rather than a neutral one. Every figure about another app is from its own App Store listing or its own site, and dated, and each of them is the better choice for somebody. Where that is, it says so.</p></div>
       </section>
 
       <section id="short">
@@ -162,7 +161,6 @@ _page(c, dict(
     toc=_toc("La respuesta corta", "De un vistazo", "Cómo elegir", "Preguntas"),
     body="""
       <section id="disclosure">
-        <div class="callout plain"><p>Esta página la escribe quien hace Dailies, una de las cinco, así que léela como la comparación de alguien que hace una de ellas y no como una neutral. Cada cifra sobre otra app sale de su propia ficha en el App Store o de su propio sitio y lleva fecha, y cada una de ellas es la mejor opción para alguien. Cuando es así, lo dice.</p></div>
       </section>
 
       <section id="short">
@@ -262,7 +260,6 @@ _page(c, dict(
     toc=_toc("A resposta curta", "Lado a lado", "Como escolher", "Perguntas"),
     body="""
       <section id="disclosure">
-        <div class="callout plain"><p>Esta página foi escrita por quem faz o Dailies, um dos cinco, então leia como a comparação de quem faz um deles, e não como uma comparação neutra. Todo número sobre outro app vem da página dele na App Store ou do site dele e tem data, e cada um deles é a melhor escolha para alguém. Quando é o caso, a página diz.</p></div>
       </section>
 
       <section id="short">
@@ -362,7 +359,6 @@ _page(c, dict(
     toc=_toc("Die kurze Antwort", "Auf einen Blick", "Wie du wählst", "Fragen"),
     body="""
       <section id="disclosure">
-        <div class="callout plain"><p>Diese Seite schreibt der Mensch, der Dailies macht, eine der fünf Apps. Lies sie also als Vergleich vom Hersteller und nicht als neutralen. Jede Zahl über eine andere App stammt aus ihrem eigenen Eintrag im App Store oder von ihrer eigenen Website und ist datiert, und jede dieser Apps ist für irgendwen die bessere Wahl. Wo das so ist, steht es hier.</p></div>
       </section>
 
       <section id="short">
@@ -462,7 +458,6 @@ _page(c, dict(
     toc=_toc("In breve", "A colpo d’occhio", "Come scegliere", "Domande"),
     body="""
       <section id="disclosure">
-        <div class="callout plain"><p>Questa pagina è scritta da chi sviluppa Dailies, una delle cinque, quindi leggila come il confronto di chi la fa e non come un confronto neutrale. Ogni dato sulle altre app viene dalla loro scheda sull’App Store o dal loro sito ed è datato, e ognuna di loro è la scelta migliore per qualcuno. Quando è così, la pagina lo dice.</p></div>
       </section>
 
       <section id="short">
