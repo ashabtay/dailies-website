@@ -109,7 +109,7 @@
   },
   "/ar/compare/": {
     "lastmod": "2026-12-11",
-    "sig": "4aee918111171ba2cf0961356fe74e4380d2e09102762da44c2979e9b4e0c871"
+    "sig": "b76a6cdbe0e30dcc05967f9ea6aaedb542ef16053501eef4c1bc7121bbb1a927"
   },
   "/ar/compare/best-daily-motivational-quote-apps/": {
     "lastmod": "2026-12-11",
@@ -122,6 +122,10 @@
   "/ar/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
     "sig": "3cfe4f7f2f9af1b86f87e268eff456f9a238f5a80b4364a4e9d1b8ff6982041f"
+  },
+  "/ar/compare/top-10-quote-widget-apps/": {
+    "lastmod": "2026-12-11",
+    "sig": "5752acd303613e7158d30236f880d185beeb91e870e23be5805e96eaf15ca3ab"
   },
   "/ar/good-morning-quotes/": {
     "lastmod": "2026-11-28",
@@ -381,7 +385,7 @@
   },
   "/compare/": {
     "lastmod": "2026-12-11",
-    "sig": "0b6ee39e943a9ffc4ec9937b9f221ac1f26f4e01fd13876d1f5f01da498c3bd7"
+    "sig": "7a024ec87f17a2e45ec3eea9a82559786a8103d1df87af21de7bab97de6e7aa3"
   },
   "/compare/best-affirmation-apps/": {
     "lastmod": "2026-12-11",
@@ -402,6 +406,10 @@
   "/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
     "sig": "e44cd53e238f73721f28c5b96ae6d25e33a5d5f24c77c3817b1229785407470e"
+  },
+  "/compare/top-10-quote-widget-apps/": {
+    "lastmod": "2026-12-11",
+    "sig": "7456aa8c9994fcab39e785eb839d685fd1f4b8cd8075b2a0374548f9850bd6f2"
   },
   "/cookies/": {
     "lastmod": "2026-11-12",
@@ -657,7 +665,7 @@
   },
   "/de/vergleich/": {
     "lastmod": "2026-12-11",
-    "sig": "0d1628376a1c0c88bb2b9dec53dbf2b1bd590dd71c6094e0b180f87321c71872"
+    "sig": "b23642c301cb48be4887e99310e4490777fd4509f05dab5039ee6753b4b11768"
   },
   "/de/vergleich/beste-affirmations-apps/": {
     "lastmod": "2026-12-11",
@@ -678,6 +686,10 @@
   "/de/vergleich/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
     "sig": "e9b493368d1833bf60dd5ad67d59bb30d0b8a3296044e691a2943f5bbbb1138a"
+  },
+  "/de/vergleich/top-10-zitate-widget-apps/": {
+    "lastmod": "2026-12-11",
+    "sig": "ebf6893890c59585cf34d721aa28a00eda21f39de52ea1f2120da8f05acbd6bb"
   },
   "/es-es/": {
     "lastmod": "2026-12-05",
@@ -789,7 +801,7 @@
   },
   "/es-es/comparar/": {
     "lastmod": "2026-12-11",
-    "sig": "3b282b63fbf494289b7d878171f63cbb9e6bcfe9593ab3b2aa0c91cd01e59ec8"
+    "sig": "1af778175b9214b735ae69e4342f7784aad702f0342914999fab7dcc0945fe36"
   },
   "/es-es/comparar/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
@@ -810,6 +822,10 @@
   "/es-es/comparar/mejores-apps-de-versiculos-biblicos/": {
     "lastmod": "2026-12-11",
     "sig": "9aed5afe1d6a349d8fda0c23f4aaad262d6224a270c6a449bbe02585039840c0"
+  },
+  "/es-es/comparar/top-10-apps-de-widgets-de-frases/": {
+    "lastmod": "2026-12-11",
+    "sig": "69bc244b036f08849f7be4ffe964bf00ec905ae955197f02326ad9825d29ae8a"
   },
   "/es-es/fondos-de-pantalla-motivadores/": {
     "lastmod": "2026-12-05",
@@ -1065,7 +1081,7 @@
   },
   "/es/comparar/": {
     "lastmod": "2026-12-11",
-    "sig": "b19288cd8c700487f54cf8c52fe5d159abbcf93e484c56cd2499f77ccdd7063c"
+    "sig": "9d137a2482e98d9337cf015c16403f01b7f8aec84795054e98be26b68fa599e9"
   },
   "/es/comparar/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
@@ -1086,6 +1102,10 @@
   "/es/comparar/mejores-apps-de-versiculos-biblicos/": {
     "lastmod": "2026-12-11",
     "sig": "aaa3ae4aa227c536b2c40ed09337d6a67685f104b558bbc54e12f39e0fb19248"
+  },
+  "/es/comparar/top-10-apps-de-widgets-de-frases/": {
+    "lastmod": "2026-12-11",
+    "sig": "29e093758619b3f94e4e60f4d4444ee6bd12dac02ffada8a6313d39557968a0b"
   },
   "/es/fondos-de-pantalla-motivadores/": {
     "lastmod": "2026-11-26",
@@ -1353,7 +1373,7 @@
   },
   "/fr/comparer/": {
     "lastmod": "2026-12-11",
-    "sig": "371d2a6dc0c166e815b16339e8f25b67162939a14eb665f7195fa699805bfc42"
+    "sig": "61e655019a4d13d0b3bf9760b044cec0a856e2f33bf4aa75c1e3d5a7ee7cf8c2"
   },
   "/fr/comparer/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
@@ -1366,6 +1386,10 @@
   "/fr/comparer/meilleures-applis-de-citations-motivantes/": {
     "lastmod": "2026-12-11",
     "sig": "cdbb405123d9dd21e4ce462b8bcc0fa670dc33f36c2b828d60f4b886ad0ec7ea"
+  },
+  "/fr/comparer/top-10-applis-widget-de-citations/": {
+    "lastmod": "2026-12-11",
+    "sig": "fc0ca3e5147ec1672e14e60335ebc454603d0d4a2eb248fcd16b5d6128d19a54"
   },
   "/fr/fonds-d-ecran-motivants/": {
     "lastmod": "2026-11-26",
@@ -1729,7 +1753,7 @@
   },
   "/it/confronto/": {
     "lastmod": "2026-12-11",
-    "sig": "ed352e7c08abf5110b1f752bc00e9bc3f5b8b1db85ac772df77af59045d45531"
+    "sig": "7cedd0668fb963c7846631c0426e9f7c62364a2eeca56eaf59e8d94eadb906a7"
   },
   "/it/confronto/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
@@ -1750,6 +1774,10 @@
   "/it/confronto/migliori-app-di-versetti-biblici/": {
     "lastmod": "2026-12-11",
     "sig": "84d51f77108a9b4b626f0385c885701d38bb713f8de7cea76d3f3b658dba0c96"
+  },
+  "/it/confronto/top-10-app-widget-di-frasi/": {
+    "lastmod": "2026-12-11",
+    "sig": "94a5922c6e149b78894f87e244ebec448538e5a52984433d9e4ccced49b094c4"
   },
   "/it/frasi-d-amore-da-dedicare/": {
     "lastmod": "2026-11-26",
@@ -1997,7 +2025,7 @@
   },
   "/ja/compare/": {
     "lastmod": "2026-12-11",
-    "sig": "52c8de0b2f61c2ef112fd0378ff52d099b78d3b4d14a074bf622d17a642cfa31"
+    "sig": "3fa0a5492e9b01ae70dbc57f3c5610914bb25db109ca1c3a87f2f658efacc52a"
   },
   "/ja/compare/best-affirmation-apps/": {
     "lastmod": "2026-12-11",
@@ -2014,6 +2042,10 @@
   "/ja/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
     "sig": "2999bdd28d8024903ae6485f7ea21eae4927298b9ff19aca7e18ee17ad354c92"
+  },
+  "/ja/compare/top-10-quote-widget-apps/": {
+    "lastmod": "2026-12-11",
+    "sig": "5007e06dc193b5f15e225a5985ed38614a714e8b7c9f5a46424164facb9b1e5e"
   },
   "/ja/good-morning-quotes/": {
     "lastmod": "2026-12-03",
@@ -2265,7 +2297,7 @@
   },
   "/ko/compare/": {
     "lastmod": "2026-12-11",
-    "sig": "41a852a2674547c6dd545debf4cd538fab3ffd14c4038d68536c83f950794d17"
+    "sig": "b4adb0381192d86dae0d00576c839df2c0f72235727b9354d767c448fce13fc5"
   },
   "/ko/compare/best-daily-motivational-quote-apps/": {
     "lastmod": "2026-12-11",
@@ -2278,6 +2310,10 @@
   "/ko/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
     "sig": "6b709e201e1079140c7669d8060c018fa02b51addee2c5b59f2104646f73ca7b"
+  },
+  "/ko/compare/top-10-quote-widget-apps/": {
+    "lastmod": "2026-12-11",
+    "sig": "b47d8c70dc76a2f23fa5328855b19a5a79cc7d49203f5c02b5b193c8a2df17eb"
   },
   "/ko/good-morning-quotes/": {
     "lastmod": "2026-11-26",
@@ -2689,7 +2725,7 @@
   },
   "/nl/vergelijken/": {
     "lastmod": "2026-12-11",
-    "sig": "5975d86afa47f6e217c5e143bbe98b0a510d6cf8089060dca6b3526c895ba3b9"
+    "sig": "b9754936cec3fc1df2912d3f682710de425436b3aea25fd682f0c83be7fc351e"
   },
   "/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/": {
     "lastmod": "2026-12-11",
@@ -2702,6 +2738,10 @@
   "/nl/vergelijken/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
     "sig": "da471d03e8819ecf5b2d8c9b864b042ab5aab6824575896092b08b8a1b2886f3"
+  },
+  "/nl/vergelijken/top-10-quote-widget-apps/": {
+    "lastmod": "2026-12-11",
+    "sig": "0cc9a57c42fab22b2d09a9968ff9ec04856ea0bb1a1848adff6a37cd70abd45a"
   },
   "/positive-quotes-lock-screen/": {
     "lastmod": "2026-11-26",
@@ -2821,7 +2861,7 @@
   },
   "/pt/comparar/": {
     "lastmod": "2026-12-11",
-    "sig": "3b30894b394fb2899f4959d31eec648f8156378cb1c78554b88858d0658b77f7"
+    "sig": "a15310daf3c51a622c77109d9cb4b19ea94f10c2a4432917c65791dbd963bae8"
   },
   "/pt/comparar/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
@@ -2842,6 +2882,10 @@
   "/pt/comparar/melhores-apps-de-versiculos-biblicos/": {
     "lastmod": "2026-12-11",
     "sig": "a974732bb5ba3c2714a6cc1d62a13dec7895d976755a7cef68efd90f363b0efc"
+  },
+  "/pt/comparar/top-10-apps-de-widgets-de-frases/": {
+    "lastmod": "2026-12-11",
+    "sig": "ed90e45fe543c76adcb3fbc4f85411d798ca9da21d0309466251d6d36239dd27"
   },
   "/pt/frases-de-amor-para-enviar/": {
     "lastmod": "2026-11-26",
@@ -3217,7 +3261,7 @@
   },
   "/sv/jamfor/": {
     "lastmod": "2026-12-11",
-    "sig": "4c47f664ab342435a237122f4b39ba2da20ce30fedc76107cd640c1c084ab64b"
+    "sig": "5ad1ff0ef39333b73717c903ca809c525987f551c18bfe376afa54d5f728ca3b"
   },
   "/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/": {
     "lastmod": "2026-12-11",
@@ -3230,6 +3274,10 @@
   "/sv/jamfor/dailies-vs-motivation/": {
     "lastmod": "2026-12-11",
     "sig": "e11356b46cdb54a8dd4b4d2b45094a062242365149edfc6adc9748ec7b286228"
+  },
+  "/sv/jamfor/topp-10-citatwidget-appar/": {
+    "lastmod": "2026-12-11",
+    "sig": "ec6ca9cbc93059acc48e858e27a1ff03469c5e0876c3f7da2eb71a5739042702"
   },
   "/sv/karlekscitat-till-din-partner/": {
     "lastmod": "2026-11-28",
@@ -3365,7 +3413,7 @@
   },
   "/zh-hant/compare/": {
     "lastmod": "2026-12-11",
-    "sig": "26eba3d4928bd1cc010dbcdaf56a6faa4d482b661da744fbbb32a340d3db3551"
+    "sig": "139718ce1eec831643481b865e22241995af2749aeaa1b66adee483dd0b14588"
   },
   "/zh-hant/compare/best-affirmation-apps/": {
     "lastmod": "2026-12-11",
@@ -3382,6 +3430,10 @@
   "/zh-hant/compare/dailies-vs-motivation/": {
     "lastmod": "2026-11-28",
     "sig": "8531ae81ac90fe51f4a661ab5ccf2b89e406d6febcee5c4e3c7b937d72cb7a08"
+  },
+  "/zh-hant/compare/top-10-quote-widget-apps/": {
+    "lastmod": "2026-12-11",
+    "sig": "3b9db8649dd2f2f970b3447744e322103f829912faf252d425276613f576be06"
   },
   "/zh-hant/good-morning-quotes/": {
     "lastmod": "2026-11-26",
