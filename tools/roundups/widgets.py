@@ -58,7 +58,7 @@ PAGES = {
       <section id="short">
         <h2>The short answer</h2>
         <ul>
-          <li><strong>Dailies</strong> if you want the widget to change through the day, from narrow topics you pick, on a photograph with quiet effects that move, with no ads and no sign-in.</li>
+          <li><strong>Dailies</strong> if you want the widget to change through the day, from topics you pick, on a photograph with quiet effects that move, with no ads and no sign-in.</li>
           <li><strong>Motivation</strong> if you want the biggest, best known quote app, with as many widgets as you like.</li>
           <li><strong>Quotes Daily Inspiration</strong> if you want a big, simple library of famous quotes, free with ads.</li>
           <li><strong>Affirmations &amp; Quote Widget</strong> if you want quote widgets next to time, date and battery widgets, in many languages.</li>
@@ -75,8 +75,8 @@ PAGES = {
         <h2>At a glance</h2>
         <div class="table-scroll">
           <table>
-            <tr><th>App</th><th>Where the quote shows</th><th>Make it yours</th><th>Stands out for</th><th>Rating, %(short)s</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Home Screen and Lock Screen</td><td>Photographs, typefaces and effects that move</td><td>Quotes at a different moment each day, from topics you follow</td><td>New, too few ratings</td></tr>
+            <tr><th>App</th><th>Where the quote shows</th><th>Make it yours</th><th>Highlights</th><th>Rating, %(short)s</th></tr>
+            <tr><td><strong>Dailies</strong></td><td>Home Screen and Lock Screen</td><td>Photographs, typefaces and effects that move</td><td>An envelope you send to someone, and an animated Home Screen widget</td><td>New, too few ratings</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Home Screen</td><td>Fonts, colors, themes, your own photo with premium</td><td>The biggest library, and Apple Watch</td><td>4.8 from 1.1M ratings</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>A daily quotes widget</td><td>Backgrounds and fonts</td><td>Thousands of famous quotes, as full screen wallpapers</td><td>4.8 from 14.7K ratings</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Home Screen and Lock Screen</td><td>40+ designs, fonts, colors, your own photo</td><td>Time, date and battery widgets too; 33 languages</td><td>4.5 from 322 ratings</td></tr>
@@ -93,8 +93,8 @@ PAGES = {
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>A quote app where the widget is the point. The current quote waits on your Home Screen and, on iPhone and iPad, your Lock Screen, on a photograph and in a typeface you chose, with optional quiet effects that move behind the words: fireflies, drifting snow, sparkles. Rather than broad categories, you follow narrow topics, and the widget shows only those. You can also have a few quotes a day arrive as notifications, at a different moment each day inside the hours you set, so they still catch your eye. There are no ads at any tier and no account. It is on Android too, with a Home screen widget.</p>
-        <p><strong>Best for:</strong> people who want a calm widget that feels like theirs and changes through the day. The trade: it is new, and it has no Apple Watch app.</p>
+        <p>A quote app where the widget is the point. The current quote waits on your Home Screen and, on iPhone and iPad, your Lock Screen, on a photograph and in a typeface you chose, with optional quiet effects that move behind the words: fireflies, drifting snow, sparkles. You follow the topics you pick, and the widget shows only those. You can also have a few quotes a day arrive as notifications, at a different moment each day inside the hours you set, so they still catch your eye. There are no ads at any tier and no account. It is on Android too, with a Home screen widget.</p>
+        <p><strong>Best for:</strong> people who want a calm app that gives them a small motivational boost whenever they pick up their phone. And when a quote makes you think of a friend or your partner, you can send it in an <a href="/words-of-encouragement/">envelope</a>: they get a little envelope that opens to your line, with no app needed. The trade: it is new, and it has no Apple Watch app.</p>
       </section>
 
       <section id="motivation">
@@ -161,7 +161,7 @@ PAGES = {
         "faq_h2": "Questions",
         "faq": [
             ("What is the best quote widget app?",
-             "It depends on what you want from the widget. Dailies, if you want it to change through the day, from narrow topics you pick, on a photograph with quiet effects that move, with no ads. Motivation is the biggest and best reviewed. Quotes Widget by Osawa Shunsuke has the most widget sizes, plus StandBy. Flint is the pick for careful typography and sourced quotes."),
+             "It depends on what you want from the widget. Dailies, if you want it to change through the day, from topics you pick, on a photograph with quiet effects that move, with no ads. Motivation is the biggest and best reviewed. Quotes Widget by Osawa Shunsuke has the most widget sizes, plus StandBy. Flint is the pick for careful typography and sourced quotes."),
             ("How do I put a quote on my Home Screen?",
              "Install a quote widget app, then touch and hold an empty part of your Home Screen until the icons jiggle. Tap Edit (or + on older versions), then Add Widget, and choose the app. Swipe to the size you want and tap Add Widget. Most apps let you choose the topics and the look from inside the app. Our <a href=\"/guides/add-a-widget-to-your-home-screen/\">guide to adding a widget</a> walks through it."),
             ("Which quote widget apps work on the Lock Screen?",

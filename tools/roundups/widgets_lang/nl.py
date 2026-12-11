@@ -27,7 +27,7 @@ PAGE = dict(
       <section id="short">
         <h2>Het korte antwoord</h2>
         <ul>
-          <li><strong>Dailies</strong> als je wilt dat de widget door de dag heen verandert, met specifieke onderwerpen die je zelf kiest, op een foto met rustige bewegende effecten, en zonder advertenties of login.</li>
+          <li><strong>Dailies</strong> als je wilt dat de widget door de dag heen verandert, met onderwerpen die je zelf kiest, op een foto met rustige bewegende effecten, en zonder advertenties of login.</li>
           <li><strong>Motivation</strong> als je de grootste, bekendste quote-app wilt, met zo veel widgets als je wilt.</li>
           <li><strong>Quotes Daily Inspiration</strong> als je een grote, eenvoudige bibliotheek met beroemde quotes wilt, gratis met advertenties.</li>
           <li><strong>Affirmations &amp; Quote Widget</strong> als je quotewidgets wilt naast widgets voor tijd, datum en batterij, in veel talen.</li>
@@ -44,8 +44,8 @@ PAGE = dict(
         <h2>In één oogopslag</h2>
         <div class="table-scroll">
           <table>
-            <tr><th>App</th><th>Waar de quote staat</th><th>Zo maak je hem eigen</th><th>Valt op door</th><th>Beoordeling, 11 dec. 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Beginscherm en toegangsscherm</td><td>Foto&rsquo;s, lettertypen en bewegende effecten</td><td>Quotes elke dag op een ander moment, uit onderwerpen die je volgt</td><td>Nieuw, nog te weinig beoordelingen</td></tr>
+            <tr><th>App</th><th>Waar de quote staat</th><th>Zo maak je hem eigen</th><th>Wat opvalt</th><th>Beoordeling, 11 dec. 2026</th></tr>
+            <tr><td><strong>Dailies</strong></td><td>Beginscherm en toegangsscherm</td><td>Foto&rsquo;s, lettertypen en bewegende effecten</td><td>Een envelop die je naar iemand stuurt, en een bewegende widget op het beginscherm</td><td>Nieuw, nog te weinig beoordelingen</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Beginscherm</td><td>Lettertypen, kleuren, thema&rsquo;s, je eigen foto met premium</td><td>De grootste bibliotheek, en Apple Watch</td><td>4,8 op basis van 1,1 mln. beoordelingen</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Een widget met dagelijkse quotes</td><td>Achtergronden en lettertypen</td><td>Duizenden beroemde quotes, als achtergrond voor het hele scherm</td><td>4,8 op basis van 14,7K beoordelingen</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Beginscherm en toegangsscherm</td><td>40+ ontwerpen, lettertypen, kleuren, je eigen foto</td><td>Ook widgets voor tijd, datum en batterij; 33 talen</td><td>4,5 op basis van 322 beoordelingen</td></tr>
@@ -62,8 +62,8 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Een quote-app waarin de widget de hoofdzaak is. De huidige quote wacht op je beginscherm en, op iPhone en iPad, op je toegangsscherm, op een foto en in een lettertype dat jij koos, met rustige bewegende effecten achter de woorden als je wilt: vuurvliegjes, dwarrelende sneeuw, fonkeling. In plaats van brede categorie&euml;n volg je specifieke onderwerpen, en de widget toont alleen die. Je kunt ook een paar quotes per dag als melding laten binnenkomen, elke dag op een ander moment binnen de uren die je instelt, zodat ze je blik nog steeds vangen. In geen enkele versie zitten advertenties, en er is geen account. Dailies is er ook voor Android, met een widget op het startscherm.</p>
-        <p><strong>Het beste voor:</strong> wie een rustige widget wil die als iets eigens voelt en door de dag heen verandert. De keerzijde: de app is nieuw, en heeft geen app voor de Apple Watch.</p>
+        <p>Een quote-app waarin de widget de hoofdzaak is. De huidige quote wacht op je beginscherm en, op iPhone en iPad, op je toegangsscherm, op een foto en in een lettertype dat jij koos, met rustige bewegende effecten achter de woorden als je wilt: vuurvliegjes, dwarrelende sneeuw, fonkeling. Je volgt de onderwerpen die je zelf kiest, en de widget toont alleen die. Je kunt ook een paar quotes per dag als melding laten binnenkomen, elke dag op een ander moment binnen de uren die je instelt, zodat ze je blik nog steeds vangen. In geen enkele versie zitten advertenties, en er is geen account. Dailies is er ook voor Android, met een widget op het startscherm.</p>
+        <p><strong>Het beste voor:</strong> wie een rustige app wil die een klein motiverend duwtje geeft, elke keer dat je je telefoon pakt. En als een quote je aan een vriend, vriendin of je partner doet denken, kun je hem in een <a href="/nl/bemoedigende-woorden/">envelop</a> sturen: de ander krijgt een kleine envelop die opengaat met jouw zin, zonder dat er een app nodig is. De keerzijde: de app is nieuw, en heeft geen app voor de Apple Watch.</p>
       </section>
 
       <section id="motivation">
@@ -130,7 +130,7 @@ PAGE = dict(
     faq_h2='Vragen',
     faq=[
         ('Wat is de beste app met een quotewidget?',
-         'Dat hangt af van wat je van de widget wilt. Dailies, als je wilt dat hij door de dag heen verandert, met specifieke onderwerpen die je zelf kiest, op een foto met rustige bewegende effecten, zonder advertenties. Motivation is de grootste en best beoordeelde. Quotes Widget van Osawa Shunsuke heeft de meeste widgetformaten, plus StandBy. Flint is de keuze voor zorgvuldige typografie en quotes met bronvermelding.'),
+         'Dat hangt af van wat je van de widget wilt. Dailies, als je wilt dat hij door de dag heen verandert, met onderwerpen die je zelf kiest, op een foto met rustige bewegende effecten, zonder advertenties. Motivation is de grootste en best beoordeelde. Quotes Widget van Osawa Shunsuke heeft de meeste widgetformaten, plus StandBy. Flint is de keuze voor zorgvuldige typografie en quotes met bronvermelding.'),
         ('Hoe zet ik een quote op mijn beginscherm?',
          'Installeer een app met een quotewidget en houd dan je vinger op een lege plek op je beginscherm tot de symbolen gaan wiebelen. Tik op Wijzig (of + in oudere versies), daarna op Voeg widget toe, en kies de app. Veeg naar het formaat dat je wilt en tik op Voeg widget toe. In de meeste apps kies je de onderwerpen en het uiterlijk in de app zelf. Onze <a href="/nl/handleidingen/widget-toevoegen-aan-beginscherm/">handleiding voor het toevoegen van een widget</a> loopt alle stappen met je door.'),
         ('Welke apps met quotewidgets werken op het toegangsscherm?',

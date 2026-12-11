@@ -27,7 +27,7 @@ PAGE = dict(
       <section id="short">
         <h2>La respuesta corta</h2>
         <ul>
-          <li><strong>Dailies</strong> si quieres que el widget cambie a lo largo del día, con temas concretos que eliges, sobre una fotografía con efectos discretos que se mueven, sin anuncios y sin iniciar sesión.</li>
+          <li><strong>Dailies</strong> si quieres que el widget cambie a lo largo del día, con temas que eliges, sobre una fotografía con efectos discretos que se mueven, sin anuncios y sin iniciar sesión.</li>
           <li><strong>Motivation</strong> si quieres la app de frases más grande y más conocida, con todos los widgets que quieras.</li>
           <li><strong>Quotes Daily Inspiration</strong> si quieres una biblioteca grande y sencilla de frases célebres, gratis con anuncios.</li>
           <li><strong>Affirmations &amp; Quote Widget</strong> si quieres widgets de frases junto a widgets de hora, fecha y batería, en muchos idiomas.</li>
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Dónde aparece la frase</th><th>Hazla tuya</th><th>Lo que destaca</th><th>Valoración, 11 de dic. de 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Pantalla de inicio y pantalla de bloqueo</td><td>Fotografías, tipografías y efectos que se mueven</td><td>Frases en un momento distinto cada día, de los temas que sigues</td><td>Nueva, con muy pocas valoraciones</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Pantalla de inicio y pantalla de bloqueo</td><td>Fotografías, tipografías y efectos que se mueven</td><td>Un sobre que le mandas a alguien y un widget animado para la pantalla de inicio</td><td>Nueva, con muy pocas valoraciones</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Pantalla de inicio</td><td>Fuentes, colores, temas y tu propia foto con premium</td><td>La biblioteca más grande, y Apple Watch</td><td>4,8 con 1,1 millones de valoraciones</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Un widget de frases del día</td><td>Fondos y fuentes</td><td>Miles de frases célebres, como fondos de pantalla completa</td><td>4,8 con 14,7 mil valoraciones</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Pantalla de inicio y pantalla de bloqueo</td><td>Más de 40 diseños, fuentes, colores y tu propia foto</td><td>También widgets de hora, fecha y batería; 33 idiomas</td><td>4,5 con 322 valoraciones</td></tr>
@@ -62,8 +62,8 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Una app de frases donde el widget es lo principal. La frase del momento te espera en tu pantalla de inicio y, en iPhone y iPad, en tu pantalla de bloqueo, sobre una fotografía y en una tipografía que has elegido, con efectos discretos opcionales que se mueven detrás de las palabras: luciérnagas, nieve que cae, destellos. En vez de categorías amplias, sigues temas concretos, y el widget muestra solo esos. También puedes recibir unas cuantas frases al día como notificaciones, en un momento distinto cada día dentro de las horas que has definido, para que te sigan llamando la atención. No hay anuncios en ningún nivel ni hace falta una cuenta. También está en Android, con un widget para la pantalla de inicio.</p>
-        <p><strong>Ideal para:</strong> quienes quieren un widget tranquilo, que se sienta propio y que cambie a lo largo del día. Lo que cede: es nueva, y no tiene app para Apple Watch.</p>
+        <p>Una app de frases donde el widget es lo principal. La frase del momento te espera en tu pantalla de inicio y, en iPhone y iPad, en tu pantalla de bloqueo, sobre una fotografía y en una tipografía que has elegido, con efectos discretos opcionales que se mueven detrás de las palabras: luciérnagas, nieve que cae, destellos. Sigues los temas que eliges, y el widget muestra solo esos. También puedes recibir unas cuantas frases al día como notificaciones, en un momento distinto cada día dentro de las horas que has definido, para que te sigan llamando la atención. No hay anuncios en ningún nivel ni hace falta una cuenta. También está en Android, con un widget para la pantalla de inicio.</p>
+        <p><strong>Ideal para:</strong> quienes quieren una app tranquila que les dé un pequeño impulso de motivación cada vez que cogen el móvil. Y cuando una frase te hace pensar en una amistad o en tu pareja, puedes mandársela en un <a href="/es-es/palabras-de-aliento/">sobre</a>: a esa persona le llega un pequeño sobre que se abre y le muestra tu frase, sin necesidad de tener la app. Lo que cede: es nueva, y no tiene app para Apple Watch.</p>
       </section>
 
       <section id="motivation">
@@ -130,7 +130,7 @@ PAGE = dict(
     faq_h2='Preguntas',
     faq=[
         ('¿Cuál es la mejor app de widgets de frases?',
-         'Depende de lo que quieras del widget. Dailies, si quieres que cambie a lo largo del día, con temas concretos que eliges, sobre una fotografía con efectos discretos que se mueven, sin anuncios. Motivation es la más grande y la mejor valorada. Quotes Widget de Osawa Shunsuke tiene más tamaños de widget, además del modo En espera (StandBy). Flint es la opción para una tipografía cuidada y frases con su fuente.'),
+         'Depende de lo que quieras del widget. Dailies, si quieres que cambie a lo largo del día, con temas que eliges, sobre una fotografía con efectos discretos que se mueven, sin anuncios. Motivation es la más grande y la mejor valorada. Quotes Widget de Osawa Shunsuke tiene más tamaños de widget, además del modo En espera (StandBy). Flint es la opción para una tipografía cuidada y frases con su fuente.'),
         ('¿Cómo pongo una frase en mi pantalla de inicio?',
          'Instala una app de widgets de frases y luego mantén pulsado un espacio vacío de tu pantalla de inicio hasta que los iconos empiecen a moverse. Toca Editar (o + en versiones anteriores), luego Añadir widget, y elige la app. Desliza hasta el tamaño que quieras y toca Añadir widget. La mayoría de las apps te dejan elegir los temas y el aspecto desde dentro de la app. Nuestra <a href="/es-es/guias/anadir-un-widget-a-la-pantalla-de-inicio/">guía para añadir un widget</a> te lleva paso a paso.'),
         ('¿Qué apps de widgets de frases funcionan en la pantalla de bloqueo?',

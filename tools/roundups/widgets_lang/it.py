@@ -27,7 +27,7 @@ PAGE = dict(
       <section id="short">
         <h2>In breve</h2>
         <ul>
-          <li><strong>Dailies</strong> se vuoi un widget che cambia durante la giornata, da temi specifici che scegli tu, su una foto con effetti discreti che si muovono, senza pubblicità e senza accesso.</li>
+          <li><strong>Dailies</strong> se vuoi un widget che cambia durante la giornata, da temi che scegli tu, su una foto con effetti discreti che si muovono, senza pubblicità e senza accesso.</li>
           <li><strong>Motivation</strong> se vuoi l’app di frasi più grande e conosciuta, con tutti i widget che vuoi.</li>
           <li><strong>Quotes Daily Inspiration</strong> se vuoi una raccolta grande e semplice di frasi celebri, gratis con la pubblicità.</li>
           <li><strong>Affirmations &amp; Quote Widget</strong> se vuoi widget di frasi accanto a widget per ora, data e batteria, in tante lingue.</li>
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Dove appare la frase</th><th>Personalizzazione</th><th>Punti di forza</th><th>Valutazione, 11 dic 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Schermata Home e schermata di blocco</td><td>Foto, font ed effetti che si muovono</td><td>Frasi in un momento diverso ogni giorno, dai temi che segui</td><td>Nuova, ancora troppe poche valutazioni</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Schermata Home e schermata di blocco</td><td>Foto, font ed effetti che si muovono</td><td>Una busta da mandare a qualcuno e un widget animato per la schermata Home</td><td>Nuova, ancora troppe poche valutazioni</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Schermata Home</td><td>Font, colori, temi, una tua foto con premium</td><td>La raccolta più grande, e Apple Watch</td><td>4,8 su 1,1 milioni di valutazioni</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Un widget con le frasi del giorno</td><td>Sfondi e font</td><td>Migliaia di frasi celebri, come sfondi a tutto schermo</td><td>4,8 su 14,7 mila valutazioni</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Schermata Home e schermata di blocco</td><td>Oltre 40 design, font, colori, una tua foto</td><td>Anche widget per ora, data e batteria; 33 lingue</td><td>4,5 su 322 valutazioni</td></tr>
@@ -62,8 +62,8 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Un’app di frasi in cui il widget è il cuore di tutto. La frase del momento ti aspetta sulla schermata Home e, su iPhone e iPad, sulla schermata di blocco, su una foto e con un font che hai scelto tu, e se vuoi con effetti discreti che si muovono dietro le parole: lucciole, neve che scende piano, scintillio. Invece di categorie generiche, segui temi specifici, e il widget mostra solo quelli. Puoi anche ricevere qualche frase al giorno come notifica, in un momento diverso ogni giorno dentro le ore che imposti, così attirano ancora il tuo sguardo. Non c’è pubblicità in nessun piano e non serve un account. Dailies c’è anche su Android, con un widget per la schermata Home.</p>
-        <p><strong>Ideale per:</strong> chi vuole un widget tranquillo, che senta suo e che cambi durante la giornata. Il compromesso: è nuova, e non ha un’app per Apple Watch.</p>
+        <p>Un’app di frasi in cui il widget è il cuore di tutto. La frase del momento ti aspetta sulla schermata Home e, su iPhone e iPad, sulla schermata di blocco, su una foto e con un font che hai scelto tu, e se vuoi con effetti discreti che si muovono dietro le parole: lucciole, neve che scende piano, scintillio. Segui i temi che scegli tu, e il widget mostra solo quelli. Puoi anche ricevere qualche frase al giorno come notifica, in un momento diverso ogni giorno dentro le ore che imposti, così attirano ancora il tuo sguardo. Non c’è pubblicità in nessun piano e non serve un account. Dailies c’è anche su Android, con un widget per la schermata Home.</p>
+        <p><strong>Ideale per:</strong> chi vuole un’app tranquilla che regali una piccola spinta di motivazione ogni volta che prende in mano il telefono. E quando una frase ti fa pensare a un’amica, a un amico o al tuo partner, puoi mandarla in una <a href="/it/parole-di-incoraggiamento/">busta</a>: riceve una piccola busta che si apre sulla tua frase, senza bisogno dell’app. Il compromesso: è nuova, e non ha un’app per Apple Watch.</p>
       </section>
 
       <section id="motivation">
@@ -130,7 +130,7 @@ PAGE = dict(
     faq_h2='Domande',
     faq=[
         ('Qual è la migliore app con widget di frasi?',
-         'Dipende da cosa vuoi dal widget. Dailies, se vuoi che cambi durante la giornata, da temi specifici che scegli tu, su una foto con effetti discreti che si muovono, senza pubblicità. Motivation è la più grande e la più recensita. Quotes Widget di Osawa Shunsuke ha più dimensioni di widget di tutte, e in più StandBy. Flint è la scelta giusta per una tipografia curata e frasi con la fonte.'),
+         'Dipende da cosa vuoi dal widget. Dailies, se vuoi che cambi durante la giornata, da temi che scegli tu, su una foto con effetti discreti che si muovono, senza pubblicità. Motivation è la più grande e la più recensita. Quotes Widget di Osawa Shunsuke ha più dimensioni di widget di tutte, e in più StandBy. Flint è la scelta giusta per una tipografia curata e frasi con la fonte.'),
         ('Come metto una frase sulla schermata Home?',
          'Installa un’app con widget di frasi, poi tocca e tieni premuto un punto vuoto della schermata Home finché le icone non iniziano a muoversi. Tocca Modifica (o + nelle versioni precedenti), poi Aggiungi widget, e scegli l’app. Scorri fino alla dimensione che vuoi e tocca Aggiungi widget. Quasi tutte le app ti fanno scegliere i temi e l’aspetto dall’interno dell’app. La nostra <a href="/it/guide/aggiungere-un-widget-alla-schermata-home/">guida per aggiungere un widget</a> ti accompagna passo per passo.'),
         ('Quali app con widget di frasi funzionano sulla schermata di blocco?',

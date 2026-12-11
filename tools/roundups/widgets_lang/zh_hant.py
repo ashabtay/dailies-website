@@ -27,7 +27,7 @@ PAGE = dict(
       <section id="short">
         <h2>簡短的答案</h2>
         <ul>
-          <li><strong>Dailies</strong>，如果你想要小工具在一天當中變換，句子來自你自己挑的細緻主題，襯在帶有安靜動態效果的照片上，而且沒有廣告、不用登入。</li>
+          <li><strong>Dailies</strong>，如果你想要小工具在一天當中變換，句子來自你自己挑的主題，襯在帶有安靜動態效果的照片上，而且沒有廣告、不用登入。</li>
           <li><strong>Motivation</strong>，如果你想要規模最大、最知名的句子 App，小工具想放幾個就放幾個。</li>
           <li><strong>Quotes Daily Inspiration</strong>，如果你想要一個簡單的大型名言庫，免費使用但有廣告。</li>
           <li><strong>Affirmations &amp; Quote Widget</strong>，如果你想把句子小工具和時間、日期、電池小工具放在一起，而且支援很多種語言。</li>
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>句子顯示在哪裡</th><th>打造自己的樣子</th><th>特色</th><th>評分，2026年12月11日</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>主畫面和鎖定畫面</td><td>照片、字型和會動的效果</td><td>每天在不同時刻出現的句子，來自你追蹤的主題</td><td>新上架，評分還太少</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>主畫面和鎖定畫面</td><td>照片、字型和會動的效果</td><td>一個可以寄給別人的信封，以及會動的主畫面小工具</td><td>新上架，評分還太少</td></tr>
             <tr><td><strong>Motivation</strong></td><td>主畫面</td><td>字型、顏色、主題樣式，付費版可用你自己的照片</td><td>規模最大的句子庫，以及 Apple Watch</td><td>4.8（110萬則評分）</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>每日句子小工具</td><td>背景和字型</td><td>數千句名言，可做成全螢幕背景圖片</td><td>4.8（14,700則評分）</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>主畫面和鎖定畫面</td><td>40多種設計、字型、顏色、你自己的照片</td><td>也有時間、日期和電池小工具；33種語言</td><td>4.5（322則評分）</td></tr>
@@ -62,8 +62,8 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>一個以小工具為重點的句子 App。目前的那一句會留在你的主畫面上，在 iPhone 和 iPad 上也會留在鎖定畫面上，襯在你選的照片上、用你選的字型顯示，還可以在文字後面加上安靜的動態效果：螢火蟲、飄落的雪、閃光。你追蹤的不是籠統的類別，而是細緻的主題，小工具只會顯示這些主題的句子。你也可以讓一天幾句話以通知的形式送達，在你設定的時段內每天挑一個不同的時刻，所以每一句都還能吸引你的目光。任何方案都沒有廣告，也不需要帳號。它也有 Android 版，提供主畫面小工具。</p>
-        <p><strong>最適合：</strong>想要一個平靜、感覺屬於自己、在一天當中會變換的小工具的人。取捨在於：它是新的，而且沒有 Apple Watch App。</p>
+        <p>一個以小工具為重點的句子 App。目前的那一句會留在你的主畫面上，在 iPhone 和 iPad 上也會留在鎖定畫面上，襯在你選的照片上、用你選的字型顯示，還可以在文字後面加上安靜的動態效果：螢火蟲、飄落的雪、閃光。你追蹤自己挑的主題，小工具只會顯示這些主題的句子。你也可以讓一天幾句話以通知的形式送達，在你設定的時段內每天挑一個不同的時刻，所以每一句都還能吸引你的目光。任何方案都沒有廣告，也不需要帳號。它也有 Android 版，提供主畫面小工具。</p>
+        <p><strong>最適合：</strong>想要一個平靜的 App，每次拿起手機都能得到一點小小激勵的人。當某一句讓你想起朋友或另一半時，你可以把它放進<a href="/zh-hant/words-of-encouragement/">信封</a>寄出：對方會收到一個小小的信封，打開就是你送的那句話，不需要安裝任何 App。取捨在於：它是新的，而且沒有 Apple Watch App。</p>
       </section>
 
       <section id="motivation">
@@ -130,7 +130,7 @@ PAGE = dict(
     faq_h2='常見問題',
     faq=[
         ('最好的句子小工具 App 是哪一個？',
-         '要看你想從小工具得到什麼。如果你想要它在一天當中變換，句子來自你自己挑的細緻主題，襯在帶有安靜動態效果的照片上，而且沒有廣告，那就是 Dailies。Motivation 規模最大、評價最好。Osawa Shunsuke 的 Quotes Widget 小工具尺寸最多，還支援 StandBy。如果你在意細心的字體排印和附有出處的句子，就選 Flint。'),
+         '要看你想從小工具得到什麼。如果你想要它在一天當中變換，句子來自你自己挑的主題，襯在帶有安靜動態效果的照片上，而且沒有廣告，那就是 Dailies。Motivation 規模最大、評價最好。Osawa Shunsuke 的 Quotes Widget 小工具尺寸最多，還支援 StandBy。如果你在意細心的字體排印和附有出處的句子，就選 Flint。'),
         ('怎麼把一句話放到主畫面上？',
          '安裝一個句子小工具 App，然後按住主畫面上的空白處，直到圖像開始抖動。點一下編輯（較舊的版本是 +），再點一下加入小工具，然後選擇那個 App。左右滑動到你想要的尺寸，再點一下加入小工具。大多數 App 都讓你在 App 裡選擇主題和外觀。我們的<a href="/zh-hant/guides/add-a-widget-to-your-home-screen/">加入小工具教學</a>會一步一步帶你完成。'),
         ('哪些句子小工具 App 可以用在鎖定畫面上？',

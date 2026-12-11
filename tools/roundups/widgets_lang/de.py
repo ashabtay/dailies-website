@@ -27,7 +27,7 @@ PAGE = dict(
       <section id="short">
         <h2>Die kurze Antwort</h2>
         <ul>
-          <li><strong>Dailies</strong>, wenn sich das Widget über den Tag verändern soll, aus engen Themen, die du wählst, auf einem Foto mit ruhigen Effekten, die sich bewegen, ohne Werbung und ohne Anmeldung.</li>
+          <li><strong>Dailies</strong>, wenn sich das Widget über den Tag verändern soll, aus Themen, die du wählst, auf einem Foto mit ruhigen Effekten, die sich bewegen, ohne Werbung und ohne Anmeldung.</li>
           <li><strong>Motivation</strong>, wenn du die größte, bekannteste Zitate-App willst, mit so vielen Widgets, wie du magst.</li>
           <li><strong>Quotes Daily Inspiration</strong>, wenn du eine große, einfache Sammlung berühmter Zitate willst, kostenlos mit Werbung.</li>
           <li><strong>Affirmations &amp; Quote Widget</strong>, wenn du Zitate-Widgets neben Widgets für Uhrzeit, Datum und Akku willst, in vielen Sprachen.</li>
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Wo das Zitat erscheint</th><th>Anpassen</th><th>Besonderheiten</th><th>Bewertung, 11. Dez. 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Home-Bildschirm und Sperrbildschirm</td><td>Fotos, Schriften und Effekte, die sich bewegen</td><td>Zitate jeden Tag zu einem anderen Moment, aus Themen, denen du folgst</td><td>Neu, noch zu wenige Bewertungen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Home-Bildschirm und Sperrbildschirm</td><td>Fotos, Schriften und Effekte, die sich bewegen</td><td>Ein Umschlag, den du jemandem schickst, und ein animiertes Widget für den Home-Bildschirm</td><td>Neu, noch zu wenige Bewertungen</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Home-Bildschirm</td><td>Schriften, Farben, Designs, eigenes Foto mit Premium</td><td>Die größte Sammlung, und Apple Watch</td><td>4,8 bei 1,1 Mio. Bewertungen</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Ein Widget mit täglichen Zitaten</td><td>Hintergründe und Schriften</td><td>Tausende berühmte Zitate, als bildschirmfüllende Hintergrundbilder</td><td>4,8 bei 14.700 Bewertungen</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Home-Bildschirm und Sperrbildschirm</td><td>Über 40 Designs, Schriften, Farben, eigenes Foto</td><td>Auch Widgets für Uhrzeit, Datum und Akku; 33 Sprachen</td><td>4,5 bei 322 Bewertungen</td></tr>
@@ -62,8 +62,8 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Eine Zitate-App, bei der das Widget im Mittelpunkt steht. Das aktuelle Zitat wartet auf deinem Home-Bildschirm und, auf iPhone und iPad, auf deinem Sperrbildschirm, auf einem Foto und in einer Schrift, die du gewählt hast, wenn du magst mit ruhigen Effekten, die sich hinter den Worten bewegen: Glühwürmchen, treibender Schnee, Funkeln. Statt breiter Kategorien folgst du engen Themen, und das Widget zeigt nur diese. Du kannst dir auch ein paar Zitate am Tag als Mitteilungen schicken lassen, jeden Tag zu einem anderen Moment innerhalb der Stunden, die du festlegst, damit sie dir weiterhin auffallen. Es gibt in keiner Stufe Werbung und kein Konto. Dailies gibt es auch für Android, mit einem Widget für den Startbildschirm.</p>
-        <p><strong>Am besten für:</strong> alle, die ein ruhiges Widget wollen, das sich nach ihrem eigenen anfühlt und sich über den Tag verändert. Der Haken: Sie ist neu und hat keine App für die Apple Watch.</p>
+        <p>Eine Zitate-App, bei der das Widget im Mittelpunkt steht. Das aktuelle Zitat wartet auf deinem Home-Bildschirm und, auf iPhone und iPad, auf deinem Sperrbildschirm, auf einem Foto und in einer Schrift, die du gewählt hast, wenn du magst mit ruhigen Effekten, die sich hinter den Worten bewegen: Glühwürmchen, treibender Schnee, Funkeln. Du folgst den Themen, die du wählst, und das Widget zeigt nur diese. Du kannst dir auch ein paar Zitate am Tag als Mitteilungen schicken lassen, jeden Tag zu einem anderen Moment innerhalb der Stunden, die du festlegst, damit sie dir weiterhin auffallen. Es gibt in keiner Stufe Werbung und kein Konto. Dailies gibt es auch für Android, mit einem Widget für den Startbildschirm.</p>
+        <p><strong>Am besten für:</strong> alle, die eine ruhige App wollen, die ihnen jedes Mal, wenn sie zum Handy greifen, einen kleinen Motivationsschub gibt. Und wenn dich ein Zitat an jemanden aus deinem Freundeskreis oder an den Menschen an deiner Seite denken lässt, kannst du es in einem <a href="/de/aufmunternde-worte/">Umschlag</a> verschicken: Die Person bekommt einen kleinen Umschlag, der sich zu deinem Satz öffnet, ganz ohne App. Der Haken: Sie ist neu und hat keine App für die Apple Watch.</p>
       </section>
 
       <section id="motivation">
@@ -130,7 +130,7 @@ PAGE = dict(
     faq_h2='Fragen',
     faq=[
         ('Welche ist die beste Zitate-Widget-App?',
-         'Das hängt davon ab, was du vom Widget willst. Dailies, wenn es sich über den Tag verändern soll, aus engen Themen, die du wählst, auf einem Foto mit ruhigen Effekten, die sich bewegen, ohne Werbung. Motivation ist die größte und am besten bewertete. Quotes Widget von Osawa Shunsuke hat die meisten Widget-Größen und dazu Standby. Flint ist die Wahl für sorgfältige Typografie und belegte Zitate.'),
+         'Das hängt davon ab, was du vom Widget willst. Dailies, wenn es sich über den Tag verändern soll, aus Themen, die du wählst, auf einem Foto mit ruhigen Effekten, die sich bewegen, ohne Werbung. Motivation ist die größte und am besten bewertete. Quotes Widget von Osawa Shunsuke hat die meisten Widget-Größen und dazu Standby. Flint ist die Wahl für sorgfältige Typografie und belegte Zitate.'),
         ('Wie bekomme ich ein Zitat auf meinen Home-Bildschirm?',
          'Installiere eine Zitate-Widget-App und halte dann eine leere Stelle auf deinem Home-Bildschirm gedrückt, bis die Symbole zu wackeln beginnen. Tippe auf „Bearbeiten“ (in älteren Versionen auf +), dann auf „Widget hinzufügen“, und wähle die App. Wische zu der Größe, die du möchtest, und tippe auf „Widget hinzufügen“. In den meisten Apps wählst du Themen und Aussehen in der App selbst. Unsere <a href="/de/anleitungen/widget-zum-home-bildschirm-hinzufuegen/">Anleitung zum Hinzufügen eines Widgets</a> geht Schritt für Schritt durch.'),
         ('Welche Zitate-Widget-Apps funktionieren auf dem Sperrbildschirm?',
