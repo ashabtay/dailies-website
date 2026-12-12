@@ -45,6 +45,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (sense): \"وسيسير كل شيء\" (literally \"and everything will walk/go\") is a word-for-word calque of \"es wird schon gehn\". On its own it reads unfinished in Arabic, because it never says the things will go well. Suggested: «ثمة أمور لا نستطيع فهمها.» لنواصل العيش فحسب، وستسير الأمور على ما يرام."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "مطلوب: صحراء مناسبة لسراب.",
+    "author": "كارل كراوس",
+    "source": "حكم",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "de": {
@@ -149,6 +156,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (sense): \"dagegen\" (\"on the other hand\") points back to a sentence the reader never sees. On its own the line opens with an unexplained contrast. The English drops it. Suggested: Wir kennen Raupen, die sich ein Gefängnis bauen, nur um Flügel zu bekommen."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Passende Wüste für Fata Morgana gesucht.",
+    "author": "Karl Kraus",
+    "source": "Aphorismen",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "en": {
@@ -165,6 +179,13 @@
     "source": "The Lotus Pond",
     "sourceDbId": "native-voices",
     "gone": "removed from the app in dailies#477 (weak quotes cull)"
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Wanted: suitable desert for a mirage.",
+    "author": "Karl Kraus",
+    "source": "Aphorisms",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "es": {
@@ -284,6 +305,13 @@
     "sourceDbId": "modern",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (meaning): \"alcanzar el mañana\" means \"reaching tomorrow\", but \"our realization of tomorrow\" means achieving what tomorrow could hold; the Spanish says doubts limit our getting to tomorrow, which is odd. Suggested: El único límite para lo que logremos mañana serán nuestras dudas de hoy."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Se busca desierto adecuado para espejismo.",
+    "author": "Karl Kraus",
+    "source": "Aforismos",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "fr": {
@@ -381,6 +409,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (meaning): \"On erre tant qu'on cherche\": the classic Faust rendering, but to a modern reader \"errer\" means \"to wander\", not \"to make mistakes\" (English \"People make mistakes\"); the sense is likely lost. Suggested: On se trompe tant qu'on cherche."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Cherche désert convenable pour mirage.",
+    "author": "Karl Kraus",
+    "source": "Aphorismes",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "it": {
@@ -413,6 +448,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (sense): \"Ho la comprensione lenta e confusa; ma ciò che afferra una volta, lo tiene bene\" switches from \"I have\" to a third-person \"afferra/tiene\" (\"it/he grasps\"), so the reader has to work out that the subject is \"la comprensione\". Suggested: La mia comprensione è lenta e confusa; ma ciò che afferra una volta, lo tiene bene."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Cercasi deserto adatto per fata morgana.",
+    "author": "Karl Kraus",
+    "source": "Aforismi",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "ja": {
@@ -461,6 +503,13 @@
     "sourceDbId": "gutenberg-primary",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (sense): \"自分を喜び\" (lit. \"rejoice yourself\") is not natural Japanese; 喜ぶ does not take 自分を in this sense. \"Take joy in yourself\" needs a different construction. Suggested: 自分を信じ、自分であることを喜び、自分のした仕事を称えよう。"
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "求む、蜃気楼にふさわしい砂漠。",
+    "author": "カール・クラウス",
+    "source": "箴言集",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "ko": {
@@ -501,6 +550,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (sense): \"일곱 번을 일흔 번까지\" (literally \"seven times up to seventy times\") garbles \"seventy times seven\"; a reader may take it as \"seven to seventy times\". The standard Korean echo of Matthew 18:22 is \"일흔 번씩 일곱 번\". Suggested: 기대가 일곱 번만이 아니라 일흔 번씩 일곱 번 어긋났다 해도, 결코 희망을 놓지 마라."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "신기루에 어울리는 사막을 구함.",
+    "author": "카를 크라우스",
+    "source": "아포리즘",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "nl": {
@@ -573,6 +629,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (sense): Verse-break slash kept (\"hoofdrol; / Een worm\") with a capital mid-sentence. The English has none. Suggested: Elke bloem speelt een hoofdrol; een worm kan een lichtje zijn."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Gezocht: passende woestijn voor fata morgana.",
+    "author": "Karl Kraus",
+    "source": "Aforismen",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "pt": {
@@ -684,6 +747,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (sense): \"Quando se tem altura\" reads as \"when you are tall\" (physical height) in Brazilian Portuguese; the original \"la hauteur\" means standing high/elevation. Suggested: Quando se está no alto, se tem confiança."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Procura-se deserto adequado para miragem.",
+    "author": "Karl Kraus",
+    "source": "Aforismos",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "sv": {
@@ -764,6 +834,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (meaning): \"de nyheter som oroar oss\": Swedish \"nyheter\" primarily means news, so the line reads \"the news that worries us usually goes fine\", not \"the new things that alarm us\" (nouveautés). Suggested: Visserligen brukar det nya som oroar oss gå alldeles utmärkt."
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "Lämplig öken för hägring sökes.",
+    "author": "Karl Kraus",
+    "source": "Aforismer",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   },
   "zh-hant": {
@@ -828,6 +905,13 @@
     "sourceDbId": "native-voices",
     "gone": "translation withdrawn in dailies#478 (full read)",
     "why": "Full read 29 Nov 2026 (language): A stray verse-break marker \" / \" was copied from the French (\"都是主角； / 一條蟲\"). It shows as a literal slash. Suggested: 每一朵花都是主角；一條蟲也可以是一道光。"
+   },
+   "98058378-c65a-4035-99e2-1f8e4fe83896": {
+    "text": "徵求：適合海市蜃樓的沙漠一片。",
+    "author": "卡爾·克勞斯",
+    "source": "格言集",
+    "sourceDbId": "native-voices",
+    "gone": "removed from the app in dailies#518 (corpus cull twelve)"
    }
   }
  }

@@ -49,15 +49,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import languages  # noqa: E402
 
-DB = os.path.join(ROOT, "..", "dailies", "assets", "quotes.db")
+# $DAILIES_DB points it at another quotes.db (an app worktree's), else the
+# dailies repo next to this one.
+DB = os.environ.get("DAILIES_DB") or os.path.join(ROOT, "..", "dailies", "assets", "quotes.db")
 BACKGROUNDS = os.path.join(ROOT, "..", "dailies", "assets", "backgrounds")
 HERE = os.path.join(ROOT, "tools", "authors")
 SITE = "https://mydailies.app"
 LANGS = [l[0] for l in languages.LANGS]
 # quotes.db's column suffix per language. Spain Spanish reads the Spanish
-# columns: the app has one Spanish corpus for Mexico and Spain.
+# columns: the app has one Spanish corpus for Mexico and Spain. Norwegian is
+# the app's Bokmål (Nb columns) on the site's /no/ pages.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es", "no": "Nb"}
 TEMPLATE = "/blog/quotes-about-strength-to-keep-going/"
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 # The app's own Spain topic names, by slug (see topic_name).

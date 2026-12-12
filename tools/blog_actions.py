@@ -42,14 +42,17 @@ import sqlite3
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(ROOT, "..", "dailies", "assets", "quotes.db")
+# $DAILIES_DB points it at another quotes.db (an app worktree's), else the
+# dailies repo next to this one.
+DB = os.environ.get("DAILIES_DB") or os.path.join(ROOT, "..", "dailies", "assets", "quotes.db")
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 
 # The site's languages, and each one's column suffix in quotes.db. Spain
 # Spanish quotes the same Spanish columns as Mexico (the app has one Spanish
 # corpus), so lines/blog-es-es.json is the Spanish file under Spain's name.
+# Norwegian is the app's Bokmål, whose columns end in Nb; its pages are /no/.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es", "no": "Nb"}
 
 WALL_MAX = 140   # the maker's own-words limit (wallpaper.js)
 ENV_MAX = 200    # the envelope's (play.js, MAX_OWN)
@@ -68,6 +71,7 @@ LABELS = {
     "sv": ("Gör den till bakgrundsbild", "Skicka den i ett kuvert"),
     "ar": ("تحويلها إلى خلفية", "إرسالها في ظرف"),
     "es-es": ("Hazla fondo de pantalla", "Envíala en un sobre"),
+    "no": ("Gjør det til bakgrunnsbilde", "Send det i en konvolutt"),
 }
 
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py

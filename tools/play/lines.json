@@ -16,7 +16,8 @@
      "zh-hant": "小步走上一年，結果可能讓你驚喜。",
      "nl": "Een jaar van kleine stappen kan je verrassen.",
      "sv": "Ett år av små steg kan överraska dig.",
-     "ar": "سنة من الخطوات الصغيرة قد تفاجئك."
+     "ar": "سنة من الخطوات الصغيرة قد تفاجئك.",
+     "no": "Et år med små steg kan overraske deg."
     },
     "author": null
    },
@@ -35,7 +36,8 @@
      "zh-hant": "夢想放在心上，腳步別停。",
      "nl": "Hou je droom dichtbij en je voeten in beweging.",
      "sv": "Håll din dröm nära och fötterna i rörelse.",
-     "ar": "ليبق حلمك قريبًا، ولتبق خطاك ماضية."
+     "ar": "ليبق حلمك قريبًا، ولتبق خطاك ماضية.",
+     "no": "Hold drømmen nær og føttene i bevegelse."
     },
     "author": null
    },
@@ -54,7 +56,8 @@
      "zh-hant": "堅持走下去。你天生就是走長路的人。",
      "nl": "Hou koers. Jij bent gemaakt voor de lange weg.",
      "sv": "Håll kursen. Du är gjord för den långa vägen.",
-     "ar": "خُلقت للطريق الطويل، والمسير مستمر."
+     "ar": "خُلقت للطريق الطويل، والمسير مستمر.",
+     "no": "Hold kursen. Du er skapt for den lange veien."
     },
     "author": null
    },
@@ -73,7 +76,8 @@
      "zh-hant": "做那個累了也能做的版本。",
      "nl": "Doe de versie die je ook moe kunt doen.",
      "sv": "Gör den version du klarar av när du är trött.",
-     "ar": "لنؤدِّ النسخة التي نقدر عليها حتى في التعب."
+     "ar": "لنؤدِّ النسخة التي نقدر عليها حتى في التعب.",
+     "no": "Gjør den versjonen du klarer når du er sliten."
     },
     "author": null
    },
@@ -92,7 +96,8 @@
      "zh-hant": "你開始了一件值得做完的事。",
      "nl": "Je bent begonnen aan iets wat het afmaken waard is.",
      "sv": "Du har börjat på något som är värt att slutföra.",
-     "ar": "بدأت شيئًا يستحق الإتمام."
+     "ar": "بدأت شيئًا يستحق الإتمام.",
+     "no": "Du har begynt på noe som er verdt å fullføre."
     },
     "author": null
    },
@@ -111,7 +116,8 @@
      "zh-hant": "困難是為了喚醒人，不是為了讓人氣餒。",
      "nl": "Moeilijkheden zijn er om je wakker te schudden, niet om je te ontmoedigen.",
      "sv": "Svårigheter är till för att väcka, inte för att avskräcka.",
-     "ar": "الصعوبات وُجدت لتوقظنا، لا لتثبطنا."
+     "ar": "الصعوبات وُجدت لتوقظنا، لا لتثبطنا.",
+     "no": "Vanskeligheter er ment å vekke oss, ikke å ta motet fra oss."
     },
     "author": {
      "en": "William Ellery Channing",
@@ -125,7 +131,8 @@
      "zh-hant": "威廉·埃勒里·錢寧",
      "nl": "William Ellery Channing",
      "sv": "William Ellery Channing",
-     "ar": "ويليام إليري تشانينغ"
+     "ar": "ويليام إليري تشانينغ",
+     "no": "William Ellery Channing"
     }
    },
    {
@@ -143,7 +150,8 @@
      "zh-hant": "再試一次，你總是做得到。",
      "nl": "Nog één poging ligt altijd binnen je bereik.",
      "sv": "Ett försök till ligger alltid inom räckhåll.",
-     "ar": "محاولة أخرى في متناولك دائمًا."
+     "ar": "محاولة أخرى في متناولك دائمًا.",
+     "no": "Ett forsøk til er alltid innen rekkevidde."
     },
     "author": null
    },
@@ -162,7 +170,8 @@
      "zh-hant": "從小處開始，也是開始，也算數。",
      "nl": "Klein beginnen is ook beginnen, en het telt.",
      "sv": "Att börja i det lilla är också att börja, och det räknas.",
-     "ar": "البداية الصغيرة بداية أيضًا، ولها قيمتها."
+     "ar": "البداية الصغيرة بداية أيضًا، ولها قيمتها.",
+     "no": "Å starte i det små er også å starte, og det teller."
     },
     "author": null
    }
@@ -183,7 +192,8 @@
      "zh-hant": "都走了這麼遠，現在別懷疑自己。",
      "nl": "Je bent te ver gekomen om nu aan jezelf te twijfelen.",
      "sv": "Du har kommit för långt för att tvivla på dig själv nu.",
-     "ar": "قطعت شوطًا طويلًا لا يسمح بالشك في نفسك الآن."
+     "ar": "قطعت شوطًا طويلًا لا يسمح بالشك في نفسك الآن.",
+     "no": "Du har kommet for langt til å tvile på deg selv nå."
     },
     "author": null
    },
@@ -202,7 +212,8 @@
      "zh-hant": "聲音發抖，也依然可以說出勇敢的話。",
      "nl": "Een trillende stem kan nog steeds iets moedigs zeggen.",
      "sv": "En darrande röst kan ändå säga något modigt.",
-     "ar": "حتى الصوت المرتجف يستطيع أن يقول كلامًا شجاعًا."
+     "ar": "حتى الصوت المرتجف يستطيع أن يقول كلامًا شجاعًا.",
+     "no": "En skjelvende stemme kan likevel si noe modig."
     },
     "author": null
    },
@@ -221,7 +232,8 @@
      "zh-hant": "別讓任何人動搖你對自己的信心。",
      "nl": "Laat niemand je geloof in jezelf aan het wankelen brengen.",
      "sv": "Låt ingen rubba din tro på dig själv.",
-     "ar": "لا ينبغي لأحد أن يزعزع ثقتك بنفسك."
+     "ar": "لا ينبغي لأحد أن يزعزع ثقتك بنفسك.",
+     "no": "La ingen rokke ved troen din på deg selv."
     },
     "author": {
      "en": "Orison Swett Marden",
@@ -235,7 +247,8 @@
      "zh-hant": "奧里森·斯威特·馬登",
      "nl": "Orison Swett Marden",
      "sv": "Orison Swett Marden",
-     "ar": "أوريسون سويت ماردن"
+     "ar": "أوريسون سويت ماردن",
+     "no": "Orison Swett Marden"
     }
    },
    {
@@ -253,7 +266,8 @@
      "zh-hant": "你最安靜的那部分，不是最軟弱的那部分。",
      "nl": "Het stilste deel van je is niet het zwakste.",
      "sv": "Den tystaste delen av dig är inte den svagaste.",
-     "ar": "أهدأ ما فيك ليس أضعفه."
+     "ar": "أهدأ ما فيك ليس أضعفه.",
+     "no": "Den stilleste delen av deg er ikke den svakeste."
     },
     "author": null
    },
@@ -272,7 +286,8 @@
      "zh-hant": "相信你正在默默打造的東西。",
      "nl": "Geloof in wat je in stilte aan het opbouwen bent.",
      "sv": "Tro på det du bygger i det tysta.",
-     "ar": "ما تبنيه يداك بهدوء يستحق إيمانك."
+     "ar": "ما تبنيه يداك بهدوء يستحق إيمانك.",
+     "no": "Tro på det du bygger i det stille."
     },
     "author": null
    },
@@ -291,7 +306,8 @@
      "zh-hant": "每開口一次，你的聲音就更穩一點。",
      "nl": "Elke keer dat je je uitspreekt, wordt je stem vaster.",
      "sv": "Varje gång du säger vad du tycker blir din röst stadigare.",
-     "ar": "كلما جهرت برأيك، ازداد صوتك ثباتًا."
+     "ar": "كلما جهرت برأيك، ازداد صوتك ثباتًا.",
+     "no": "Hver gang du sier ifra, blir stemmen din stødigere."
     },
     "author": null
    },
@@ -310,7 +326,8 @@
      "zh-hant": "走出去吧。世界值得認識你。",
      "nl": "Laat jezelf zien. De wereld verdient het om je te leren kennen.",
      "sv": "Våga synas. Världen förtjänar att få möta dig.",
-     "ar": "العالم يستحق أن يتعرف إليك، فلا داعي للاختباء."
+     "ar": "العالم يستحق أن يتعرف إليك، فلا داعي للاختباء.",
+     "no": "Vis deg frem. Verden fortjener å møte deg."
     },
     "author": null
    },
@@ -329,7 +346,8 @@
      "zh-hant": "你正在學著相信自己，看得出來。",
      "nl": "Je leert jezelf te vertrouwen, en dat is te zien.",
      "sv": "Du lär dig att lita på dig själv, och det märks.",
-     "ar": "ثقتك بنفسك تنمو، وهذا واضح."
+     "ar": "ثقتك بنفسك تنمو، وهذا واضح.",
+     "no": "Du lærer å stole på deg selv, og det synes."
     },
     "author": null
    }
@@ -350,7 +368,8 @@
      "zh-hant": "夜晚會誇大一切。它就是這樣。",
      "nl": "De nacht overdrijft. Dat doet hij nu eenmaal.",
      "sv": "Natten överdriver. Det är vad den gör.",
-     "ar": "الليل يبالغ. هذا ما يفعله."
+     "ar": "الليل يبالغ. هذا ما يفعله.",
+     "no": "Natten overdriver. Det er det den gjør."
     },
     "author": null
    },
@@ -369,7 +388,8 @@
      "zh-hant": "今天盡你所能，這就夠了。",
      "nl": "Geef vandaag je best, en laat dat genoeg zijn.",
      "sv": "Ge dagen ditt bästa, och låt det räcka.",
-     "ar": "لنمنح اليوم أفضل ما لدينا، وليكن ذلك كافيًا."
+     "ar": "لنمنح اليوم أفضل ما لدينا، وليكن ذلك كافيًا.",
+     "no": "Gi dagen ditt beste, og la det være nok."
     },
     "author": null
    },
@@ -388,7 +408,8 @@
      "zh-hant": "平靜的心，能做出更勇敢的計畫。",
      "nl": "Een kalm hoofd maakt moediger plannen.",
      "sv": "Ett lugnt sinne gör modigare planer.",
-     "ar": "العقل الهادئ يضع خططا أكثر جرأة."
+     "ar": "العقل الهادئ يضع خططا أكثر جرأة.",
+     "no": "Et rolig sinn legger modigere planer."
     },
     "author": null
    },
@@ -407,7 +428,8 @@
      "zh-hant": "夠不夠，是一個決定，不是一個數量。",
      "nl": "Genoeg is een besluit, geen hoeveelheid.",
      "sv": "Tillräckligt är ett beslut, inte en summa.",
-     "ar": "الكفاية قرار، لا كمية."
+     "ar": "الكفاية قرار، لا كمية.",
+     "no": "Nok er en beslutning, ikke en mengde."
     },
     "author": null
    },
@@ -426,7 +448,8 @@
      "zh-hant": "給擔心約個時間，別把一整天都給它。",
      "nl": "Geef je zorgen een afspraak, niet de hele dag.",
      "sv": "Ge oron en tid i kalendern i stället för hela dagen.",
-     "ar": "لنعطِ القلق موعدًا محددًا بدل اليوم كله."
+     "ar": "لنعطِ القلق موعدًا محددًا بدل اليوم كله.",
+     "no": "Gi bekymringen en fast time, ikke hele dagen."
     },
     "author": null
    },
@@ -445,7 +468,8 @@
      "zh-hant": "重新開始，慢慢來。不著急。",
      "nl": "Begin opnieuw, rustig aan. Er is geen haast.",
      "sv": "Börja om, varsamt. Det är ingen brådska.",
-     "ar": "لنبدأ من جديد، برفق. لا داعي للعجلة."
+     "ar": "لنبدأ من جديد، برفق. لا داعي للعجلة.",
+     "no": "Begynn på nytt, varsomt. Det haster ikke."
     },
     "author": null
    },
@@ -464,7 +488,8 @@
      "zh-hant": "你的生活裡，有留給輕鬆的空間。",
      "nl": "Er is in je leven ruimte voor lichtheid.",
      "sv": "Det finns plats för lätthet i ditt liv.",
-     "ar": "في حياتك متسع لليسر."
+     "ar": "في حياتك متسع لليسر.",
+     "no": "Det er plass til letthet i livet ditt."
     },
     "author": null
    },
@@ -483,7 +508,8 @@
      "zh-hant": "美麗的天空，美麗的太陽，美麗的一天。",
      "nl": "Mooie hemel, mooie zon, mooie dag.",
      "sv": "Vacker himmel, vacker sol, vacker dag.",
-     "ar": "سماء جميلة، شمس جميلة، يوم جميل."
+     "ar": "سماء جميلة، شمس جميلة، يوم جميل.",
+     "no": "Vakker himmel, vakker sol, vakker dag."
     },
     "author": {
      "en": "Eugénie de Guérin",
@@ -497,7 +523,8 @@
      "zh-hant": "歐仁妮·德·蓋蘭",
      "nl": "Eugénie de Guérin",
      "sv": "Eugénie de Guérin",
-     "ar": "أوجيني دو غيران"
+     "ar": "أوجيني دو غيران",
+     "no": "Eugénie de Guérin"
     }
    }
   ],
@@ -517,7 +544,8 @@
      "zh-hant": "今天，站在自己這邊。",
      "nl": "Sta vandaag aan je eigen kant.",
      "sv": "Stå på din egen sida i dag.",
-     "ar": "اليوم، لنقف في صف أنفسنا."
+     "ar": "اليوم، لنقف في صف أنفسنا.",
+     "no": "Vær på lag med deg selv i dag."
     },
     "author": null
    },
@@ -536,7 +564,8 @@
      "zh-hant": "你永遠不需要把自己變小，才能被愛。",
      "nl": "Je hoeft jezelf nooit kleiner te maken om geliefd te zijn.",
      "sv": "Du behöver aldrig göra dig mindre för att bli älskad.",
-     "ar": "لا يحتاج المرء أبدًا إلى أن يتضاءل كي يُحَب."
+     "ar": "لا يحتاج المرء أبدًا إلى أن يتضاءل كي يُحَب.",
+     "no": "Du trenger aldri gjøre deg mindre for å bli elsket."
     },
     "author": null
    },
@@ -555,7 +584,8 @@
      "zh-hant": "像相信朋友那樣，相信你自己。",
      "nl": "Geef jezelf hetzelfde vertrouwen dat je je vrienden geeft.",
      "sv": "Ge dig själv samma tilltro som du ger dina vänner.",
-     "ar": "نفسك تستحق ثقتك كما يستحقها أصدقاؤك."
+     "ar": "نفسك تستحق ثقتك كما يستحقها أصدقاؤك.",
+     "no": "Gi deg selv den samme troen som du gir vennene dine."
     },
     "author": null
    },
@@ -574,7 +604,8 @@
      "zh-hant": "你有你自己的時間表。",
      "nl": "Jouw moment bepaal je zelf.",
      "sv": "Din tidpunkt är din egen.",
-     "ar": "توقيتك ملكك وحدك."
+     "ar": "توقيتك ملكك وحدك.",
+     "no": "Du bestemmer selv når tiden er inne."
     },
     "author": null
    },
@@ -593,7 +624,8 @@
      "zh-hant": "你的人生是一個要用心佈置的家，而不是一架要攀爬的梯子。",
      "nl": "Je leven is een thuis om mooi te maken, geen ladder om te beklimmen.",
      "sv": "Ditt liv är ett hem att göra fint, inte en stege att klättra uppför.",
-     "ar": "حياتك بيت يستحق التجميل، لا سلم يُتسلَّق."
+     "ar": "حياتك بيت يستحق التجميل، لا سلم يُتسلَّق.",
+     "no": "Livet ditt er et hjem du kan gjøre vakkert, ikke en stige du skal klatre opp."
     },
     "author": null
    },
@@ -612,7 +644,8 @@
      "zh-hant": "你的感受都有道理，哪怕是那些複雜的感受。",
      "nl": "Je gevoelens zijn begrijpelijk, ook de ingewikkelde.",
      "sv": "Dina känslor går att förstå, även de komplicerade.",
-     "ar": "مشاعرك مفهومة، حتى المعقدة منها."
+     "ar": "مشاعرك مفهومة، حتى المعقدة منها.",
+     "no": "Følelsene dine gir mening, også de kompliserte."
     },
     "author": null
    },
@@ -631,7 +664,8 @@
      "zh-hant": "決心在你身上，很好看。",
      "nl": "Vastberadenheid staat je prachtig.",
      "sv": "Beslutsamhet klär dig.",
-     "ar": "العزيمة تليق بك."
+     "ar": "العزيمة تليق بك.",
+     "no": "Besluttsomhet kler deg vakkert."
     },
     "author": null
    },
@@ -650,7 +684,8 @@
      "zh-hant": "你值得等待，值得付出，值得爭取。",
      "nl": "Je bent het waard om op te wachten, voor te werken en voor te vechten.",
      "sv": "Du är värd att vänta på, arbeta för och kämpa för.",
-     "ar": "الانتظار والعمل والكفاح من أجلك، كلها تستحق العناء."
+     "ar": "الانتظار والعمل والكفاح من أجلك، كلها تستحق العناء.",
+     "no": "Du er verdt å vente på, jobbe for og kjempe for."
     },
     "author": null
    }
@@ -671,7 +706,8 @@
      "zh-hant": "舊的計畫不再適合你，放下也沒關係。",
      "nl": "Je mag oude plannen ontgroeien.",
      "sv": "Du får växa ifrån gamla planer.",
-     "ar": "لا بأس في أن نكبر على خططنا القديمة."
+     "ar": "لا بأس في أن نكبر على خططنا القديمة.",
+     "no": "Du har lov til å vokse fra gamle planer."
     },
     "author": null
    },
@@ -690,7 +726,8 @@
      "zh-hant": "下一章，可以和上一章完全不一樣。",
      "nl": "Het volgende hoofdstuk hoeft in niets op het vorige te lijken.",
      "sv": "Nästa kapitel kan bli helt olikt det förra.",
-     "ar": "قد لا يشبه الفصل القادم الفصل السابق في شيء."
+     "ar": "قد لا يشبه الفصل القادم الفصل السابق في شيء.",
+     "no": "Det neste kapitlet kan være helt ulikt det forrige."
     },
     "author": null
    },
@@ -709,7 +746,8 @@
      "zh-hant": "每個好習慣，都始於勇敢的某一天。",
      "nl": "Elke goede gewoonte begon als één moedige dag.",
      "sv": "Varje god vana började som en enda modig dag.",
-     "ar": "كل عادة طيبة بدأت بيوم شجاع واحد."
+     "ar": "كل عادة طيبة بدأت بيوم شجاع واحد.",
+     "no": "Hver gode vane begynte som én modig dag."
     },
     "author": null
    },
@@ -728,7 +766,8 @@
      "zh-hant": "我們總是在重新開始生活。",
      "nl": "We beginnen altijd opnieuw te leven.",
      "sv": "Vi börjar ständigt leva på nytt.",
-     "ar": "نحن نبدأ العيش من جديد دائمًا."
+     "ar": "نحن نبدأ العيش من جديد دائمًا.",
+     "no": "Vi begynner alltid å leve på nytt."
     },
     "author": {
      "en": "Montaigne",
@@ -742,7 +781,8 @@
      "zh-hant": "蒙田",
      "nl": "Montaigne",
      "sv": "Montaigne",
-     "ar": "مونتين"
+     "ar": "مونتين",
+     "no": "Montaigne"
     }
    },
    {
@@ -760,7 +800,8 @@
      "zh-hant": "重新開始可以是安靜的。不必讓別人看見。",
      "nl": "Een nieuwe start kan stil zijn. Niemand anders hoeft het te zien.",
      "sv": "En nystart kan vara tyst. Ingen annan behöver se den.",
-     "ar": "البداية الجديدة قد تكون هادئة، ولا يلزم أن يراها أحد سواك."
+     "ar": "البداية الجديدة قد تكون هادئة، ولا يلزم أن يراها أحد سواك.",
+     "no": "En ny start kan være stille. Ingen andre trenger å se den."
     },
     "author": null
    },
@@ -779,7 +820,8 @@
      "zh-hant": "方向比速度重要。",
      "nl": "Richting telt meer dan snelheid.",
      "sv": "Riktningen betyder mer än farten.",
-     "ar": "الاتجاه أهم من السرعة."
+     "ar": "الاتجاه أهم من السرعة.",
+     "no": "Retning betyr mer enn fart."
     },
     "author": null
    },
@@ -798,7 +840,8 @@
      "zh-hant": "哪怕只有一點點希望，也足夠開始了。",
      "nl": "Een beetje hoop is al genoeg om te beginnen.",
      "sv": "Även lite hopp räcker för att börja.",
-     "ar": "حتى القليل من الأمل يكفي للبدء."
+     "ar": "حتى القليل من الأمل يكفي للبدء.",
+     "no": "Selv litt håp er nok til å begynne."
     },
     "author": null
    },
@@ -817,7 +860,8 @@
      "zh-hant": "一切開始都是微小的。",
      "nl": "Elk begin is klein.",
      "sv": "Varje början är liten.",
-     "ar": "كل بداية صغيرة."
+     "ar": "كل بداية صغيرة.",
+     "no": "All begynnelse er liten."
     },
     "author": {
      "en": "Joseph Joubert",
@@ -831,7 +875,8 @@
      "zh-hant": "約瑟夫·儒貝爾",
      "nl": "Joseph Joubert",
      "sv": "Joseph Joubert",
-     "ar": "جوزيف جوبير"
+     "ar": "جوزيف جوبير",
+     "no": "Joseph Joubert"
     }
    }
   ]
@@ -853,7 +898,8 @@
      "zh-hant": "看看你經歷過的一切，你依然懷抱希望。",
      "nl": "Kijk wat je allemaal hebt doorstaan, en toch hoop je nog.",
      "sv": "Se vad du har tagit dig igenom, och ändå hoppas du.",
-     "ar": "كل ما عشته، وما زال الأمل فيك."
+     "ar": "كل ما عشته، وما زال الأمل فيك.",
+     "no": "Se hva du har kommet deg gjennom, og fortsatt håper du."
     },
     "author": null
    },
@@ -872,7 +918,8 @@
      "zh-hant": "難事讓你看到了自己有多能幹。",
      "nl": "Moeilijke dingen hebben je laten zien hoeveel je kunt.",
      "sv": "Svåra saker har visat dig hur mycket du klarar.",
-     "ar": "أظهرت لك الصعاب مدى قدرتك."
+     "ar": "أظهرت لك الصعاب مدى قدرتك.",
+     "no": "Vanskelige ting har vist deg hvor mye du får til."
     },
     "author": null
    },
@@ -891,7 +938,8 @@
      "zh-hant": "每一個難走的彎你都走過了，心還是原來那顆。",
      "nl": "Je hebt elke moeilijke bocht genomen en je hart behouden.",
      "sv": "Du har tagit dig igenom varje svår sväng och behållit ditt hjärta.",
-     "ar": "اجتزت كل منعطف صعب واحتفظت بقلبك."
+     "ar": "اجتزت كل منعطف صعب واحتفظت بقلبك.",
+     "no": "Du har kommet deg gjennom alle de tøffe svingene og beholdt hjertet ditt."
     },
     "author": null
    },
@@ -910,7 +958,8 @@
      "zh-hant": "今天你可以對自己少些要求，依然為自己驕傲。",
      "nl": "Je kunt vandaag minder van jezelf verwachten en toch trots zijn.",
      "sv": "Du kan förvänta dig mindre av dig själv i dag och ändå vara stolt.",
-     "ar": "يمكنك اليوم توقع القليل من نفسك دون أن ينقص ذلك من فخرك."
+     "ar": "يمكنك اليوم توقع القليل من نفسك دون أن ينقص ذلك من فخرك.",
+     "no": "Du kan forvente mindre av deg selv i dag og likevel være stolt."
     },
     "author": null
    },
@@ -929,7 +978,8 @@
      "zh-hant": "有一陣子你會覺得不像自己。這不會一直這樣。",
      "nl": "Je zult je een tijdje niet jezelf voelen. Dat blijft niet zo.",
      "sv": "Du kommer inte att vara dig själv på ett tag. Det är inte för alltid.",
-     "ar": "ستبدو نفسك غريبة عنك مدةً، لكن ذلك لن يدوم."
+     "ar": "ستبدو نفسك غريبة عنك مدةً، لكن ذلك لن يدوم.",
+     "no": "Du kommer ikke til å føle deg som deg selv på en stund. Det er ikke for alltid."
     },
     "author": null
    },
@@ -948,7 +998,8 @@
      "zh-hant": "將來你會站在一個現在還想像不到的地方，回頭看這一週。",
      "nl": "Je kijkt op deze week terug vanaf een plek die je je nu nog niet kunt voorstellen.",
      "sv": "Du kommer att se tillbaka på den här veckan från en plats du ännu inte kan föreställa dig.",
-     "ar": "سننظر يومًا إلى هذا الأسبوع من مكان لا نستطيع تخيله بعد."
+     "ar": "سننظر يومًا إلى هذا الأسبوع من مكان لا نستطيع تخيله بعد.",
+     "no": "Du kommer til å se tilbake på denne uken fra et sted du ennå ikke kan forestille deg."
     },
     "author": null
    },
@@ -967,7 +1018,8 @@
      "zh-hant": "你爬過的每一座坡，都讓下一座容易了一點。",
      "nl": "Elke heuvel die je hebt beklommen, maakte de volgende een beetje makkelijker.",
      "sv": "Varje backe du har klättrat uppför har gjort nästa lite lättare.",
-     "ar": "كل تلة صعدتها جعلت التالية أسهل قليلًا."
+     "ar": "كل تلة صعدتها جعلت التالية أسهل قليلًا.",
+     "no": "Hver bakke du har klatret, gjorde den neste litt lettere."
     },
     "author": null
    },
@@ -986,7 +1038,8 @@
      "zh-hant": "還不知道結局，你也可以先懷抱希望。",
      "nl": "Je mag hoopvol zijn voordat je weet hoe het afloopt.",
      "sv": "Du får känna hopp innan du vet hur det slutar.",
-     "ar": "من حقك الأمل قبل معرفة النهاية."
+     "ar": "من حقك الأمل قبل معرفة النهاية.",
+     "no": "Du har lov til å føle håp før du vet hvordan det ender."
     },
     "author": null
    }
@@ -1007,7 +1060,8 @@
      "zh-hant": "今天，你可以大膽一點。",
      "nl": "Vandaag mag je durven.",
      "sv": "I dag får du vara djärv.",
-     "ar": "الجرأة اليوم من حقك."
+     "ar": "الجرأة اليوم من حقك.",
+     "no": "I dag får du være dristig."
     },
     "author": null
    },
@@ -1026,7 +1080,8 @@
      "zh-hant": "相信自己能邊走邊摸索出來。",
      "nl": "Vertrouw erop dat je het onderweg wel uitvindt.",
      "sv": "Lita på att du listar ut det under resans gång.",
-     "ar": "الحلول تتضح في أثناء المسير، وأنت أهل لإيجادها."
+     "ar": "الحلول تتضح في أثناء المسير، وأنت أهل لإيجادها.",
+     "no": "Stol på at du finner ut av det underveis."
     },
     "author": null
    },
@@ -1045,7 +1100,8 @@
      "zh-hant": "你可以帶著一顆安定的心去冒險。",
      "nl": "Je kunt een risico nemen met een rustig hart.",
      "sv": "Du kan ta en risk med ett lugnt hjärta.",
-     "ar": "يمكنك المجازفة بقلب ثابت."
+     "ar": "يمكنك المجازفة بقلب ثابت.",
+     "no": "Du kan ta en sjanse med et rolig hjerte."
     },
     "author": null
    },
@@ -1064,7 +1120,8 @@
      "zh-hant": "你做得好，朋友們一點都不意外，早就料到了。",
      "nl": "Je vrienden kijken er niet van op als het je goed gaat. Ze zagen het aankomen.",
      "sv": "Dina vänner blir inte förvånade när det går bra för dig. De såg det komma.",
-     "ar": "نجاحك لا يفاجئ أصدقاءك، فقد رأوه قادمًا."
+     "ar": "نجاحك لا يفاجئ أصدقاءك، فقد رأوه قادمًا.",
+     "no": "Vennene dine blir ikke overrasket når det går bra med deg. De så det komme."
     },
     "author": null
    },
@@ -1083,7 +1140,8 @@
      "zh-hant": "別人信任你的判斷。你也可以信任它。",
      "nl": "Anderen vertrouwen op je oordeel. Jij mag dat ook.",
      "sv": "Andra litar på ditt omdöme. Du kan också lita på det.",
-     "ar": "الآخرون يثقون بحكمك، وأنت أولى بهذه الثقة."
+     "ar": "الآخرون يثقون بحكمك، وأنت أولى بهذه الثقة.",
+     "no": "Andre stoler på dømmekraften din. Det kan du også."
     },
     "author": null
    },
@@ -1102,7 +1160,8 @@
      "zh-hant": "你的頭腦很敏銳，而且越來越敏銳。",
      "nl": "Je verstand is scherp, en het wordt steeds scherper.",
      "sv": "Du har ett skarpt huvud, och det blir bara skarpare.",
-     "ar": "عقلك حاد، ويزداد حدة باستمرار."
+     "ar": "عقلك حاد، ويزداد حدة باستمرار.",
+     "no": "Hodet ditt er skarpt, og det blir stadig skarpere."
     },
     "author": null
    },
@@ -1121,7 +1180,8 @@
      "zh-hant": "就從今天起，把相信放大一點。",
      "nl": "Laat vandaag de dag zijn waarop je wat groter durft te geloven.",
      "sv": "Låt i dag bli dagen då du tror lite större.",
-     "ar": "ليكن اليوم يوم إيمان أكبر قليلًا."
+     "ar": "ليكن اليوم يوم إيمان أكبر قليلًا.",
+     "no": "La dette være dagen du tror litt større."
     },
     "author": null
    },
@@ -1140,7 +1200,8 @@
      "zh-hant": "你有些長處用得太頻繁，以至於忘了它們是長處。",
      "nl": "Je hebt sterke punten die je zo vaak gebruikt dat je vergeet dat het sterke punten zijn.",
      "sv": "Du har styrkor som du använder så ofta att du glömmer att de är styrkor.",
-     "ar": "فيك مواطن قوة طال اعتيادك عليها حتى نسيت أنها قوة."
+     "ar": "فيك مواطن قوة طال اعتيادك عليها حتى نسيت أنها قوة.",
+     "no": "Du har styrker du bruker så ofte at du glemmer at de er styrker."
     },
     "author": null
    }
@@ -1161,7 +1222,8 @@
      "zh-hant": "下一章，可以和上一章完全不一樣。",
      "nl": "Het volgende hoofdstuk hoeft in niets op het vorige te lijken.",
      "sv": "Nästa kapitel kan bli helt olikt det förra.",
-     "ar": "قد لا يشبه الفصل القادم الفصل السابق في شيء."
+     "ar": "قد لا يشبه الفصل القادم الفصل السابق في شيء.",
+     "no": "Det neste kapitlet kan være helt ulikt det forrige."
     },
     "author": null
    },
@@ -1180,7 +1242,8 @@
      "zh-hant": "你可以在新的地方紮下根來。",
      "nl": "Je kunt wortel schieten op een nieuwe plek.",
      "sv": "Du kan slå rot på en ny plats.",
-     "ar": "لجذورك أن تنمو في مكان جديد."
+     "ar": "لجذورك أن تنمو في مكان جديد.",
+     "no": "Du kan slå rot på et nytt sted."
     },
     "author": null
    },
@@ -1199,7 +1262,8 @@
      "zh-hant": "更大的未知你都面對過，而且最後都站穩了腳跟。",
      "nl": "Je hebt voor grotere onbekenden gestaan en vond steeds je evenwicht.",
      "sv": "Du har mött större ovisshet och hittat fotfästet.",
-     "ar": "واجهت مجهولًا أكبر من قبل، ووجدت موطئ قدمك."
+     "ar": "واجهت مجهولًا أكبر من قبل، ووجدت موطئ قدمك.",
+     "no": "Du har møtt større usikkerhet og funnet fotfeste."
     },
     "author": null
    },
@@ -1218,7 +1282,8 @@
      "zh-hant": "你是那種能重建的人，而且建得很好。",
      "nl": "Jij bent iemand die opnieuw opbouwt, en dat goed doet.",
      "sv": "Du är någon som bygger upp igen, och gör det väl.",
-     "ar": "أنت ممن يعيدون البناء، ويُحسنون إعادته."
+     "ar": "أنت ممن يعيدون البناء، ويُحسنون إعادته.",
+     "no": "Du er et menneske som bygger opp igjen, og som gjør det godt."
     },
     "author": null
    },
@@ -1237,7 +1302,8 @@
      "zh-hant": "做新人，意味著一切都還在前面。",
      "nl": "Nieuw zijn betekent dat alles nog voor je ligt.",
      "sv": "Att vara ny betyder att allt fortfarande ligger framför dig.",
-     "ar": "في البدايات، كل شيء ما زال أمامك."
+     "ar": "في البدايات، كل شيء ما زال أمامك.",
+     "no": "Å være ny betyr at alt fortsatt ligger foran deg."
     },
     "author": null
    },
@@ -1256,7 +1322,8 @@
      "zh-hant": "你現在開始的事，可以長上好多年。",
      "nl": "Wat je nu begint, kan jarenlang groeien.",
      "sv": "Det du påbörjar nu kan växa i många år.",
-     "ar": "ما يبدأ الآن يمكن أن ينمو لسنوات."
+     "ar": "ما يبدأ الآن يمكن أن ينمو لسنوات.",
+     "no": "Det du begynner på nå, kan vokse i mange år."
     },
     "author": null
    },
@@ -1275,7 +1342,8 @@
      "zh-hant": "眼前這一天還敞開著。帶著希望走進去吧。",
      "nl": "De dag die voor je ligt, is open. Stap erin met hoop.",
      "sv": "Dagen framför dig är öppen. Kliv in i den med hopp.",
-     "ar": "اليوم مفتوح أمامنا، فلندخله بأمل."
+     "ar": "اليوم مفتوح أمامنا، فلندخله بأمل.",
+     "no": "Dagen foran deg er åpen. Gå inn i den med håp."
     },
     "author": null
    },
@@ -1294,7 +1362,8 @@
      "zh-hant": "還有一些快樂，是你還沒嘗試過的。",
      "nl": "Er zijn soorten geluk die je nog niet hebt geprobeerd.",
      "sv": "Det finns sorters lycka som du inte har provat än.",
-     "ar": "ثمة ألوان من السعادة ما زالت بانتظارك."
+     "ar": "ثمة ألوان من السعادة ما زالت بانتظارك.",
+     "no": "Det finnes former for lykke du ikke har prøvd ennå."
     },
     "author": null
    }
@@ -1315,7 +1384,8 @@
      "zh-hant": "你在乎的人有你撐腰，真是幸運。",
      "nl": "Je mensen boffen dat jij achter ze staat.",
      "sv": "Dina nära har tur som har dig på sin sida.",
-     "ar": "أحبّتك محظوظون بوقوفك إلى جانبهم."
+     "ar": "أحبّتك محظوظون بوقوفك إلى جانبهم.",
+     "no": "Menneskene dine er heldige som har deg på sin side."
     },
     "author": null
    },
@@ -1334,7 +1404,8 @@
      "zh-hant": "你的善良，會留下長久的印記。",
      "nl": "Je vriendelijkheid laat een blijvend spoor na.",
      "sv": "Din vänlighet lämnar spår som består.",
-     "ar": "لطفك يترك أثرًا يدوم."
+     "ar": "لطفك يترك أثرًا يدوم.",
+     "no": "Godheten din setter spor som varer."
     },
     "author": null
    },
@@ -1353,7 +1424,8 @@
      "zh-hant": "你身上有一種好，誰也拿不走。",
      "nl": "Er zit iets goeds in jou dat niemand je kan afnemen.",
      "sv": "Det finns något gott i dig som ingen kan ta ifrån dig.",
-     "ar": "فيك شيء طيب لا يستطيع أحد أن ينتزعه."
+     "ar": "فيك شيء طيب لا يستطيع أحد أن ينتزعه.",
+     "no": "Det finnes noe godt i deg som ingen kan ta fra deg."
     },
     "author": null
    },
@@ -1372,7 +1444,8 @@
      "zh-hant": "你過日子的方式，有很多值得欣賞的地方。",
      "nl": "Er is veel te bewonderen aan de manier waarop je leeft.",
      "sv": "Det finns mycket att beundra i hur du lever.",
-     "ar": "في طريقة عيشك الكثير مما يستحق الإعجاب."
+     "ar": "في طريقة عيشك الكثير مما يستحق الإعجاب.",
+     "no": "Det er mye å beundre ved måten du lever på."
     },
     "author": null
    },
@@ -1391,7 +1464,8 @@
      "zh-hant": "你曾讓某個人覺得不那麼孤單。",
      "nl": "Je hebt iemand zich minder alleen laten voelen.",
      "sv": "Du har fått någon att känna sig mindre ensam.",
-     "ar": "ساعدت أحدهم على أن يشعر بوحدة أقل."
+     "ar": "ساعدت أحدهم على أن يشعر بوحدة أقل.",
+     "no": "Du har hjulpet noen til å føle seg mindre alene."
     },
     "author": null
    },
@@ -1410,7 +1484,8 @@
      "zh-hant": "因為你看世界的方式，世界變得更好了。",
      "nl": "De wereld is beter dankzij jouw manier van kijken.",
      "sv": "Världen är bättre tack vare ditt sätt att se den.",
-     "ar": "العالم أجمل بطريقتك في رؤيته."
+     "ar": "العالم أجمل بطريقتك في رؤيته.",
+     "no": "Verden er rikere med din måte å se den på."
     },
     "author": null
    },
@@ -1429,7 +1504,8 @@
      "zh-hant": "許多人走進森林時，會因你的光而得到安慰。",
      "nl": "Velen zullen, als ze het woud in trekken, getroost worden door jouw licht.",
      "sv": "När de går in i skogen kommer många att stärkas av ditt ljus.",
-     "ar": "كثيرون، حين يتوغّلون في الغابة، سيجدون في نورك عزاءً."
+     "ar": "كثيرون، حين يتوغّلون في الغابة، سيجدون في نورك عزاءً.",
+     "no": "Mange vil, når de går inn i skogen, finne trøst i lyset ditt."
     },
     "author": {
      "en": "Amado Nervo",
@@ -1443,7 +1519,8 @@
      "zh-hant": "阿馬多·內爾沃",
      "nl": "Amado Nervo",
      "sv": "Amado Nervo",
-     "ar": "أمادو نيرفو"
+     "ar": "أمادو نيرفو",
+     "no": "Amado Nervo"
     }
    },
    {
@@ -1461,7 +1538,8 @@
      "zh-hant": "你在做的事需要真正的力量。留意到這一點。",
      "nl": "Wat je doet, vraagt echte kracht. Sta daar even bij stil.",
      "sv": "Det du gör kräver verklig styrka. Lägg märke till det.",
-     "ar": "ما أنت فيه يتطلب قوة حقيقية، وهي جديرة بأن تُلحظ."
+     "ar": "ما أنت فيه يتطلب قوة حقيقية، وهي جديرة بأن تُلحظ.",
+     "no": "Det du gjør nå, krever ekte styrke. Legg merke til det."
     },
     "author": null
    }
@@ -1482,7 +1560,8 @@
      "zh-hant": "{name}，你沒有落後。",
      "nl": "Je loopt niet achter, {name}.",
      "sv": "Du ligger inte efter, {name}.",
-     "ar": "يا {name}، لم يفتك الركب."
+     "ar": "يا {name}، لم يفتك الركب.",
+     "no": "Du ligger ikke etter, {name}."
     },
     "author": null
    },
@@ -1501,7 +1580,8 @@
      "zh-hant": "{name}，你可以休息。",
      "nl": "Je mag rusten, {name}.",
      "sv": "Du får vila, {name}.",
-     "ar": "الراحة حق لك، يا {name}."
+     "ar": "الراحة حق لك، يا {name}.",
+     "no": "Du har lov til å hvile, {name}."
     },
     "author": null
    },
@@ -1520,7 +1600,8 @@
      "zh-hant": "{name}，你是早到，不是遲到。",
      "nl": "{name}, je bent vroeg, niet laat.",
      "sv": "{name}, du är tidig, inte sen.",
-     "ar": "يا {name}، لم يفت الأوان، بل ما زال الوقت مبكرا."
+     "ar": "يا {name}، لم يفت الأوان، بل ما زال الوقت مبكرا.",
+     "no": "{name}, du er tidlig ute, ikke sent ute."
     },
     "author": null
    },
@@ -1539,7 +1620,8 @@
      "zh-hant": "{name}，你走得比你感覺的更遠。",
      "nl": "Je bent verder dan het voelt, {name}.",
      "sv": "Du har kommit längre än det känns, {name}.",
-     "ar": "يا {name}، لقد قطعت شوطًا أبعد مما يبدو لك."
+     "ar": "يا {name}، لقد قطعت شوطًا أبعد مما يبدو لك.",
+     "no": "Du har kommet lenger enn du føler, {name}."
     },
     "author": null
    },
@@ -1558,7 +1640,8 @@
      "zh-hant": "{name}，在這樣的一天裡，你做了你能做的。",
      "nl": "Je hebt gedaan wat je kon met de dag die je had, {name}.",
      "sv": "Du gjorde vad du kunde med den dag du hade, {name}.",
-     "ar": "فعلت ما في وسعك باليوم الذي كان بين يديك، يا {name}."
+     "ar": "فعلت ما في وسعك باليوم الذي كان بين يديك، يا {name}.",
+     "no": "Du gjorde det du kunne med dagen du fikk, {name}."
     },
     "author": null
    },
@@ -1577,7 +1660,8 @@
      "zh-hant": "{name}，你在打造的是往後十年，不是一次成果。",
      "nl": "{name}, je bouwt aan een decennium, niet aan een resultaat.",
      "sv": "{name}, du bygger ett årtionde, inte ett resultat.",
-     "ar": "يا {name}، إنه بناء عقد كامل من الزمن، لا نتيجة واحدة."
+     "ar": "يا {name}، إنه بناء عقد كامل من الزمن، لا نتيجة واحدة.",
+     "no": "{name}, du bygger et tiår, ikke et resultat."
     },
     "author": null
    },
@@ -1596,7 +1680,8 @@
      "zh-hant": "{name}，你可以過一個平庸的星期二。",
      "nl": "Je mag een middelmatige dinsdag hebben, {name}.",
      "sv": "Du får ha en halvdan tisdag, {name}.",
-     "ar": "لك الحق في يوم ثلاثاء باهت، يا {name}."
+     "ar": "لك الحق في يوم ثلاثاء باهت، يا {name}.",
+     "no": "Du har lov til å ha en middelmådig tirsdag, {name}."
     },
     "author": null
    },
@@ -1615,7 +1700,8 @@
      "zh-hant": "{name}，下午歇一歇吧。世界自己能轉。",
      "nl": "Neem de middag vrij, {name}. De wereld redt zich wel.",
      "sv": "Ta ledigt i eftermiddag, {name}. Världen klarar sig.",
-     "ar": "يا {name}، ما بعد الظهر لك اليوم. العالم سيتدبر أمره."
+     "ar": "يا {name}، ما بعد الظهر لك اليوم. العالم سيتدبر أمره.",
+     "no": "Ta fri resten av dagen, {name}. Verden klarer seg."
     },
     "author": null
    },
@@ -1634,7 +1720,8 @@
      "zh-hant": "{name}，出去走走。答案幾乎總是這個。",
      "nl": "Ga naar buiten, {name}. Dat is bijna altijd het antwoord.",
      "sv": "Gå ut, {name}. Det är nästan alltid svaret.",
-     "ar": "يا {name}، الخروج إلى الهواء الطلق هو الحل في كل مرة تقريبًا."
+     "ar": "يا {name}، الخروج إلى الهواء الطلق هو الحل في كل مرة تقريبًا.",
+     "no": "Gå ut, {name}. Det er nesten alltid svaret."
     },
     "author": null
    },
@@ -1653,7 +1740,8 @@
      "zh-hant": "{name}，重新開始。",
      "nl": "Begin opnieuw, {name}.",
      "sv": "Börja om, {name}.",
-     "ar": "يا {name}، لنبدأ من جديد."
+     "ar": "يا {name}، لنبدأ من جديد.",
+     "no": "Begynn på nytt, {name}."
     },
     "author": null
    },
@@ -1672,7 +1760,8 @@
      "zh-hant": "{name}，你的進步沒丟。你只是暫停了。",
      "nl": "Je bent je vooruitgang niet kwijt, {name}. Je hebt even pauze genomen.",
      "sv": "Du har inte förlorat framstegen, {name}. Du har tagit en paus.",
-     "ar": "يا {name}، التقدم لم يضع. إنها مجرد استراحة."
+     "ar": "يا {name}، التقدم لم يضع. إنها مجرد استراحة.",
+     "no": "Du har ikke mistet fremgangen, {name}. Du har tatt en pause."
     },
     "author": null
    },
@@ -1691,7 +1780,8 @@
      "zh-hant": "{name}，沒準備好，也照樣可以沒事。",
      "nl": "Je kunt onvoorbereid zijn en toch in orde, {name}.",
      "sv": "Du kan vara oförberedd och ändå klara dig, {name}.",
-     "ar": "يا {name}، قد ينقصك الاستعداد، ويبقى حالك بخير."
+     "ar": "يا {name}، قد ينقصك الاستعداد، ويبقى حالك بخير.",
+     "no": "Du kan være uforberedt og likevel klare deg fint, {name}."
     },
     "author": null
    }
@@ -1714,7 +1804,8 @@
      "zh-hant": "守住希望，守住夢想，繼續往前走。",
      "nl": "Houd de hoop, houd de droom, ga door.",
      "sv": "Behåll hoppet, behåll drömmen, fortsätt framåt.",
-     "ar": "لنحفظ الأمل، ولنحفظ الحلم، ولنواصل المسير."
+     "ar": "لنحفظ الأمل، ولنحفظ الحلم، ولنواصل المسير.",
+     "no": "Behold håpet, behold drømmen, og fortsett."
     },
     "author": null
    },
@@ -1733,7 +1824,8 @@
      "zh-hant": "讓希望先走在前面，勇氣會慢慢跟上來。",
      "nl": "Je hoop mag vooroplopen terwijl je moed bijbeent.",
      "sv": "Ditt hopp kan visa vägen medan ditt mod hinner ikapp.",
-     "ar": "يمكن لأملك أن يتقدم الطريق ريثما تلحق به شجاعتك."
+     "ar": "يمكن لأملك أن يتقدم الطريق ريثما تلحق به شجاعتك.",
+     "no": "Håpet ditt kan gå foran mens motet ditt tar igjen."
     },
     "author": null
    },
@@ -1752,7 +1844,8 @@
      "zh-hant": "今天沒開的門，改天還可能打開。",
      "nl": "Een deur die vandaag dicht bleef, kan een andere dag nog opengaan.",
      "sv": "En dörr som förblev stängd i dag kan ändå öppnas en annan dag.",
-     "ar": "الباب الذي بقي مغلقًا اليوم قد يُفتح في يوم آخر."
+     "ar": "الباب الذي بقي مغلقًا اليوم قد يُفتح في يوم آخر.",
+     "no": "En dør som forble lukket i dag, kan fortsatt åpne seg en annen dag."
     },
     "author": null
    },
@@ -1771,7 +1864,8 @@
      "zh-hant": "耐心，就是對自己的未來有信心。",
      "nl": "Geduld is vertrouwen in je eigen toekomst.",
      "sv": "Tålamod är tillit till din egen framtid.",
-     "ar": "الصبر ثقة بمستقبلك."
+     "ar": "الصبر ثقة بمستقبلك.",
+     "no": "Tålmodighet er tillit til din egen fremtid."
     },
     "author": null
    },
@@ -1790,7 +1884,8 @@
      "zh-hant": "你可以重新為自己的生活感到興奮。",
      "nl": "Je mag weer enthousiast zijn over je leven.",
      "sv": "Du får känna förväntan inför ditt liv igen.",
-     "ar": "من حقك الحماس لحياتك من جديد."
+     "ar": "من حقك الحماس لحياتك من جديد.",
+     "no": "Du har lov til å glede deg over livet ditt igjen."
     },
     "author": null
    },
@@ -1809,7 +1904,8 @@
      "zh-hant": "你可以感激人生的這一章，也準備好迎接下一章。",
      "nl": "Je kunt dankbaar zijn voor dit hoofdstuk en klaar voor het volgende.",
      "sv": "Du kan vara tacksam för det här kapitlet och redo för nästa.",
-     "ar": "الامتنان لهذا الفصل لا يمنع الاستعداد للفصل التالي."
+     "ar": "الامتنان لهذا الفصل لا يمنع الاستعداد للفصل التالي.",
+     "no": "Du kan være takknemlig for dette kapittelet og klar for det neste."
     },
     "author": null
    },
@@ -1828,7 +1924,8 @@
      "zh-hant": "心懷希望的人，能看見恐懼看不見的路。",
      "nl": "Een hoopvolle geest ziet wegen die angst niet ziet.",
      "sv": "Ett hoppfullt sinne ser vägar som rädslan inte ser.",
-     "ar": "العقل المتفائل يرى دروبًا لا يراها الخوف."
+     "ar": "العقل المتفائل يرى دروبًا لا يراها الخوف.",
+     "no": "Et håpefullt sinn ser veier som frykten ikke ser."
     },
     "author": null
    },
@@ -1847,7 +1944,8 @@
      "zh-hant": "帶著從容面對過去，帶著希望走向未來。",
      "nl": "Draag je verleden met gratie en je toekomst met hoop.",
      "sv": "Bär din historia med värdighet och din framtid med hopp.",
-     "ar": "لنحمل ماضينا برقيّ، ومستقبلنا بالأمل."
+     "ar": "لنحمل ماضينا برقيّ، ومستقبلنا بالأمل.",
+     "no": "Bær historien din med verdighet og fremtiden din med håp."
     },
     "author": null
    }
@@ -1868,7 +1966,8 @@
      "zh-hant": "開始的勇氣，說到底是相信明天的勇氣。",
      "nl": "De moed om te beginnen is eigenlijk de moed om in morgen te geloven.",
      "sv": "Modet att börja är egentligen modet att tro på morgondagen.",
-     "ar": "شجاعة البدء هي في حقيقتها شجاعة الإيمان بالغد."
+     "ar": "شجاعة البدء هي في حقيقتها شجاعة الإيمان بالغد.",
+     "no": "Motet til å begynne er egentlig motet til å tro på morgendagen."
     },
     "author": null
    },
@@ -1887,7 +1986,8 @@
      "zh-hant": "值得走的路，總有幾道坡。",
      "nl": "Elk pad dat het bewandelen waard is, heeft een paar heuvels.",
      "sv": "Varje väg som är värd att gå har några backar.",
-     "ar": "كل طريق يستحق السير فيه لا يخلو من بعض المرتفعات."
+     "ar": "كل طريق يستحق السير فيه لا يخلو من بعض المرتفعات.",
+     "no": "Hver vei som er verdt å gå, har noen bakker."
     },
     "author": null
    },
@@ -1906,7 +2006,8 @@
      "zh-hant": "勇敢的選擇，也可以輕聲說出來。",
      "nl": "Een moedige keuze kun je ook zachtjes maken.",
      "sv": "Ett modigt val kan göras med lugn röst.",
-     "ar": "الاختيار الشجاع قد يُقال بصوت خافت."
+     "ar": "الاختيار الشجاع قد يُقال بصوت خافت.",
+     "no": "Et modig valg kan tas med lav stemme."
     },
     "author": null
    },
@@ -1925,7 +2026,8 @@
      "zh-hant": "勇敢一次，可能比等上好幾年走得更遠。",
      "nl": "Eén moedig moment kan je verder brengen dan jaren van wachten.",
      "sv": "Ett enda modigt ögonblick kan ta dig längre än år av väntan.",
-     "ar": "لحظة شجاعة واحدة قد توصلك أبعد مما توصلك إليه سنوات من الانتظار."
+     "ar": "لحظة شجاعة واحدة قد توصلك أبعد مما توصلك إليه سنوات من الانتظار.",
+     "no": "Ett modig øyeblikk kan bære deg lenger enn år med venting."
     },
     "author": null
    },
@@ -1944,7 +2046,8 @@
      "zh-hant": "唯有勇氣才能為人生定下方向。",
      "nl": "Alleen moed kan het leven richting geven.",
      "sv": "Bara modet kan ge livet dess riktning.",
-     "ar": "الشجاعة وحدها هي التي ترسم مسار الحياة."
+     "ar": "الشجاعة وحدها هي التي ترسم مسار الحياة.",
+     "no": "Det er bare motet som kan styre livet."
     },
     "author": {
      "en": "Vauvenargues",
@@ -1958,7 +2061,8 @@
      "zh-hant": "沃夫納格",
      "nl": "Vauvenargues",
      "sv": "Vauvenargues",
-     "ar": "فوفنارغ"
+     "ar": "فوفنارغ",
+     "no": "Vauvenargues"
     }
    },
    {
@@ -1976,7 +2080,8 @@
      "zh-hant": "只有敢於嘗試的人，才會得到回報。",
      "nl": "Alleen wie durft, wordt beloond.",
      "sv": "Belöningen finns bara för dem som vågar.",
-     "ar": "لا مكافأة إلا لمن يجرؤ."
+     "ar": "لا مكافأة إلا لمن يجرؤ.",
+     "no": "Det finnes bare belønning for dem som våger."
     },
     "author": {
      "en": "Ernest Renan",
@@ -1990,7 +2095,8 @@
      "zh-hant": "歐內斯特·勒南",
      "nl": "Ernest Renan",
      "sv": "Ernest Renan",
-     "ar": "إرنست رينان"
+     "ar": "إرنست رينان",
+     "no": "Ernest Renan"
     }
    },
    {
@@ -2008,7 +2114,8 @@
      "zh-hant": "每一次勇敢，都在你的人生裡寫下新的一筆。",
      "nl": "Elke daad van moed schrijft iets nieuws in je leven.",
      "sv": "Varje modig handling skriver in något nytt i ditt liv.",
-     "ar": "كل فعل شجاع يكتب شيئًا جديدًا في حياتك."
+     "ar": "كل فعل شجاع يكتب شيئًا جديدًا في حياتك.",
+     "no": "Hver modig handling skriver noe nytt inn i livet ditt."
     },
     "author": null
    },
@@ -2027,7 +2134,8 @@
      "zh-hant": "新的篇章，總是敢開頭的人寫出來的。",
      "nl": "Nieuwe hoofdstukken worden geschreven door mensen die moedig genoeg zijn om eraan te beginnen.",
      "sv": "Nya kapitel skrivs av människor som vågar påbörja dem.",
-     "ar": "الفصول الجديدة يكتبها من يملكون الشجاعة لبدئها."
+     "ar": "الفصول الجديدة يكتبها من يملكون الشجاعة لبدئها.",
+     "no": "Nye kapitler skrives av mennesker som er modige nok til å begynne på dem."
     },
     "author": null
    }
@@ -2048,7 +2156,8 @@
      "zh-hant": "我們行走在奇蹟之中，呼吸在奇蹟之中。",
      "nl": "We lopen in het wonder, we ademen in het wonder.",
      "sv": "Vi vandrar i undret, vi andas i undret.",
-     "ar": "نمشي في المعجزة، ونتنفس في المعجزة."
+     "ar": "نمشي في المعجزة، ونتنفس في المعجزة.",
+     "no": "Vi går midt i miraklet, vi puster midt i miraklet."
     },
     "author": {
      "en": "Remy de Gourmont",
@@ -2062,7 +2171,8 @@
      "zh-hant": "雷米·德·古爾蒙",
      "nl": "Remy de Gourmont",
      "sv": "Remy de Gourmont",
-     "ar": "ريمي دو غورمون"
+     "ar": "ريمي دو غورمون",
+     "no": "Remy de Gourmont"
     }
    },
    {
@@ -2080,7 +2190,8 @@
      "zh-hant": "最美的東西，都是無名的。",
      "nl": "De mooiste dingen zijn anoniem.",
      "sv": "De vackraste tingen är anonyma.",
-     "ar": "أجمل الأشياء لا تحمل اسمًا."
+     "ar": "أجمل الأشياء لا تحمل اسمًا.",
+     "no": "De vakreste tingene er anonyme."
     },
     "author": {
      "en": "Ernest Renan",
@@ -2094,7 +2205,8 @@
      "zh-hant": "歐內斯特·勒南",
      "nl": "Ernest Renan",
      "sv": "Ernest Renan",
-     "ar": "إرنست رينان"
+     "ar": "إرنست رينان",
+     "no": "Ernest Renan"
     }
    },
    {
@@ -2112,7 +2224,8 @@
      "zh-hant": "自然中的一切都是歌，因為一切都是聲音。",
      "nl": "Alles in de natuur is gezang, omdat alles een stem is.",
      "sv": "Allt är sång i naturen, eftersom allt är röst.",
-     "ar": "كل ما في الطبيعة غناء، لأن كل ما فيها صوت."
+     "ar": "كل ما في الطبيعة غناء، لأن كل ما فيها صوت.",
+     "no": "Alt i naturen er sang, fordi alt er stemme."
     },
     "author": {
      "en": "Alphonse de Lamartine",
@@ -2126,7 +2239,8 @@
      "zh-hant": "阿方斯·德·拉馬丁",
      "nl": "Alphonse de Lamartine",
      "sv": "Alphonse de Lamartine",
-     "ar": "ألفونس دو لامارتين"
+     "ar": "ألفونس دو لامارتين",
+     "no": "Alphonse de Lamartine"
     }
    },
    {
@@ -2144,7 +2258,8 @@
      "zh-hant": "仰望天空的眼睛，無論是誰的，總是美的。",
      "nl": "Ogen die naar de hemel opkijken, zijn altijd mooi, van wie ze ook zijn.",
      "sv": "Ögon som lyfts mot himlen är alltid vackra, vems de än är.",
-     "ar": "العيون المرفوعة إلى السماء جميلة دائما، أيا كانت."
+     "ar": "العيون المرفوعة إلى السماء جميلة دائما، أيا كانت.",
+     "no": "Øyne løftet mot himmelen er alltid vakre, hvordan de enn er."
     },
     "author": {
      "en": "Joseph Joubert",
@@ -2158,7 +2273,8 @@
      "zh-hant": "約瑟夫·儒貝爾",
      "nl": "Joseph Joubert",
      "sv": "Joseph Joubert",
-     "ar": "جوزيف جوبير"
+     "ar": "جوزيف جوبير",
+     "no": "Joseph Joubert"
     }
    },
    {
@@ -2176,7 +2292,8 @@
      "zh-hant": "我們所說的無限時間，也許只是兩個奇蹟之間的一分鐘。",
      "nl": "Wat wij eindeloze tijd noemen, is misschien een minuut tussen twee wonderen.",
      "sv": "Det vi kallar oändlig tid är kanske en minut mellan två mirakel.",
-     "ar": "ما نسمّيه الزمن اللامتناهي قد يكون دقيقة بين معجزتين."
+     "ar": "ما نسمّيه الزمن اللامتناهي قد يكون دقيقة بين معجزتين.",
+     "no": "Det vi kaller uendelig tid, er kanskje et minutt mellom to mirakler."
     },
     "author": {
      "en": "Ernest Renan",
@@ -2190,7 +2307,8 @@
      "zh-hant": "歐內斯特·勒南",
      "nl": "Ernest Renan",
      "sv": "Ernest Renan",
-     "ar": "إرنست رينان"
+     "ar": "إرنست رينان",
+     "no": "Ernest Renan"
     }
    },
    {
@@ -2208,7 +2326,8 @@
      "zh-hant": "對一個富有詩意的靈魂來說，每天的太陽都是一輪新的太陽。",
      "nl": "Voor een poëtische ziel is de zon van elke dag een nieuwe zon.",
      "sv": "För en poetisk själ är varje dags sol en ny sol.",
-     "ar": "للروح الشاعرة، شمس كل يوم شمس جديدة."
+     "ar": "للروح الشاعرة، شمس كل يوم شمس جديدة.",
+     "no": "For en poetisk sjel er hver dags sol en ny sol."
     },
     "author": {
      "en": "Miguel de Unamuno",
@@ -2222,7 +2341,8 @@
      "zh-hant": "米格爾·德·烏納穆諾",
      "nl": "Miguel de Unamuno",
      "sv": "Miguel de Unamuno",
-     "ar": "ميغيل دي أونامونو"
+     "ar": "ميغيل دي أونامونو",
+     "no": "Miguel de Unamuno"
     }
    },
    {
@@ -2240,7 +2360,8 @@
      "zh-hant": "世界的福祉，就寓於最具體、最微小的事物之中。",
      "nl": "In het allerkleinste en meest afzonderlijke rust het heil van de wereld.",
      "sv": "I det mest enskilda och minsta vilar världens väl.",
-     "ar": "في أصغر الأشياء وأدقّها يكمن خير العالم."
+     "ar": "في أصغر الأشياء وأدقّها يكمن خير العالم.",
+     "no": "I det mest enkeltstående og minste hviler verdens vel."
     },
     "author": {
      "en": "Ernst von Feuchtersleben",
@@ -2254,7 +2375,8 @@
      "zh-hant": "恩斯特·馮·福伊希特斯萊本",
      "nl": "Ernst von Feuchtersleben",
      "sv": "Ernst von Feuchtersleben",
-     "ar": "إرنست فون فويشترسليبن"
+     "ar": "إرنست فون فويشترسليبن",
+     "no": "Ernst von Feuchtersleben"
     }
    },
    {
@@ -2272,7 +2394,8 @@
      "zh-hant": "美好的事物惹人喜愛；它們裝點著生活。",
      "nl": "Mooie dingen zijn beminnelijk; ze sieren het leven.",
      "sv": "Vackra saker är älskvärda; de pryder livet.",
-     "ar": "الأشياء الجميلة محبّبة؛ إنها تزيّن الحياة."
+     "ar": "الأشياء الجميلة محبّبة؛ إنها تزيّن الحياة.",
+     "no": "Vakre ting er lette å elske; de pryder livet."
     },
     "author": {
      "en": "Anatole France",
@@ -2286,7 +2409,8 @@
      "zh-hant": "阿納托爾·法朗士",
      "nl": "Anatole France",
      "sv": "Anatole France",
-     "ar": "أناتول فرانس"
+     "ar": "أناتول فرانس",
+     "no": "Anatole France"
     }
    }
   ],
@@ -2306,7 +2430,8 @@
      "zh-hant": "我們所做的一切，都不會白費。",
      "nl": "Niets wat we doen, is tevergeefs.",
      "sv": "Inget av det vi gör är gjort förgäves.",
-     "ar": "لا شيء مما نفعله يذهب سدى."
+     "ar": "لا شيء مما نفعله يذهب سدى.",
+     "no": "Ingenting av det vi gjør, er gjort forgjeves."
     },
     "author": {
      "en": "Charles Dickens",
@@ -2320,7 +2445,8 @@
      "zh-hant": "查爾斯·狄更斯",
      "nl": "Charles Dickens",
      "sv": "Charles Dickens",
-     "ar": "تشارلز ديكنز"
+     "ar": "تشارلز ديكنز",
+     "no": "Charles Dickens"
     }
    },
    {
@@ -2338,7 +2464,8 @@
      "zh-hant": "每一件造福人類的善行，都會在幾個世紀裡迴響。",
      "nl": "Elke goede daad ten bate van de mensheid weerklinkt door de eeuwen.",
      "sv": "Varje god gärning som görs för mänskligheten ekar genom århundradena.",
-     "ar": "كل عمل صالح يُنجز لخير البشر يتردد صداه عبر القرون."
+     "ar": "كل عمل صالح يُنجز لخير البشر يتردد صداه عبر القرون.",
+     "no": "Hver god gjerning gjort til beste for menneskeheten, gir gjenklang gjennom århundrene."
     },
     "author": {
      "en": "Almafuerte",
@@ -2352,7 +2479,8 @@
      "zh-hant": "阿爾馬富埃爾特",
      "nl": "Almafuerte",
      "sv": "Almafuerte",
-     "ar": "ألمافويرتي"
+     "ar": "ألمافويرتي",
+     "no": "Almafuerte"
     }
    },
    {
@@ -2370,7 +2498,8 @@
      "zh-hant": "相信你生來就是要做有意義的事。",
      "nl": "Geloof dat je bestemd bent voor betekenisvolle dingen.",
      "sv": "Tro att du är ämnad för något meningsfullt.",
-     "ar": "أمور عظيمة المعنى في انتظارك."
+     "ar": "أمور عظيمة المعنى في انتظارك.",
+     "no": "Tro at du er ment for meningsfulle ting."
     },
     "author": null
    },
@@ -2389,7 +2518,8 @@
      "zh-hant": "你不是在為生活做準備。這本身就是生活的一部分。",
      "nl": "Je bereidt je niet voor op het leven. Dit is er een deel van.",
      "sv": "Du förbereder dig inte för livet. Det här är en del av det.",
-     "ar": "نحن لا نستعد للحياة. هذا جزء منها."
+     "ar": "نحن لا نستعد للحياة. هذا جزء منها.",
+     "no": "Du forbereder deg ikke på livet. Dette er en del av det."
     },
     "author": null
    },
@@ -2408,7 +2538,8 @@
      "zh-hant": "日復一日，守著重要的東西。",
      "nl": "Blijf dicht bij wat ertoe doet, dag na dag.",
      "sv": "Håll dig nära det som betyder något, dag efter dag.",
-     "ar": "لنبقَ قريبين مما يهم، يومًا بعد يوم."
+     "ar": "لنبقَ قريبين مما يهم، يومًا بعد يوم.",
+     "no": "Hold deg nær det som betyr noe, dag etter dag."
     },
     "author": null
    },
@@ -2427,7 +2558,8 @@
      "zh-hant": "留意自己對什麼好奇。你會在那裡走得最遠。",
      "nl": "Let op waar je nieuwsgierig naar bent. Daar kom je het verst.",
      "sv": "Lägg märke till vad du är nyfiken på. Det är där du kommer längst.",
-     "ar": "ما يثير فضولك يستحق الانتباه. فمنه يبدأ أبعد طريق لك."
+     "ar": "ما يثير فضولك يستحق الانتباه. فمنه يبدأ أبعد طريق لك.",
+     "no": "Legg merke til hva du er nysgjerrig på. Det er der du kommer lengst."
     },
     "author": null
    },
@@ -2446,7 +2578,8 @@
      "zh-hant": "幾乎無論學什麼，你對它的熱情都會拯救你。",
      "nl": "In bijna elk vak zal je passie voor het vak je redden.",
      "sv": "I nästan vilket ämne som helst kommer din passion för ämnet att rädda dig.",
-     "ar": "في أي مجال تقريبًا، سينقذك شغفك به."
+     "ar": "في أي مجال تقريبًا، سينقذك شغفك به.",
+     "no": "I nesten ethvert fag vil lidenskapen din for faget redde deg."
     },
     "author": {
      "en": "William James",
@@ -2460,7 +2593,8 @@
      "zh-hant": "威廉·詹姆斯",
      "nl": "William James",
      "sv": "William James",
-     "ar": "ويليام جيمس"
+     "ar": "ويليام جيمس",
+     "no": "William James"
     }
    },
    {
@@ -2478,7 +2612,8 @@
      "zh-hant": "讓我們把整個人生，都活成一節詩。",
      "nl": "Laten we van heel ons leven een soort strofe maken.",
      "sv": "Låt oss göra hela vårt liv till ett slags strof.",
-     "ar": "لنجعل من حياتنا كلها ما يشبه مقطعا شعريا."
+     "ar": "لنجعل من حياتنا كلها ما يشبه مقطعا شعريا.",
+     "no": "La oss gjøre hele livet vårt til en slags strofe."
     },
     "author": {
      "en": "Ramón del Valle-Inclán",
@@ -2492,7 +2627,8 @@
      "zh-hant": "拉蒙·德爾·巴列-因克蘭",
      "nl": "Ramón del Valle-Inclán",
      "sv": "Ramón del Valle-Inclán",
-     "ar": "رامون دل بايي إنكلان"
+     "ar": "رامون دل بايي إنكلان",
+     "no": "Ramón del Valle-Inclán"
     }
    }
   ]
@@ -2514,7 +2650,8 @@
      "zh-hant": "你可以讓今天成為美好的一天。",
      "nl": "Je kunt van vandaag een van de goede dagen maken.",
      "sv": "Du kan göra i dag till en av de bra dagarna.",
-     "ar": "بيدك أن يكون اليوم من الأيام الطيبة."
+     "ar": "بيدك أن يكون اليوم من الأيام الطيبة.",
+     "no": "Du kan gjøre i dag til en av de gode dagene."
     },
     "author": null
    },
@@ -2533,7 +2670,8 @@
      "zh-hant": "讓今天那些美好的時刻，完完全全地沉進心裡。",
      "nl": "Laat de goede momenten van vandaag helemaal tot je doordringen.",
      "sv": "Låt dagens goda stunder sjunka in på riktigt.",
-     "ar": "لتتغلغل لحظات اليوم الجميلة فيك حتى الأعماق."
+     "ar": "لتتغلغل لحظات اليوم الجميلة فيك حتى الأعماق.",
+     "no": "La de gode delene av dagen synke helt inn."
     },
     "author": null
    },
@@ -2552,7 +2690,8 @@
      "zh-hant": "就算是一團糟的日子，也能邁出好的一步。",
      "nl": "Een goede stap kan ook op een rommelige dag.",
      "sv": "Ett bra steg kan tas en rörig dag.",
-     "ar": "قد تأتي خطوة جيدة في يوم فوضوي."
+     "ar": "قد تأتي خطوة جيدة في يوم فوضوي.",
+     "no": "Et godt steg kan skje på en rotete dag."
     },
     "author": null
    },
@@ -2571,7 +2710,8 @@
      "zh-hant": "此時此地，就是重新開始的好地方。",
      "nl": "Precies hier is een goede plek om opnieuw te beginnen.",
      "sv": "Precis här är en bra plats att börja om.",
-     "ar": "هنا بالذات مكان جيد للبدء من جديد."
+     "ar": "هنا بالذات مكان جيد للبدء من جديد.",
+     "no": "Akkurat her er et godt sted å begynne på nytt."
     },
     "author": null
    },
@@ -2590,7 +2730,8 @@
      "zh-hant": "你所在的地方，就是成長的好起點。",
      "nl": "Waar je nu bent, is een goed beginpunt om te groeien.",
      "sv": "Där du är nu är en bra plats att växa ifrån.",
-     "ar": "حيث أنت الآن منطلق جيد للنمو."
+     "ar": "حيث أنت الآن منطلق جيد للنمو.",
+     "no": "Der du er nå, er et godt sted å vokse fra."
     },
     "author": null
    },
@@ -2609,7 +2750,8 @@
      "zh-hant": "最重要的事，總有足夠的時間。",
      "nl": "Er is genoeg tijd voor de dingen die het meest tellen.",
      "sv": "Det finns tid nog för det som betyder mest.",
-     "ar": "في الوقت متسع لما يهم حقا."
+     "ar": "في الوقت متسع لما يهم حقا.",
+     "no": "Det er nok tid til det som betyr mest."
     },
     "author": null
    },
@@ -2628,7 +2770,8 @@
      "zh-hant": "是夠的。一直都夠。",
      "nl": "Er is genoeg. Er is altijd genoeg geweest.",
      "sv": "Det finns tillräckligt. Det har alltid funnits tillräckligt.",
-     "ar": "هناك ما يكفي. وكان هناك دائمًا ما يكفي."
+     "ar": "هناك ما يكفي. وكان هناك دائمًا ما يكفي.",
+     "no": "Det finnes nok. Det har alltid funnes nok."
     },
     "author": null
    },
@@ -2647,7 +2790,8 @@
      "zh-hant": "好的選擇，不一定非得是完美的選擇。",
      "nl": "Een goede keuze hoeft geen perfecte te zijn.",
      "sv": "Ett bra val behöver inte vara perfekt.",
-     "ar": "لا يُشترط في الخيار الجيد أن يكون كاملا."
+     "ar": "لا يُشترط في الخيار الجيد أن يكون كاملا.",
+     "no": "Et godt valg trenger ikke være perfekt."
     },
     "author": null
    }
@@ -2668,7 +2812,8 @@
      "zh-hant": "最重要的是，盡你所能地快樂。",
      "nl": "Wees bovenal zo gelukkig als je maar kunt.",
      "sv": "Framför allt, var så lycklig du kan.",
-     "ar": "قبل كل شيء، لنكن سعداء قدر المستطاع."
+     "ar": "قبل كل شيء، لنكن سعداء قدر المستطاع.",
+     "no": "Fremfor alt, vær så lykkelig som du kan."
     },
     "author": {
      "en": "George Sand",
@@ -2682,7 +2827,8 @@
      "zh-hant": "喬治·桑",
      "nl": "George Sand",
      "sv": "George Sand",
-     "ar": "جورج صاند"
+     "ar": "جورج صاند",
+     "no": "George Sand"
     }
    },
    {
@@ -2700,7 +2846,8 @@
      "zh-hant": "美德之首，是快樂。",
      "nl": "De eerste van de deugden is vreugde.",
      "sv": "Den första av dygderna är glädjen.",
-     "ar": "أولى الفضائل الفرح."
+     "ar": "أولى الفضائل الفرح.",
+     "no": "Den første av alle dyder er glede."
     },
     "author": {
      "en": "Romain Rolland",
@@ -2714,7 +2861,8 @@
      "zh-hant": "羅曼·羅蘭",
      "nl": "Romain Rolland",
      "sv": "Romain Rolland",
-     "ar": "رومان رولان"
+     "ar": "رومان رولان",
+     "no": "Romain Rolland"
     }
    },
    {
@@ -2732,7 +2880,8 @@
      "zh-hant": "允許自己快樂，需要勇氣。",
      "nl": "Het vraagt moed om jezelf gelukkig te laten zijn.",
      "sv": "Det ligger mod i att låta dig själv vara lycklig.",
-     "ar": "في السماح لنفسك بالسعادة شجاعة."
+     "ar": "في السماح لنفسك بالسعادة شجاعة.",
+     "no": "Det er mot i å la seg selv være lykkelig."
     },
     "author": null
    },
@@ -2751,7 +2900,8 @@
      "zh-hant": "無憂無慮，是人生長河裡的救生帶。",
      "nl": "Luchthartigheid is een zwemgordel in de stroom van het leven.",
      "sv": "Ett lätt sinne är ett simbälte i livets ström.",
-     "ar": "خفة القلب طوق نجاة في نهر الحياة."
+     "ar": "خفة القلب طوق نجاة في نهر الحياة.",
+     "no": "Lettsinnet er et svømmebelte i livets strøm."
     },
     "author": {
      "en": "Ludwig Börne",
@@ -2765,7 +2915,8 @@
      "zh-hant": "路德維希·白爾尼",
      "nl": "Ludwig Börne",
      "sv": "Ludwig Börne",
-     "ar": "لودفيغ بورنه"
+     "ar": "لودفيغ بورنه",
+     "no": "Ludwig Börne"
     }
    },
    {
@@ -2783,7 +2934,8 @@
      "zh-hant": "心情輕鬆，方向不變。",
      "nl": "Houd koers met een licht hart.",
      "sv": "Håll kursen med lätt hjärta.",
-     "ar": "لنثبت على طريقنا بقلب خفيف."
+     "ar": "لنثبت على طريقنا بقلب خفيف.",
+     "no": "Hold kursen med et lett hjerte."
     },
     "author": null
    },
@@ -2802,7 +2954,8 @@
      "zh-hant": "如果你要去尋找快樂，先帶上一點快樂。",
      "nl": "Als je vreugde gaat zoeken, neem dan eerst een voorraad vreugde mee.",
      "sv": "Och om du går ut och söker glädje, skaffa dig först ett förråd av glädje.",
-     "ar": "من يخرج في طلب الفرح فليتزوّد أولًا بالفرح."
+     "ar": "من يخرج في طلب الفرح فليتزوّد أولًا بالفرح.",
+     "no": "Skal du lete etter glede, så ta med deg litt glede først."
     },
     "author": {
      "en": "Alain",
@@ -2816,7 +2969,8 @@
      "zh-hant": "阿蘭",
      "nl": "Alain",
      "sv": "Alain",
-     "ar": "آلان"
+     "ar": "آلان",
+     "no": "Alain"
     }
    },
    {
@@ -2834,7 +2988,8 @@
      "zh-hant": "嗐！人生短暫，至少讓它是美好的。",
      "nl": "Ach, het leven is kort, laat het dan op zijn minst goed zijn.",
      "sv": "Äsch, livet är kort, så låt det åtminstone vara gott.",
-     "ar": "لا بأس! الحياة قصيرة، فلتكن على الأقل جميلة."
+     "ar": "لا بأس! الحياة قصيرة، فلتكن على الأقل جميلة.",
+     "no": "Pytt! Livet er kort, så la det i det minste være godt."
     },
     "author": {
      "en": "Colette",
@@ -2848,7 +3003,8 @@
      "zh-hant": "柯蕾特",
      "nl": "Colette",
      "sv": "Colette",
-     "ar": "كوليت"
+     "ar": "كوليت",
+     "no": "Colette"
     }
    },
    {
@@ -2866,7 +3022,8 @@
      "zh-hant": "我們通常缺少的不是幸福，而是獲得幸福的學問。",
      "nl": "Meestal ontbreekt het ons niet aan geluk, maar aan de kunst van het gelukkig zijn.",
      "sv": "Oftast är det inte lyckan vi saknar, utan konsten att vara lycklig.",
-     "ar": "في الغالب، ليست السعادة ما ينقصنا، بل علم السعادة."
+     "ar": "في الغالب، ليست السعادة ما ينقصنا، بل علم السعادة.",
+     "no": "Som regel er det ikke lykken vi mangler, men kunsten å være lykkelig."
     },
     "author": {
      "en": "Maurice Maeterlinck",
@@ -2880,7 +3037,8 @@
      "zh-hant": "莫里斯·梅特林克",
      "nl": "Maurice Maeterlinck",
      "sv": "Maurice Maeterlinck",
-     "ar": "موريس ماترلينك"
+     "ar": "موريس ماترلينك",
+     "no": "Maurice Maeterlinck"
     }
    }
   ],
@@ -2900,7 +3058,8 @@
      "zh-hant": "你擅長的事，比你記得的要多。",
      "nl": "Je bent goed in meer dingen dan je je herinnert.",
      "sv": "Du är bra på fler saker än du minns.",
-     "ar": "مواهبك أكثر مما تحفظه ذاكرتك."
+     "ar": "مواهبك أكثر مما تحفظه ذاكرتك.",
+     "no": "Du er god til flere ting enn du husker."
     },
     "author": null
    },
@@ -2919,7 +3078,8 @@
      "zh-hant": "相信自己，是對自己的一種善意。",
      "nl": "In jezelf geloven is lief voor jezelf.",
      "sv": "Att tro på dig själv är ett sätt att vara snäll mot dig själv.",
-     "ar": "الإيمان بالنفس نوع من اللطف بها."
+     "ar": "الإيمان بالنفس نوع من اللطف بها.",
+     "no": "Å tro på deg selv er å være snill mot deg selv."
     },
     "author": null
    },
@@ -2938,7 +3098,8 @@
      "zh-hant": "你有自己的節奏，而且是很好的節奏。",
      "nl": "Je hebt je eigen ritme, en het is een goed ritme.",
      "sv": "Du har din egen rytm, och den är bra.",
-     "ar": "لك إيقاعك الخاص، وهو إيقاع جميل."
+     "ar": "لك إيقاعك الخاص، وهو إيقاع جميل.",
+     "no": "Du har din egen rytme, og den er god."
     },
     "author": null
    },
@@ -2957,7 +3118,8 @@
      "zh-hant": "你的熱情很美好。留住它。",
      "nl": "Je enthousiasme is iets moois. Houd het vast.",
      "sv": "Din entusiasm är något vackert. Behåll den.",
-     "ar": "حماسك شيء جميل. فليبق معك."
+     "ar": "حماسك شيء جميل. فليبق معك.",
+     "no": "Entusiasmen din er noe vakkert. Ta vare på den."
     },
     "author": null
    },
@@ -2976,7 +3138,8 @@
      "zh-hant": "自己把自己扶起來，是件很美的事。",
      "nl": "Weer opkrabbelen is iets moois.",
      "sv": "Att resa sig igen är något vackert.",
-     "ar": "النهوض بعد السقوط أمر جميل."
+     "ar": "النهوض بعد السقوط أمر جميل.",
+     "no": "Å reise seg igjen er noe vakkert."
     },
     "author": null
    },
@@ -2994,7 +3157,8 @@
      "ko": "5년 전의 당신이 지금의 당신을 보면 반가워할 것이다.",
      "nl": "Wie je vijf jaar geleden was, zou blij zijn je te zien.",
      "sv": "Den du var för fem år sedan skulle bli glad att se dig.",
-     "ar": "من كنته قبل خمس سنوات كان سيفرح برؤيتك."
+     "ar": "من كنته قبل خمس سنوات كان سيفرح برؤيتك.",
+     "no": "Den du var for fem år siden, ville blitt glad for å se deg."
     },
     "author": null
    },
@@ -3013,7 +3177,8 @@
      "zh-hant": "來到你身邊的好東西，你可以留著。",
      "nl": "Je mag de goede dingen houden die op je pad komen.",
      "sv": "Du får behålla det goda som kommer till dig.",
-     "ar": "من حقك أن يبقى لك الخير الذي يأتيك."
+     "ar": "من حقك أن يبقى لك الخير الذي يأتيك.",
+     "no": "Du har lov til å beholde de gode tingene som kommer til deg."
     },
     "author": null
    },
@@ -3032,7 +3197,8 @@
      "zh-hant": "你的敏感，是一種智慧。",
      "nl": "Jouw gevoeligheid is een vorm van intelligentie.",
      "sv": "Din känslighet är en sorts intelligens.",
-     "ar": "حساسيتك نوع من الذكاء."
+     "ar": "حساسيتك نوع من الذكاء.",
+     "no": "Følsomheten din er en form for intelligens."
     },
     "author": null
    }
@@ -3053,7 +3219,8 @@
      "zh-hant": "你能看見別人身上的好。這是一種難得的天賦。",
      "nl": "Je ziet het goede in mensen. Dat is een zeldzaam talent.",
      "sv": "Du ser det goda i människor. Det är en sällsynt talang.",
-     "ar": "عينك تلتقط الخير في الناس، وتلك موهبة نادرة."
+     "ar": "عينك تلتقط الخير في الناس، وتلك موهبة نادرة.",
+     "no": "Du legger merke til det gode i folk. Det er et sjeldent talent."
     },
     "author": null
    },
@@ -3072,7 +3239,8 @@
      "zh-hant": "你總能讓人感到輕鬆自在，這一點很美好。",
      "nl": "Je hebt een fijne manier om mensen op hun gemak te stellen.",
      "sv": "Du har ett fint sätt att få människor att känna sig avslappnade.",
-     "ar": "لديك طريقة جميلة في إشعار الناس بالراحة."
+     "ar": "لديك طريقة جميلة في إشعار الناس بالراحة.",
+     "no": "Du har en fin evne til å få folk til å føle seg vel."
     },
     "author": null
    },
@@ -3091,7 +3259,8 @@
      "zh-hant": "有人一聽就認得出你的笑聲。",
      "nl": "Iemand herkent jouw lach uit duizenden.",
      "sv": "Någon kan ditt skratt utantill.",
-     "ar": "ثمة من يحفظ ضحكتك عن ظهر قلب."
+     "ar": "ثمة من يحفظ ضحكتك عن ظهر قلب.",
+     "no": "Noen kjenner latteren din utenat."
     },
     "author": null
    },
@@ -3110,7 +3279,8 @@
      "zh-hant": "愛你的人，都有很好的理由。",
      "nl": "De mensen die van je houden, hebben daar goede redenen voor.",
      "sv": "De som älskar dig har goda skäl.",
-     "ar": "من يحبونك لديهم أسباب وجيهة."
+     "ar": "من يحبونك لديهم أسباب وجيهة.",
+     "no": "De som er glade i deg, har gode grunner."
     },
     "author": null
    },
@@ -3129,7 +3299,8 @@
      "zh-hant": "你值得有好人相伴。",
      "nl": "Goed gezelschap is iets wat je verdient.",
      "sv": "Gott sällskap är något du förtjänar.",
-     "ar": "الصحبة الطيبة حق لك."
+     "ar": "الصحبة الطيبة حق لك.",
+     "no": "Du fortjener godt selskap."
     },
     "author": null
    },
@@ -3147,7 +3318,8 @@
      "ko": "당신은 사람들이 만나서 다행이라고 여기는 친구다.",
      "zh-hant": "你是那種讓人慶幸能遇到的朋友。",
      "sv": "Du är den sortens vän som folk är glada att de hittade.",
-     "ar": "صداقتك كنز يسعد كل من وجده."
+     "ar": "صداقتك كنز يسعد كل من وجده.",
+     "no": "Du er et menneske folk er glade for at de fant."
     },
     "author": null
    },
@@ -3166,7 +3338,8 @@
      "zh-hant": "美好的情感，使人變美。",
      "nl": "Mooie gevoelens maken mooi.",
      "sv": "Vackra känslor gör oss vackra.",
-     "ar": "المشاعر الجميلة تجمّل أصحابها."
+     "ar": "المشاعر الجميلة تجمّل أصحابها.",
+     "no": "Vakre følelser gjør oss vakrere."
     },
     "author": {
      "en": "Joseph Joubert",
@@ -3180,7 +3353,8 @@
      "zh-hant": "約瑟夫·儒貝爾",
      "nl": "Joseph Joubert",
      "sv": "Joseph Joubert",
-     "ar": "جوزيف جوبير"
+     "ar": "جوزيف جوبير",
+     "no": "Joseph Joubert"
     }
    },
    {
@@ -3198,7 +3372,8 @@
      "zh-hant": "滿足的神情，總是與好人相稱。",
      "nl": "Een tevreden blik past altijd bij een goed mens.",
      "sv": "En nöjd min klär alltid en god människa.",
-     "ar": "سيماء الرضا تليق دائما بالإنسان الخيّر."
+     "ar": "سيماء الرضا تليق دائما بالإنسان الخيّر.",
+     "no": "Et fornøyd uttrykk kler alltid et godt menneske."
     },
     "author": {
      "en": "Joseph Joubert",
@@ -3212,7 +3387,8 @@
      "zh-hant": "約瑟夫·儒貝爾",
      "nl": "Joseph Joubert",
      "sv": "Joseph Joubert",
-     "ar": "جوزيف جوبير"
+     "ar": "جوزيف جوبير",
+     "no": "Joseph Joubert"
     }
    }
   ]
@@ -3234,7 +3410,8 @@
      "zh-hant": "瞧你，還在往前走。",
      "nl": "Moet je jou zien, je gaat nog steeds door.",
      "sv": "Se på dig, fortfarande på väg.",
-     "ar": "ها أنت ما زلت على الطريق."
+     "ar": "ها أنت ما زلت على الطريق.",
+     "no": "Se på deg, fortsatt i gang."
     },
     "author": null
    },
@@ -3253,7 +3430,8 @@
      "zh-hant": "你已經證明過自己能堅持下來。今天，你又有機會再做一次。",
      "nl": "Je hebt al laten zien dat je er kunt staan. Vandaag mag je dat opnieuw doen.",
      "sv": "Du har redan visat att du dyker upp. I dag får du göra det igen.",
-     "ar": "أثبتّ من قبل قدرتك على الحضور. واليوم فرصة لتكرار ذلك."
+     "ar": "أثبتّ من قبل قدرتك على الحضور. واليوم فرصة لتكرار ذلك.",
+     "no": "Du har allerede vist at du kan stille opp. I dag får du gjøre det igjen."
     },
     "author": null
    },
@@ -3272,7 +3450,8 @@
      "zh-hant": "你的過去充滿證據：你總能找到辦法。",
      "nl": "Je verleden staat vol bewijs dat je altijd een weg vindt.",
      "sv": "Ditt förflutna är fullt av bevis på att du hittar en väg.",
-     "ar": "ماضيك مليء بالأدلة على أنك وجدت طريقك دائمًا."
+     "ar": "ماضيك مليء بالأدلة على أنك وجدت طريقك دائمًا.",
+     "no": "Fortiden din er full av bevis på at du finner en vei."
     },
     "author": null
    },
@@ -3291,7 +3470,8 @@
      "zh-hant": "你總能找到往前走的路。相信這一點。",
      "nl": "Je vindt steeds weer de weg vooruit. Vertrouw daarop.",
      "sv": "Du hittar vägen framåt gång på gång. Lita på det.",
-     "ar": "في كل مرة وجدت الطريق إلى الأمام، وهذا ما يستحق ثقتك."
+     "ar": "في كل مرة وجدت الطريق إلى الأمام، وهذا ما يستحق ثقتك.",
+     "no": "Du finner stadig veien videre. Stol på det."
     },
     "author": null
    },
@@ -3310,7 +3490,8 @@
      "zh-hant": "你一直堅持嘗試的樣子，默默地鼓舞著人。",
      "nl": "Hoe je blijft proberen, is op een stille manier inspirerend.",
      "sv": "Ditt sätt att fortsätta försöka är en stilla inspiration.",
-     "ar": "مثابرتك على المحاولة ملهمة في هدوء."
+     "ar": "مثابرتك على المحاولة ملهمة في هدوء.",
+     "no": "Måten du stadig prøver på, inspirerer i det stille."
     },
     "author": null
    },
@@ -3329,7 +3510,8 @@
      "zh-hant": "你比任何一閃而過的懷疑都更穩固。",
      "nl": "Je bent steviger dan welke voorbijgaande twijfel ook.",
      "sv": "Du är stadigare än alla tvivel som drar förbi.",
-     "ar": "أنت أرسخ من أي شك عابر."
+     "ar": "أنت أرسخ من أي شك عابر.",
+     "no": "Du er mer solid enn enhver forbigående tvil."
     },
     "author": null
    },
@@ -3348,7 +3530,8 @@
      "zh-hant": "相信你靠自己的雙腳站得穩。",
      "nl": "Geloof in de kracht van je eigen twee benen.",
      "sv": "Tro på styrkan i dina egna två fötter.",
-     "ar": "لنؤمن بقدرتنا على الوقوف على أقدامنا."
+     "ar": "لنؤمن بقدرتنا على الوقوف على أقدامنا.",
+     "no": "Tro på styrken i dine egne ben."
     },
     "author": null
    },
@@ -3367,7 +3550,8 @@
      "zh-hant": "你的精神很強大，看得出來。",
      "nl": "Je hebt een sterke geest, en dat is te zien.",
      "sv": "Du har en stark själ, och det märks.",
-     "ar": "لديك روح قوية، وهذا واضح."
+     "ar": "لديك روح قوية، وهذا واضح.",
+     "no": "Du har en sterk ånd, og det synes."
     },
     "author": null
    }
@@ -3388,7 +3572,8 @@
      "zh-hant": "相信你配得上自己最大的希望。",
      "nl": "Geloof dat je je grootste hoop waard bent.",
      "sv": "Tro på att du är värd dina största förhoppningar.",
-     "ar": "أكبر آمالك تليق بك."
+     "ar": "أكبر آمالك تليق بك.",
+     "no": "Tro at du fortjener dine største håp."
     },
     "author": null
    },
@@ -3407,7 +3592,8 @@
      "zh-hant": "你配得上你想要的那些東西。",
      "nl": "Je bent goed genoeg voor de dingen die je wilt.",
      "sv": "Du är tillräckligt bra för det du vill ha.",
-     "ar": "أنت أهل لكل ما تصبو إليه نفسك."
+     "ar": "أنت أهل لكل ما تصبو إليه نفسك.",
+     "no": "Du er god nok for det du ønsker deg."
     },
     "author": null
    },
@@ -3426,7 +3612,8 @@
      "zh-hant": "你還有世界沒見過的天賦。",
      "nl": "Je hebt nog gaven die de wereld nog niet heeft gezien.",
      "sv": "Du har fortfarande gåvor som världen inte har sett än.",
-     "ar": "ما زالت فيك مواهب لم يرها العالم بعد."
+     "ar": "ما زالت فيك مواهب لم يرها العالم بعد.",
+     "no": "Du har fortsatt evner verden ikke har sett ennå."
     },
     "author": null
    },
@@ -3445,7 +3632,8 @@
      "zh-hant": "要過你的人生，沒人比你更合適。",
      "nl": "Niemand is beter geschikt om jouw leven te leiden dan jij.",
      "sv": "Ingen är bättre lämpad att leva ditt liv än du.",
-     "ar": "لا أحد أجدر منك بأن يعيش حياتك."
+     "ar": "لا أحد أجدر منك بأن يعيش حياتك.",
+     "no": "Ingen er bedre egnet til å leve livet ditt enn du."
     },
     "author": null
    },
@@ -3464,7 +3652,8 @@
      "zh-hant": "你的視角，填補了一個別人填不上的空缺。",
      "nl": "Jouw blik vult een gat dat niemand anders kan vullen.",
      "sv": "Ditt sätt att se fyller ett tomrum som ingen annan kan fylla.",
-     "ar": "نظرتك تملأ فراغًا لا يملؤه أحد سواك."
+     "ar": "نظرتك تملأ فراغًا لا يملؤه أحد سواك.",
+     "no": "Perspektivet ditt fyller et tomrom ingen andre kan fylle."
     },
     "author": null
    },
@@ -3483,7 +3672,8 @@
      "zh-hant": "抬起頭來。你完全有理由這麼做。",
      "nl": "Houd je hoofd omhoog. Je hebt er alle reden toe.",
      "sv": "Håll huvudet högt. Du har all anledning till det.",
-     "ar": "لديك كل الأسباب لرفع رأسك عاليًا."
+     "ar": "لديك كل الأسباب لرفع رأسك عاليًا.",
+     "no": "Hold hodet høyt. Du har all grunn til det."
     },
     "author": null
    },
@@ -3502,7 +3692,8 @@
      "zh-hant": "你還在成長，這是件很美的事。",
      "nl": "Je groeit nog steeds, en dat is iets moois.",
      "sv": "Du växer fortfarande, och det är något vackert.",
-     "ar": "نموك مستمر، وهذا أمر جميل."
+     "ar": "نموك مستمر، وهذا أمر جميل.",
+     "no": "Du vokser fortsatt, og det er noe vakkert."
     },
     "author": null
    },
@@ -3521,7 +3712,8 @@
      "zh-hant": "你是未來的一部分，它需要你。",
      "nl": "Je bent deel van een toekomst die je nodig heeft.",
      "sv": "Du är en del av en framtid som behöver dig.",
-     "ar": "أنت جزء من مستقبل يحتاج إليك."
+     "ar": "أنت جزء من مستقبل يحتاج إليك.",
+     "no": "Du er en del av en fremtid som trenger deg."
     },
     "author": null
    }
@@ -3542,7 +3734,8 @@
      "zh-hant": "做決定吧。你已經想清楚了。",
      "nl": "Neem de beslissing. Je hebt hier goed over nagedacht.",
      "sv": "Fatta beslutet. Du har tänkt igenom det här.",
-     "ar": "القرار قرارك، وقد فكرت فيه جيدًا."
+     "ar": "القرار قرارك، وقد فكرت فيه جيدًا.",
+     "no": "Ta avgjørelsen. Du har tenkt nøye gjennom dette."
     },
     "author": null
    },
@@ -3561,7 +3754,8 @@
      "zh-hant": "該夢想的偉大有多少？全部！",
      "nl": "Hoeveel grote dingen moet je dromen? Allemaal!",
      "sv": "Hur många storslagna ting ska man drömma om? Alla!",
-     "ar": "كم من العظائم ينبغي أن نحلم بها؟ كلّها!"
+     "ar": "كم من العظائم ينبغي أن نحلم بها؟ كلّها!",
+     "no": "Hvor mange store ting bør man drømme om? Alle sammen!"
     },
     "author": {
      "en": "Edmond Rostand",
@@ -3575,7 +3769,8 @@
      "zh-hant": "埃德蒙·羅斯丹",
      "nl": "Edmond Rostand",
      "sv": "Edmond Rostand",
-     "ar": "إدمون روستان"
+     "ar": "إدمون روستان",
+     "no": "Edmond Rostand"
     }
    },
    {
@@ -3593,7 +3788,8 @@
      "zh-hant": "心裡留一點闖勁。",
      "nl": "Houd een beetje durf in je hart.",
      "sv": "Behåll lite djärvhet i ditt hjärta.",
-     "ar": "ليبق في قلبك شيء من الجرأة."
+     "ar": "ليبق في قلبك شيء من الجرأة.",
+     "no": "Behold litt dristighet i hjertet."
     },
     "author": null
    },
@@ -3612,7 +3808,8 @@
      "zh-hant": "選那條讓你眼睛發亮的路。",
      "nl": "Kies het pad dat je doet stralen.",
      "sv": "Välj den väg som får dig att lysa.",
-     "ar": "لنختر الطريق الذي يشعل فينا الحماس."
+     "ar": "لنختر الطريق الذي يشعل فينا الحماس.",
+     "no": "Velg veien som får deg til å lyse opp."
     },
     "author": null
    },
@@ -3631,7 +3828,8 @@
      "zh-hant": "一天才剛開始，把它過好的機會也是。",
      "nl": "De dag is nog jong, en je kans om er iets moois van te maken ook.",
      "sv": "Dagen är ung, och din chans att göra den fantastisk har bara börjat.",
-     "ar": "اليوم ما زال في أوله، وكذلك فرصتك في أن يكون رائعًا."
+     "ar": "اليوم ما زال في أوله، وكذلك فرصتك في أن يكون رائعًا.",
+     "no": "Dagen er ung, og det er sjansen din til å gjøre den fantastisk også."
     },
     "author": null
    },
@@ -3650,7 +3848,8 @@
      "zh-hant": "今天就可以開始成為你想成為的人。",
      "nl": "Je kunt vandaag al beginnen te worden wie je wilt zijn.",
      "sv": "Du kan börja bli den du vill vara redan i dag.",
-     "ar": "اليوم يمكن أن يبدأ التحول إلى صورتك المنشودة."
+     "ar": "اليوم يمكن أن يبدأ التحول إلى صورتك المنشودة.",
+     "no": "Du kan begynne å bli den du vil være, allerede i dag."
     },
     "author": null
    },
@@ -3669,7 +3868,8 @@
      "zh-hant": "未來不要求你完美，只要你願意。",
      "nl": "De toekomst vraagt niet dat je perfect bent, alleen dat je bereid bent.",
      "sv": "Framtiden kräver inte att du är perfekt, bara villig.",
-     "ar": "المستقبل لا يطلب منك الكمال، بل الإقبال."
+     "ar": "المستقبل لا يطلب منك الكمال، بل الإقبال.",
+     "no": "Fremtiden krever ikke at du er perfekt, bare villig."
     },
     "author": null
    },
@@ -3688,7 +3888,8 @@
      "zh-hant": "你一再回頭去想的那個點子，就是它了。",
      "nl": "Het idee waar je steeds op terugkomt, is het goede.",
      "sv": "Idén du hela tiden återvänder till är den rätta.",
-     "ar": "الفكرة التي يعود إليها ذهنك مرة بعد مرة هي المنشودة."
+     "ar": "الفكرة التي يعود إليها ذهنك مرة بعد مرة هي المنشودة.",
+     "no": "Ideen du stadig vender tilbake til, er den rette."
     },
     "author": null
    }
@@ -3709,7 +3910,8 @@
      "zh-hant": "你不用刻意，就能給人帶來希望。",
      "nl": "Je geeft mensen hoop zonder dat je er zelfs moeite voor doet.",
      "sv": "Du ger människor hopp utan att ens försöka.",
-     "ar": "يجد الناس فيك أملًا، دون أي تكلّف منك."
+     "ar": "يجد الناس فيك أملًا، دون أي تكلّف منك.",
+     "no": "Du gir folk håp uten engang å prøve."
     },
     "author": null
    },
@@ -3728,7 +3930,8 @@
      "zh-hant": "人生有黑暗，也有光明；你是其中一道光。",
      "nl": "Er is duisternis in het leven, en er zijn lichten; jij bent een van de lichten.",
      "sv": "Det finns mörker i livet, och det finns ljus; du är ett av ljusen.",
-     "ar": "في الحياة ظلمات وفيها أنوار، وأنت من الأنوار."
+     "ar": "في الحياة ظلمات وفيها أنوار، وأنت من الأنوار.",
+     "no": "Det finnes mørke i livet, og det finnes lys; du er et av lysene."
     },
     "author": {
      "en": "Bram Stoker",
@@ -3742,7 +3945,8 @@
      "zh-hant": "伯蘭·史托克",
      "nl": "Bram Stoker",
      "sv": "Bram Stoker",
-     "ar": "برام ستوكر"
+     "ar": "برام ستوكر",
+     "no": "Bram Stoker"
     }
    },
    {
@@ -3760,7 +3964,8 @@
      "zh-hant": "你帶來的好，比你知道的多。",
      "nl": "Er is meer goeds uit jou voortgekomen dan je weet.",
      "sv": "Mer gott har kommit från dig än du anar.",
-     "ar": "خرج منك من الخير أكثر مما يبدو لك."
+     "ar": "خرج منك من الخير أكثر مما يبدو لك.",
+     "no": "Det har kommet mer godt fra deg enn du vet."
     },
     "author": null
    },
@@ -3779,7 +3984,8 @@
      "zh-hant": "你曾經是別人微笑的理由。",
      "nl": "Je bent voor iemand een reden geweest om te glimlachen.",
      "sv": "Du har varit någons anledning att le.",
-     "ar": "كنت يومًا سبب ابتسامة أحدهم."
+     "ar": "كنت يومًا سبب ابتسامة أحدهم.",
+     "no": "Du har vært noens grunn til å smile."
     },
     "author": null
    },
@@ -3798,7 +4004,8 @@
      "zh-hant": "某個地方的某個人，有一段快樂的回憶裡有你。",
      "nl": "Ergens heeft iemand een fijne herinnering waarin jij voorkomt.",
      "sv": "Någon, någonstans, har ett lyckligt minne där du finns med.",
-     "ar": "في مكان ما، يحتفظ أحدهم بذكرى سعيدة أنت فيها."
+     "ar": "في مكان ما، يحتفظ أحدهم بذكرى سعيدة أنت فيها.",
+     "no": "Et sted har noen et godt minne der du er med."
     },
     "author": null
    },
@@ -3817,7 +4024,8 @@
      "zh-hant": "你的笑聲很好聽。讓大家聽聽吧。",
      "nl": "Je hebt een heerlijke lach. Laat mensen hem horen.",
      "sv": "Du har ett underbart skratt. Låt folk höra det.",
-     "ar": "ضحكتك رائعة، وتستحق أن يسمعها الناس."
+     "ar": "ضحكتك رائعة، وتستحق أن يسمعها الناس.",
+     "no": "Du har en herlig latter. La folk høre den."
     },
     "author": null
    },
@@ -3836,7 +4044,8 @@
      "zh-hant": "你的想法，值得在討論中佔一席之地。",
      "nl": "Je ideeën verdienen een plek in het gesprek.",
      "sv": "Dina idéer förtjänar en plats i samtalet.",
-     "ar": "أفكارك تستحق مكانا في الحديث."
+     "ar": "أفكارك تستحق مكانا في الحديث.",
+     "no": "Ideene dine fortjener en plass i samtalen."
     },
     "author": null
    },
@@ -3855,7 +4064,8 @@
      "zh-hant": "回頭看看，你曾經多勇敢。",
      "nl": "Kijk terug en zie hoe dapper je was.",
      "sv": "Se tillbaka och se hur modig du var.",
-     "ar": "نظرة إلى الوراء تكشف مقدار شجاعتك."
+     "ar": "نظرة إلى الوراء تكشف مقدار شجاعتك.",
+     "no": "Se tilbake, og se hvor modig du var."
     },
     "author": null
    }
@@ -3878,7 +4088,8 @@
      "zh-hant": "一旦愛了，就愛一切，什麼也不會讓你退縮。",
      "nl": "Als je liefhebt, hou je van alles en schrikt niets je af.",
      "sv": "När man älskar, älskar man allt och avskräcks av ingenting.",
-     "ar": "حين نحبّ، نحبّ كل شيء، ولا ينفّرنا شيء."
+     "ar": "حين نحبّ، نحبّ كل شيء، ولا ينفّرنا شيء.",
+     "no": "Når man elsker, elsker man alt, og ingenting skremmer en bort."
     },
     "author": {
      "en": "George Sand",
@@ -3892,7 +4103,8 @@
      "zh-hant": "喬治·桑",
      "nl": "George Sand",
      "sv": "George Sand",
-     "ar": "جورج صاند"
+     "ar": "جورج صاند",
+     "no": "George Sand"
     }
    },
    {
@@ -3910,7 +4122,8 @@
      "zh-hant": "世上還有什麼快樂，比得上讓自己所愛的人幸福？",
      "nl": "Welke vreugde ter wereld is meer waard dan iemand van wie je houdt gelukkig maken?",
      "sv": "Vilken glädje i världen går upp mot den att göra den man älskar lycklig?",
-     "ar": "أي فرح في الدنيا يعدل فرحة إسعاد من نحب؟"
+     "ar": "أي فرح في الدنيا يعدل فرحة إسعاد من نحب؟",
+     "no": "Hvilken glede i verden kan måle seg med det å gjøre den man elsker, lykkelig?"
     },
     "author": {
      "en": "Romain Rolland",
@@ -3924,7 +4137,8 @@
      "zh-hant": "羅曼·羅蘭",
      "nl": "Romain Rolland",
      "sv": "Romain Rolland",
-     "ar": "رومان رولان"
+     "ar": "رومان رولان",
+     "no": "Romain Rolland"
     }
    },
    {
@@ -3942,7 +4156,8 @@
      "zh-hant": "聽到所愛之人的聲音時，不必聽懂他們說的話。",
      "nl": "Als je de stemmen hoort waarvan je houdt, hoef je de woorden die ze zeggen niet te begrijpen.",
      "sv": "När man hör de röster man älskar behöver man inte förstå orden de säger.",
-     "ar": "حين نسمع الأصوات التي نحبها، لا نحتاج إلى فهم الكلمات التي تقولها."
+     "ar": "حين نسمع الأصوات التي نحبها، لا نحتاج إلى فهم الكلمات التي تقولها.",
+     "no": "Når man hører stemmene man er glad i, trenger man ikke forstå ordene de sier."
     },
     "author": {
      "en": "Victor Hugo",
@@ -3956,7 +4171,8 @@
      "zh-hant": "維克多·雨果",
      "nl": "Victor Hugo",
      "sv": "Victor Hugo",
-     "ar": "فيكتور هوغو"
+     "ar": "فيكتور هوغو",
+     "no": "Victor Hugo"
     }
    },
    {
@@ -3974,7 +4190,8 @@
      "zh-hant": "愛，就是星期天晚上坐下來，覺得這一切對你來說已經足夠。",
      "nl": "Liefde is als je op zondagavond gaat zitten en het allemaal genoeg is.",
      "sv": "Kärlek är när man slår sig ner en söndagskväll och allting räcker.",
-     "ar": "الحبّ هو أن نجلس مساء الأحد، فيكفينا ذلك كلّه."
+     "ar": "الحبّ هو أن نجلس مساء الأحد، فيكفينا ذلك كلّه.",
+     "no": "Kjærlighet er når man setter seg ned en søndagskveld og alt dette er nok."
     },
     "author": {
      "en": "Charles-Louis Philippe",
@@ -3988,7 +4205,8 @@
      "zh-hant": "夏爾-路易·菲利普",
      "nl": "Charles-Louis Philippe",
      "sv": "Charles-Louis Philippe",
-     "ar": "شارل لويس فيليب"
+     "ar": "شارل لويس فيليب",
+     "no": "Charles-Louis Philippe"
     }
    },
    {
@@ -4006,7 +4224,8 @@
      "zh-hant": "沒有什麼比和所愛的人一起旅行更甜蜜的了！",
      "nl": "Er is niets zo zoet als reizen met wie je liefhebt!",
      "sv": "Ingenting är så ljuvt som att resa med den man älskar!",
-     "ar": "لا شيء أعذب من السفر مع من نحب!"
+     "ar": "لا شيء أعذب من السفر مع من نحب!",
+     "no": "Ingenting er så deilig som å reise sammen med den man elsker!"
     },
     "author": {
      "en": "Madame de Staël",
@@ -4020,7 +4239,8 @@
      "zh-hant": "斯塔爾夫人",
      "nl": "Madame de Staël",
      "sv": "Madame de Staël",
-     "ar": "مدام دو ستايل"
+     "ar": "مدام دو ستايل",
+     "no": "Madame de Staël"
     }
    },
    {
@@ -4038,7 +4258,8 @@
      "zh-hant": "好的晚餐，是和所愛的人一起吃的那一頓。",
      "nl": "Het goede diner is dat met de mensen van wie je houdt.",
      "sv": "Den goda middagen är den man äter med dem man älskar.",
-     "ar": "العشاء الطيب هو الذي نتناوله مع من نحب."
+     "ar": "العشاء الطيب هو الذي نتناوله مع من نحب.",
+     "no": "Den gode middagen er den man spiser med dem man er glad i."
     },
     "author": {
      "en": "Denis Diderot",
@@ -4052,7 +4273,8 @@
      "zh-hant": "德尼·狄德羅",
      "nl": "Denis Diderot",
      "sv": "Denis Diderot",
-     "ar": "دنيس ديدرو"
+     "ar": "دنيس ديدرو",
+     "no": "Denis Diderot"
     }
    },
    {
@@ -4070,7 +4292,8 @@
      "zh-hant": "愛是一點一點建起來的，而你建得很美。",
      "nl": "Liefde bouw je beetje bij beetje op, en jij doet dat prachtig.",
      "sv": "Kärlek byggs lite i taget, och du bygger den vackert.",
-     "ar": "الحب يُبنى شيئًا فشيئًا، وبناؤك له جميل."
+     "ar": "الحب يُبنى شيئًا فشيئًا، وبناؤك له جميل.",
+     "no": "Kjærlighet bygges litt etter litt, og du bygger den vakkert."
     },
     "author": null
    },
@@ -4089,7 +4312,8 @@
      "zh-hant": "你愛人的方式，難得而美好。",
      "nl": "De manier waarop jij liefhebt, is iets zeldzaams en moois.",
      "sv": "Ditt sätt att älska är något sällsynt och vackert.",
-     "ar": "طريقتك في الحب شيء نادر وجميل."
+     "ar": "طريقتك في الحب شيء نادر وجميل.",
+     "no": "Måten du elsker på, er noe sjeldent og vakkert."
     },
     "author": null
    }
@@ -4110,7 +4334,8 @@
      "zh-hant": "那麼去吧，相信我始終不變的心意：無論你離得多遠，都永遠不會與我分開。",
      "nl": "Ga dan, vol vertrouwen in mijn standvastige hart: hoe ver je ook weg bent, je zult nooit van mij gescheiden zijn.",
      "sv": "Gå då, i förtröstan på min ständiga vilja: hur långt bort du än är, kommer du aldrig att vara skild från mig.",
-     "ar": "امضِ إذن، واثقا بإرادتي الثابتة، فمهما بعدت، لن تكون عني بعيدا أبدا."
+     "ar": "امضِ إذن، واثقا بإرادتي الثابتة، فمهما بعدت، لن تكون عني بعيدا أبدا.",
+     "no": "Dra da, trygg på min trofaste vilje: selv om du er langt borte, vil du aldri være skilt fra meg."
     },
     "author": {
      "en": "Sor Juana Inés de la Cruz",
@@ -4124,7 +4349,8 @@
      "zh-hant": "胡安娜·伊內斯·德·拉·克魯斯修女",
      "nl": "Sor Juana Inés de la Cruz",
      "sv": "Sor Juana Inés de la Cruz",
-     "ar": "سور خوانا إينيس دي لا كروز"
+     "ar": "سور خوانا إينيس دي لا كروز",
+     "no": "Sor Juana Inés de la Cruz"
     }
    },
    {
@@ -4142,7 +4368,8 @@
      "zh-hant": "既然愛是結合，對愛來說，就沒有遙遠的兩端。",
      "nl": "Omdat liefde eenheid is, liggen voor haar geen uitersten ver uit elkaar.",
      "sv": "Eftersom kärleken är förening finns det för den inga avlägsna ytterligheter.",
-     "ar": "لما كان الحب اتحادا، فلا أطراف عنده متباعدة."
+     "ar": "لما كان الحب اتحادا، فلا أطراف عنده متباعدة.",
+     "no": "Siden kjærligheten er forening, finnes det for den ingen ytterpunkter som er langt fra hverandre."
     },
     "author": {
      "en": "Sor Juana Inés de la Cruz",
@@ -4156,7 +4383,8 @@
      "zh-hant": "胡安娜·伊內斯·德·拉·克魯斯修女",
      "nl": "Sor Juana Inés de la Cruz",
      "sv": "Sor Juana Inés de la Cruz",
-     "ar": "سور خوانا إينيس دي لا كروز"
+     "ar": "سور خوانا إينيس دي لا كروز",
+     "no": "Sor Juana Inés de la Cruz"
     }
    },
    {
@@ -4174,7 +4402,8 @@
      "zh-hant": "不和所愛的人比鄰而居，真是傻。",
      "nl": "Het is dom om niet deur aan deur te wonen met de mensen van wie je houdt.",
      "sv": "Det är dumt att inte bo vägg i vägg med dem man älskar.",
-     "ar": "من الحماقة ألّا نسكن بابًا لباب مع من نحب."
+     "ar": "من الحماقة ألّا نسكن بابًا لباب مع من نحب.",
+     "no": "Det er dumt ikke å bo vegg i vegg med dem man er glad i."
     },
     "author": {
      "en": "George Sand",
@@ -4188,7 +4417,8 @@
      "zh-hant": "喬治·桑",
      "nl": "George Sand",
      "sv": "George Sand",
-     "ar": "جورج صاند"
+     "ar": "جورج صاند",
+     "no": "George Sand"
     }
    },
    {
@@ -4206,7 +4436,8 @@
      "zh-hant": "說一句「我想你」，既勇敢又溫暖，而且大家都愛聽。",
      "nl": "‘Ik mis je’ zeggen is moedig en lief, en mensen horen het graag.",
      "sv": "Att säga ”jag saknar dig” är modigt och snällt, och folk älskar att höra det.",
-     "ar": "قول «اشتقت إليك» شجاعة ولطف، والناس يحبون سماعه."
+     "ar": "قول «اشتقت إليك» شجاعة ولطف، والناس يحبون سماعه.",
+     "no": "Å si «jeg savner deg» er modig og snilt, og folk elsker å høre det."
     },
     "author": null
    },
@@ -4225,7 +4456,8 @@
      "zh-hant": "永遠愛我吧，這樣做很好；但偶爾也要告訴我。",
      "nl": "Hou altijd van me, daar doe je heel goed aan; maar zeg het me af en toe.",
      "sv": "Älska mig alltid, det gör du rätt i; men säg det till mig ibland.",
-     "ar": "أحبّني دائمًا، فذلك حسن جدًا: لكن قلها لي أحيانًا."
+     "ar": "أحبّني دائمًا، فذلك حسن جدًا: لكن قلها لي أحيانًا.",
+     "no": "Fortsett å elske meg, det vil være vel gjort; men si det til meg av og til."
     },
     "author": {
      "en": "Denis Diderot",
@@ -4239,7 +4471,8 @@
      "zh-hant": "德尼·狄德羅",
      "nl": "Denis Diderot",
      "sv": "Denis Diderot",
-     "ar": "دنيس ديدرو"
+     "ar": "دنيس ديدرو",
+     "no": "Denis Diderot"
     }
    },
    {
@@ -4257,7 +4490,8 @@
      "zh-hant": "沒有什麼離你遙遠。",
      "nl": "Niets is ver van je verwijderd.",
      "sv": "Ingenting är långt från dig.",
-     "ar": "لا شيء بعيد عنك."
+     "ar": "لا شيء بعيد عنك.",
+     "no": "Ingenting er langt borte fra deg."
     },
     "author": {
      "en": "Amado Nervo",
@@ -4271,7 +4505,8 @@
      "zh-hant": "阿馬多·內爾沃",
      "nl": "Amado Nervo",
      "sv": "Amado Nervo",
-     "ar": "أمادو نيرفو"
+     "ar": "أمادو نيرفو",
+     "no": "Amado Nervo"
     }
    },
    {
@@ -4289,7 +4524,8 @@
      "zh-hant": "我們確信你的心意；但這並不總是足夠，還需要一些表示。",
      "nl": "We zijn zeker van je hart, maar dat is niet altijd genoeg: er zijn tekenen nodig.",
      "sv": "Vi är säkra på ditt hjärta, men det räcker inte alltid: det behövs tecken.",
-     "ar": "نحن واثقون من قلبك؛ لكن ذلك لا يكفي دائمًا، فلا بد من علامات."
+     "ar": "نحن واثقون من قلبك؛ لكن ذلك لا يكفي دائمًا، فلا بد من علامات.",
+     "no": "Vi er sikre på hjertet ditt; men det er ikke alltid nok, vi trenger tegn."
     },
     "author": {
      "en": "Madame de Sévigné",
@@ -4303,7 +4539,8 @@
      "zh-hant": "塞維涅夫人",
      "nl": "Madame de Sévigné",
      "sv": "Madame de Sévigné",
-     "ar": "مدام دو سيفينييه"
+     "ar": "مدام دو سيفينييه",
+     "no": "Madame de Sévigné"
     }
    },
    {
@@ -4321,7 +4558,8 @@
      "zh-hant": "希望和回憶有著同一面稜鏡：距離。",
      "nl": "Hoop en herinnering hebben hetzelfde prisma: de afstand.",
      "sv": "Hoppet och minnet har samma prisma: avståndet.",
-     "ar": "للأمل والذكرى موشور واحد: البُعد."
+     "ar": "للأمل والذكرى موشور واحد: البُعد.",
+     "no": "Håpet og minnet har det samme prismet: avstanden."
     },
     "author": {
      "en": "Alphonse Karr",
@@ -4335,7 +4573,8 @@
      "zh-hant": "阿爾方斯·卡爾",
      "nl": "Alphonse Karr",
      "sv": "Alphonse Karr",
-     "ar": "ألفونس كار"
+     "ar": "ألفونس كار",
+     "no": "Alphonse Karr"
     }
    }
   ],
@@ -4355,7 +4594,8 @@
      "zh-hant": "你的愛讓某個人的生活安穩了許多，多到對方都無法用言語表達。",
      "nl": "Jouw liefde heeft iemands leven steviger gemaakt dan die persoon ooit onder woorden kan brengen.",
      "sv": "Din kärlek har gjort någons liv stadigare än det någonsin går att sätta ord på.",
-     "ar": "حبك منح أحدهم ثباتًا في حياته يعجز عن وصفه بالكلمات."
+     "ar": "حبك منح أحدهم ثباتًا في حياته يعجز عن وصفه بالكلمات.",
+     "no": "Kjærligheten din har gjort noens liv tryggere enn de noen gang kan sette ord på."
     },
     "author": null
    },
@@ -4374,7 +4614,8 @@
      "zh-hant": "你全心的關注，是你能給予的最深情的東西之一。",
      "nl": "Je aandacht is een van de liefdevolste dingen die je kunt geven.",
      "sv": "Din uppmärksamhet är något av det kärleksfullaste du kan ge.",
-     "ar": "انتباهك من أصدق صور الحب التي يمكن منحها."
+     "ar": "انتباهك من أصدق صور الحب التي يمكن منحها.",
+     "no": "Oppmerksomheten din er noe av det mest kjærlige du kan gi."
     },
     "author": null
    },
@@ -4393,7 +4634,8 @@
      "zh-hant": "認識你，是別人的幸運。",
      "nl": "Mensen boffen dat ze jou kennen.",
      "sv": "Människor har tur som känner dig.",
-     "ar": "من يعرفك محظوظ."
+     "ar": "من يعرفك محظوظ.",
+     "no": "Folk er heldige som kjenner deg."
     },
     "author": null
    },
@@ -4412,7 +4654,8 @@
      "zh-hant": "世界上有些美好的東西，只因為有你才存在。",
      "nl": "Er zijn goede dingen in de wereld die alleen bestaan dankzij jou.",
      "sv": "Det finns bra saker i världen som bara finns tack vare dig.",
-     "ar": "في العالم أشياء جميلة ما كانت لتوجد لولاك."
+     "ar": "في العالم أشياء جميلة ما كانت لتوجد لولاك.",
+     "no": "Det finnes gode ting i verden som bare finnes på grunn av deg."
     },
     "author": null
    },
@@ -4431,7 +4674,8 @@
      "zh-hant": "愛你的人不會跟你算得清清楚楚，只是慶幸有你在。",
      "nl": "De mensen die van je houden, tellen niet na. Ze zijn gewoon blij dat je er bent.",
      "sv": "De som älskar dig håller inte räkningen. De är bara glada att du finns här.",
-     "ar": "من يحبونك لا يحصون عليك شيئًا. إنهم سعداء بوجودك فحسب."
+     "ar": "من يحبونك لا يحصون عليك شيئًا. إنهم سعداء بوجودك فحسب.",
+     "no": "De som er glade i deg, fører ikke regnskap. De er bare glade for at du er her."
     },
     "author": null
    },
@@ -4450,7 +4694,8 @@
      "zh-hant": "愛你的人並不在等一個更好的你。他們愛的就是現在的你。",
      "nl": "De mensen die van je houden, wachten niet op een betere versie. Ze houden van deze.",
      "sv": "De som älskar dig väntar inte på en bättre version. De älskar den här.",
-     "ar": "من يحبونك لا ينتظرون نسخة أفضل منك. إنهم يحبون هذه النسخة."
+     "ar": "من يحبونك لا ينتظرون نسخة أفضل منك. إنهم يحبون هذه النسخة.",
+     "no": "De som er glade i deg, venter ikke på en bedre utgave. De er glade i denne."
     },
     "author": null
    },
@@ -4469,7 +4714,8 @@
      "zh-hant": "愛需要勇氣和耐心，而這兩樣你都有。",
      "nl": "Liefde vraagt moed en geduld, en jij hebt ze allebei.",
      "sv": "Kärlek kräver mod och tålamod, och du har båda.",
-     "ar": "الحب يطلب شجاعة وصبرًا، وفيك الاثنان."
+     "ar": "الحب يطلب شجاعة وصبرًا، وفيك الاثنان.",
+     "no": "Kjærlighet krever mot og tålmodighet, og du har begge deler."
     },
     "author": null
    },
@@ -4488,7 +4734,8 @@
      "zh-hant": "你愛的一些人，因為你相信他們，變得更勇敢了。",
      "nl": "Sommige mensen van wie je houdt, zijn moediger omdat jij in ze geloofde.",
      "sv": "Några av dem du älskar är modigare för att du trodde på dem.",
-     "ar": "بعض أحبائك صاروا أشجع لأنك آمنت بهم."
+     "ar": "بعض أحبائك صاروا أشجع لأنك آمنت بهم.",
+     "no": "Noen av dem du er glad i, er modigere fordi du trodde på dem."
     },
     "author": null
    }
@@ -4509,7 +4756,8 @@
      "zh-hant": "你八十歲時，也會和今天一樣值得被愛。",
      "nl": "Op je tachtigste ben je het net zo waard om van te houden als vandaag.",
      "sv": "Du kommer att vara lika värd att älska vid åttio som du är i dag.",
-     "ar": "في الثمانين ستبقى جدارتك بالحب كما هي اليوم."
+     "ar": "في الثمانين ستبقى جدارتك بالحب كما هي اليوم.",
+     "no": "Du vil være like verdt å elske når du er åtti, som du er i dag."
     },
     "author": null
    },
@@ -4528,7 +4776,8 @@
      "zh-hant": "想法可以改變，心卻不該改變。",
      "nl": "Je mag van gedachten veranderen, maar je hoort niet van hart te veranderen.",
      "sv": "Man kan ändra uppfattning, men man ska inte ändra hjärta.",
-     "ar": "يجوز أن يتغير الرأي، أما القلب فلا ينبغي أن يتغير."
+     "ar": "يجوز أن يتغير الرأي، أما القلب فلا ينبغي أن يتغير.",
+     "no": "Man kan skifte mening, men man bør ikke skifte hjerte."
     },
     "author": {
      "en": "Alphonse de Lamartine",
@@ -4542,7 +4791,8 @@
      "zh-hant": "阿方斯·德·拉馬丁",
      "nl": "Alphonse de Lamartine",
      "sv": "Alphonse de Lamartine",
-     "ar": "ألفونس دو لامارتين"
+     "ar": "ألفونس دو لامارتين",
+     "no": "Alphonse de Lamartine"
     }
    },
    {
@@ -4560,7 +4810,8 @@
      "zh-hant": "愛是要去做的，不是坐等它來的感覺。",
      "nl": "Liefde is iets wat je beoefent, geen gevoel waarop je wacht.",
      "sv": "Kärlek är något man övar, inte en känsla man väntar på.",
-     "ar": "الحب ممارسة، لا شعور ننتظر وصوله."
+     "ar": "الحب ممارسة، لا شعور ننتظر وصوله.",
+     "no": "Kjærlighet er noe man øver på, ikke en følelse man venter på."
     },
     "author": null
    },
@@ -4579,7 +4830,8 @@
      "zh-hant": "你想要的愛，可以是安靜的、溫柔的、平凡的。",
      "nl": "De liefde die je wilt, mag stil, zacht en gewoon zijn.",
      "sv": "Kärleken du längtar efter får vara stilla, varsam och vardaglig.",
-     "ar": "لا بأس أن يكون حبك المنشود هادئًا ورقيقًا وعاديًا."
+     "ar": "لا بأس أن يكون حبك المنشود هادئًا ورقيقًا وعاديًا.",
+     "no": "Kjærligheten du ønsker deg, har lov til å være stille, mild og hverdagslig."
     },
     "author": null
    },
@@ -4598,7 +4850,8 @@
      "zh-hant": "不管你的愛是什麼樣子，它都是真的，也都算數。",
      "nl": "Hoe jouw liefde er ook uitziet, ze is echt en ze telt.",
      "sv": "Hur din kärlek än ser ut är den äkta, och den räknas.",
-     "ar": "أيًّا كان شكل حبك، فهو حقيقي وله قيمة."
+     "ar": "أيًّا كان شكل حبك، فهو حقيقي وله قيمة.",
+     "no": "Uansett hvordan kjærligheten din ser ut, er den ekte, og den teller."
     },
     "author": null
    },
@@ -4617,7 +4870,8 @@
      "zh-hant": "愛只是去愛，不求任何回報。",
      "nl": "Liefde heeft gewoon lief en vraagt niets terug.",
      "sv": "Kärleken bara älskar och begär ingenting tillbaka.",
-     "ar": "الحب يحب فحسب، ولا يطلب شيئًا في المقابل."
+     "ar": "الحب يحب فحسب، ولا يطلب شيئًا في المقابل.",
+     "no": "Kjærligheten bare elsker og ber ikke om noe tilbake."
     },
     "author": {
      "en": "Orison Swett Marden",
@@ -4631,7 +4885,8 @@
      "zh-hant": "奧里森·斯威特·馬登",
      "nl": "Orison Swett Marden",
      "sv": "Orison Swett Marden",
-     "ar": "أوريسون سويت ماردن"
+     "ar": "أوريسون سويت ماردن",
+     "no": "Orison Swett Marden"
     }
    },
    {
@@ -4649,7 +4904,8 @@
      "zh-hant": "只要你的生活中有一處空缺，就用愛去填滿它。",
      "nl": "Telkens als er een leegte in je leven is, vul die met liefde.",
      "sv": "Varje gång det finns ett tomrum i ditt liv, fyll det med kärlek.",
-     "ar": "كلما كان في حياتنا فراغ، فلنملأه حبًّا."
+     "ar": "كلما كان في حياتنا فراغ، فلنملأه حبًّا.",
+     "no": "Hver gang det er et tomrom i livet ditt, fyll det med kjærlighet."
     },
     "author": {
      "en": "Amado Nervo",
@@ -4663,7 +4919,8 @@
      "zh-hant": "阿馬多·內爾沃",
      "nl": "Amado Nervo",
      "sv": "Amado Nervo",
-     "ar": "أمادو نيرفو"
+     "ar": "أمادو نيرفو",
+     "no": "Amado Nervo"
     }
    },
    {
@@ -4681,7 +4938,8 @@
      "zh-hant": "哪裡沒有愛，就在那裡放進愛，你就會收穫愛。",
      "nl": "Waar geen liefde is, leg liefde, en je zult liefde oogsten.",
      "sv": "Där kärlek saknas, lägg dit kärlek, så lockar du fram kärlek.",
-     "ar": "حيث لا حب، لنضع حبا، فنجني حبا."
+     "ar": "حيث لا حب، لنضع حبا، فنجني حبا.",
+     "no": "Der det ikke er kjærlighet, legg kjærlighet, og du vil lokke frem kjærlighet."
     },
     "author": {
      "en": "Saint John of the Cross",
@@ -4695,7 +4953,8 @@
      "zh-hant": "聖十字若望",
      "nl": "Johannes van het Kruis",
      "sv": "Johannes av Korset",
-     "ar": "القديس يوحنا الصليبي"
+     "ar": "القديس يوحنا الصليبي",
+     "no": "Johannes av Korset"
     }
    }
   ]
@@ -4717,7 +4976,8 @@
      "zh-hant": "起來迎接今天吧。它有東西要給你。",
      "nl": "Sta op en ga deze dag tegemoet. Hij heeft iets voor je.",
      "sv": "Res dig och möt den här dagen. Den har något åt dig.",
-     "ar": "هذا اليوم يحمل لك شيئًا، فلنستقبله."
+     "ar": "هذا اليوم يحمل لك شيئًا، فلنستقبله.",
+     "no": "Stå opp og møt denne dagen. Den har noe til deg."
     },
     "author": null
    },
@@ -4736,7 +4996,8 @@
      "zh-hant": "起身迎接今天。你準備好了。",
      "nl": "Ga deze dag tegemoet. Je bent er klaar voor.",
      "sv": "Res dig och möt dagen. Du är redo för den.",
-     "ar": "لننهض لملاقاة هذا اليوم، فنحن أهلٌ له."
+     "ar": "لننهض لملاقاة هذا اليوم، فنحن أهلٌ له.",
+     "no": "Reis deg og møt denne dagen. Du er klar for den."
     },
     "author": null
    },
@@ -4755,7 +5016,8 @@
      "zh-hant": "這一天還是空白。把它寫成你的。",
      "nl": "Deze dag is nog ongeschreven. Maak hem de jouwe.",
      "sv": "Den här dagen är fortfarande oskriven. Gör den till din.",
-     "ar": "هذا اليوم لم يُكتب بعد، فليكن لك."
+     "ar": "هذا اليوم لم يُكتب بعد، فليكن لك.",
+     "no": "Denne dagen er ennå ikke skrevet. Gjør den til din."
     },
     "author": null
    },
@@ -4774,7 +5036,8 @@
      "zh-hant": "早晨是一個安靜的邀請，請你再試一次。",
      "nl": "De ochtend is een stil aanbod om het nog één keer te proberen.",
      "sv": "Morgonen är ett stilla erbjudande att försöka en gång till.",
-     "ar": "الصباح دعوة هادئة لمحاولة أخرى."
+     "ar": "الصباح دعوة هادئة لمحاولة أخرى.",
+     "no": "Morgenen er et stille tilbud om å prøve én gang til."
     },
     "author": null
    },
@@ -4792,7 +5055,8 @@
      "ko": "희망은 예보가 아니다. 매일 아침 내릴 수 있는 결정이다.",
      "nl": "Hoop is geen voorspelling. Het is een besluit dat je elke ochtend mag nemen.",
      "sv": "Hopp är ingen prognos. Det är ett beslut du får fatta varje morgon.",
-     "ar": "الأمل ليس تنبؤًا. إنه قرار يحق لنا أن نتخذه كل صباح."
+     "ar": "الأمل ليس تنبؤًا. إنه قرار يحق لنا أن نتخذه كل صباح.",
+     "no": "Håp er ikke en prognose. Det er et valg du får ta hver morgen."
     },
     "author": null
    },
@@ -4811,7 +5075,8 @@
      "zh-hant": "太陽總有黎明作它的先驅。",
      "nl": "De zon heeft altijd de dageraad als voorloper.",
      "sv": "Solen har alltid gryningen som går före.",
-     "ar": "للشمس دائمًا فجرٌ يسبقها."
+     "ar": "للشمس دائمًا فجرٌ يسبقها.",
+     "no": "Solen har alltid daggryet som budbærer."
     },
     "author": {
      "en": "Victor Hugo",
@@ -4825,7 +5090,8 @@
      "zh-hant": "維克多·雨果",
      "nl": "Victor Hugo",
      "sv": "Victor Hugo",
-     "ar": "فيكتور هوغو"
+     "ar": "فيكتور هوغو",
+     "no": "Victor Hugo"
     }
    },
    {
@@ -4843,7 +5109,8 @@
      "zh-hant": "今天勝過一千個 / 尚未誕生的世紀。",
      "nl": "De dag van vandaag is meer waard dan duizend / eeuwen die nog niet geboren zijn.",
      "sv": "Dagen i dag är värd mer än tusen / sekler som ännu inte är födda.",
-     "ar": "اليوم الحاضر خيرٌ من ألفٍ / من قرون لم تولد بعد."
+     "ar": "اليوم الحاضر خيرٌ من ألفٍ / من قرون لم تولد بعد.",
+     "no": "Dagen i dag er verdt mer enn tusen / århundrer som ennå ikke er født."
     },
     "author": {
      "en": "Alphonse de Lamartine",
@@ -4857,7 +5124,8 @@
      "zh-hant": "阿方斯·德·拉馬丁",
      "nl": "Alphonse de Lamartine",
      "sv": "Alphonse de Lamartine",
-     "ar": "ألفونس دو لامارتين"
+     "ar": "ألفونس دو لامارتين",
+     "no": "Alphonse de Lamartine"
     }
    },
    {
@@ -4875,7 +5143,8 @@
      "zh-hant": "今天本來沒人擔保會來，可它還是來了。",
      "nl": "Er was geen garantie op vandaag, en het kwam toch.",
      "sv": "Det fanns ingen garanti för i dag, och den kom ändå.",
-     "ar": "لم يكن هناك ما يضمن مجيء هذا اليوم، ومع ذلك جاء."
+     "ar": "لم يكن هناك ما يضمن مجيء هذا اليوم، ومع ذلك جاء.",
+     "no": "Det fantes ingen garanti for dagen i dag, og den kom likevel."
     },
     "author": null
    }
@@ -4896,7 +5165,8 @@
      "zh-hant": "拿出你的全部，來過這一天。",
      "nl": "Geef je aan deze dag met alles wat je hebt.",
      "sv": "Möt den här dagen med allt du har.",
-     "ar": "لنمنح هذا اليوم كل ما لدينا."
+     "ar": "لنمنح هذا اليوم كل ما لدينا.",
+     "no": "Møt denne dagen med alt du har."
     },
     "author": null
    },
@@ -4915,7 +5185,8 @@
      "zh-hant": "今天的你，和你狀態最好的那天一樣能幹。",
      "nl": "Je bent vandaag net zo capabel als op je beste dag.",
      "sv": "Du är lika kapabel i dag som på din bästa dag.",
-     "ar": "قدرتك اليوم هي قدرتك في أفضل أيامك."
+     "ar": "قدرتك اليوم هي قدرتك في أفضل أيامك.",
+     "no": "Du er like dyktig i dag som på din beste dag."
     },
     "author": null
    },
@@ -4934,7 +5205,8 @@
      "zh-hant": "今天，你還可以過得更勇敢一點。",
      "nl": "Er ligt een moediger versie van vandaag voor je klaar.",
      "sv": "Det finns en modigare version av i dag som väntar på dig.",
-     "ar": "هناك نسخة أشجع من هذا اليوم في متناولك."
+     "ar": "هناك نسخة أشجع من هذا اليوم في متناولك.",
+     "no": "Du kan velge en modigere versjon av dagen i dag."
     },
     "author": null
    },
@@ -4953,7 +5225,8 @@
      "zh-hant": "今天勇敢地邁一步。這就夠了。",
      "nl": "Zet vandaag één moedige stap. Dat is genoeg.",
      "sv": "Ta ett modigt steg i dag. Det räcker.",
-     "ar": "خطوة شجاعة واحدة اليوم تكفي."
+     "ar": "خطوة شجاعة واحدة اليوم تكفي.",
+     "no": "Ta ett modig skritt i dag. Det er nok."
     },
     "author": null
    },
@@ -4972,7 +5245,8 @@
      "zh-hant": "醒來，記起你在為什麼努力。",
      "nl": "Word wakker en denk aan waar je naartoe werkt.",
      "sv": "Vakna och kom ihåg vad du arbetar mot.",
-     "ar": "لنستيقظ ونتذكر ما نعمل من أجله."
+     "ar": "لنستيقظ ونتذكر ما نعمل من أجله.",
+     "no": "Når du våkner, husk hva du jobber mot."
     },
     "author": null
    },
@@ -4991,7 +5265,8 @@
      "zh-hant": "你今天感到的自信，可以一直留著。",
      "nl": "Het zelfvertrouwen dat je vandaag voelt, mag je houden.",
      "sv": "Självförtroendet du känner i dag är ditt att behålla.",
-     "ar": "ثقتك اليوم ملك لك، وتبقى معك."
+     "ar": "ثقتك اليوم ملك لك، وتبقى معك.",
+     "no": "Selvtilliten du kjenner i dag, er din å beholde."
     },
     "author": null
    },
@@ -5010,7 +5285,8 @@
      "zh-hant": "今天藏著你還沒注意到的可能。",
      "nl": "Vandaag biedt kansen die je nog niet hebt opgemerkt.",
      "sv": "Dagen i dag rymmer möjligheter som du ännu inte har lagt märke till.",
-     "ar": "في هذا اليوم احتمالات لم تنكشف لك بعد."
+     "ar": "في هذا اليوم احتمالات لم تنكشف لك بعد.",
+     "no": "Dagen i dag rommer muligheter du ennå ikke har lagt merke til."
     },
     "author": null
    },
@@ -5029,7 +5305,8 @@
      "zh-hant": "今天看看自己，看到一個值得相信的人。",
      "nl": "Kijk vandaag naar jezelf en zie iemand die het waard is om in te geloven.",
      "sv": "Se på dig själv i dag och se någon som är värd att tro på.",
-     "ar": "في مرآتك اليوم شخص يستحق الإيمان به."
+     "ar": "في مرآتك اليوم شخص يستحق الإيمان به.",
+     "no": "Se på deg selv i dag, og se noen som er verdt å tro på."
     },
     "author": null
    }
@@ -5050,7 +5327,8 @@
      "zh-hant": "今天只要一點點力氣。你正好有。",
      "nl": "Vandaag vraagt maar een beetje. Een beetje heb je.",
      "sv": "Dagen ber bara om lite. Du har lite.",
-     "ar": "اليوم لا يطلب إلا القليل. والقليل لديك."
+     "ar": "اليوم لا يطلب إلا القليل. والقليل لديك.",
+     "no": "Dagen i dag ber bare om litt. Litt har du."
     },
     "author": null
    },
@@ -5069,7 +5347,8 @@
      "zh-hant": "今天，可以過得簡單一點。",
      "nl": "Je mag vandaag eenvoudig laten zijn.",
      "sv": "Du kan låta dagen vara enkel.",
-     "ar": "لا بأس أن يكون اليوم بسيطا."
+     "ar": "لا بأس أن يكون اليوم بسيطا.",
+     "no": "Du kan la dagen i dag være enkel."
     },
     "author": null
    },
@@ -5088,7 +5367,8 @@
      "zh-hant": "今天你不必堅強。",
      "nl": "Je hoeft vandaag niet sterk te zijn.",
      "sv": "Du behöver inte vara stark i dag.",
-     "ar": "القوة ليست مطلوبة منك اليوم."
+     "ar": "القوة ليست مطلوبة منك اليوم.",
+     "no": "Du trenger ikke være sterk i dag."
     },
     "author": null
    },
@@ -5107,7 +5387,8 @@
      "zh-hant": "願你今天能找到片刻安靜，也願那就足夠。",
      "nl": "Moge je vandaag één moment van rust vinden, en moge het genoeg zijn.",
      "sv": "Må du hitta en stund av stillhet i dag, och må den räcka.",
-     "ar": "عسى أن يكون لك في هذا اليوم لحظة هدوء واحدة، وأن تكون كافية."
+     "ar": "عسى أن يكون لك في هذا اليوم لحظة هدوء واحدة، وأن تكون كافية.",
+     "no": "Måtte du finne ett stille øyeblikk i dag, og måtte det være nok."
     },
     "author": null
    },
@@ -5125,7 +5406,8 @@
      "ko": "당신은 이 몸으로 살아간다. 오늘은 이 몸에게 다정한 하루가 되게 하자.",
      "nl": "Je mag in dit lichaam leven. Laat het vandaag een zachte dag zijn.",
      "sv": "Du får leva i den här kroppen. Låt i dag bli en snäll dag i den.",
-     "ar": "سكناك في هذا الجسد نعمة. فليكن اليوم فيه يومًا لطيفًا."
+     "ar": "سكناك في هذا الجسد نعمة. فليكن اليوم فيه يومًا لطيفًا.",
+     "no": "Du får leve i denne kroppen. Vær god mot den i dag."
     },
     "author": null
    },
@@ -5144,7 +5426,8 @@
      "zh-hant": "今天就到這裡，夠了。明天自有明天的答案。",
      "nl": "Laat het voor vandaag genoeg zijn. Morgen wil zijn eigen antwoord.",
      "sv": "Låt det räcka för i dag. Morgondagen vill ha sitt eget svar.",
-     "ar": "ليكن هذا كافيًا لليوم. فالغد سيطلب جوابه الخاص."
+     "ar": "ليكن هذا كافيًا لليوم. فالغد سيطلب جوابه الخاص.",
+     "no": "La det være nok for i dag. I morgen vil ha sitt eget svar."
     },
     "author": null
    },
@@ -5163,7 +5446,8 @@
      "zh-hant": "今天三件事。不是十一件。你一次也沒做完過十一件。",
      "nl": "Drie dingen vandaag. Geen elf. Je hebt er nog nooit elf gedaan.",
      "sv": "Tre saker i dag. Inte elva. Du har aldrig någonsin gjort elva.",
-     "ar": "ثلاثة أمور اليوم. لا أحد عشر. لم تنجز أحد عشر أمرا ولو مرة واحدة."
+     "ar": "ثلاثة أمور اليوم. لا أحد عشر. لم تنجز أحد عشر أمرا ولو مرة واحدة.",
+     "no": "Tre ting i dag. Ikke elleve. Du har ikke gjort elleve én eneste gang."
     },
     "author": null
    },
@@ -5182,7 +5466,8 @@
      "zh-hant": "願你今天知道自己是被愛的，不是因為你做了什麼。",
      "nl": "Moge je vandaag weten dat je geliefd bent, en niet om iets wat je hebt gedaan.",
      "sv": "Må du i dag veta att du är älskad, och inte på grund av något du har gjort.",
-     "ar": "عسى أن يبلغ قلبك اليوم أنك موضع حب، لا بسبب شيء فعلته."
+     "ar": "عسى أن يبلغ قلبك اليوم أنك موضع حب، لا بسبب شيء فعلته.",
+     "no": "Måtte du vite i dag at du er elsket, og ikke på grunn av noe du har gjort."
     },
     "author": null
    }
@@ -5203,7 +5488,8 @@
      "zh-hant": "你可以今天就開始，其餘的以後再決定。",
      "nl": "Je kunt vandaag beginnen en de rest later beslissen.",
      "sv": "Du kan börja i dag och bestämma resten senare.",
-     "ar": "يمكنك البدء اليوم وتقرير الباقي لاحقا."
+     "ar": "يمكنك البدء اليوم وتقرير الباقي لاحقا.",
+     "no": "Du kan begynne i dag og bestemme resten senere."
     },
     "author": null
    },
@@ -5222,7 +5508,8 @@
      "zh-hant": "從你所在的地方，用你手頭有的，今天就開始。",
      "nl": "Begin waar je bent, met wat je hebt, vandaag.",
      "sv": "Börja där du är, med det du har, i dag.",
-     "ar": "لنبدأ من حيث نحن، بما لدينا، اليوم."
+     "ar": "لنبدأ من حيث نحن، بما لدينا، اليوم.",
+     "no": "Begynn der du er, med det du har, i dag."
     },
     "author": null
    },
@@ -5241,7 +5528,8 @@
      "zh-hant": "今天，是你未來人生的一顆種子。",
      "nl": "Vandaag is een zaadje voor het leven dat je zult hebben.",
      "sv": "I dag är ett frö till det liv du kommer att ha.",
-     "ar": "اليوم بذرة لحياتك القادمة."
+     "ar": "اليوم بذرة لحياتك القادمة.",
+     "no": "I dag er et frø til livet du skal få."
     },
     "author": null
    },
@@ -5260,7 +5548,8 @@
      "zh-hant": "今天的一小步，屬於一個大得多的故事。",
      "nl": "De kleine stap van vandaag hoort bij een veel groter verhaal.",
      "sv": "Dagens lilla steg hör till en mycket större berättelse.",
-     "ar": "خطوة اليوم الصغيرة جزء من حكاية أكبر بكثير."
+     "ar": "خطوة اليوم الصغيرة جزء من حكاية أكبر بكثير.",
+     "no": "Dagens lille steg hører til en mye større historie."
     },
     "author": null
    },
@@ -5279,7 +5568,8 @@
      "zh-hant": "有人也到過你現在這一步，第二天早上照樣起來了。",
      "nl": "Iemand heeft precies gestaan waar jij nu staat, en is 's ochtends toch opgestaan.",
      "sv": "Någon har varit precis där du är och ändå gått upp på morgonen.",
-     "ar": "أحدهم كان حيث أنت تمامًا، ونهض في الصباح."
+     "ar": "أحدهم كان حيث أنت تمامًا، ونهض في الصباح.",
+     "no": "Noen har vært akkurat der du er, og sto likevel opp om morgenen."
     },
     "author": null
    },
@@ -5298,7 +5588,8 @@
      "zh-hant": "你仰慕的那些人，大多數早上也沒底。",
      "nl": "De mensen die je bewondert, twijfelen de meeste ochtenden.",
      "sv": "De du beundrar är osäkra de flesta morgnar.",
-     "ar": "من يثيرون إعجابك تملؤهم الشكوك في معظم الصباحات."
+     "ar": "من يثيرون إعجابك تملؤهم الشكوك في معظم الصباحات.",
+     "no": "Folk du beundrer, er usikre de fleste morgener."
     },
     "author": null
    },
@@ -5317,7 +5608,8 @@
      "zh-hant": "早在今天之前很久，你就值得人相信了。",
      "nl": "Je was het al lang voor vandaag waard dat er in je geloofd werd.",
      "sv": "Du var värd att tro på långt före i dag.",
-     "ar": "الإيمان بك كان في محله قبل اليوم بزمن طويل."
+     "ar": "الإيمان بك كان في محله قبل اليوم بزمن طويل.",
+     "no": "Du var verdt å tro på lenge før i dag."
     },
     "author": null
    },
@@ -5336,7 +5628,8 @@
      "zh-hant": "今天你可以為自己驕傲，不必等一個理由。",
      "nl": "Je mag vandaag trots zijn zonder op een reden te wachten.",
      "sv": "Du kan känna dig stolt i dag utan att vänta på ett skäl.",
-     "ar": "يمكنك الشعور بالفخر اليوم دون انتظار سبب."
+     "ar": "يمكنك الشعور بالفخر اليوم دون انتظار سبب.",
+     "no": "Du kan være stolt i dag uten å vente på en grunn."
     },
     "author": null
    }

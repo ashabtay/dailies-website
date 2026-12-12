@@ -12,7 +12,9 @@ system's own wording in each language.
 """
 
 # Spain Spanish ("es-es") joins at the end of the file, built from the Mexican.
-LANGS = ["en", "es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "sv", "ar"]
+# Norwegian ("no", the app's Bokmål) is written out beside the others; its
+# iOS labels are Apple's Norwegian (support.apple.com/no-no, iOS 27).
+LANGS = ["en", "es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "sv", "ar", "no"]
 
 # The two pages' URLs, and the wallpaper guide each language links to.
 WALL = {
@@ -28,6 +30,7 @@ WALL = {
     "nl": "/nl/motiverende-achtergronden/",
     "sv": "/sv/motiverande-bakgrundsbilder/",
     "ar": "/ar/motivational-wallpapers/",
+    "no": "/no/motiverende-bakgrunnsbilder/",
 }
 ENC = {
     "en": "/words-of-encouragement/",
@@ -42,6 +45,7 @@ ENC = {
     "nl": "/nl/bemoedigende-woorden/",
     "sv": "/sv/uppmuntrande-ord/",
     "ar": "/ar/words-of-encouragement/",
+    "no": "/no/oppmuntrende-ord/",
 }
 GUIDE = {
     "en": "/guides/quote-wallpaper-iphone/",
@@ -56,6 +60,7 @@ GUIDE = {
     "nl": "/nl/handleidingen/achtergrond-met-quote-iphone/",
     "sv": "/sv/guider/bakgrundsbild-med-citat-iphone/",
     "ar": "/ar/guides/quote-wallpaper-iphone/",
+    "no": "/no/guider/bakgrunnsbilde-med-sitat-iphone/",
 }
 
 MOODS = ["motivation", "confidence", "calm", "selflove", "fresh"]
@@ -746,6 +751,68 @@ WP = {
             "fileName": "dailies-bakgrundsbild",
         },
     },
+    "no": {
+        "title": "Motiverende bakgrunnsbilder med sitater til låst skjerm | Dailies",
+        "desc": "Gratis motiverende bakgrunnsbilder med et sitat. Velg en linje og en bakgrunn, lagre den på mobilen og legg den på låst skjerm på et minutt. Ingen konto trengs.",
+        "og_title": "Motiverende bakgrunnsbilder til låst skjerm",
+        "og_desc": "Velg en linje, velg en bakgrunn, lagre. Gratis, og ordene holder seg unna klokken.",
+        "og_alt": "Tre bakgrunnsbilder til mobilen, hvert med en kort motiverende linje over et landskapsbilde",
+        "eyebrow": "Gratis bakgrunnsbilder",
+        "h1": "Motiverende bakgrunnsbilder til låst skjerm",
+        "lede": "Velg en linje, velg en bakgrunn, lagre. Ordene ligger under klokken, så ingenting dekker dem.",
+        "moods": {"motivation": "Motivasjon", "confidence": "Selvtillit", "calm": "Ro", "selflove": "Selvkjærlighet", "fresh": "Ny start"},
+        "mood_label": "Stemning",
+        "bg_label": "Bakgrunn",
+        "prev": "Forrige linje", "next": "Neste linje", "another": "En annen linje",
+        "save": "Lagre dette bakgrunnsbildet",
+        "note": "Gratis, ingen konto. Bildet lages på enheten din.",
+        "alt": "Bakgrunnsbilde, {mood}: {text}",
+        "gallery_h2": "Ferdige bakgrunnsbilder",
+        "gallery_p": "Trykk på et for å åpne det her oppe, og lagre det deretter i full størrelse. Hver linje er en som Dailies viser i appen.",
+        "mood_h3": {"motivation": "Bakgrunnsbilder for motivasjon", "confidence": "Bakgrunnsbilder for selvtillit", "calm": "Bakgrunnsbilder for ro", "selflove": "Bakgrunnsbilder for selvkjærlighet", "fresh": "Bakgrunnsbilder for en ny start"},
+        "use": "Bruk denne linjen",
+        "how_h2": "Slik legger du det som bakgrunn på låst skjerm",
+        "iphone_h3": "På iPhone",
+        "iphone": [
+            "Trykk på <strong>Lagre dette bakgrunnsbildet</strong> og deretter på <strong>Lagre bilde</strong>. Bildet havner i Bilder.",
+            "Åpne <strong>Innstillinger &rarr; Bakgrunn</strong> og trykk på <strong>Legg til ny bakgrunn</strong>.",
+            "Trykk på <strong>Bilder</strong> og velg bildet.",
+            "Trykk på <strong>Legg til</strong> og deretter på <strong>Bruk par som bakgrunn</strong>, eller på <strong>Tilpass Hjem-skjerm</strong> for noe roligere bak appene dine.",
+        ],
+        "android_h3": "På Android",
+        "android": [
+            "Trykk på <strong>Lagre dette bakgrunnsbildet</strong>. Bildet havner i Nedlastinger.",
+            "Åpne det i Google Foto eller i Galleri-appen.",
+            "Trykk på menyen (de tre prikkene) og velg <strong>Bruk som</strong> eller <strong>Angi som bakgrunn</strong>.",
+            "Velg <strong>Låseskjerm</strong>.",
+        ],
+        "how_more": "Hele guiden, med tips for å holde klokken unna ordene og la flere bilder bytte på med Blanding av bilder: {guide}.",
+        "guide_text": "slik lager du et bakgrunnsbilde med et sitat på iPhone",
+        "faq_h2": "Spørsmål",
+        "faq": [
+            ("Er bakgrunnsbildene gratis?", "Ja. Lagre så mange du vil. Hvert av dem har et lite mydailies.app-merke nær nederkanten."),
+            ("Hvor store er de?", "1080 ganger 2340 piksler, den høye formen på en moderne mobilskjerm. Mobilen skalerer bildet så det passer, og ordene holder seg unna klokken."),
+            ("Kommer klokken til å dekke sitatet?", "Nei. Ordene ligger i den nedre halvdelen av bildet, under klokken og raden der widgetene på låst skjerm sitter. Hvis du har gjort klokken ekstra høy, kan du gjøre den mindre mens du tilpasser låst skjerm."),
+            ("Hvem har skrevet linjene?", "De fleste er skrevet for Dailies. De andre er av forfattere med verk som er fri for opphavsrett, og navnet står under linjen."),
+            ("Kan jeg sende et til noen?", "Ja. Lagre det og send bildet, eller forsegl en linje i en konvolutt på siden {other}."),
+        ],
+        "other_text": "oppmuntrende ord",
+        "cross": "Kjenner du noen som kunne trengt en linje som disse? {other}.",
+        "cross_text": "Send en i en konvolutt",
+        "strip_h2": "En ny linje hver dag, uten å bytte bakgrunnsbilde",
+        "strip_p": "Et bakgrunnsbilde sier det samme hver dag. Dailies legger en ny linje på låst skjerm hver dag, valgt etter det som betyr noe for deg.",
+        "js": {
+            "savedTitle": "Lagret. Legg det inn nå.",
+            "savedDesk": "Det ligger i Nedlastinger. Send det til mobilen med AirDrop, en melding eller en e-post til deg selv, og følg deretter trinnene for mobilen din.",
+            "saving": "Bakgrunnsbildet ditt lages",
+            "failed": "Det fungerte ikke. Trykk og hold på bildet for å lagre det.",
+            "iphone": "På iPhone", "android": "På Android",
+            "bridgeTitle": "I morgen en annen linje",
+            "bridgeBody": "Dailies legger en ny på låst skjerm hver dag, valgt etter det som betyr noe for deg.",
+            "close": "Lukk",
+            "fileName": "dailies-bakgrunnsbilde",
+        },
+    },
     "ar": {
         "title": "خلفيات تحفيزية باقتباسات لشاشة القفل | Dailies",
         "desc": "خلفيات شاشة تحفيزية مجانية عليها اقتباس. يكفي اختيار سطر وخلفية، وحفظها على الهاتف، ثم تعيينها لشاشة القفل في دقيقة. دون تسجيل.",
@@ -1363,6 +1430,56 @@ EN = {
         "strip_h2": "En rad som den här, varje morgon",
         "strip_p": "Dailies lägger en ny på din låsskärm varje dag, vald efter det som är viktigt för dig.",
     },
+    "no": {
+        "title": "Oppmuntrende ord å sende til en venn | Dailies",
+        "desc": "Oppmuntrende ord for en tung dag, en stor dag eller en ny start. Velg en linje, skriv navnet og send den som en liten konvolutt som åpnes i nettleseren. Gratis.",
+        "og_title": "Oppmuntrende ord, forseglet i en konvolutt",
+        "og_desc": "Velg en linje, skriv navnet, forsegl. Den åpnes i nettleseren, ingen app trengs.",
+        "og_alt": "En forseglet konvolutt ved siden av ordene: oppmuntrende ord",
+        "eyebrow": "Send litt oppmuntring",
+        "h1": "Oppmuntrende ord å sende til en venn",
+        "lede": "Velg en linje, skriv navnet og forsegl. Det kommer fram en konvolutt som åpnes til linjen din, ingen app trengs.",
+        "occ": {"hard": "En tung dag", "big": "En stor dag", "fresh": "En ny start", "friend": "Bare fordi", "named": "Med navnet i"},
+        "occ_label": "Anledning",
+        "their": "Til (navn)", "yours": "Fra (navnet ditt, valgfritt)",
+        "need": "Skriv navnet for denne",
+        "prev": "Forrige linje", "next": "Neste linje",
+        "h2": {
+            "hard": "Oppmuntrende ord for en tung dag",
+            "big": "Oppmuntrende ord før en stor dag",
+            "fresh": "Oppmuntrende ord for en ny start",
+            "friend": "Oppmuntrende ord til en venn, bare fordi",
+            "named": "Oppmuntrende ord med navnet i",
+        },
+        "intro": {
+            "hard": "For uken som aldri gir seg, eller dagen som gikk skeis.",
+            "big": "For en eksamen, et jobbintervju, en første dag eller en samtale som har ligget og tynget i flere dager.",
+            "fresh": "For en ny jobb, en ny by eller en ny start etter at noe tok slutt.",
+            "friend": "Ingen anledning trengs. Disse sier det som sjelden blir sagt høyt.",
+            "named": "Navnet havner i selve linjen.",
+        },
+        "name_ph": "navn",
+        "send": "Send denne",
+        "how_h2": "Slik fungerer konvolutten",
+        "how": [
+            "Velg en linje og skriv navnet. Ditt eget er valgfritt.",
+            "Trykk på <strong>Forsegl</strong> og send deretter lenken i en melding, på WhatsApp eller på e-post.",
+            "Den som får den, trykker på konvolutten for å åpne den og kan sende en tilbake.",
+        ],
+        "how_p": "Navnene og linjen følger med inni selve lenken. Ingenting lagres, og ingen trenger en konto.",
+        "faq_h2": "Spørsmål",
+        "faq": [
+            ("Er det gratis?", "Ja, for deg og for den som får den."),
+            ("Trengs appen for å åpne den?", "Nei. Konvolutten åpnes i hvilken som helst nettleser, på en mobil eller en datamaskin."),
+            ("Lagrer dere navnene?", "Nei. Navnene og linjen ligger i lenken, i den delen en nettleser aldri sender til en server. Vi ser dem aldri, og ingenting lagres."),
+            ("Kan jeg sende den på SMS eller WhatsApp?", "Ja. Når du har forseglet den, kan du dele den rett til hvilken som helst app på mobilen, kopiere lenken eller sende den på WhatsApp eller e-post."),
+            ("Kan jeg skrive en egen melding?", "Ikke i konvolutten. Velg linjen som passer, og skriv hva du vil i meldingen du sender lenken med."),
+        ],
+        "cross": "Vil du heller beholde en selv? {other}.",
+        "cross_text": "Gjør det til et bakgrunnsbilde",
+        "strip_h2": "En linje som denne, hver morgen",
+        "strip_p": "Dailies legger en ny på låst skjerm hver dag, valgt etter det som betyr noe for deg.",
+    },
     "ar": {
         "title": "كلمات تشجيع تُرسَل إلى شخص عزيز | Dailies",
         "desc": "كلمات تشجيع ليوم صعب، أو يوم كبير، أو بداية جديدة. يكفي اختيار سطر وإضافة الاسم، ثم إرساله في ظرف صغير يُفتح في المتصفح. مجانًا.",
@@ -1433,6 +1550,7 @@ _WP_ADD = {
     "zh-hant": dict(prev_t="返回", next_t="下一句", own="自己的話", own_label="你的話", own_ph="寫下你自己的一句話"),
     "nl": dict(prev_t="Terug", next_t="Volgende zin", own="Je eigen woorden", own_label="Je woorden", own_ph="Typ een eigen zin"),
     "sv": dict(prev_t="Tillbaka", next_t="Nästa rad", own="Egna ord", own_label="Dina ord", own_ph="Skriv en egen rad"),
+    "no": dict(prev_t="Tilbake", next_t="Neste linje", own="Egne ord", own_label="Dine ord", own_ph="Skriv en egen linje"),
     "ar": dict(prev_t="رجوع", next_t="السطر التالي", own="كلماتك", own_label="كلماتك", own_ph="سطر من كلماتك"),
 }
 _WP_JS = {
@@ -1447,6 +1565,7 @@ _WP_JS = {
     "zh-hant": dict(holdTitle="按住來儲存", hold="按住圖片，再點一下「儲存到照片」。圖片會存到相簿。", ownEmpty="你的話會出現在這裡"),
     "nl": dict(holdTitle="Houd je vinger erop om te bewaren", hold="Houd je vinger op de afbeelding en tik dan op Bewaar in Foto's. Hij komt in je fotobibliotheek terecht.", ownEmpty="Jouw woorden hier"),
     "sv": dict(holdTitle="Håll fingret på bilden för att spara", hold="Håll fingret på bilden och tryck sedan på Spara i Bilder. Den hamnar i ditt bildbibliotek.", ownEmpty="Dina ord här"),
+    "no": dict(holdTitle="Trykk og hold på bildet for å lagre", hold="Trykk og hold på bildet, og trykk deretter på Lagre i Bilder. Det havner i bildebiblioteket ditt.", ownEmpty="Dine ord her"),
     "ar": dict(holdTitle="لمسة مطوّلة للحفظ", hold="لمس الصورة مطولًا، ثم الضغط على «حفظ في الصور». تُحفظ في مكتبة الصور.", ownEmpty="كلماتك هنا"),
 }
 _EN_ADD = {
@@ -1472,6 +1591,8 @@ _EN_ADD = {
                steps=["Kies een zin, of schrijf zelf", "Vul de naam in", "Stuur hem"]),
     "sv": dict(own="Skriv själv", own_label="Din rad", own_ph="Skriv dina egna ord", prev_t="Tillbaka", next_t="Nästa rad",
                steps=["Välj en rad eller skriv själv", "Skriv namnet", "Skicka"]),
+    "no": dict(own="Skriv selv", own_label="Din linje", own_ph="Skriv dine egne ord", prev_t="Tilbake", next_t="Neste linje",
+               steps=["Velg en linje eller skriv selv", "Skriv navnet", "Send"]),
     "ar": dict(own="كتابة كلماتك", own_label="سطرك", own_ph="كلماتك هنا", prev_t="رجوع", next_t="السطر التالي",
                steps=["اختيار سطر، أو كتابة كلماتك", "إضافة الاسم", "الإرسال"]),
 }
@@ -1500,6 +1621,8 @@ _FAQ = {
            ("Kan ik zelf een bericht schrijven?", "Ja. Kies Schrijf zelf en typ het. Het komt precies zo in de envelop als je het schreef.")],
     "sv": [("Kan jag skicka det i ett sms eller på WhatsApp?", "Ja. När du har förseglat det skickar du det som ett meddelande, på WhatsApp eller med mejl, eller med mobilens delningsknapp."),
            ("Kan jag skriva ett eget meddelande?", "Ja. Välj Skriv själv och skriv det. Det hamnar i kuvertet precis som du skrev det.")],
+    "no": [("Kan jeg sende den på SMS eller WhatsApp?", "Ja. Når du har forseglet den, sender du den som en melding, på WhatsApp eller på e-post, eller med delingsknappen på mobilen."),
+           ("Kan jeg skrive en egen melding?", "Ja. Velg Skriv selv og skriv den. Den havner i konvolutten akkurat slik du skrev den.")],
     "ar": [("هل يمكن إرساله في رسالة أو عبر WhatsApp؟", "نعم. بعد الختم يمكن إرساله في رسالة، أو عبر WhatsApp، أو بالبريد الإلكتروني، أو بزر المشاركة في الهاتف."),
            ("هل يمكن كتابة رسالة خاصة؟", "نعم. باختيار «كتابة كلماتك» وكتابتها. تدخل الظرف تمامًا كما كتبتها.")],
 }
@@ -1524,7 +1647,7 @@ EN["en"]["h2"]["big"] = "Encouraging words before a big day"
 # wallpaper" (the searches are "quote wallpaper" and "motivational
 # wallpaper"). And the words for the press-and-hold hint on an iPhone.
 _STEP3 = {"en": "Send it", "es": "Mándalo", "pt": "Mande", "fr": "Envoie-la", "de": "Schick ihn los", "ja": "送る",
-          "it": "Inviala", "ko": "보내기", "zh-hant": "寄出", "nl": "Stuur hem", "sv": "Skicka", "ar": "الإرسال"}
+          "it": "Inviala", "ko": "보내기", "zh-hant": "寄出", "nl": "Stuur hem", "sv": "Skicka", "ar": "الإرسال", "no": "Send"}
 _WP_H1 = {
     "en": "Motivational quote wallpaper for your Lock Screen",
     "es": "Fondos de pantalla con frases motivadoras para tu pantalla de bloqueo",
@@ -1537,6 +1660,7 @@ _WP_H1 = {
     "zh-hant": "為鎖定畫面換上勵志名言背景圖片",
     "nl": "Achtergrond met motiverende quotes voor je toegangsscherm",
     "sv": "Bakgrundsbild med motiverande citat för din låsskärm",
+    "no": "Bakgrunnsbilde med motiverende sitater til låst skjerm",
     "ar": "خلفيات باقتباسات تحفيزية لشاشة القفل",
 }
 _WP_TITLE = {
@@ -1547,16 +1671,18 @@ _WP_TITLE = {
     "de": "Hintergrundbild mit motivierenden Sprüchen, kostenlos | Dailies",
     "ja": "やる気が出る名言の待ち受け・壁紙を無料で。ロック画面用 | Dailies",
     "it": "Sfondi con frasi motivazionali, gratis | Dailies",
-    "ko": "동기부여 명언 배경화면, 무료로 잠금 화면에 | Dailies",
+    "ko": "잠금 화면을 위한 동기부여 명언 배경화면 | Dailies",
     "zh-hant": "勵志名言背景圖片，免費用在鎖定畫面 | Dailies",
     "nl": "Achtergronden met motiverende quotes, gratis | Dailies",
     "sv": "Bakgrundsbilder med motiverande citat, gratis | Dailies",
+    "no": "Bakgrunnsbilder med motiverende sitater, gratis | Dailies",
     "ar": "خلفيات باقتباسات تحفيزية، مجانًا | Dailies",
 }
 _HOLD_MENU = {"en": "Save to Photos", "es": "Guardar en Fotos", "pt": "Salvar em Fotos",
               "fr": "Enregistrer dans Photos", "de": "In Fotos sichern", "ja": "写真に保存",
               "it": "Salva in Foto", "ko": "사진에 저장", "zh-hant": "儲存到照片",
-              "nl": "Bewaar in Foto's", "sv": "Spara i Bilder", "ar": "حفظ في الصور"}
+              "nl": "Bewaar in Foto's", "sv": "Spara i Bilder", "ar": "حفظ في الصور",
+              "no": "Lagre i Bilder"}
 for _l in LANGS:
     EN[_l]["steps"][2] = _STEP3[_l]
     WP[_l]["h1"] = _WP_H1[_l]
@@ -1577,7 +1703,8 @@ for _l in LANGS:
 RELATED = {"en": "More free things to make and send", "es": "Más para crear y enviar", "pt": "Mais para criar e mandar",
            "fr": "D’autres choses à créer et à envoyer", "de": "Mehr zum Gestalten und Verschicken", "ja": "ほかにもこんな使い方",
            "it": "Altro da creare e inviare", "ko": "더 만들고 보낼 수 있는 것들", "zh-hant": "還可以製作和寄出這些",
-           "nl": "Meer om te maken en te versturen", "sv": "Mer att skapa och skicka", "ar": "المزيد مما يمكن صنعه وإرساله"}
+           "nl": "Meer om te maken en te versturen", "sv": "Mer att skapa och skicka", "ar": "المزيد مما يمكن صنعه وإرساله",
+           "no": "Mer å lage og sende"}
 
 def _wp(lang, **kw):
     d = dict(WP[lang])
@@ -1593,26 +1720,31 @@ INSP_URL = {"en": "/inspirational-quotes-lock-screen/", "es": "/es/frases-inspir
             "pt": "/pt/frases-inspiradoras-tela-bloqueada/", "fr": "/fr/citations-inspirantes-ecran-verrouille/",
             "de": "/de/inspirierende-zitate-sperrbildschirm/", "ja": "/ja/inspirational-quotes-lock-screen/",
             "it": "/it/frasi-ispiranti-schermata-di-blocco/", "ko": "/ko/inspirational-quotes-lock-screen/", "zh-hant": "/zh-hant/inspirational-quotes-lock-screen/",
-            "nl": "/nl/inspirerende-quotes-vergrendelscherm/", "sv": "/sv/inspirerande-citat-laskarm/", "ar": "/ar/inspirational-quotes-lock-screen/"}
+            "nl": "/nl/inspirerende-quotes-vergrendelscherm/", "sv": "/sv/inspirerande-citat-laskarm/", "ar": "/ar/inspirational-quotes-lock-screen/",
+            "no": "/no/inspirerende-sitater-laseskjerm/"}
 POS_URL = {"en": "/positive-quotes-lock-screen/", "es": "/es/frases-positivas-pantalla-de-bloqueo/",
            "pt": "/pt/frases-positivas-tela-bloqueada/", "fr": "/fr/citations-positives-ecran-verrouille/",
            "de": "/de/positive-sprueche-sperrbildschirm/", "ja": "/ja/positive-quotes-lock-screen/",
             "it": "/it/frasi-positive-schermata-di-blocco/", "ko": "/ko/positive-quotes-lock-screen/", "zh-hant": "/zh-hant/positive-quotes-lock-screen/",
-            "nl": "/nl/positieve-quotes-vergrendelscherm/", "sv": "/sv/positiva-citat-laskarm/", "ar": "/ar/positive-quotes-lock-screen/"}
+            "nl": "/nl/positieve-quotes-vergrendelscherm/", "sv": "/sv/positiva-citat-laskarm/", "ar": "/ar/positive-quotes-lock-screen/",
+            "no": "/no/positive-sitater-laseskjerm/"}
 FRIEND_URL = {"en": "/motivational-quotes-for-a-friend/", "es": "/es/frases-motivadoras-para-enviar/",
               "pt": "/pt/frases-motivacionais-para-enviar/", "fr": "/fr/citations-motivantes-a-envoyer/",
               "de": "/de/motivierende-sprueche-zum-verschicken/", "ja": "/ja/motivational-quotes-for-a-friend/",
             "it": "/it/frasi-motivazionali-da-inviare/", "ko": "/ko/motivational-quotes-for-a-friend/", "zh-hant": "/zh-hant/motivational-quotes-for-a-friend/",
-            "nl": "/nl/motiverende-quotes-om-te-sturen/", "sv": "/sv/motiverande-citat-att-skicka/", "ar": "/ar/motivational-quotes-for-a-friend/"}
+            "nl": "/nl/motiverende-quotes-om-te-sturen/", "sv": "/sv/motiverande-citat-att-skicka/", "ar": "/ar/motivational-quotes-for-a-friend/",
+            "no": "/no/motiverende-sitater-a-sende/"}
 LOVE_URL = {"en": "/love-quotes-for-your-partner/", "es": "/es/frases-de-amor-para-tu-pareja/",
             "pt": "/pt/frases-de-amor-para-enviar/", "fr": "/fr/citations-d-amour-a-envoyer/",
             "de": "/de/liebesspruche-zum-verschicken/", "ja": "/ja/love-quotes-for-your-partner/",
             "it": "/it/frasi-d-amore-da-dedicare/", "ko": "/ko/love-quotes-for-your-partner/", "zh-hant": "/zh-hant/love-quotes-for-your-partner/",
-            "nl": "/nl/liefdesquotes-voor-je-partner/", "sv": "/sv/karlekscitat-till-din-partner/", "ar": "/ar/love-quotes-for-your-partner/"}
+            "nl": "/nl/liefdesquotes-voor-je-partner/", "sv": "/sv/karlekscitat-till-din-partner/", "ar": "/ar/love-quotes-for-your-partner/",
+            "no": "/no/kjaerlighetssitater-til-kjaeresten/"}
 MORNING_URL = {"en": "/good-morning-quotes/", "es": "/es/frases-de-buenos-dias/", "pt": "/pt/frases-de-bom-dia/",
                "fr": "/fr/messages-de-bonjour/", "de": "/de/guten-morgen-sprueche/", "ja": "/ja/good-morning-quotes/",
             "it": "/it/frasi-del-buongiorno/", "ko": "/ko/good-morning-quotes/", "zh-hant": "/zh-hant/good-morning-quotes/",
-            "nl": "/nl/goedemorgen-spreuken/", "sv": "/sv/god-morgon-halsningar/", "ar": "/ar/good-morning-quotes/"}
+            "nl": "/nl/goedemorgen-spreuken/", "sv": "/sv/god-morgon-halsningar/", "ar": "/ar/good-morning-quotes/",
+            "no": "/no/god-morgen-hilsener/"}
 
 INSP = {
     "en": _wp("en", title="Inspirational quotes for your Lock Screen, free wallpapers | Dailies",
@@ -1722,6 +1854,16 @@ INSP = {
               mood_h3={"hope": "Inspirerande citat om hopp", "courage": "Inspirerande citat om mod",
                        "wonder": "Inspirerande citat om förundran", "purpose": "Inspirerande citat om mening i livet"},
               gallery_h2="Bakgrundsbilder med inspirerande citat", gallery_p="Tryck på en för att öppna den här ovanför och spara den sedan i full storlek."),
+    "no": _wp("no", title="Inspirerende sitater til låst skjerm, gratis bakgrunnsbilder | Dailies",
+              desc="Gratis bakgrunnsbilder med inspirerende sitater til mobilen. Velg en linje om håp, mot, undring eller mening, velg en bakgrunn og legg den på låst skjerm.",
+              og_title="Inspirerende sitater til låst skjerm", og_desc="Velg en linje, velg en bakgrunn, lagre. Gratis.",
+              og_alt="Tre bakgrunnsbilder til mobilen med inspirerende sitater over landskapsbilder",
+              h1="Inspirerende sitater til låst skjerm",
+              lede="Velg et inspirerende sitat og en bakgrunn, lagre og legg det inn. Ordene ligger under klokken.",
+              moods={"hope": "Håp", "courage": "Mot", "wonder": "Undring", "purpose": "Mening"},
+              mood_h3={"hope": "Inspirerende sitater om håp", "courage": "Inspirerende sitater om mot",
+                       "wonder": "Inspirerende sitater om undring", "purpose": "Inspirerende sitater om mening i livet"},
+              gallery_h2="Bakgrunnsbilder med inspirerende sitater", gallery_p="Trykk på et for å åpne det her oppe, og lagre det deretter i full størrelse."),
     "ar": _wp("ar", title="اقتباسات ملهمة لشاشة القفل، خلفيات مجانية | Dailies",
               desc="خلفيات مجانية باقتباسات ملهمة للهاتف. يكفي اختيار سطر عن الأمل أو الشجاعة أو الدهشة أو المعنى، واختيار خلفية، ثم تعيينها لشاشة القفل.",
               og_title="اقتباسات ملهمة لشاشة القفل", og_desc="اختيار سطر، ثم خلفية، ثم الحفظ. مجانًا.",
@@ -1755,7 +1897,7 @@ POS = {
               mood_h3={"gooddays": "Frases positivas para un buen día", "joy": "Frases positivas de alegría",
                        "believe": "Frases positivas para creer en ti", "people": "Frases positivas sobre tu gente"},
               gallery_h2="Fondos de pantalla con frases positivas cortas", gallery_p="Toca uno para abrirlo arriba y guárdalo en tamaño completo."),
-    "pt": _wp("pt", title="Frases positivas para a tela bloqueada, papéis de parede grátis | Dailies",
+    "pt": _wp("pt", title="Frases positivas para a sua tela bloqueada | Dailies",
               desc="Papéis de parede grátis com frases positivas curtas: dias bons, alegria e acreditar em você. Escolha uma, escolha um fundo e coloque.",
               og_title="Frases positivas para a sua tela bloqueada", og_desc="Frases positivas curtas no fundo que você escolher. Grátis.",
               og_alt="Três papéis de parede com frases positivas curtas sobre fotos de paisagens",
@@ -1842,6 +1984,16 @@ POS = {
               mood_h3={"gooddays": "Positiva citat för en bra dag", "joy": "Positiva citat om glädje",
                        "believe": "Positiva citat om att tro på dig själv", "people": "Positiva citat om människorna omkring dig"},
               gallery_h2="Bakgrundsbilder med korta positiva citat", gallery_p="Tryck på en för att öppna den här ovanför och spara den sedan i full storlek."),
+    "no": _wp("no", title="Positive sitater til låst skjerm, gratis bakgrunnsbilder | Dailies",
+              desc="Gratis bakgrunnsbilder med positive sitater til mobilen: korte, varme linjer om gode dager, glede og å tro på seg selv. Velg en, velg en bakgrunn og legg den inn.",
+              og_title="Positive sitater til låst skjerm", og_desc="Korte positive sitater på en bakgrunn du velger. Gratis.",
+              og_alt="Tre bakgrunnsbilder til mobilen med korte positive sitater over landskapsbilder",
+              h1="Positive sitater til låst skjerm",
+              lede="Korte positive sitater på en bakgrunn du velger. Lagre, legg det inn, og ordene ligger under klokken.",
+              moods={"gooddays": "Gode dager", "joy": "Glede", "believe": "Tro på deg selv", "people": "Dine nærmeste"},
+              mood_h3={"gooddays": "Positive sitater for en god dag", "joy": "Positive sitater om glede",
+                       "believe": "Positive sitater om å tro på deg selv", "people": "Positive sitater om menneskene rundt deg"},
+              gallery_h2="Bakgrunnsbilder med korte positive sitater", gallery_p="Trykk på et for å åpne det her oppe, og lagre det deretter i full størrelse."),
     "ar": _wp("ar", title="اقتباسات إيجابية لشاشة القفل، خلفيات مجانية | Dailies",
               desc="خلفيات مجانية باقتباسات إيجابية للهاتف: أسطر قصيرة دافئة عن الأيام الجميلة، والفرح، والإيمان بالنفس. يكفي اختيار سطر وخلفية، ثم التعيين.",
               og_title="اقتباسات إيجابية لشاشة القفل", og_desc="اقتباسات إيجابية قصيرة على خلفية من اختيارك. مجانًا.",
@@ -1976,6 +2128,17 @@ FRIEND = {
               intro={"keepgoing": "Till vännen mitt i något långt.", "believe": "Till vännen som tvivlar på det alla andra ser.",
                      "goforit": "För ett nytt jobb, en stor flytt, ett första försök.", "proud": "Till vännen som aldrig får höra det tillräckligt ofta."},
               more="Fler motiverande citat att skicka"),
+    "no": _en("no", title="Motiverende sitater å sende til en venn | Dailies",
+              desc="Motiverende sitater til en venn som trenger et lite dytt: fortsett, tro på deg selv, sats. Velg et eller skriv selv, skriv navnet og send. Gratis.",
+              og_title="Motiverende sitater å sende til en venn", og_desc="Velg en linje, skriv navnet, send. Den åpnes i nettleseren.",
+              og_alt="En forseglet konvolutt ved siden av ordene: motiverende sitater å sende til en venn",
+              eyebrow="Send litt motivasjon", h1="Motiverende sitater å sende til en venn",
+              occ={"keepgoing": "Fortsett", "believe": "Tro på deg selv", "goforit": "Sats", "proud": "Stolt av deg"},
+              h2={"keepgoing": "Motiverende sitater som får en venn til å fortsette", "believe": "Motiverende sitater som hjelper en venn å tro på seg selv",
+                  "goforit": "Motiverende sitater til en venn som satser på noe stort", "proud": "Sitater for å si til en venn at du er stolt"},
+              intro={"keepgoing": "Til vennen midt i noe langt.", "believe": "Til vennen som tviler på det alle andre ser.",
+                     "goforit": "For en ny jobb, en stor flytting, et første forsøk.", "proud": "Til vennen som aldri får høre det ofte nok."},
+              more="Flere motiverende sitater å sende"),
     "ar": _en("ar", title="اقتباسات تحفيزية تُرسَل إلى شخص عزيز | Dailies",
               desc="اقتباسات تحفيزية لمن يحتاج إلى دفعة: الاستمرار، والإيمان بالنفس، والإقدام. يكفي اختيار سطر أو كتابة كلماتك، وإضافة الاسم، ثم الإرسال. مجانًا.",
               og_title="اقتباسات تحفيزية تُرسَل إلى شخص عزيز", og_desc="اختيار سطر، وإضافة الاسم، ثم الإرسال. يُفتح في المتصفح.",
@@ -2108,6 +2271,17 @@ LOVE = {
               intro={"iloveyou": "Helt utan anledning, vilket är den bästa anledningen.", "missing": "För nätter isär, långa resor och ännu längre veckor.",
                      "thanks": "För allt din partner gör som ingen annan ser.", "always": "För hela vägen tillsammans."},
               more="Fler kärlekscitat att skicka"),
+    "no": _en("no", title="Kjærlighetssitater å sende til kjæresten din | Dailies",
+              desc="Kjærlighetssitater å sende til kjæresten din: jeg elsker deg, jeg savner deg, takk, alltid. Velg et eller skriv selv, skriv navnet og send det som en liten konvolutt. Gratis.",
+              og_title="Kjærlighetssitater å sende til kjæresten din", og_desc="Velg en linje, skriv navnet, send. Den åpnes i nettleseren.",
+              og_alt="En forseglet konvolutt ved siden av ordene: kjærlighetssitater å sende til kjæresten din",
+              eyebrow="Send litt kjærlighet", h1="Kjærlighetssitater å sende til kjæresten din",
+              occ={"iloveyou": "Jeg elsker deg", "missing": "Jeg savner deg", "thanks": "Takk", "always": "Alltid"},
+              h2={"iloveyou": "Kjærlighetssitater for å si jeg elsker deg", "missing": "Kjærlighetssitater for når du savner noen",
+                  "thanks": "Kjærlighetssitater for å si takk", "always": "Kjærlighetssitater om kjærlighet som varer"},
+              intro={"iloveyou": "Helt uten grunn, som er den beste grunnen.", "missing": "For netter fra hverandre, lange reiser og enda lengre uker.",
+                     "thanks": "For alt kjæresten din gjør som ingen andre ser.", "always": "For hele veien sammen."},
+              more="Flere kjærlighetssitater å sende"),
     "ar": _en("ar", title="اقتباسات حب تُرسَل إلى نصفك الآخر | Dailies",
               desc="اقتباسات حب تُرسَل إلى نصفك الآخر: أحبك، اشتقت إليك، شكرًا، إلى الأبد. يكفي اختيار سطر أو كتابة كلماتك، وإضافة الاسم، ثم الإرسال في ظرف صغير. مجانًا.",
               og_title="اقتباسات حب تُرسَل إلى نصفك الآخر", og_desc="اختيار سطر، وإضافة الاسم، ثم الإرسال. يُفتح في المتصفح.",
@@ -2243,6 +2417,17 @@ MORNING = {
               intro={"goodmorning": "Så att det blir dagens första fina rad att läsa.", "bigday": "För morgonen före ett prov, en anställningsintervju eller ett långt pass.",
                      "gentle": "För morgnar som kommer igång långsamt.", "newday": "För måndagar, första dagar och andra chanser."},
               more="Fler god morgon-hälsningar"),
+    "no": _en("no", title="God morgen-hilsener å sende til noen du er glad i | Dailies",
+              desc="God morgen-hilsener og motiverende morgenord å sende: en lys start, en stor dag, en rolig morgen, en ny dag. Velg en, skriv navnet og send. Gratis.",
+              og_title="God morgen-hilsener å sende", og_desc="Velg en linje, skriv navnet, send. Den åpnes i nettleseren.",
+              og_alt="En forseglet konvolutt ved siden av ordene: god morgen-hilsener å sende",
+              eyebrow="Gi noen en god start på dagen", h1="God morgen-hilsener å sende til noen",
+              occ={"goodmorning": "God morgen", "bigday": "Stor dag", "gentle": "Rolig start", "newday": "Ny dag"},
+              h2={"goodmorning": "God morgen-hilsener som lyser opp dagen", "bigday": "Motiverende god morgen-sitater før en stor dag",
+                  "gentle": "Rolige god morgen-hilsener", "newday": "God morgen-sitater for en ny start"},
+              intro={"goodmorning": "Så det blir dagens første fine linje å lese.", "bigday": "For morgenen før en eksamen, et jobbintervju eller en lang vakt.",
+                     "gentle": "For morgener som kommer sakte i gang.", "newday": "For mandager, første dager og nye sjanser."},
+              more="Flere god morgen-hilsener"),
     "ar": _en("ar", title="عبارات صباح الخير تُرسَل إلى شخص عزيز | Dailies",
               desc="عبارات صباح الخير ورسائل صباحية محفزة للإرسال: بداية مشرقة، أو يوم كبير، أو صباح هادئ، أو يوم جديد. يكفي اختيار سطر وإضافة الاسم ثم الإرسال. مجانًا.",
               og_title="عبارات صباح الخير للإرسال", og_desc="اختيار سطر، وإضافة الاسم، ثم الإرسال. يُفتح في المتصفح.",
@@ -2259,7 +2444,8 @@ for _l in LANGS:
     EN[_l]["more"] = {"en": "More words of encouragement", "es": "Más palabras de aliento", "pt": "Mais palavras de incentivo",
                       "fr": "D’autres mots d’encouragement", "de": "Mehr aufmunternde Worte", "ja": "ほかの励ましの言葉",
                       "it": "Altre parole di incoraggiamento", "ko": "격려의 말 더 보기", "zh-hant": "更多鼓勵的話",
-                      "nl": "Meer bemoedigende woorden", "sv": "Fler uppmuntrande ord", "ar": "المزيد من كلمات التشجيع"}[_l]
+                      "nl": "Meer bemoedigende woorden", "sv": "Fler uppmuntrande ord", "ar": "المزيد من كلمات التشجيع",
+                      "no": "Flere oppmuntrende ord"}[_l]
 
 
 # =========================================================== Spain Spanish

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Builds the wallpaper pages and the words-of-encouragement pages, in all thirteen
+Builds the wallpaper pages and the words-of-encouragement pages, in all fourteen
 languages, and everything they need:
 
     /motivational-wallpapers/        and its translations (see play_copy.WALL)
@@ -59,7 +59,7 @@ STORE = "https://apps.apple.com/{sf}/app/dailies-motivational-quotes/id680421041
 # Japanese pages Japan's, whose listing has the Japanese name, text and
 # screenshots (a computer shows the storefront in the link; a phone opens its
 # own country's store either way).
-STOREFRONT = {"es-es": "es", "ja": "jp"}
+STOREFRONT = {"es-es": "es", "ja": "jp", "no": "no"}
 BADGE = {
     "en": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
     "es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
@@ -74,6 +74,9 @@ BADGE = {
     "sv": ("/img/app-store-badge-sv.svg", 156, "Hämta i App Store"),
     "ar": ("/img/app-store-badge-ar.svg", 156, "تنزيل من App Store"),
     "es-es": ("/img/app-store-badge-es-es.svg", 156, "Consíguelo en el App Store"),
+    # Norwegian shows the English badge until Apple's Norwegian artwork is
+    # added, so its alt text is the English badge's words.
+    "no": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
 }
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
@@ -84,7 +87,7 @@ PLAY = "https://play.google.com/store/apps/details?id=com.ashabtay.dailies{hl}&a
 # phone uses the phone's language either way. Latin American Spanish is
 # es-419, Spain's plain es; Traditional Chinese is Taiwan's zh-TW.
 PLAY_HL = {"en": "en", "es": "es-419", "es-es": "es", "pt": "pt-BR", "fr": "fr", "de": "de", "ja": "ja",
-           "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "sv": "sv", "ar": "ar"}
+           "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "sv": "sv", "ar": "ar", "no": "no"}
 PLAY_ALT = {
     "en": "Get it on Google Play",
     "es": "Disponible en Google Play",
@@ -99,12 +102,15 @@ PLAY_ALT = {
     "sv": "Ladda ned på Google Play",
     "ar": "احصل عليه من Google Play",
     "es-es": "Disponible en Google Play",
+    "no": "Get it on Google Play",  # the English badge, as with the App Store's
 }
+# Languages with no Google Play badge file of their own yet: they show the English one.
+PLAY_BADGE_EN = {"no"}
 
 
 def play_badge_file(lang):
     lang = base(lang)
-    return "/img/google-play-badge%s.png" % ("" if lang == "en" else "-" + lang)
+    return "/img/google-play-badge%s.png" % ("" if lang == "en" or lang in PLAY_BADGE_EN else "-" + lang)
 
 
 def play_badge_width(lang):
@@ -123,7 +129,7 @@ DEVICE_SCRIPT = ("<script>/* Store badges: a phone sees its own store's, anythin
                  "e.className+=' is-ios'})(navigator.userAgent,document.documentElement)</script>")
 HTML_LANG = {"en": "en", "es": "es-MX", "pt": "pt-BR", "fr": "fr-FR", "de": "de-DE", "ja": "ja",
              "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "sv": "sv", "ar": "ar",
-             "es-es": "es-ES"}
+             "es-es": "es-ES", "no": "nb"}
 # Written right to left. languages.py gives <html> the same dir="rtl", so a
 # page this script writes is already what languages.py would leave.
 RTL = {"ar"}
@@ -140,7 +146,8 @@ def base(lang):
 
 HUB = {"en": "guides", "es": "es/guias", "pt": "pt/guias", "fr": "fr/guides", "de": "de/anleitungen", "ja": "ja/guides",
        "it": "it/guide", "ko": "ko/guides", "zh-hant": "zh-hant/guides",
-       "nl": "nl/handleidingen", "sv": "sv/guider", "ar": "ar/guides", "es-es": "es-es/guias"}
+       "nl": "nl/handleidingen", "sv": "sv/guider", "ar": "ar/guides", "es-es": "es-es/guias",
+       "no": "no/guider"}
 
 FONT_LATIN = os.path.join(ROOT, "tools/play/Lora-Regular.ttf")
 FONT_JA = "/System/Library/Fonts/ヒラギノ明朝 ProN.ttc"
@@ -308,6 +315,9 @@ def short(qid):
 
 
 def slugify(s):
+    # Norwegian æ and ø have no accent to strip, so they are spelled out first
+    # (the way the Norwegian page slugs are), or "være" would name a file "vre".
+    s = s.translate(str.maketrans({"æ": "ae", "Æ": "Ae", "ø": "o", "Ø": "O"}))
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     words = re.findall(r"[a-z0-9]+", s.lower())
     return "-".join(words[:8])

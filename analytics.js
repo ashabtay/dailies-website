@@ -73,6 +73,10 @@
       // Accents off first, so "¿Cómo...?" on /es/ slugs to `como` and not `c_mo`.
       // Then composed again, so the kana keep their voicing marks (が stays が).
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
+      // Norwegian o-slash and ae have no accent to take off, so they are
+      // spelled out the way the /no/ slugs spell them (kjope, kjaere), and
+      // a word is not split in two at them. The a-ring went with the accents.
+      .replace(/\u00f8/g, 'o').replace(/\u00e6/g, 'ae')
       // Kana, hanzi/kanji, Hangul and Arabic letters are kept: a /ja/,
       // /zh-hant/, /ko/ or /ar/ question has no Latin letters, and without
       // them every one of them would be `unnamed`. (Dutch and Swedish lose
