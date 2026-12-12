@@ -155,11 +155,10 @@
   var STRINGS = {
     en: {
       title: 'An envelope for you',
-      label: 'Someone thought of you',
       forName: 'For {to}',
       forYou: 'For you',
       youWord: 'you',
-      sealedBy: 'Sealed by {from}',
+      from: 'From {from}',
       sealedA11y: 'An envelope for {to}, sealed by {from}',
       openIt: 'Open it',
       sealAria: 'Press and hold the seal to break it',
@@ -215,11 +214,10 @@
     },
     es: {
       title: 'Un sobre para ti',
-      label: 'Alguien pensó en ti',
       forName: 'Para {to}',
       forYou: 'Para ti',
       youWord: 'ti',
-      sealedBy: 'Sellado por {from}',
+      from: 'De {from}',
       sealedA11y: 'Un sobre para {to}, sellado por {from}',
       openIt: 'Ábrelo',
       sealAria: 'Mantén presionado el sello para romperlo',
@@ -275,7 +273,6 @@
      perfect for what has just happened), as the app's StringsEsEs and the
      site's play.js. The house lines stay the Spanish column of LINES. */
   STRINGS['es-es'] = Object.assign({}, STRINGS.es, {
-    label: 'Alguien ha pensado en ti',
     sealAria: 'Mantén pulsado el sello para romperlo',
     picked: '{from} ha elegido esta frase para ti.',
     badTitle: 'Este sobre no ha sobrevivido al viaje.',
@@ -830,8 +827,20 @@
     if (anyone) text(el, S.forYou);
     else fill(el, S.forName, { to: to });
     var n = anyone ? chars(S.forYou) : chars(S.forName.replace('{to}', '').trim()) + 1 + chars(to);
-    var size = Math.max(5.5, Math.min(9.5, 84 / (0.37 * n)));
+    var size = Math.max(5.5, Math.min(11, 84 / (0.37 * n)));
     el.style.setProperty('--nfs', size.toFixed(2) + 'cqw');
+  }
+
+  /* "From Amit", where a return address goes, shrunk the same way for a
+     long name. Hidden until there is a name to write. */
+  function paintFrom(el, from) {
+    if (!el) return;
+    if (!from) { el.hidden = true; return; }
+    fill(el, S.from, { from: from });
+    var n = chars(S.from.replace('{from}', '').trim()) + 1 + chars(from);
+    var size = Math.max(4.2, Math.min(7, 40 / (0.37 * n)));
+    el.style.setProperty('--ffs', size.toFixed(2) + 'cqw');
+    el.hidden = false;
   }
 
   /* The short line under the name, shrunk the same way. */
@@ -861,11 +870,11 @@
 
   var LOOK = PHOTO ? { src: PHOTO, color: null } : lookFor(ENV);
 
-  fill($('#sealedBy'), S.sealedBy, { from: ENV.from });
   fill($('#sealedA11y'), S.sealedA11y, { to: ENV.y ? S.youWord : ENV.to, from: ENV.from });
   $('#seal').setAttribute('aria-label', S.sealAria);
 
   paintName($('.env-for', env), ENV.to, ENV.y);
+  paintFrom($('.env-from', env), ENV.from);
   // The sender's own line, or, on an older link, its "open when".
   paintNote($('.env-note', env), ENV.m || (ENV.w ? S.when[ENV.w] : null));
   paintStamp($('.stamp', env));
@@ -1442,6 +1451,7 @@
     var to = validName(currentTo());
     paintName($('.env-for', mini), to || S.someone);
     $('.env-for', mini).classList.toggle('placeholder', !to);
+    paintFrom($('.env-from', mini), validName(currentFrom()));
     // The wax takes the initial of whoever is sealing it, as they type.
     if (window.DailiesSeal) window.DailiesSeal.apply(mini, currentFrom());
     paintNote($('.env-note', mini), cleanNote(noteInput.value));
