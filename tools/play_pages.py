@@ -74,9 +74,7 @@ BADGE = {
     "sv": ("/img/app-store-badge-sv.svg", 156, "Hämta i App Store"),
     "ar": ("/img/app-store-badge-ar.svg", 156, "تنزيل من App Store"),
     "es-es": ("/img/app-store-badge-es-es.svg", 156, "Consíguelo en el App Store"),
-    # Norwegian shows the English badge until Apple's Norwegian artwork is
-    # added, so its alt text is the English badge's words.
-    "no": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
+    "no": ("/img/app-store-badge-no.svg", 156, "Last ned fra App Store"),
 }
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
@@ -102,10 +100,10 @@ PLAY_ALT = {
     "sv": "Ladda ned på Google Play",
     "ar": "احصل عليه من Google Play",
     "es-es": "Disponible en Google Play",
-    "no": "Get it on Google Play",  # the English badge, as with the App Store's
+    "no": "Last ned på Google Play",
 }
 # Languages with no Google Play badge file of their own yet: they show the English one.
-PLAY_BADGE_EN = {"no"}
+PLAY_BADGE_EN = set()
 
 
 def play_badge_file(lang):
