@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Keeps the site's thirteen languages wired together: English at /, Mexican
+Keeps the site's fourteen languages wired together: English at /, Mexican
 Spanish at /es/, Brazilian Portuguese at /pt/, French at /fr/, German at
 /de/, Japanese at /ja/, Italian at /it/, Korean at /ko/, Traditional
 Chinese (Taiwan) at /zh-hant/, Dutch at /nl/, Swedish at /sv/, Arabic
-(right to left) at /ar/ and Spain Spanish at /es-es/.
+(right to left) at /ar/, Spain Spanish at /es-es/ and Norwegian Bokmål
+at /no/.
 
 Run it from the root of this repo after adding or renaming a translated page:
 
@@ -16,7 +17,7 @@ it, the script writes three things into each page, so that none of them is
 ever hand-maintained in thirty places:
 
   1. <html lang="...">: en, es-MX, pt-BR, fr-FR, de-DE, ja, it, ko, zh-Hant-TW, nl,
-     sv, ar (with dir="rtl") or es-ES.
+     sv, ar (with dir="rtl"), es-ES or nb.
   2. The hreflang block in <head>, right after the canonical link: one
      <link rel="alternate"> per language the page exists in, plus x-default
      (the English, or the page's first language when it has no English). Only real translations get one. A Spanish page that merely
@@ -24,7 +25,7 @@ ever hand-maintained in thirty places:
      would tell Google to show the wrong page to Spanish searchers.
   3. The language menu in the nav, just before the Get Dailies pill: the
      <details class="lang"> block. Its button names the page's language in
-     full ("Español (España)", never "ES"), and it opens a list of all thirteen, each
+     full ("Español (España)", never "ES"), and it opens a list of all fourteen, each
      going to this page in that language, or to that language's home page
      when there is no translation (the legal pages are English only; see the
      README). A one-line script after it closes the list on a click outside
@@ -36,7 +37,8 @@ ever hand-maintained in thirty places:
      this page in that language, the way the app follows the phone's language.
      A browser that asks for Spain Spanish (es-ES) goes to the Spain page
      where there is one, and to the Mexican one otherwise; every other
-     Spanish goes to the Mexican one.
+     Spanish goes to the Mexican one. A browser that asks for Norwegian in
+     any of its three tags (nb, the older no, or nn) goes to the Norwegian.
      Arriving from another page of the site never redirects, so choosing
      English in the menu sticks for the visit, and nothing is stored: the Cookie Policy
      says the consent answer is the only thing the site keeps. Crawlers
@@ -60,7 +62,9 @@ Chinese (/zh-hant/) keep them for the same reason; Italian has its own. The
 Chinese is the app's zh-Hant, written the Taiwan way: <html lang> says
 zh-Hant-TW, the hreflang says zh-Hant, and the redirect sends a browser that
 asks for Hant, TW, HK or MO there and skips Simplified, which the site does not
-have.
+have. Norwegian is the Bokmål the app ships (its nb): <html lang> says nb and
+the hreflang says no, the one Norwegian a searcher in Norway gets, Nynorsk
+readers included, and the folder is /no/.
 
 sitemap.py reads PAGES too, for the translated pages' sitemap entries and
 their xhtml:link alternates.
@@ -89,6 +93,7 @@ LANGS = [
     ("sv", "sv", "Svenska", "/sv/"),
     ("ar", "ar", "العربية", "/ar/"),
     ("es-es", "es-ES", "Español (España)", "/es-es/"),
+    ("no", "nb", "Norsk", "/no/"),
 ]
 
 # Written right to left: <html> gets dir="rtl" as well as its lang.
@@ -101,16 +106,17 @@ RTL = {"ar"}
 HREFLANG = {"zh-hant": "zh-Hant", "es-es": "es-ES"}
 
 # The order the language menu lists them in, which is not the column order.
-MENU_ORDER = ["en", "fr", "de", "it", "nl", "sv", "es", "es-es", "pt", "ja", "ko", "zh-hant", "ar"]
+MENU_ORDER = ["en", "fr", "de", "it", "nl", "sv", "no", "es", "es-es", "pt", "ja", "ko", "zh-hant", "ar"]
 
 # What the language menu is called, for screen readers, in the page's own language.
 MENU_LABEL = {"en": "Language", "es": "Idioma", "pt": "Idioma", "fr": "Langue", "de": "Sprache", "ja": "言語",
               "it": "Lingua", "ko": "언어", "zh-hant": "語言",
-              "nl": "Taal", "sv": "Språk", "ar": "اللغة", "es-es": "Idioma"}
+              "nl": "Taal", "sv": "Språk", "ar": "اللغة", "es-es": "Idioma",
+              "no": "Språk"}
 
 # One row per page: its English, Spanish, Portuguese, French, German,
-# Japanese, Italian, Korean, Traditional Chinese, Dutch, Swedish, Arabic and
-# Spain Spanish URL. None where the page has no translation. The order is the
+# Japanese, Italian, Korean, Traditional Chinese, Dutch, Swedish, Arabic,
+# Spain Spanish and Norwegian URL. None where the page has no translation. The order is the
 # sitemap's order. Spain has a page wherever Mexico has one.
 PAGES = [
     ("/",
@@ -125,7 +131,8 @@ PAGES = [
      "/nl/",
      "/sv/",
      "/ar/",
-     "/es-es/"),
+     "/es-es/",
+     "/no/"),
     ("/motivational-wallpapers/",
      "/es/fondos-de-pantalla-motivadores/",
      "/pt/papeis-de-parede-motivacionais/",
@@ -138,7 +145,8 @@ PAGES = [
      "/nl/motiverende-achtergronden/",
      "/sv/motiverande-bakgrundsbilder/",
      "/ar/motivational-wallpapers/",
-     "/es-es/fondos-de-pantalla-motivadores/"),
+     "/es-es/fondos-de-pantalla-motivadores/",
+     "/no/motiverende-bakgrunnsbilder/"),
     ("/words-of-encouragement/",
      "/es/palabras-de-aliento/",
      "/pt/palavras-de-incentivo/",
@@ -151,7 +159,8 @@ PAGES = [
      "/nl/bemoedigende-woorden/",
      "/sv/uppmuntrande-ord/",
      "/ar/words-of-encouragement/",
-     "/es-es/palabras-de-aliento/"),
+     "/es-es/palabras-de-aliento/",
+     "/no/oppmuntrende-ord/"),
     ("/inspirational-quotes-lock-screen/",
      "/es/frases-inspiradoras-pantalla-de-bloqueo/",
      "/pt/frases-inspiradoras-tela-bloqueada/",
@@ -164,7 +173,8 @@ PAGES = [
      "/nl/inspirerende-quotes-vergrendelscherm/",
      "/sv/inspirerande-citat-laskarm/",
      "/ar/inspirational-quotes-lock-screen/",
-     "/es-es/frases-inspiradoras-pantalla-de-bloqueo/"),
+     "/es-es/frases-inspiradoras-pantalla-de-bloqueo/",
+     "/no/inspirerende-sitater-laseskjerm/"),
     ("/positive-quotes-lock-screen/",
      "/es/frases-positivas-pantalla-de-bloqueo/",
      "/pt/frases-positivas-tela-bloqueada/",
@@ -177,7 +187,8 @@ PAGES = [
      "/nl/positieve-quotes-vergrendelscherm/",
      "/sv/positiva-citat-laskarm/",
      "/ar/positive-quotes-lock-screen/",
-     "/es-es/frases-positivas-pantalla-de-bloqueo/"),
+     "/es-es/frases-positivas-pantalla-de-bloqueo/",
+     "/no/positive-sitater-laseskjerm/"),
     ("/motivational-quotes-for-a-friend/",
      "/es/frases-motivadoras-para-enviar/",
      "/pt/frases-motivacionais-para-enviar/",
@@ -190,7 +201,8 @@ PAGES = [
      "/nl/motiverende-quotes-om-te-sturen/",
      "/sv/motiverande-citat-att-skicka/",
      "/ar/motivational-quotes-for-a-friend/",
-     "/es-es/frases-motivadoras-para-enviar/"),
+     "/es-es/frases-motivadoras-para-enviar/",
+     "/no/motiverende-sitater-a-sende/"),
     ("/love-quotes-for-your-partner/",
      "/es/frases-de-amor-para-tu-pareja/",
      "/pt/frases-de-amor-para-enviar/",
@@ -203,7 +215,8 @@ PAGES = [
      "/nl/liefdesquotes-voor-je-partner/",
      "/sv/karlekscitat-till-din-partner/",
      "/ar/love-quotes-for-your-partner/",
-     "/es-es/frases-de-amor-para-tu-pareja/"),
+     "/es-es/frases-de-amor-para-tu-pareja/",
+     "/no/kjaerlighetssitater-til-kjaeresten/"),
     ("/good-morning-quotes/",
      "/es/frases-de-buenos-dias/",
      "/pt/frases-de-bom-dia/",
@@ -216,7 +229,8 @@ PAGES = [
      "/nl/goedemorgen-spreuken/",
      "/sv/god-morgon-halsningar/",
      "/ar/good-morning-quotes/",
-     "/es-es/frases-de-buenos-dias/"),
+     "/es-es/frases-de-buenos-dias/",
+     "/no/god-morgen-hilsener/"),
     ("/help/",
      "/es/ayuda/",
      "/pt/ajuda/",
@@ -229,7 +243,8 @@ PAGES = [
      "/nl/help/",
      "/sv/hjalp/",
      "/ar/help/",
-     "/es-es/ayuda/"),
+     "/es-es/ayuda/",
+     "/no/hjelp/"),
     ("/guides/",
      "/es/guias/",
      "/pt/guias/",
@@ -242,7 +257,8 @@ PAGES = [
      "/nl/handleidingen/",
      "/sv/guider/",
      "/ar/guides/",
-     "/es-es/guias/"),
+     "/es-es/guias/",
+     "/no/guider/"),
     ("/guides/quotes-on-your-iphone-lock-screen/",
      "/es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/",
      "/pt/guias/frases-na-tela-bloqueada-do-iphone/",
@@ -255,7 +271,8 @@ PAGES = [
      "/nl/handleidingen/quotes-op-je-iphone-vergrendelscherm/",
      "/sv/guider/citat-pa-iphone-laskarmen/",
      "/ar/guides/quotes-on-your-iphone-lock-screen/",
-     "/es-es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/"),
+     "/es-es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/",
+     "/no/guider/sitater-pa-iphone-laseskjermen/"),
     ("/guides/add-a-widget-to-your-home-screen/",
      "/es/guias/agregar-un-widget-a-la-pantalla-de-inicio/",
      "/pt/guias/adicionar-um-widget-na-tela-de-inicio/",
@@ -268,7 +285,8 @@ PAGES = [
      "/nl/handleidingen/widget-toevoegen-aan-beginscherm/",
      "/sv/guider/lagga-till-widget-pa-hemskarmen/",
      "/ar/guides/add-a-widget-to-your-home-screen/",
-     "/es-es/guias/anadir-un-widget-a-la-pantalla-de-inicio/"),
+     "/es-es/guias/anadir-un-widget-a-la-pantalla-de-inicio/",
+     "/no/guider/legge-til-widget-pa-hjemskjermen/"),
     ("/guides/bible-verse-on-iphone-lock-screen/",
      "/es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/",
      "/pt/guias/versiculo-biblico-na-tela-bloqueada-do-iphone/",
@@ -281,7 +299,8 @@ PAGES = [
      "/nl/handleidingen/bijbeltekst-op-iphone-vergrendelscherm/",
      "/sv/guider/bibelvers-pa-iphone-laskarmen/",
      "/ar/guides/bible-verse-on-iphone-lock-screen/",
-     "/es-es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/"),
+     "/es-es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/",
+     "/no/guider/bibelvers-pa-iphone-laseskjermen/"),
     ("/guides/focus-lock-screen-iphone/",
      "/es/guias/concentracion-pantalla-de-bloqueo-iphone/",
      "/pt/guias/foco-tela-bloqueada-iphone/",
@@ -294,7 +313,8 @@ PAGES = [
      "/nl/handleidingen/focus-vergrendelscherm-iphone/",
      "/sv/guider/fokus-laskarm-iphone/",
      "/ar/guides/focus-lock-screen-iphone/",
-     "/es-es/guias/concentracion-pantalla-de-bloqueo-iphone/"),
+     "/es-es/guias/concentracion-pantalla-de-bloqueo-iphone/",
+     "/no/guider/fokus-laseskjerm-iphone/"),
     ("/guides/iphone-widget-not-updating/",
      "/es/guias/widget-del-iphone-no-se-actualiza/",
      "/pt/guias/widget-do-iphone-nao-atualiza/",
@@ -307,7 +327,8 @@ PAGES = [
      "/nl/handleidingen/iphone-widget-wordt-niet-bijgewerkt/",
      "/sv/guider/iphone-widget-uppdateras-inte/",
      "/ar/guides/iphone-widget-not-updating/",
-     "/es-es/guias/widget-del-iphone-no-se-actualiza/"),
+     "/es-es/guias/widget-del-iphone-no-se-actualiza/",
+     "/no/guider/iphone-widget-oppdateres-ikke/"),
     ("/guides/iphone-notifications-not-working/",
      "/es/guias/no-me-llegan-las-notificaciones-del-iphone/",
      "/pt/guias/notificacoes-do-iphone-nao-chegam/",
@@ -320,7 +341,8 @@ PAGES = [
      "/nl/handleidingen/iphone-meldingen-komen-niet-binnen/",
      "/sv/guider/iphone-notiser-fungerar-inte/",
      "/ar/guides/iphone-notifications-not-working/",
-     "/es-es/guias/no-me-llegan-las-notificaciones-del-iphone/"),
+     "/es-es/guias/no-me-llegan-las-notificaciones-del-iphone/",
+     "/no/guider/iphone-varslinger-fungerer-ikke/"),
     ("/guides/customize-iphone-lock-screen/",
      "/es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/",
      "/pt/guias/personalizar-a-tela-bloqueada-do-iphone/",
@@ -333,7 +355,8 @@ PAGES = [
      "/nl/handleidingen/iphone-vergrendelscherm-aanpassen/",
      "/sv/guider/anpassa-laskarmen-pa-iphone/",
      "/ar/guides/customize-iphone-lock-screen/",
-     "/es-es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/"),
+     "/es-es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/",
+     "/no/guider/tilpasse-laseskjermen-pa-iphone/"),
     ("/guides/quote-wallpaper-iphone/",
      "/es/guias/fondo-de-pantalla-con-frases-en-el-iphone/",
      "/pt/guias/papel-de-parede-com-frases-no-iphone/",
@@ -346,7 +369,8 @@ PAGES = [
      "/nl/handleidingen/achtergrond-met-quote-iphone/",
      "/sv/guider/bakgrundsbild-med-citat-iphone/",
      "/ar/guides/quote-wallpaper-iphone/",
-     "/es-es/guias/fondo-de-pantalla-con-frases-en-el-iphone/"),
+     "/es-es/guias/fondo-de-pantalla-con-frases-en-el-iphone/",
+     "/no/guider/bakgrunnsbilde-med-sitat-iphone/"),
     ("/guides/add-widgets-on-ipad/",
      "/es/guias/agregar-widgets-en-el-ipad/",
      "/pt/guias/adicionar-widgets-no-ipad/",
@@ -359,7 +383,8 @@ PAGES = [
      "/nl/handleidingen/widgets-toevoegen-op-ipad/",
      "/sv/guider/lagga-till-widgets-pa-ipad/",
      "/ar/guides/add-widgets-on-ipad/",
-     "/es-es/guias/anadir-widgets-en-el-ipad/"),
+     "/es-es/guias/anadir-widgets-en-el-ipad/",
+     "/no/guider/legge-til-widgeter-pa-ipad/"),
     ("/guides/christmas-lock-screen-ideas/",
      "/es/guias/ideas-de-pantalla-de-bloqueo-navidena/",
      "/pt/guias/ideias-de-tela-bloqueada-de-natal/",
@@ -372,7 +397,8 @@ PAGES = [
      "/nl/handleidingen/kerst-vergrendelscherm-ideeen/",
      "/sv/guider/ideer-for-julig-laskarm/",
      "/ar/guides/christmas-lock-screen-ideas/",
-     "/es-es/guias/ideas-de-pantalla-de-bloqueo-navidena/"),
+     "/es-es/guias/ideas-de-pantalla-de-bloqueo-navidena/",
+     "/no/guider/laseskjerm-ideer-til-jul/"),
     ("/guides/iphone-lock-screen-ideas/",
      "/es/guias/ideas-para-la-pantalla-de-bloqueo-del-iphone/",
      "/pt/guias/ideias-para-a-tela-bloqueada-do-iphone/",
@@ -385,7 +411,8 @@ PAGES = [
      "/nl/handleidingen/iphone-vergrendelscherm-ideeen/",
      "/sv/guider/iphone-laskarm-ideer/",
      "/ar/guides/iphone-lock-screen-ideas/",
-     "/es-es/guias/ideas-para-la-pantalla-de-bloqueo-del-iphone/"),
+     "/es-es/guias/ideas-para-la-pantalla-de-bloqueo-del-iphone/",
+     "/no/guider/iphone-laseskjerm-ideer/"),
     ("/guides/new-iphone-setup/",
      "/es/guias/configurar-un-iphone-nuevo/",
      "/pt/guias/configurar-um-iphone-novo/",
@@ -398,7 +425,8 @@ PAGES = [
      "/nl/handleidingen/nieuwe-iphone-instellen/",
      "/sv/guider/stalla-in-ny-iphone/",
      "/ar/guides/new-iphone-setup/",
-     "/es-es/guias/configurar-un-iphone-nuevo/"),
+     "/es-es/guias/configurar-un-iphone-nuevo/",
+     "/no/guider/sette-opp-ny-iphone/"),
     ("/guides/turn-on-notifications-iphone/",
      "/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/",
      "/pt/guias/ativar-notificacoes-de-um-app-no-iphone/",
@@ -411,7 +439,8 @@ PAGES = [
      "/nl/handleidingen/meldingen-aanzetten-voor-een-app-iphone/",
      "/sv/guider/sla-pa-notiser-for-en-app-iphone/",
      "/ar/guides/turn-on-notifications-iphone/",
-     "/es-es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/"),
+     "/es-es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/",
+     "/no/guider/sla-pa-varslinger-for-en-app-iphone/"),
     ("/guides/iphone-notification-banner-style/",
      "/es/guias/estilo-de-tira-de-notificaciones-del-iphone/",
      "/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/",
@@ -424,7 +453,8 @@ PAGES = [
      "/nl/handleidingen/bannerstijl-meldingen-iphone/",
      "/sv/guider/bannerstil-notiser-iphone/",
      "/ar/guides/iphone-notification-banner-style/",
-     "/es-es/guias/estilo-de-tira-de-notificaciones-del-iphone/"),
+     "/es-es/guias/estilo-de-tira-de-notificaciones-del-iphone/",
+     "/no/guider/bannerstil-varslinger-iphone/"),
     ("/guides/iphone-notification-center/",
      "/es/guias/centro-de-notificaciones-iphone/",
      "/pt/guias/central-de-notificacoes-iphone/",
@@ -437,7 +467,8 @@ PAGES = [
      "/nl/handleidingen/meldingencentrum-iphone/",
      "/sv/guider/notiscenter-iphone/",
      "/ar/guides/iphone-notification-center/",
-     "/es-es/guias/centro-de-notificaciones-iphone/"),
+     "/es-es/guias/centro-de-notificaciones-iphone/",
+     "/no/guider/varslingssenter-iphone/"),
     ("/guides/iphone-notification-summary/",
      "/es/guias/resumen-de-notificaciones-iphone/",
      "/pt/guias/resumo-de-notificacoes-do-iphone/",
@@ -450,7 +481,8 @@ PAGES = [
      "/nl/handleidingen/gepland-overzicht-meldingen-iphone/",
      "/sv/guider/notissammanfattning-iphone/",
      "/ar/guides/iphone-notification-summary/",
-     "/es-es/guias/resumen-de-notificaciones-iphone/"),
+     "/es-es/guias/resumen-de-notificaciones-iphone/",
+     "/no/guider/varslingssammendrag-iphone/"),
     ("/guides/hide-notification-previews-iphone/",
      "/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/",
      "/pt/guias/ocultar-conteudo-das-notificacoes-iphone/",
@@ -463,7 +495,8 @@ PAGES = [
      "/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/",
      "/sv/guider/dolja-notiser-pa-laskarmen-iphone/",
      "/ar/guides/hide-notification-previews-iphone/",
-     "/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/"),
+     "/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/",
+     "/no/guider/skjule-varslinger-pa-laseskjermen-iphone/"),
     ("/guides/iphone-focus-notifications/",
      "/es/guias/notificaciones-en-modo-enfoque-iphone/",
      "/pt/guias/notificacoes-no-modo-foco-do-iphone/",
@@ -476,7 +509,8 @@ PAGES = [
      "/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/",
      "/sv/guider/tillata-notiser-i-fokus-iphone/",
      "/ar/guides/iphone-focus-notifications/",
-     "/es-es/guias/notificaciones-en-modo-concentracion-iphone/"),
+     "/es-es/guias/notificaciones-en-modo-concentracion-iphone/",
+     "/no/guider/tillate-varslinger-i-fokus-iphone/"),
     ("/guides/iphone-standby/",
      "/es/guias/modo-en-espera-iphone/",
      "/pt/guias/modo-em-espera-iphone/",
@@ -489,7 +523,8 @@ PAGES = [
      "/nl/handleidingen/stand-by-modus-iphone/",
      "/sv/guider/standby-iphone/",
      "/ar/guides/iphone-standby/",
-     "/es-es/guias/modo-en-reposo-iphone/"),
+     "/es-es/guias/modo-en-reposo-iphone/",
+     "/no/guider/standby-iphone/"),
     ("/guides/clear-widgets-iphone/",
      "/es/guias/iconos-y-widgets-transparentes-iphone/",
      "/pt/guias/icones-e-widgets-transparentes-no-iphone/",
@@ -502,7 +537,8 @@ PAGES = [
      "/nl/handleidingen/doorzichtige-widgets-iphone/",
      "/sv/guider/genomskinliga-widgetar-iphone/",
      "/ar/guides/clear-widgets-iphone/",
-     "/es-es/guias/iconos-y-widgets-transparentes-iphone/"),
+     "/es-es/guias/iconos-y-widgets-transparentes-iphone/",
+     "/no/guider/gjennomsiktige-widgeter-iphone/"),
     ("/guides/add-a-widget-on-android/",
      "/es/guias/agregar-un-widget-en-android/",
      "/pt/guias/adicionar-um-widget-no-android/",
@@ -515,7 +551,8 @@ PAGES = [
      "/nl/handleidingen/widget-toevoegen-android/",
      "/sv/guider/lagga-till-widget-android/",
      "/ar/guides/add-a-widget-on-android/",
-     "/es-es/guias/anadir-un-widget-en-android/"),
+     "/es-es/guias/anadir-un-widget-en-android/",
+     "/no/guider/legge-til-widget-android/"),
     ("/guides/quotes-on-your-android-home-screen/",
      "/es/guias/frases-en-la-pantalla-de-inicio-de-android/",
      "/pt/guias/frases-na-tela-inicial-do-android/",
@@ -528,7 +565,8 @@ PAGES = [
      "/nl/handleidingen/quotes-op-je-android-startscherm/",
      "/sv/guider/citat-pa-android-startskarmen/",
      "/ar/guides/quotes-on-your-android-home-screen/",
-     "/es-es/guias/frases-en-la-pantalla-de-inicio-de-android/"),
+     "/es-es/guias/frases-en-la-pantalla-de-inicio-de-android/",
+     "/no/guider/sitater-pa-android-startskjermen/"),
     ("/guides/android-notifications-delayed/",
      "/es/guias/notificaciones-de-android-llegan-tarde/",
      "/pt/guias/notificacoes-do-android-atrasadas/",
@@ -541,7 +579,8 @@ PAGES = [
      "/nl/handleidingen/android-meldingen-komen-te-laat/",
      "/sv/guider/android-aviseringar-forsenade/",
      "/ar/guides/android-notifications-delayed/",
-     "/es-es/guias/notificaciones-de-android-llegan-tarde/"),
+     "/es-es/guias/notificaciones-de-android-llegan-tarde/",
+     "/no/guider/android-varsler-forsinket/"),
     ("/guides/change-or-delete-lock-screen-iphone/",
      "/es/guias/cambiar-o-borrar-la-pantalla-de-bloqueo-del-iphone/",
      "/pt/guias/mudar-ou-apagar-a-tela-bloqueada-do-iphone/",
@@ -554,7 +593,8 @@ PAGES = [
      "/nl/handleidingen/iphone-vergrendelscherm-wijzigen-of-verwijderen/",
      "/sv/guider/andra-eller-ta-bort-laskarm-iphone/",
      "/ar/guides/change-or-delete-lock-screen-iphone/",
-     "/es-es/guias/cambiar-o-borrar-la-pantalla-de-bloqueo-del-iphone/"),
+     "/es-es/guias/cambiar-o-borrar-la-pantalla-de-bloqueo-del-iphone/",
+     "/no/guider/endre-eller-slette-laseskjerm-iphone/"),
     ("/guides/affirmations-on-iphone-lock-screen/",
      "/es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/",
      "/pt/guias/afirmacoes-na-tela-bloqueada-do-iphone/",
@@ -567,7 +607,8 @@ PAGES = [
      "/nl/handleidingen/affirmaties-op-je-iphone-vergrendelscherm/",
      "/sv/guider/affirmationer-pa-iphone-laskarmen/",
      "/ar/guides/affirmations-on-iphone-lock-screen/",
-     "/es-es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/"),
+     "/es-es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/",
+     "/no/guider/affirmasjoner-pa-iphone-laseskjermen/"),
     ("/guides/motivational-quotes-at-random-times/",
      "/es/guias/frases-motivadoras-a-horas-aleatorias/",
      "/pt/guias/frases-motivacionais-em-horarios-aleatorios/",
@@ -580,7 +621,8 @@ PAGES = [
      "/nl/handleidingen/motiverende-quotes-op-willekeurige-momenten/",
      "/sv/guider/motiverande-citat-pa-slumpmassiga-tider/",
      "/ar/guides/motivational-quotes-at-random-times/",
-     "/es-es/guias/frases-motivadoras-a-horas-aleatorias/"),
+     "/es-es/guias/frases-motivadoras-a-horas-aleatorias/",
+     "/no/guider/motiverende-sitater-til-tilfeldige-tider/"),
     ("/guides/aesthetic-quote-widget-iphone/",
      "/es/guias/widget-de-frases-aesthetic-iphone/",
      "/pt/guias/widget-de-frases-aesthetic-iphone/",
@@ -593,7 +635,8 @@ PAGES = [
      "/nl/handleidingen/aesthetic-quote-widget-iphone/",
      "/sv/guider/aesthetic-citat-widget-iphone/",
      "/ar/guides/aesthetic-quote-widget-iphone/",
-     "/es-es/guias/widget-de-frases-aesthetic-iphone/"),
+     "/es-es/guias/widget-de-frases-aesthetic-iphone/",
+     "/no/guider/aesthetic-sitat-widget-iphone/"),
     ("/guides/funny-daily-quotes-iphone/",
      "/es/guias/frases-graciosas-cada-dia-iphone/",
      "/pt/guias/frases-engracadas-todo-dia-iphone/",
@@ -606,7 +649,8 @@ PAGES = [
      "/nl/handleidingen/grappige-quotes-elke-dag-iphone/",
      "/sv/guider/roliga-citat-varje-dag-iphone/",
      "/ar/guides/funny-daily-quotes-iphone/",
-     "/es-es/guias/frases-graciosas-cada-dia-iphone/"),
+     "/es-es/guias/frases-graciosas-cada-dia-iphone/",
+     "/no/guider/morsomme-sitater-hver-dag-iphone/"),
     ("/blog/",
      "/es/blog/",
      "/pt/blog/",
@@ -619,7 +663,8 @@ PAGES = [
      "/nl/blog/",
      "/sv/blog/",
      "/ar/blog/",
-     "/es-es/blog/"),
+     "/es-es/blog/",
+     "/no/blog/"),
     ("/blog/how-to-motivate-yourself/",
      "/es/blog/como-motivarte/",
      "/pt/blog/como-se-motivar/",
@@ -632,7 +677,8 @@ PAGES = [
      "/nl/blog/jezelf-motiveren/",
      "/sv/blog/motivera-dig-sjalv/",
      "/ar/blog/how-to-motivate-yourself/",
-     "/es-es/blog/como-motivarte/"),
+     "/es-es/blog/como-motivarte/",
+     "/no/blog/motivere-deg-selv/"),
     ("/blog/motivation-vs-discipline/",
      "/es/blog/motivacion-vs-disciplina/",
      "/pt/blog/motivacao-vs-disciplina/",
@@ -645,7 +691,8 @@ PAGES = [
      "/nl/blog/motivatie-of-discipline/",
      "/sv/blog/motivation-eller-disciplin/",
      "/ar/blog/motivation-vs-discipline/",
-     "/es-es/blog/motivacion-vs-disciplina/"),
+     "/es-es/blog/motivacion-vs-disciplina/",
+     "/no/blog/motivasjon-eller-disiplin/"),
     ("/blog/quotes-for-when-you-feel-stuck/",
      "/es/blog/frases-para-cuando-no-avanzas/",
      "/pt/blog/frases-para-quando-nada-anda/",
@@ -658,7 +705,8 @@ PAGES = [
      "/nl/blog/quotes-als-je-vastzit/",
      "/sv/blog/citat-nar-du-kanner-dig-fast/",
      "/ar/blog/quotes-for-when-you-feel-stuck/",
-     "/es-es/blog/frases-para-cuando-no-avanzas/"),
+     "/es-es/blog/frases-para-cuando-no-avanzas/",
+     "/no/blog/sitater-nar-du-foler-deg-fastlast/"),
     ("/blog/motivational-quotes-for-hard-times/",
      "/es/blog/frases-motivadoras-para-tiempos-dificiles/",
      "/pt/blog/frases-motivacionais-para-tempos-dificeis/",
@@ -671,7 +719,8 @@ PAGES = [
      "/nl/blog/motiverende-quotes-voor-moeilijke-tijden/",
      "/sv/blog/motiverande-citat-for-tuffa-tider/",
      "/ar/blog/motivational-quotes-for-hard-times/",
-     "/es-es/blog/frases-motivadoras-para-tiempos-dificiles/"),
+     "/es-es/blog/frases-motivadoras-para-tiempos-dificiles/",
+     "/no/blog/motiverende-sitater-for-tunge-tider/"),
     ("/blog/christmas-quotes/",
      "/es/blog/frases-de-navidad/",
      "/pt/blog/frases-de-natal/",
@@ -684,7 +733,8 @@ PAGES = [
      "/nl/blog/kerstspreuken/",
      "/sv/blog/julcitat/",
      "/ar/blog/christmas-quotes/",
-     "/es-es/blog/frases-de-navidad/"),
+     "/es-es/blog/frases-de-navidad/",
+     "/no/blog/julesitater/"),
     ("/blog/daily-affirmations/",
      "/es/blog/afirmaciones-diarias/",
      "/pt/blog/afirmacoes-diarias/",
@@ -697,7 +747,8 @@ PAGES = [
      "/nl/blog/dagelijkse-affirmaties/",
      "/sv/blog/dagliga-affirmationer/",
      "/ar/blog/daily-affirmations/",
-     "/es-es/blog/afirmaciones-diarias/"),
+     "/es-es/blog/afirmaciones-diarias/",
+     "/no/blog/daglige-affirmasjoner/"),
     ("/blog/quotes-for-starting-over-after-losing-your-job/",
      "/es/blog/frases-para-empezar-de-nuevo-despues-de-perder-el-trabajo/",
      "/pt/blog/frases-para-recomecar-depois-de-perder-o-emprego/",
@@ -710,7 +761,8 @@ PAGES = [
      "/nl/blog/quotes-voor-een-nieuwe-start-na-baanverlies/",
      "/sv/blog/citat-for-en-nystart-efter-jobbforlust/",
      "/ar/blog/quotes-for-starting-over-after-losing-your-job/",
-     "/es-es/blog/frases-para-empezar-de-nuevo-despues-de-perder-el-trabajo/"),
+     "/es-es/blog/frases-para-empezar-de-nuevo-despues-de-perder-el-trabajo/",
+     "/no/blog/sitater-for-en-ny-start-etter-jobbtap/"),
     ("/blog/quotes-about-strength-to-keep-going/",
      "/es/blog/frases-de-fuerza-para-seguir-adelante/",
      "/pt/blog/frases-de-forca-para-seguir-em-frente/",
@@ -723,7 +775,8 @@ PAGES = [
      "/nl/blog/quotes-over-kracht-om-door-te-gaan/",
      "/sv/blog/citat-om-styrka-att-fortsatta/",
      "/ar/blog/quotes-about-strength-to-keep-going/",
-     "/es-es/blog/frases-de-fuerza-para-seguir-adelante/"),
+     "/es-es/blog/frases-de-fuerza-para-seguir-adelante/",
+     "/no/blog/sitater-om-styrke-til-a-fortsette/"),
     ("/blog/motivational-quotes-for-work/",
      "/es/blog/frases-motivadoras-para-el-trabajo/",
      "/pt/blog/frases-motivacionais-para-o-trabalho/",
@@ -736,7 +789,8 @@ PAGES = [
      "/nl/blog/motiverende-quotes-voor-werk/",
      "/sv/blog/motiverande-citat-for-jobbet/",
      "/ar/blog/motivational-quotes-for-work/",
-     "/es-es/blog/frases-motivadoras-para-el-trabajo/"),
+     "/es-es/blog/frases-motivadoras-para-el-trabajo/",
+     "/no/blog/motiverende-sitater-for-jobben/"),
     ("/blog/short-motivational-quotes/",
      "/es/blog/frases-motivadoras-cortas/",
      "/pt/blog/frases-motivacionais-curtas/",
@@ -749,7 +803,8 @@ PAGES = [
      "/nl/blog/korte-motiverende-quotes/",
      "/sv/blog/korta-motiverande-citat/",
      "/ar/blog/short-motivational-quotes/",
-     "/es-es/blog/frases-motivadoras-cortas/"),
+     "/es-es/blog/frases-motivadoras-cortas/",
+     "/no/blog/korte-motiverende-sitater/"),
     ("/blog/feeling-trapped-quotes/",
      "/es/blog/frases-para-cuando-la-vida-se-siente-estancada/",
      "/pt/blog/frases-para-quando-a-vida-parece-sem-saida/",
@@ -762,13 +817,14 @@ PAGES = [
      "/nl/blog/quotes-als-je-je-gevangen-voelt/",
      "/sv/blog/citat-nar-du-kanner-dig-instangd/",
      "/ar/blog/feeling-trapped-quotes/",
-     "/es-es/blog/frases-para-cuando-la-vida-se-siente-estancada/"),
-    ("/blog/quotes-about-ego/", None, None, None, None, None, None, None, None, None, None, None, None),
-    ("/blog/monday-motivation/", None, None, None, None, None, None, None, None, None, None, None, None),
-    ("/blog/new-year-quotes/", None, None, None, None, None, None, None, None, None, None, None, None),
-    (None, "/es/blog/frases-para-una-semana-dificil/", None, None, None, None, None, None, None, None, None, None, "/es-es/blog/frases-para-una-semana-dificil/"),
-    (None, None, "/pt/blog/falta-de-motivacao/", None, None, None, None, None, None, None, None, None, None),
-    ("/blog/winter-quotes/", None, None, None, None, None, None, None, None, None, None, None, None),
+     "/es-es/blog/frases-para-cuando-la-vida-se-siente-estancada/",
+     "/no/blog/sitater-nar-du-foler-deg-innestengt/"),
+    ("/blog/quotes-about-ego/", None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/monday-motivation/", None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/new-year-quotes/", None, None, None, None, None, None, None, None, None, None, None, None, None),
+    (None, "/es/blog/frases-para-una-semana-dificil/", None, None, None, None, None, None, None, None, None, None, "/es-es/blog/frases-para-una-semana-dificil/", None),
+    (None, None, "/pt/blog/falta-de-motivacao/", None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/winter-quotes/", None, None, None, None, None, None, None, None, None, None, None, None, None),
     ("/blog/marcus-aurelius-quotes/",
      "/es/blog/frases-de-marco-aurelio/",
      "/pt/blog/frases-de-marco-aurelio/",
@@ -781,7 +837,8 @@ PAGES = [
      "/nl/blog/marcus-aurelius-quotes/",
      "/sv/blog/marcus-aurelius-citat/",
      "/ar/blog/marcus-aurelius-quotes/",
-     "/es-es/blog/frases-de-marco-aurelio/"),
+     "/es-es/blog/frases-de-marco-aurelio/",
+     "/no/blog/marcus-aurelius-sitater/"),
     ("/blog/rumi-quotes/",
      "/es/blog/frases-de-rumi/",
      "/pt/blog/frases-de-rumi/",
@@ -794,7 +851,8 @@ PAGES = [
      "/nl/blog/rumi-quotes/",
      "/sv/blog/rumi-citat/",
      "/ar/blog/rumi-quotes/",
-     "/es-es/blog/frases-de-rumi/"),
+     "/es-es/blog/frases-de-rumi/",
+     "/no/blog/rumi-sitater/"),
     ("/blog/goethe-quotes/",
      "/es/blog/frases-de-goethe/",
      "/pt/blog/frases-de-goethe/",
@@ -807,7 +865,8 @@ PAGES = [
      "/nl/blog/goethe-quotes/",
      "/sv/blog/goethe-citat/",
      "/ar/blog/goethe-quotes/",
-     "/es-es/blog/frases-de-goethe/"),
+     "/es-es/blog/frases-de-goethe/",
+     "/no/blog/goethe-sitater/"),
     ("/blog/victor-hugo-quotes/",
      "/es/blog/frases-de-victor-hugo/",
      "/pt/blog/frases-de-victor-hugo/",
@@ -820,7 +879,8 @@ PAGES = [
      "/nl/blog/victor-hugo-quotes/",
      "/sv/blog/victor-hugo-citat/",
      "/ar/blog/victor-hugo-quotes/",
-     "/es-es/blog/frases-de-victor-hugo/"),
+     "/es-es/blog/frases-de-victor-hugo/",
+     "/no/blog/victor-hugo-sitater/"),
     ("/blog/seneca-quotes/",
      "/es/blog/frases-de-seneca/",
      "/pt/blog/frases-de-seneca/",
@@ -833,7 +893,8 @@ PAGES = [
      "/nl/blog/seneca-quotes/",
      "/sv/blog/seneca-citat/",
      "/ar/blog/seneca-quotes/",
-     "/es-es/blog/frases-de-seneca/"),
+     "/es-es/blog/frases-de-seneca/",
+     "/no/blog/seneca-sitater/"),
     ("/blog/quotes-for-self-doubt/",
      "/es/blog/frases-para-cuando-dudas-de-ti/",
      "/pt/blog/frases-para-quando-voce-duvida-de-si/",
@@ -846,7 +907,8 @@ PAGES = [
      "/nl/blog/quotes-over-zelftwijfel/",
      "/sv/blog/citat-mot-sjalvtvivel/",
      "/ar/blog/quotes-for-self-doubt/",
-     "/es-es/blog/frases-para-cuando-dudas-de-ti/"),
+     "/es-es/blog/frases-para-cuando-dudas-de-ti/",
+     "/no/blog/sitater-mot-selvtvil/"),
     ("/blog/morning-motivation-quotes/",
      "/es/blog/frases-de-motivacion-para-la-manana/",
      "/pt/blog/frases-de-motivacao-para-a-manha/",
@@ -859,7 +921,8 @@ PAGES = [
      "/nl/blog/motiverende-quotes-voor-de-ochtend/",
      "/sv/blog/motiverande-citat-for-morgonen/",
      "/ar/blog/morning-motivation-quotes/",
-     "/es-es/blog/frases-de-motivacion-para-la-manana/"),
+     "/es-es/blog/frases-de-motivacion-para-la-manana/",
+     "/no/blog/motiverende-sitater-for-morgenen/"),
     ("/blog/quotes-about-starting-over/",
      "/es/blog/frases-para-empezar-de-nuevo/",
      "/pt/blog/frases-para-recomecar/",
@@ -872,7 +935,8 @@ PAGES = [
      "/nl/blog/quotes-over-opnieuw-beginnen/",
      "/sv/blog/citat-om-att-borja-om/",
      "/ar/blog/quotes-about-starting-over/",
-     "/es-es/blog/frases-para-empezar-de-nuevo/"),
+     "/es-es/blog/frases-para-empezar-de-nuevo/",
+     "/no/blog/sitater-om-a-begynne-pa-nytt/"),
     ("/blog/discipline-and-consistency-quotes/",
      "/es/blog/frases-de-disciplina-y-constancia/",
      "/pt/blog/frases-de-disciplina-e-constancia/",
@@ -885,7 +949,8 @@ PAGES = [
      "/nl/blog/quotes-over-discipline-en-volharding/",
      "/sv/blog/citat-om-disciplin-och-uthallighet/",
      "/ar/blog/discipline-and-consistency-quotes/",
-     "/es-es/blog/frases-de-disciplina-y-constancia/"),
+     "/es-es/blog/frases-de-disciplina-y-constancia/",
+     "/no/blog/sitater-om-disiplin-og-utholdenhet/"),
     ("/blog/quotes-for-anxiety-and-overthinking/",
      "/es/blog/frases-para-la-ansiedad-y-el-sobrepensamiento/",
      "/pt/blog/frases-para-ansiedade-e-pensar-demais/",
@@ -898,7 +963,8 @@ PAGES = [
      "/nl/blog/quotes-tegen-angst-en-piekeren/",
      "/sv/blog/citat-mot-angest-och-overtankande/",
      "/ar/blog/quotes-for-anxiety-and-overthinking/",
-     "/es-es/blog/frases-para-la-ansiedad-y-el-sobrepensamiento/"),
+     "/es-es/blog/frases-para-la-ansiedad-y-el-sobrepensamiento/",
+     "/no/blog/sitater-mot-angst-og-overtenking/"),
     ("/blog/new-years-resolutions/",
      "/es/blog/propositos-de-ano-nuevo/",
      "/pt/blog/resolucoes-de-ano-novo/",
@@ -911,7 +977,8 @@ PAGES = [
      "/nl/blog/goede-voornemens-voor-het-nieuwe-jaar/",
      "/sv/blog/nyarsloften/",
      "/ar/blog/new-years-resolutions/",
-     "/es-es/blog/propositos-de-ano-nuevo/"),
+     "/es-es/blog/propositos-de-ano-nuevo/",
+     "/no/blog/nyttarsforsetter/"),
     ("/compare/",
      "/es/comparar/",
      "/pt/comparar/",
@@ -924,7 +991,8 @@ PAGES = [
      "/nl/vergelijken/",
      "/sv/jamfor/",
      "/ar/compare/",
-     "/es-es/comparar/"),
+     "/es-es/comparar/",
+     "/no/sammenlign/"),
     ("/compare/dailies-vs-motivation/",
      "/es/comparar/dailies-vs-motivation/",
      "/pt/comparar/dailies-vs-motivation/",
@@ -937,7 +1005,8 @@ PAGES = [
      "/nl/vergelijken/dailies-vs-motivation/",
      "/sv/jamfor/dailies-vs-motivation/",
      "/ar/compare/dailies-vs-motivation/",
-     "/es-es/comparar/dailies-vs-motivation/"),
+     "/es-es/comparar/dailies-vs-motivation/",
+     "/no/sammenlign/dailies-vs-motivation/"),
     ("/compare/best-motivational-quote-apps/",
      "/es/comparar/mejores-apps-de-frases-motivadoras/",
      "/pt/comparar/melhores-apps-de-frases-motivacionais/",
@@ -950,7 +1019,8 @@ PAGES = [
      "/nl/vergelijken/beste-apps-met-motiverende-quotes/",
      "/sv/jamfor/basta-apparna-for-motiverande-citat/",
      "/ar/compare/best-motivational-quote-apps/",
-     "/es-es/comparar/mejores-apps-de-frases-motivadoras/"),
+     "/es-es/comparar/mejores-apps-de-frases-motivadoras/",
+     "/no/sammenlign/beste-apper-for-motiverende-sitater/"),
     ("/compare/top-10-quote-widget-apps/",
      "/es/comparar/top-10-apps-de-widgets-de-frases/",
      "/pt/comparar/top-10-apps-de-widgets-de-frases/",
@@ -963,7 +1033,8 @@ PAGES = [
      "/nl/vergelijken/top-10-quote-widget-apps/",
      "/sv/jamfor/topp-10-citatwidget-appar/",
      "/ar/compare/top-10-quote-widget-apps/",
-     "/es-es/comparar/top-10-apps-de-widgets-de-frases/"),
+     "/es-es/comparar/top-10-apps-de-widgets-de-frases/",
+     "/no/sammenlign/topp-10-sitatwidget-apper/"),
     ("/compare/best-daily-motivational-quote-apps/",
      "/es/comparar/mejores-apps-de-frases-motivadoras-diarias/",
      "/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/",
@@ -976,7 +1047,8 @@ PAGES = [
      "/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/",
      "/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/",
      "/ar/compare/best-daily-motivational-quote-apps/",
-     "/es-es/comparar/mejores-apps-de-frases-motivadoras-diarias/"),
+     "/es-es/comparar/mejores-apps-de-frases-motivadoras-diarias/",
+     "/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/"),
     ("/compare/best-bible-verse-widget-apps/",
      "/es/comparar/mejores-apps-de-versiculos-biblicos/",
      "/pt/comparar/melhores-apps-de-versiculos-biblicos/",
@@ -989,7 +1061,8 @@ PAGES = [
      None,
      None,
      None,
-     "/es-es/comparar/mejores-apps-de-versiculos-biblicos/"),
+     "/es-es/comparar/mejores-apps-de-versiculos-biblicos/",
+     None),
     ("/compare/best-affirmation-apps/",
      "/es/comparar/mejores-apps-de-afirmaciones/",
      "/pt/comparar/melhores-apps-de-afirmacoes/",
@@ -1002,7 +1075,8 @@ PAGES = [
      None,
      None,
      None,
-     "/es-es/comparar/mejores-apps-de-afirmaciones/"),
+     "/es-es/comparar/mejores-apps-de-afirmaciones/",
+     None),
     ("/about/",
      "/es/acerca-de/",
      "/pt/sobre/",
@@ -1015,23 +1089,25 @@ PAGES = [
      "/nl/over-ons/",
      "/sv/om-oss/",
      "/ar/about/",
-     "/es-es/acerca-de/"),
+     "/es-es/acerca-de/",
+     "/no/om-oss/"),
     # English only: a press kit is read by journalists and editors, and its
     # downloads (screenshots, icon, widget video) are the English app.
-    ("/press/", None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/press/", None, None, None, None, None, None, None, None, None, None, None, None, None),
     # English only. The Terms, the Privacy Policy and the Cookie Policy are
     # the binding text, and a translation would be a second version of a
     # contract nobody has had reviewed. The translated footers link here.
-    ("/terms/", None, None, None, None, None, None, None, None, None, None, None, None),
-    ("/privacy/", None, None, None, None, None, None, None, None, None, None, None, None),
-    ("/cookies/", None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/terms/", None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/privacy/", None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/cookies/", None, None, None, None, None, None, None, None, None, None, None, None, None),
 ]
 
 # Written right after the hreflang block on English pages that have one. It
 # walks the browser's languages in order, the way the app walks the phone's:
 # English first means stay, one the page has a translation in means go,
 # anything else is skipped. es-ES (and es-ES-*) tries the Spain page first and
-# falls back to the Mexican one; every other Spanish tag goes to the Mexican one. A referrer on this site means the visitor is already
+# falls back to the Mexican one; every other Spanish tag goes to the Mexican one.
+# nb, no and nn all go to the Norwegian (hreflang no). A referrer on this site means the visitor is already
 # browsing it and has seen the language links, so nothing happens.
 REDIRECT = (
     "<script>/* Written by tools/languages.py: send a visitor whose browser asks for "
@@ -1042,6 +1118,7 @@ REDIRECT = (
     "  for(var i=0;i<l.length;i++){\n"
     "    var t=String(l[i]).toLowerCase(), c=t.slice(0,2); if(c==='en') return;\n"
     "    if(c==='zh'){ if(!/hant|-tw|-hk|-mo/.test(t)) continue; c='zh-Hant'; }\n"
+    "    if(c==='nb'||c==='nn') c='no';\n"
     "    var a=t.indexOf('es-es')===0&&document.querySelector('link[rel=\"alternate\"][hreflang=\"es-ES\"]')||\n"
     "      document.querySelector('link[rel=\"alternate\"][hreflang=\"'+c+'\"]');\n"
     "    if(a){location.replace(new URL(a.href).pathname+location.search+location.hash); return;}\n"

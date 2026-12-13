@@ -14,7 +14,8 @@
    "zh-hant": "銀河",
    "nl": "Melkweg",
    "sv": "Vintergatan",
-   "ar": "درب التبانة"
+   "ar": "درب التبانة",
+   "no": "Melkeveien"
   },
   "photographer": "Greg Rakozy",
   "source": "https://unsplash.com/photos/oMpAz-DN-9I"
@@ -34,7 +35,8 @@
    "zh-hant": "極光",
    "nl": "Noorderlicht",
    "sv": "Norrsken",
-   "ar": "الشفق القطبي"
+   "ar": "الشفق القطبي",
+   "no": "Nordlys"
   },
   "photographer": "Marcelo Quinan",
   "source": "https://unsplash.com/photos/R3pUGn5YiTg"
@@ -54,7 +56,8 @@
    "zh-hant": "藍色山巒",
    "nl": "Blauwe bergruggen",
    "sv": "Blå bergskedjor",
-   "ar": "سلاسل زرقاء"
+   "ar": "سلاسل زرقاء",
+   "no": "Blå fjellrygger"
   },
   "photographer": "Luca Zanon",
   "source": "https://unsplash.com/photos/X0OoHrPvgXE"
@@ -74,7 +77,8 @@
    "zh-hant": "霧中松林",
    "nl": "Mist boven de dennen",
    "sv": "Dimma över tallarna",
-   "ar": "ضباب فوق الصنوبر"
+   "ar": "ضباب فوق الصنوبر",
+   "no": "Tåke over furuene"
   },
   "photographer": "Jay Mantri",
   "source": "https://unsplash.com/photos/TFyi0QOx08c"
@@ -94,7 +98,8 @@
    "zh-hant": "日落浪花",
    "nl": "Branding bij zonsondergang",
    "sv": "Bränning i solnedgången",
-   "ar": "أمواج الغروب"
+   "ar": "أمواج الغروب",
+   "no": "Bølger i solnedgang"
   },
   "photographer": "Sebastien Gabriel",
   "source": "https://unsplash.com/photos/6p6WDodvR2Y"
@@ -114,7 +119,8 @@
    "zh-hant": "沙漠黃昏",
    "nl": "Woestijn in de schemering",
    "sv": "Öken i skymningen",
-   "ar": "غسق الصحراء"
+   "ar": "غسق الصحراء",
+   "no": "Ørken i skumringen"
   },
   "photographer": "Tim de Groot",
   "source": "https://unsplash.com/photos/yNGQ830uFB4"
@@ -134,7 +140,8 @@
    "zh-hant": "峽灣",
    "nl": "Fjord",
    "sv": "Fjord",
-   "ar": "فيورد"
+   "ar": "فيورد",
+   "no": "Fjord"
   },
   "photographer": "Jeff Sheldon",
   "source": "https://unsplash.com/photos/oOFrXiz8-0A"
@@ -154,7 +161,8 @@
    "zh-hant": "夜湖",
    "nl": "Meer bij nacht",
    "sv": "Sjö om natten",
-   "ar": "بحيرة في الليل"
+   "ar": "بحيرة في الليل",
+   "no": "Vann om natten"
   },
   "photographer": "kazuend",
   "source": "https://unsplash.com/photos/2KXEb_8G5vo"
@@ -174,7 +182,8 @@
    "zh-hant": "霧中棧橋",
    "nl": "Steiger in de mist",
    "sv": "Brygga i dimma",
-   "ar": "رصيف في الضباب"
+   "ar": "رصيف في الضباب",
+   "no": "Brygge i tåke"
   },
   "photographer": "Joe Beck",
   "source": "https://unsplash.com/photos/NbUokuw0BQI"
@@ -194,7 +203,8 @@
    "zh-hant": "雲帶",
    "nl": "Wolkenband",
    "sv": "Molnband",
-   "ar": "خط الغيوم"
+   "ar": "خط الغيوم",
+   "no": "Skybånd"
   },
   "photographer": "Nitish Meena",
   "source": "https://unsplash.com/photos/RbbdzZBKRDY"
@@ -214,7 +224,8 @@
    "zh-hant": "山谷黎明",
    "nl": "Dal bij dageraad",
    "sv": "Dal i gryningen",
-   "ar": "فجر الوادي"
+   "ar": "فجر الوادي",
+   "no": "Dal ved daggry"
   },
   "photographer": "Daniel Genser",
   "source": "https://unsplash.com/photos/PzPbh-faPgU"
@@ -234,7 +245,8 @@
    "zh-hant": "星光群峰",
    "nl": "Toppen onder de sterren",
    "sv": "Toppar under stjärnorna",
-   "ar": "قمم تحت النجوم"
+   "ar": "قمم تحت النجوم",
+   "no": "Tinder under stjernene"
   },
   "photographer": "Caleb Ralston",
   "source": "https://unsplash.com/photos/6hxvm0NzYP8"
@@ -254,7 +266,8 @@
    "zh-hant": "林中吊橋",
    "nl": "De oversteek",
    "sv": "Övergången",
-   "ar": "المعبر"
+   "ar": "المعبر",
+   "no": "Overgangen"
   },
   "photographer": "Nick Scheerbart",
   "source": "https://unsplash.com/photos/xFjAftU8lMY"
@@ -274,7 +287,8 @@
    "zh-hant": "風暴將至",
    "nl": "Stormfront",
    "sv": "Stormfront",
-   "ar": "جبهة عاصفة"
+   "ar": "جبهة عاصفة",
+   "no": "Stormfront"
   },
   "photographer": "Patrick Fore",
   "source": "https://unsplash.com/photos/V6s1cmE39XM"
@@ -294,7 +308,8 @@
    "zh-hant": "黎明山峰",
    "nl": "Top bij dageraad",
    "sv": "Topp i gryningen",
-   "ar": "قمة عند الفجر"
+   "ar": "قمة عند الفجر",
+   "no": "Topp ved daggry"
   },
   "photographer": "David Marcu",
   "source": "https://unsplash.com/photos/CaQ_KITtnVY"
@@ -314,7 +329,8 @@
    "zh-hant": "松林星空",
    "nl": "Sterren boven de dennen",
    "sv": "Stjärnor över tallarna",
-   "ar": "نجوم فوق الصنوبر"
+   "ar": "نجوم فوق الصنوبر",
+   "no": "Stjerner over furuene"
   },
   "photographer": "Josh Felise",
   "source": "https://unsplash.com/photos/trvELSvNZoY"

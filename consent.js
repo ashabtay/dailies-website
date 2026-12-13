@@ -322,9 +322,9 @@
   /* The banner speaks the page's language, read off <html lang>: es-MX on
      /es/, pt-BR on /pt/, fr-FR on /fr/, de-DE on /de/, ja on /ja/, it on /it/,
      ko on /ko/, zh-Hant-TW on /zh-hant/, nl on /nl/, sv on /sv/, ar on /ar/,
-     es-ES on /es-es/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
+     es-ES on /es-es/, nb on /no/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
      and the translated banners say so where they link to it. Same meaning in
-     all thirteen; change one, change the others. */
+     all fourteen; change one, change the others. */
 
   var WORDS = {
     en: {
@@ -559,6 +559,28 @@
       mktLabel: 'Annonser',
       mktBody: 'Pixlar från Google, Meta och TikTok. De mäter vilken annons som ledde till en nedladdning och låter de plattformarna visa annonser för dig.',
       save: 'Spara val'
+    },
+    /* Norwegian Bokmål: <html lang="nb"> on /no/. */
+    nb: {
+      askTitle: 'Kort om informasjonskapsler',
+      askBody: 'Dette nettstedet vil gjerne måle hvordan det brukes, og hvilken annonse som fikk deg hit. ' +
+        'Ingenting lagres hvis du ikke sier ja, og appen er et eget spørsmål. Begge deler er forklart i ' +
+        '<a href="/cookies/" hreflang="en">retningslinjene for informasjonskapsler</a> (på engelsk).',
+      all: 'Godta alle', none: 'Avvis alle', choose: 'Velg selv',
+      chooseTitle: 'Velg hva du tillater',
+      chooseBody: 'Du kan endre dette når du vil, via lenken <strong>Cookieinnstillinger</strong> nederst på siden.',
+      signal: function (name) {
+        return '<strong>Nettleseren din ber nettsteder om ikke å spore deg.</strong> ' + name +
+          ' er slått på og respekteres: alt nedenfor er slått av, og ingenting er lastet inn.' +
+          ' Et kryss i en boks går foran det, bare på dette nettstedet.';
+      },
+      necLabel: 'Strengt nødvendige',
+      necBody: 'Bare svaret ditt på dette spørsmålet. Det kan ikke slås av, og det er det eneste som lagres uten samtykke.',
+      anaLabel: 'Statistikk',
+      anaBody: 'PostHog. Hvilke sider som leses og hvordan folk beveger seg på nettstedet, så det kan bli bedre.',
+      mktLabel: 'Annonser',
+      mktBody: 'Piksler fra Google, Meta og TikTok. De måler hvilken annonse som førte til en nedlasting, og lar disse plattformene vise deg annonser.',
+      save: 'Lagre valg'
     },
     /* Arabic: the reader's gender is never decided, so the buttons are
        verbal nouns and the rest is impersonal or uses the neutral ـك. */

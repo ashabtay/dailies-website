@@ -13,7 +13,7 @@
      everything else  a download
 
    then shows the steps for setting it, and the App Store badge
-   (web-wallpaper and -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es).
+   (web-wallpaper and -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es, -no).
 
    The picture is drawn here on a canvas, to the same layout as
    tools/play_pages.py draws the gallery's ready-made ones with Pillow (its
@@ -54,7 +54,7 @@
   var SHADE = [[0, .16], [.30, .10], [.50, .34], [.80, .34], [1, .20]];
   /* Lora has no kana, hangul or hanzi: each CJK language names the system's
      own serif after it, so the line is drawn in that language's forms.
-     Dutch and Swedish are all Lora (it has every letter they use). Lora has
+     Dutch, Swedish and Norwegian are all Lora (it has every letter they use). Lora has
      no Arabic at all, so Arabic does not start with it: the line is drawn
      whole in the system's Arabic face, never Lora's punctuation and digits
      between Arabic words. */
@@ -270,6 +270,8 @@
                  it: 'it-IT', ko: 'ko-KR', 'zh-hant': 'zh-TW', nl: 'nl-NL', sv: 'sv-SE',
                  // Spain's Lock Screen reads the 24-hour clock (21:05), as es-ES formats it.
                  'es-es': 'es-ES',
+                 // Norwegian Bokmål, 24-hour like the Lock Screen there.
+                 no: 'nb-NO',
                  // Western digits, as the app and the site write Arabic.
                  ar: 'ar-u-nu-latn' }[lang];
   function tick() {

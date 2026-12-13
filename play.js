@@ -7,7 +7,7 @@
    their name on it opens to the line. From there they can send one back,
    pass it on, make it a wallpaper, or read more lines like it, and every one
    of those ends on the App Store badge (campaign token web-envelope, with
-   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es), so App Store Connect shows what envelopes send.
+   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es, -no), so App Store Connect shows what envelopes send.
 
    The lines live in play-lines.js (window.DailiesLines), written by
    tools/play_pages.py from the app's own quotes.db. This file needs it.
@@ -29,7 +29,7 @@
          back and the More link lead back to the same kind of lines
      to  the friend's name, 0-40 characters (needed for a line with {name})
      f   the sender's name, 0-40 characters
-     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl sv ar es-es
+     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl sv ar es-es no
      k   which background the card wears (an index into DailiesLines.bg)
 
    ---------------------------------------------------------------------------
@@ -49,11 +49,14 @@
 
   var D = window.DailiesLines;
   if (!D) return;
-  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar', 'es-es'];
+  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar', 'es-es', 'no'];
   /* Spain Spanish shows the Mexican lines (quotes.db's Spanish), the Spanish
      Google Play badge, Apple's Spain badge and the Mexican words wherever
      Spain's are the same. */
   var SAME_AS = { 'es-es': 'es' };
+  /* Norwegian has its own lines but shows the English badges until Apple's
+     and Google's Norwegian artwork is added (tools/play_pages.py does the same). */
+  var BADGE_ART = { no: 'en' };
   var MAX_NAME = 40;
 
   function bgUrl(k) { return '/img/wallpapers/bg/' + D.bg[k]; }
@@ -316,6 +319,30 @@
       goHome: 'Till mydailies.app',
       badgeAlt: 'Hämta i App Store', privacy: 'Integritet', cookies: 'Cookieinställningar'
     },
+    /* Norwegian Bokmål (/no/, <html lang="nb">). */
+    no: {
+      getApp: 'Last ned Dailies',
+      holdToSeal: 'Hold for å forsegle', sealHint: 'Trykk og hold på voksen for å forsegle.',
+      msgRead: '{to}, jeg tenkte på deg da jeg leste dette.', msgReadNone: 'Jeg tenkte på deg da jeg leste dette.', msgOwn: '{to}, jeg skrev noe til deg.', msgOwnNone: 'Jeg skrev noe til deg.', subject: 'Jeg tenkte på deg',
+      message: 'Melding', wrote: '{from} skrev dette til deg.', wroteNoName: 'Noen skrev dette til deg.',
+      makeWall: 'Gjør det til bakgrunnsbilde',
+      close: 'Lukk',
+      sealTitle: 'Forsegl den til noen',
+      sealed: 'Forseglet. Send den nå.', share: 'Send',
+      email: 'E-post',
+      bridgeSent: 'Vil du ha en sånn linje til deg selv hver morgen? Dailies legger en på låst skjerm.',
+      eTitle: 'En konvolutt til deg', forName: 'Til {to}', forYou: 'Til deg',
+      fromName: 'fra {from}', openIt: 'Åpne den', openNote: 'Ingen app trengs.',
+      picked: '{from} valgte denne linjen til deg.', pickedNoName: 'Noen valgte denne linjen til deg.',
+      sendBack: 'Send en tilbake til {from}', sendBackNoName: 'Send en tilbake',
+      readMore: 'Flere oppmuntrende ord',
+      bridgeTitle: 'En sånn linje, hver morgen',
+      bridgeBody: 'Dailies legger en ny på låst skjerm hver dag, valgt etter det som betyr noe for deg.',
+      badTitle: 'Denne konvolutten kom ikke helt fram.',
+      badBody: 'Lenken ser ufullstendig ut. Be den som sendte den, om å sende den på nytt.',
+      goHome: 'Til mydailies.app',
+      badgeAlt: 'Download on the App Store', privacy: 'Personvern', cookies: 'Cookieinnstillinger'
+    },
     /* Arabic never decides anyone's gender, the reader's or the sender's:
        verbal nouns for the buttons, nominal or passive sentences for what
        {from} did, and the neutral ـك for "you". */
@@ -359,11 +386,13 @@
      Traditional only when the tag says so (Hant, or Taiwan, Hong Kong or
      Macau): the site has no Simplified pages, so Simplified falls to English.
      Spanish is Spain's only when the tag says Spain (es-ES), and Mexico's
-     for every other Spanish, as the app does. */
+     for every other Spanish, as the app does. Norwegian is nb on its pages,
+     and no or nn may come from elsewhere: all three are the site's no. */
   function pickLang(tag) {
     var t = String(tag || '').toLowerCase(), c = t.slice(0, 2);
     if (c === 'zh') return /hant|-tw|-hk|-mo/.test(t) ? 'zh-hant' : 'en';
     if (t.indexOf('es-es') === 0) return 'es-es';
+    if (c === 'nb' || c === 'nn') return 'no';
     return LANGS.indexOf(c) === -1 ? 'en' : c;
   }
   function S() { return STRINGS[lang] || STRINGS.en; }
@@ -462,9 +491,9 @@
   function ct(base) { return lang === 'en' ? base : base + '-' + lang; }
 
   /* The App Store storefront: Spain's pages open Spain's store and the
-     Japanese pages Japan's, every other language the US one
+     Japanese pages Japan's, the Norwegian Norway's, every other language the US one
      (tools/play_pages.py STOREFRONT). */
-  var STOREFRONT = { 'es-es': 'es', ja: 'jp' };
+  var STOREFRONT = { 'es-es': 'es', ja: 'jp', no: 'no' };
   function storeUrl(base) {
     return 'https://apps.apple.com/' + (STOREFRONT[lang] || 'us') +
       '/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=' +
@@ -477,7 +506,7 @@
      hl= asks Play's web page for the page's language (play_pages.py PLAY_HL). */
   var PLAY_HL = {
     en: 'en', es: 'es-419', 'es-es': 'es', pt: 'pt-BR', fr: 'fr', de: 'de', ja: 'ja',
-    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', sv: 'sv', ar: 'ar'
+    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', sv: 'sv', ar: 'ar', no: 'no'
   };
   function playUrl(base) {
     return 'https://play.google.com/store/apps/details?id=com.ashabtay.dailies' +
@@ -490,7 +519,7 @@
     fr: 'Disponible sur Google Play', de: 'Jetzt bei Google Play', ja: 'Google Play で手に入れよう',
     it: 'Disponibile su Google Play', ko: 'Google Play에서 다운로드', 'zh-hant': 'Google Play 立即下載',
     nl: 'Ontdek het op Google Play', sv: 'Ladda ned på Google Play', ar: 'احصل عليه من Google Play',
-    'es-es': 'Disponible en Google Play'
+    'es-es': 'Disponible en Google Play', no: 'Get it on Google Play'
   };
 
   /* Both stores' badges in the page's language, the same artwork and sizes
@@ -499,7 +528,7 @@
      which analytics.js reports as download_clicked. */
   function badge(base, where) {
     var wrap = h('span', 'store-badges');
-    var art = SAME_AS[lang] || lang, sfx = art === 'en' ? '' : '-' + art;
+    var art = BADGE_ART[lang] || SAME_AS[lang] || lang, sfx = art === 'en' ? '' : '-' + art;
     var appleSfx = lang === 'es-es' ? '-es-es' : sfx;
     [['apple-badge', storeUrl(base), '/img/app-store-badge' + appleSfx + '.svg', S().badgeAlt,
        { fr: 164, ja: 142, ko: 169, 'zh-hant': 142 }[art] || 156],
