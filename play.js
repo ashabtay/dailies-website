@@ -7,7 +7,7 @@
    their name on it opens to the line. From there they can send one back,
    pass it on, make it a wallpaper, or read more lines like it, and every one
    of those ends on the App Store badge (campaign token web-envelope, with
-   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es, -no), so App Store Connect shows what envelopes send.
+   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es, -no, -pl), so App Store Connect shows what envelopes send.
 
    The lines live in play-lines.js (window.DailiesLines), written by
    tools/play_pages.py from the app's own quotes.db. This file needs it.
@@ -29,7 +29,7 @@
          back and the More link lead back to the same kind of lines
      to  the friend's name, 0-40 characters (needed for a line with {name})
      f   the sender's name, 0-40 characters
-     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl sv ar es-es no
+     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl sv ar es-es no pl
      k   which background the card wears (an index into DailiesLines.bg)
 
    ---------------------------------------------------------------------------
@@ -49,14 +49,15 @@
 
   var D = window.DailiesLines;
   if (!D) return;
-  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar', 'es-es', 'no'];
+  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar', 'es-es', 'no', 'pl'];
   /* Spain Spanish shows the Mexican lines (quotes.db's Spanish), the Spanish
      Google Play badge, Apple's Spain badge and the Mexican words wherever
      Spain's are the same. */
   var SAME_AS = { 'es-es': 'es' };
-  /* Norwegian has its own lines but shows the English badges until Apple's
-     and Google's Norwegian artwork is added (tools/play_pages.py does the same). */
-  var BADGE_ART = { no: 'en' };
+  /* Norwegian and Polish have their own lines but show the English badges
+     until Apple's and Google's artwork in their language is added here
+     (tools/play_pages.py does the same). */
+  var BADGE_ART = { no: 'en', pl: 'en' };
   var MAX_NAME = 40;
 
   function bgUrl(k) { return '/img/wallpapers/bg/' + D.bg[k]; }
@@ -343,6 +344,34 @@
       goHome: 'Til mydailies.app',
       badgeAlt: 'Download on the App Store', privacy: 'Personvern', cookies: 'Cookieinnstillinger'
     },
+    /* Polish (/pl/). Like Arabic, it never decides anyone's gender, the
+       reader's or the sender's: no past tense for either, the present for
+       what {from} does, and names stay in the nominative (after a colon,
+       never after a preposition that would decline them). The envelope's
+       words are the app's own (strings_pl.dart). */
+    pl: {
+      getApp: 'Pobierz Dailies',
+      holdToSeal: 'Przytrzymaj, aby zapieczętować', sealHint: 'Dotknij i przytrzymaj wosk, aby zapieczętować.',
+      msgRead: '{to}, to od razu skojarzyło mi się z tobą.', msgReadNone: 'To od razu skojarzyło mi się z tobą.', msgOwn: '{to}, mam dla ciebie kilka słów od siebie.', msgOwnNone: 'Mam dla ciebie kilka słów od siebie.', subject: 'Myślę o tobie',
+      message: 'Wiadomość', wrote: '{from} pisze do ciebie.', wroteNoName: 'Ktoś pisze do ciebie.',
+      makeWall: 'Zrób z tego tapetę',
+      close: 'Zamknij',
+      sealTitle: 'Zapieczętuj dla kogoś',
+      sealed: 'Zapieczętowane. Teraz wyślij.', share: 'Wyślij',
+      email: 'E-mail',
+      bridgeSent: 'Chcesz takich słów dla siebie co rano? Dailies pokazuje je na ekranie blokady.',
+      eTitle: 'Koperta dla ciebie', forName: 'Dla: {to}', forYou: 'Dla ciebie',
+      fromName: 'Od: {from}', openIt: 'Otwórz', openNote: 'Aplikacja nie jest potrzebna.',
+      picked: '{from} przesyła ci te słowa.', pickedNoName: 'Ktoś przesyła ci te słowa.',
+      sendBack: 'Odeślij kopertę: {from}', sendBackNoName: 'Odeślij kopertę',
+      readMore: 'Więcej słów otuchy',
+      bridgeTitle: 'Takie słowa każdego ranka',
+      bridgeBody: 'Dailies codziennie pokazuje nowe na ekranie blokady, dobrane do tego, co jest dla ciebie ważne.',
+      badTitle: 'Ta koperta nie dotarła w całości.',
+      badBody: 'Link wygląda na niepełny. Poproś o wysłanie go jeszcze raz.',
+      goHome: 'Przejdź do mydailies.app',
+      badgeAlt: 'Download on the App Store', privacy: 'Prywatność', cookies: 'Ustawienia plików cookie'
+    },
     /* Arabic never decides anyone's gender, the reader's or the sender's:
        verbal nouns for the buttons, nominal or passive sentences for what
        {from} did, and the neutral ـك for "you". */
@@ -491,9 +520,10 @@
   function ct(base) { return lang === 'en' ? base : base + '-' + lang; }
 
   /* The App Store storefront: Spain's pages open Spain's store and the
-     Japanese pages Japan's, the Norwegian Norway's, every other language the US one
+     Japanese pages Japan's, the Norwegian Norway's, the Polish Poland's,
+     every other language the US one
      (tools/play_pages.py STOREFRONT). */
-  var STOREFRONT = { 'es-es': 'es', ja: 'jp', no: 'no' };
+  var STOREFRONT = { 'es-es': 'es', ja: 'jp', no: 'no', pl: 'pl' };
   function storeUrl(base) {
     return 'https://apps.apple.com/' + (STOREFRONT[lang] || 'us') +
       '/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=' +
@@ -506,7 +536,7 @@
      hl= asks Play's web page for the page's language (play_pages.py PLAY_HL). */
   var PLAY_HL = {
     en: 'en', es: 'es-419', 'es-es': 'es', pt: 'pt-BR', fr: 'fr', de: 'de', ja: 'ja',
-    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', sv: 'sv', ar: 'ar', no: 'no'
+    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', sv: 'sv', ar: 'ar', no: 'no', pl: 'pl'
   };
   function playUrl(base) {
     return 'https://play.google.com/store/apps/details?id=com.ashabtay.dailies' +
@@ -519,7 +549,7 @@
     fr: 'Disponible sur Google Play', de: 'Jetzt bei Google Play', ja: 'Google Play で手に入れよう',
     it: 'Disponibile su Google Play', ko: 'Google Play에서 다운로드', 'zh-hant': 'Google Play 立即下載',
     nl: 'Ontdek het op Google Play', sv: 'Ladda ned på Google Play', ar: 'احصل عليه من Google Play',
-    'es-es': 'Disponible en Google Play', no: 'Get it on Google Play'
+    'es-es': 'Disponible en Google Play', no: 'Get it on Google Play', pl: 'Get it on Google Play'
   };
 
   /* Both stores' badges in the page's language, the same artwork and sizes

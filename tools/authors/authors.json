@@ -22,7 +22,8 @@
    "sv": "/sv/blog/rumi-citat/",
    "ar": "/ar/blog/rumi-quotes/",
    "es-es": "/es-es/blog/frases-de-rumi/",
-   "no": "/no/blog/rumi-sitater/"
+   "no": "/no/blog/rumi-sitater/",
+   "pl": "/pl/blog/rumi-cytaty/"
   },
   "related": [
    "/blog/marcus-aurelius-quotes/",
@@ -46,7 +47,12 @@
      "e98f0885-f2d9-47b3-b52c-1f3908c66e15",
      "0cdb3d4b-79aa-4ad0-af7f-2ca553e06a15",
      "068439ad-ed85-46e4-bb4c-9aab7a463f99"
-    ]
+    ],
+    "swap": {
+     "pl": {
+      "d974bd0d-3329-430c-a9bd-674bbdd0ed83": "2ef5b938-ec39-4a0d-b104-44bb453fbfce"
+     }
+    }
    },
    {
     "topic": "something-bigger-than-this",
@@ -57,7 +63,12 @@
      "6fdf2ffc-56ee-4bfd-9881-b97bcc93651a",
      "888a707b-8c72-4909-9dba-892a6468df25",
      "6f8b9d58-57cc-40cd-9710-69dc2a1d09fa"
-    ]
+    ],
+    "swap": {
+     "pl": {
+      "888a707b-8c72-4909-9dba-892a6468df25": "6b8512a7-7eac-4cd2-94bb-974256a71a0a"
+     }
+    }
    },
    {
     "topic": "youve-done-harder-things",
@@ -136,7 +147,8 @@
    "sv": "/sv/blog/marcus-aurelius-citat/",
    "ar": "/ar/blog/marcus-aurelius-quotes/",
    "es-es": "/es-es/blog/frases-de-marco-aurelio/",
-   "no": "/no/blog/marcus-aurelius-sitater/"
+   "no": "/no/blog/marcus-aurelius-sitater/",
+   "pl": "/pl/blog/marek-aureliusz-cytaty/"
   },
   "english_page": "/blog/marcus-aurelius-quotes/",
   "related": [
@@ -253,7 +265,8 @@
    "sv": "/sv/blog/goethe-citat/",
    "ar": "/ar/blog/goethe-quotes/",
    "es-es": "/es-es/blog/frases-de-goethe/",
-   "no": "/no/blog/goethe-sitater/"
+   "no": "/no/blog/goethe-sitater/",
+   "pl": "/pl/blog/goethe-cytaty/"
   },
   "related": [
    "/blog/marcus-aurelius-quotes/",
@@ -370,7 +383,8 @@
    "sv": "/sv/blog/victor-hugo-citat/",
    "ar": "/ar/blog/victor-hugo-quotes/",
    "es-es": "/es-es/blog/frases-de-victor-hugo/",
-   "no": "/no/blog/victor-hugo-sitater/"
+   "no": "/no/blog/victor-hugo-sitater/",
+   "pl": "/pl/blog/victor-hugo-cytaty/"
   },
   "related": [
    "/blog/rumi-quotes/",
@@ -487,7 +501,8 @@
    "sv": "/sv/blog/seneca-citat/",
    "ar": "/ar/blog/seneca-quotes/",
    "es-es": "/es-es/blog/frases-de-seneca/",
-   "no": "/no/blog/seneca-sitater/"
+   "no": "/no/blog/seneca-sitater/",
+   "pl": "/pl/blog/seneka-cytaty/"
   },
   "related": [
    "/blog/marcus-aurelius-quotes/",

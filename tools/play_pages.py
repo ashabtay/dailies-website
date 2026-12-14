@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Builds the wallpaper pages and the words-of-encouragement pages, in all fourteen
+Builds the wallpaper pages and the words-of-encouragement pages, in all fifteen
 languages, and everything they need:
 
     /motivational-wallpapers/        and its translations (see play_copy.WALL)
@@ -59,7 +59,8 @@ STORE = "https://apps.apple.com/{sf}/app/dailies-motivational-quotes/id680421041
 # Japanese pages Japan's, whose listing has the Japanese name, text and
 # screenshots (a computer shows the storefront in the link; a phone opens its
 # own country's store either way).
-STOREFRONT = {"es-es": "es", "ja": "jp", "no": "no"}
+# Norway's and Poland's pages open their own country's store too.
+STOREFRONT = {"es-es": "es", "ja": "jp", "no": "no", "pl": "pl"}
 BADGE = {
     "en": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
     "es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
@@ -75,6 +76,8 @@ BADGE = {
     "ar": ("/img/app-store-badge-ar.svg", 156, "تنزيل من App Store"),
     "es-es": ("/img/app-store-badge-es-es.svg", 156, "Consíguelo en el App Store"),
     "no": ("/img/app-store-badge-no.svg", 156, "Last ned fra App Store"),
+    # Polish shows Apple's English badge until Apple's Polish artwork is added.
+    "pl": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
 }
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
@@ -85,7 +88,8 @@ PLAY = "https://play.google.com/store/apps/details?id=com.ashabtay.dailies{hl}&a
 # phone uses the phone's language either way. Latin American Spanish is
 # es-419, Spain's plain es; Traditional Chinese is Taiwan's zh-TW.
 PLAY_HL = {"en": "en", "es": "es-419", "es-es": "es", "pt": "pt-BR", "fr": "fr", "de": "de", "ja": "ja",
-           "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "sv": "sv", "ar": "ar", "no": "no"}
+           "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "sv": "sv", "ar": "ar", "no": "no",
+           "pl": "pl"}
 PLAY_ALT = {
     "en": "Get it on Google Play",
     "es": "Disponible en Google Play",
@@ -101,9 +105,10 @@ PLAY_ALT = {
     "ar": "احصل عليه من Google Play",
     "es-es": "Disponible en Google Play",
     "no": "Last ned på Google Play",
+    "pl": "Get it on Google Play",
 }
 # Languages with no Google Play badge file of their own yet: they show the English one.
-PLAY_BADGE_EN = set()
+PLAY_BADGE_EN = {"pl"}
 
 
 def play_badge_file(lang):
@@ -127,7 +132,7 @@ DEVICE_SCRIPT = ("<script>/* Store badges: a phone sees its own store's, anythin
                  "e.className+=' is-ios'})(navigator.userAgent,document.documentElement)</script>")
 HTML_LANG = {"en": "en", "es": "es-MX", "pt": "pt-BR", "fr": "fr-FR", "de": "de-DE", "ja": "ja",
              "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "sv": "sv", "ar": "ar",
-             "es-es": "es-ES", "no": "nb"}
+             "es-es": "es-ES", "no": "nb", "pl": "pl"}
 # Written right to left. languages.py gives <html> the same dir="rtl", so a
 # page this script writes is already what languages.py would leave.
 RTL = {"ar"}
@@ -145,7 +150,7 @@ def base(lang):
 HUB = {"en": "guides", "es": "es/guias", "pt": "pt/guias", "fr": "fr/guides", "de": "de/anleitungen", "ja": "ja/guides",
        "it": "it/guide", "ko": "ko/guides", "zh-hant": "zh-hant/guides",
        "nl": "nl/handleidingen", "sv": "sv/guider", "ar": "ar/guides", "es-es": "es-es/guias",
-       "no": "no/guider"}
+       "no": "no/guider", "pl": "pl/poradniki"}
 
 FONT_LATIN = os.path.join(ROOT, "tools/play/Lora-Regular.ttf")
 FONT_JA = "/System/Library/Fonts/ヒラギノ明朝 ProN.ttc"
@@ -315,7 +320,8 @@ def short(qid):
 def slugify(s):
     # Norwegian æ and ø have no accent to strip, so they are spelled out first
     # (the way the Norwegian page slugs are), or "være" would name a file "vre".
-    s = s.translate(str.maketrans({"æ": "ae", "Æ": "Ae", "ø": "o", "Ø": "O"}))
+    # Polish ł is the same: "miłość" would be "mio", so it is spelled l.
+    s = s.translate(str.maketrans({"æ": "ae", "Æ": "Ae", "ø": "o", "Ø": "O", "ł": "l", "Ł": "L"}))
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     words = re.findall(r"[a-z0-9]+", s.lower())
     return "-".join(words[:8])

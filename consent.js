@@ -322,9 +322,9 @@
   /* The banner speaks the page's language, read off <html lang>: es-MX on
      /es/, pt-BR on /pt/, fr-FR on /fr/, de-DE on /de/, ja on /ja/, it on /it/,
      ko on /ko/, zh-Hant-TW on /zh-hant/, nl on /nl/, sv on /sv/, ar on /ar/,
-     es-ES on /es-es/, nb on /no/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
+     es-ES on /es-es/, nb on /no/, pl on /pl/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
      and the translated banners say so where they link to it. Same meaning in
-     all fourteen; change one, change the others. */
+     all fifteen; change one, change the others. */
 
   var WORDS = {
     en: {
@@ -581,6 +581,29 @@
       mktLabel: 'Annonser',
       mktBody: 'Piksler fra Google, Meta og TikTok. De måler hvilken annonse som førte til en nedlasting, og lar disse plattformene vise deg annonser.',
       save: 'Lagre valg'
+    },
+    /* Polish: <html lang="pl"> on /pl/. The reader's gender is never
+       decided: present tense, imperatives and impersonal forms only. */
+    pl: {
+      askTitle: 'Krótko o plikach cookie',
+      askBody: 'Ta strona chce mierzyć, jak jest używana i która reklama cię tu przyprowadziła. ' +
+        'Nic nie zostanie zapisane, dopóki się nie zgodzisz, a aplikacja to osobna sprawa. Oba tematy wyjaśnia ' +
+        '<a href="/cookies/" hreflang="en">Polityka plików cookie</a> (po angielsku).',
+      all: 'Akceptuj wszystkie', none: 'Odrzuć wszystkie', choose: 'Wybierz',
+      chooseTitle: 'Wybierz, na co się zgadzasz',
+      chooseBody: 'Możesz to zmienić w każdej chwili przez link <strong>Ustawienia plików cookie</strong> na dole strony.',
+      signal: function (name) {
+        return '<strong>Twoja przeglądarka prosi strony, by cię nie śledziły.</strong> Ustawienie ' + name +
+          ' jest włączone i szanowane: wszystko poniżej jest wyłączone i nic nie zostało wczytane.' +
+          ' Zaznaczenie pola ma pierwszeństwo, tylko na tej stronie.';
+      },
+      necLabel: 'Niezbędne',
+      necBody: 'Tylko twoja odpowiedź na to pytanie. Nie da się jej wyłączyć i to jedyna rzecz zapisywana bez zgody.',
+      anaLabel: 'Statystyki',
+      anaBody: 'PostHog. Które strony są czytane i jak ludzie poruszają się po witrynie, żeby można ją było ulepszać.',
+      mktLabel: 'Reklamy',
+      mktBody: 'Piksele Google, Meta i TikTok. Mierzą, która reklama doprowadziła do pobrania, i pozwalają tym platformom pokazywać ci reklamy.',
+      save: 'Zapisz wybór'
     },
     /* Arabic: the reader's gender is never decided, so the buttons are
        verbal nouns and the rest is impersonal or uses the neutral ـك. */

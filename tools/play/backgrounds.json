@@ -15,7 +15,8 @@
    "nl": "Melkweg",
    "sv": "Vintergatan",
    "ar": "درب التبانة",
-   "no": "Melkeveien"
+   "no": "Melkeveien",
+   "pl": "Droga Mleczna"
   },
   "photographer": "Greg Rakozy",
   "source": "https://unsplash.com/photos/oMpAz-DN-9I"
@@ -36,7 +37,8 @@
    "nl": "Noorderlicht",
    "sv": "Norrsken",
    "ar": "الشفق القطبي",
-   "no": "Nordlys"
+   "no": "Nordlys",
+   "pl": "Zorza polarna"
   },
   "photographer": "Marcelo Quinan",
   "source": "https://unsplash.com/photos/R3pUGn5YiTg"
@@ -57,7 +59,8 @@
    "nl": "Blauwe bergruggen",
    "sv": "Blå bergskedjor",
    "ar": "سلاسل زرقاء",
-   "no": "Blå fjellrygger"
+   "no": "Blå fjellrygger",
+   "pl": "Błękitne grzbiety"
   },
   "photographer": "Luca Zanon",
   "source": "https://unsplash.com/photos/X0OoHrPvgXE"
@@ -78,7 +81,8 @@
    "nl": "Mist boven de dennen",
    "sv": "Dimma över tallarna",
    "ar": "ضباب فوق الصنوبر",
-   "no": "Tåke over furuene"
+   "no": "Tåke over furuene",
+   "pl": "Mgła nad sosnami"
   },
   "photographer": "Jay Mantri",
   "source": "https://unsplash.com/photos/TFyi0QOx08c"
@@ -99,7 +103,8 @@
    "nl": "Branding bij zonsondergang",
    "sv": "Bränning i solnedgången",
    "ar": "أمواج الغروب",
-   "no": "Bølger i solnedgang"
+   "no": "Bølger i solnedgang",
+   "pl": "Fale o zachodzie"
   },
   "photographer": "Sebastien Gabriel",
   "source": "https://unsplash.com/photos/6p6WDodvR2Y"
@@ -120,7 +125,8 @@
    "nl": "Woestijn in de schemering",
    "sv": "Öken i skymningen",
    "ar": "غسق الصحراء",
-   "no": "Ørken i skumringen"
+   "no": "Ørken i skumringen",
+   "pl": "Pustynia o zmierzchu"
   },
   "photographer": "Tim de Groot",
   "source": "https://unsplash.com/photos/yNGQ830uFB4"
@@ -141,7 +147,8 @@
    "nl": "Fjord",
    "sv": "Fjord",
    "ar": "فيورد",
-   "no": "Fjord"
+   "no": "Fjord",
+   "pl": "Fiord"
   },
   "photographer": "Jeff Sheldon",
   "source": "https://unsplash.com/photos/oOFrXiz8-0A"
@@ -162,7 +169,8 @@
    "nl": "Meer bij nacht",
    "sv": "Sjö om natten",
    "ar": "بحيرة في الليل",
-   "no": "Vann om natten"
+   "no": "Vann om natten",
+   "pl": "Jezioro nocą"
   },
   "photographer": "kazuend",
   "source": "https://unsplash.com/photos/2KXEb_8G5vo"
@@ -183,7 +191,8 @@
    "nl": "Steiger in de mist",
    "sv": "Brygga i dimma",
    "ar": "رصيف في الضباب",
-   "no": "Brygge i tåke"
+   "no": "Brygge i tåke",
+   "pl": "Pomost we mgle"
   },
   "photographer": "Joe Beck",
   "source": "https://unsplash.com/photos/NbUokuw0BQI"
@@ -204,7 +213,8 @@
    "nl": "Wolkenband",
    "sv": "Molnband",
    "ar": "خط الغيوم",
-   "no": "Skybånd"
+   "no": "Skybånd",
+   "pl": "Pas chmur"
   },
   "photographer": "Nitish Meena",
   "source": "https://unsplash.com/photos/RbbdzZBKRDY"
@@ -225,7 +235,8 @@
    "nl": "Dal bij dageraad",
    "sv": "Dal i gryningen",
    "ar": "فجر الوادي",
-   "no": "Dal ved daggry"
+   "no": "Dal ved daggry",
+   "pl": "Dolina o świcie"
   },
   "photographer": "Daniel Genser",
   "source": "https://unsplash.com/photos/PzPbh-faPgU"
@@ -246,7 +257,8 @@
    "nl": "Toppen onder de sterren",
    "sv": "Toppar under stjärnorna",
    "ar": "قمم تحت النجوم",
-   "no": "Tinder under stjernene"
+   "no": "Tinder under stjernene",
+   "pl": "Szczyty pod gwiazdami"
   },
   "photographer": "Caleb Ralston",
   "source": "https://unsplash.com/photos/6hxvm0NzYP8"
@@ -267,7 +279,8 @@
    "nl": "De oversteek",
    "sv": "Övergången",
    "ar": "المعبر",
-   "no": "Overgangen"
+   "no": "Overgangen",
+   "pl": "Przeprawa"
   },
   "photographer": "Nick Scheerbart",
   "source": "https://unsplash.com/photos/xFjAftU8lMY"
@@ -288,7 +301,8 @@
    "nl": "Stormfront",
    "sv": "Stormfront",
    "ar": "جبهة عاصفة",
-   "no": "Stormfront"
+   "no": "Stormfront",
+   "pl": "Front burzowy"
   },
   "photographer": "Patrick Fore",
   "source": "https://unsplash.com/photos/V6s1cmE39XM"
@@ -309,7 +323,8 @@
    "nl": "Top bij dageraad",
    "sv": "Topp i gryningen",
    "ar": "قمة عند الفجر",
-   "no": "Topp ved daggry"
+   "no": "Topp ved daggry",
+   "pl": "Szczyt o świcie"
   },
   "photographer": "David Marcu",
   "source": "https://unsplash.com/photos/CaQ_KITtnVY"
@@ -330,7 +345,8 @@
    "nl": "Sterren boven de dennen",
    "sv": "Stjärnor över tallarna",
    "ar": "نجوم فوق الصنوبر",
-   "no": "Stjerner over furuene"
+   "no": "Stjerner over furuene",
+   "pl": "Gwiazdy nad sosnami"
   },
   "photographer": "Josh Felise",
   "source": "https://unsplash.com/photos/trvELSvNZoY"

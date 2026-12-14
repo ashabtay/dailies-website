@@ -58,9 +58,10 @@ SITE = "https://mydailies.app"
 LANGS = [l[0] for l in languages.LANGS]
 # quotes.db's column suffix per language. Spain Spanish reads the Spanish
 # columns: the app has one Spanish corpus for Mexico and Spain. Norwegian is
-# the app's Bokmål (Nb columns) on the site's /no/ pages.
+# the app's Bokmål (Nb columns) on the site's /no/ pages. Polish is Pl.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es", "no": "Nb"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es", "no": "Nb",
+       "pl": "Pl"}
 TEMPLATE = "/blog/quotes-about-strength-to-keep-going/"
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 # The app's own Spain topic names, by slug (see topic_name).
@@ -219,10 +220,21 @@ def blockquote(q, lang):
     return "<blockquote><p>%s</p><cite>%s</cite></blockquote>" % (esc(q["text"]), cite)
 
 
+def section_ids(sec, lang):
+    """A section's quote ids in this language. A section's "swap" maps, per
+    language, a line the language never had (withdrawn as unsure before that
+    language's pages were first written) to the corpus line that stands in for
+    it on that language's page: another line by the same author on the same
+    topic. Published lines the app later drops go to tools/kept-lines.json
+    instead, so a page already live keeps its words."""
+    sw = sec.get("swap", {}).get(lang, {})
+    return [sw.get(i, i) for i in sec["ids"]]
+
+
 def page(db, key, a, lang, c, common, tpl, img):
     url = a["urls"][lang]
     full = SITE + url
-    ids = [i for s in a["sections"] for i in s["ids"]]
+    ids = [i for s in a["sections"] for i in section_ids(s, lang)]
     faq = [{"q": f["q"], "a": fill_quotes(db, f["a"], lang, ids)} for f in c["faq"]]
 
     # The labels the template already has in this language.
@@ -261,7 +273,7 @@ def page(db, key, a, lang, c, common, tpl, img):
     for sec, (slug, name) in zip(a["sections"], names):
         body += ['', '      <section id="%s">' % slug, '        <h2>%s</h2>' % esc(name),
                  '        <p>%s</p>' % esc(c["sections"][slug])]
-        for qid in sec["ids"]:
+        for qid in section_ids(sec, lang):
             bq = blockquote(quote(db, qid, lang), lang)
             if first:
                 bq = '<figure class="qfig"><img src="/img/blog/%s-quote.jpg" width="720" height="900" alt="" loading="lazy">%s</figure>' % (img, bq)
