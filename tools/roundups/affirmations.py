@@ -52,7 +52,7 @@ PAGES["en"] = dict(
             <tr><td><strong>Mantra</strong></td><td>Affirmations to read, write and record, and guided sessions</td><td>Not described on the listing</td><td>iPhone, iPad, Apple Watch</td><td>4.8 from 35K ratings</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmations you record and listen to, over music</td><td>None listed</td><td>iPhone, Apple Watch, Android</td><td>4.7 from 7.5K ratings</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Affirmation playlists to listen to, with voices and beats</td><td>None listed</td><td>iPhone, Android</td><td>4.8 from 12K ratings</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Quotes from narrow topics you follow, and your own lines</td><td>Yes</td><td>iPhone, iPad, Android</td><td>New, too few ratings to mean much yet</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Quotes from topics you pick, and your own lines</td><td>Yes</td><td>iPhone, iPad, Android</td><td>New, too few ratings to mean much yet</td></tr>
           </table>
         </div>
         <p>All five are free to download with a paid tier on top. Prices in this category are tested heavily, so they are on each app&rsquo;s own comparison page, dated, rather than here.</p>
@@ -84,7 +84,7 @@ PAGES["en"] = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Not an affirmation app, and on this list for a reason: some people find a sentence about themselves hard to say on a bad day, and a line somebody else wrote does more. Dailies sends quotes from narrow topics you follow, such as <em>you&rsquo;re allowed to be a beginner</em> or <em>when the worry won&rsquo;t sit down</em>, to Lock Screen and Home Screen widgets, and as notifications at a different moment each day inside the hours you set. If you would still like affirmations, write your own under My quotes; with Premium they take turns with the rest, or appear on their own. No ads at any tier and no account.</p>
+        <p>Not an affirmation app, and on this list for a reason: some people find a sentence about themselves hard to say on a bad day, and a line somebody else wrote does more. Dailies sends quotes from topics you pick, such as <em>you&rsquo;re allowed to be a beginner</em> or <em>when the worry won&rsquo;t sit down</em>, to Lock Screen and Home Screen widgets, and as notifications at a different moment each day inside the hours you set. If you would still like affirmations, write your own under My quotes; with Premium they take turns with the rest, or appear on their own. No ads at any tier and no account.</p>
         <p><strong>Best for:</strong> people who want encouragement at a glance without having to believe a sentence about themselves first. The trade: it is new, it has no Apple Watch app, and it gives you nothing to listen to. <a href="/guides/affirmations-on-iphone-lock-screen/">How to put affirmations on your iPhone Lock Screen</a> has the steps.</p>
       </section>
 

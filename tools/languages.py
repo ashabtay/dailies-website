@@ -1105,6 +1105,8 @@ PAGES = [
      "/es-es/comparar/top-10-apps-de-widgets-de-frases/",
      "/no/sammenlign/topp-10-sitatwidget-apper/",
      "/pl/porownania/top-10-aplikacji-z-widzetem-cytatow/"),
+    ("/compare/best-motivational-apps/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/compare/motivation-app-alternatives/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
     ("/compare/best-daily-motivational-quote-apps/",
      "/es/comparar/mejores-apps-de-frases-motivadoras-diarias/",
      "/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/",

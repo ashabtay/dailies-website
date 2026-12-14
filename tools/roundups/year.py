@@ -54,7 +54,7 @@ PAGES = {
       <section id="short">
         <h2>The short answer</h2>
         <ul>
-          <li><strong>Dailies</strong> if you want quotes sent at a different moment each day, from narrow topics you pick, on a widget with quiet effects that move, with no ads and no sign-in.</li>
+          <li><strong>Dailies</strong> if you want quotes sent at a different moment each day, from topics you pick, on a widget with quiet effects that move, with no ads and no sign-in.</li>
           <li><strong>Motivation</strong> if you want the biggest, most established quote app, on an Apple Watch as well, with streaks.</li>
           <li><strong>Daily Quote</strong> if you want one quote of the day each morning and nothing to set up.</li>
           <li><strong>Motivational Quotes Daily</strong> if you want quotes next to speeches, sleep sounds, meditations and a habit tracker, all in one app.</li>
@@ -83,7 +83,7 @@ PAGES = {
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>A quote app built around two choices: which quotes reach you, and what they look like. Rather than broad categories, you follow narrow topics, such as <em>when the worry won&rsquo;t sit down</em> or <em>you&rsquo;re allowed to be a beginner</em>, and your feed is made only of those. You set how many quotes a day and the hours they may arrive in, and the app picks a different moment each day, so each one still catches your eye. Between notifications, the current quote waits on a Home Screen widget and, on iPhone and iPad, a Lock Screen widget, on a photograph and in a typeface you chose, with optional quiet effects that move. There are no ads at any tier and no account.</p>
+        <p>A quote app built around two choices: which quotes reach you, and what they look like. You follow topics you pick, such as <em>when the worry won&rsquo;t sit down</em> or <em>you&rsquo;re allowed to be a beginner</em>, and your feed is made only of those. You set how many quotes a day and the hours they may arrive in, and the app picks a different moment each day, so each one still catches your eye. Between notifications, the current quote waits on a Home Screen widget and, on iPhone and iPad, a Lock Screen widget, on a photograph and in a typeface you chose, with optional quiet effects that move. There are no ads at any tier and no account.</p>
         <p><strong>Best for:</strong> people who want a calm app that gives them a small motivational boost whenever they pick up their phone. And when a quote makes you think of a friend or your partner, you can send it in an <a href="/words-of-encouragement/">envelope</a>: they get a little envelope that opens to your line, with no app needed. The trade: it is new, and it has no Apple Watch app.</p>
       </section>
 
@@ -140,7 +140,7 @@ PAGES = {
         "faq_h2": "Questions",
         "faq": [
             ("What is the best motivational quote app in %s?" % YEAR,
-             "It depends on what you want reaching you. Dailies, if you want quotes at a different moment each day, from narrow topics you pick, on a widget you style yourself, with no ads. Motivation is the biggest and best reviewed, with over a million ratings, and it runs on Apple Watch. Daily Quote keeps it to one quote each morning. I am is the leader if you want affirmations rather than quotes."),
+             "It depends on what you want reaching you. Dailies, if you want quotes at a different moment each day, from topics you pick, on a widget you style yourself, with no ads. Motivation is the biggest and best reviewed, with over a million ratings, and it runs on Apple Watch. Daily Quote keeps it to one quote each morning. I am is the leader if you want affirmations rather than quotes."),
             ("Which app sends me a motivational quote every day?",
              "Dailies, Motivation, Daily Quote and Motivational Quotes Daily all send motivational quotes every day. Dailies sends them at a different moment each day inside the hours you set, from the topics you follow. Motivation sends reminders through the day by category, Daily Quote sends one quote of the day, and Motivational Quotes Daily sends quote reminders on a schedule you set."),
             ("Which motivational quote apps are free?",
