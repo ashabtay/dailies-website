@@ -54,10 +54,9 @@
      Google Play badge, Apple's Spain badge and the Mexican words wherever
      Spain's are the same. */
   var SAME_AS = { 'es-es': 'es' };
-  /* Norwegian and Polish have their own lines but show the English badges
-     until Apple's and Google's artwork in their language is added here
-     (tools/play_pages.py does the same). */
-  var BADGE_ART = { no: 'en', pl: 'en' };
+  /* A language listed here shows the English badges until Apple's and
+     Google's artwork in it is added (tools/play_pages.py does the same). */
+  var BADGE_ART = {};
   var MAX_NAME = 40;
 
   function bgUrl(k) { return '/img/wallpapers/bg/' + D.bg[k]; }
