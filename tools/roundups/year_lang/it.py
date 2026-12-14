@@ -25,7 +25,7 @@ PAGE = dict(
       <section id="short">
         <h2>In breve</h2>
         <ul>
-          <li><strong>Dailies</strong> se vuoi frasi che arrivano in un momento diverso ogni giorno, da temi specifici che scegli tu, su un widget con effetti discreti che si muovono, senza pubblicità e senza accesso.</li>
+          <li><strong>Dailies</strong> se vuoi frasi che arrivano in un momento diverso ogni giorno, da temi che scegli tu, su un widget con effetti discreti che si muovono, senza pubblicità e senza accesso.</li>
           <li><strong>Motivation</strong> se vuoi l’app di frasi più grande e affermata, anche su Apple Watch, con le serie di giorni consecutivi.</li>
           <li><strong>Daily Quote</strong> se vuoi una frase del giorno ogni mattina e niente da configurare.</li>
           <li><strong>Motivational Quotes Daily</strong> se vuoi frasi, discorsi, suoni per dormire, meditazioni e un tracker delle abitudini, tutto in un’unica app.</li>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Un’app di frasi costruita intorno a due scelte: quali frasi ti arrivano e che aspetto hanno. Invece di categorie generiche, segui temi specifici, come <em>Quando l’ansia non si calma</em> o <em>Puoi essere alle prime armi</em>, e il tuo feed è fatto solo di quelli. Decidi quante frasi al giorno e in quali ore possono arrivare, e l’app sceglie un momento diverso ogni giorno, così ognuna attira ancora il tuo sguardo. Tra una notifica e l’altra, la frase del momento ti aspetta in un widget della schermata Home e, su iPhone e iPad, in un widget della schermata di blocco, su una foto e con un font che hai scelto tu, e se vuoi con effetti discreti che si muovono. Non c’è pubblicità in nessun piano e non serve un account.</p>
+        <p>Un’app di frasi costruita intorno a due scelte: quali frasi ti arrivano e che aspetto hanno. Segui temi che scegli tu, come <em>Quando l’ansia non si calma</em> o <em>Puoi essere alle prime armi</em>, e il tuo feed è fatto solo di quelli. Decidi quante frasi al giorno e in quali ore possono arrivare, e l’app sceglie un momento diverso ogni giorno, così ognuna attira ancora il tuo sguardo. Tra una notifica e l’altra, la frase del momento ti aspetta in un widget della schermata Home e, su iPhone e iPad, in un widget della schermata di blocco, su una foto e con un font che hai scelto tu, e se vuoi con effetti discreti che si muovono. Non c’è pubblicità in nessun piano e non serve un account.</p>
         <p><strong>Ideale per:</strong> chi vuole un’app tranquilla che regali una piccola spinta di motivazione ogni volta che prende in mano il telefono. E quando una frase ti fa pensare a un’amica, a un amico o al tuo partner, puoi mandarla in una <a href="/it/parole-di-incoraggiamento/">busta</a>: riceve una piccola busta che si apre sulla tua frase, senza bisogno dell’app. Il compromesso: è nuova, e non ha un’app per Apple Watch.</p>
       </section>
 
@@ -111,7 +111,7 @@ PAGE = dict(
     faq_h2='Domande',
     faq=[
         ('Qual è la migliore app di frasi motivazionali nel 2026?',
-         'Dipende da cosa vuoi che ti arrivi. Dailies, se vuoi frasi in un momento diverso ogni giorno, da temi specifici che scegli tu, su un widget che personalizzi, senza pubblicità. Motivation è la più grande e la più recensita, con oltre un milione di valutazioni, e funziona su Apple Watch. Daily Quote si limita a una frase ogni mattina. I am è la prima scelta se vuoi affermazioni invece di citazioni.'),
+         'Dipende da cosa vuoi che ti arrivi. Dailies, se vuoi frasi in un momento diverso ogni giorno, da temi che scegli tu, su un widget che personalizzi, senza pubblicità. Motivation è la più grande e la più recensita, con oltre un milione di valutazioni, e funziona su Apple Watch. Daily Quote si limita a una frase ogni mattina. I am è la prima scelta se vuoi affermazioni invece di citazioni.'),
         ('Quale app mi manda una frase motivazionale ogni giorno?',
          'Dailies, Motivation, Daily Quote e Motivational Quotes Daily mandano tutte frasi motivazionali ogni giorno. Dailies le manda in un momento diverso ogni giorno dentro le ore che imposti, dai temi che segui. Motivation manda promemoria durante la giornata per categoria, Daily Quote manda una frase del giorno e Motivational Quotes Daily manda promemoria con una frase secondo un programma che imposti tu.'),
         ('Quali app di frasi motivazionali sono gratis?',

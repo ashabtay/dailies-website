@@ -52,7 +52,7 @@ PAGES["en"] = dict(
             <tr><td><strong>Mantra</strong></td><td>Affirmations to read, write and record, and guided sessions</td><td>Not described on the listing</td><td>iPhone, iPad, Apple Watch</td><td>4.8 from 35K ratings</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmations you record and listen to, over music</td><td>None listed</td><td>iPhone, Apple Watch, Android</td><td>4.7 from 7.5K ratings</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Affirmation playlists to listen to, with voices and beats</td><td>None listed</td><td>iPhone, Android</td><td>4.8 from 12K ratings</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Quotes from narrow topics you follow, and your own lines</td><td>Yes</td><td>iPhone, iPad, Android</td><td>New, too few ratings to mean much yet</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Quotes from topics you pick, and your own lines</td><td>Yes</td><td>iPhone, iPad, Android</td><td>New, too few ratings to mean much yet</td></tr>
           </table>
         </div>
         <p>All five are free to download with a paid tier on top. Prices in this category are tested heavily, so they are on each app&rsquo;s own comparison page, dated, rather than here.</p>
@@ -84,7 +84,7 @@ PAGES["en"] = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Not an affirmation app, and on this list for a reason: some people find a sentence about themselves hard to say on a bad day, and a line somebody else wrote does more. Dailies sends quotes from narrow topics you follow, such as <em>you&rsquo;re allowed to be a beginner</em> or <em>when the worry won&rsquo;t sit down</em>, to Lock Screen and Home Screen widgets, and as notifications at a different moment each day inside the hours you set. If you would still like affirmations, write your own under My quotes; with Premium they take turns with the rest, or appear on their own. No ads at any tier and no account.</p>
+        <p>Not an affirmation app, and on this list for a reason: some people find a sentence about themselves hard to say on a bad day, and a line somebody else wrote does more. Dailies sends quotes from topics you pick, such as <em>you&rsquo;re allowed to be a beginner</em> or <em>when the worry won&rsquo;t sit down</em>, to Lock Screen and Home Screen widgets, and as notifications at a different moment each day inside the hours you set. If you would still like affirmations, write your own under My quotes; with Premium they take turns with the rest, or appear on their own. No ads at any tier and no account.</p>
         <p><strong>Best for:</strong> people who want encouragement at a glance without having to believe a sentence about themselves first. The trade: it is new, it has no Apple Watch app, and it gives you nothing to listen to. <a href="/guides/affirmations-on-iphone-lock-screen/">How to put affirmations on your iPhone Lock Screen</a> has the steps.</p>
       </section>
 
@@ -176,7 +176,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Afirmaciones para leer, escribir y grabar, y sesiones guiadas</td><td>Su ficha no lo describe</td><td>iPhone, iPad, Apple Watch</td><td>4.8 con 35 mil calificaciones</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Afirmaciones que grabas y escuchas, sobre música</td><td>No aparece</td><td>iPhone, Apple Watch, Android</td><td>4.7 con 7.5 mil calificaciones</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Listas de afirmaciones para escuchar, con voces y ritmos</td><td>No aparece</td><td>iPhone, Android</td><td>4.8 con 12 mil calificaciones</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frases de temas concretos que sigues, y tus propias líneas</td><td>Sí</td><td>iPhone, iPad, Android</td><td>Nueva, con muy pocas calificaciones para que digan algo</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frases de los temas que eliges, y tus propias líneas</td><td>Sí</td><td>iPhone, iPad, Android</td><td>Nueva, con muy pocas calificaciones para que digan algo</td></tr>
           </table>
         </div>
         <p>Las cinco se descargan gratis y tienen un nivel de pago encima. Los precios en esta categoría se prueban mucho, así que están en la página de comparación de cada app, con fecha, y no aquí.</p>
@@ -208,7 +208,7 @@ _page(c, dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>No es una app de afirmaciones, y está en esta lista por una razón: a algunas personas les cuesta decir una oración sobre sí mismas en un mal día, y una línea que escribió otra persona les hace más. Dailies manda frases de temas concretos que sigues, como <em>puedes ser principiante</em> o <em>cuando la angustia no se calma</em>, a widgets de la pantalla de bloqueo y de la pantalla de inicio, y como notificaciones en un momento distinto cada día, dentro de las horas que pones. Si aun así quieres afirmaciones, escribe las tuyas en Mis frases; con Premium se turnan con las demás, o aparecen solas. No hay anuncios en ningún nivel ni hace falta una cuenta.</p>
+        <p>No es una app de afirmaciones, y está en esta lista por una razón: a algunas personas les cuesta decir una oración sobre sí mismas en un mal día, y una línea que escribió otra persona les hace más. Dailies manda frases de los temas que eliges, como <em>puedes ser principiante</em> o <em>cuando la angustia no se calma</em>, a widgets de la pantalla de bloqueo y de la pantalla de inicio, y como notificaciones en un momento distinto cada día, dentro de las horas que pones. Si aun así quieres afirmaciones, escribe las tuyas en Mis frases; con Premium se turnan con las demás, o aparecen solas. No hay anuncios en ningún nivel ni hace falta una cuenta.</p>
         <p><strong>Ideal para:</strong> quien quiere ánimo de un vistazo sin tener que creerse primero una oración sobre sí. Lo que cedes: es nueva, no tiene app para Apple Watch y no te da nada para escuchar. <a href="%(guide)s">Cómo poner afirmaciones en la pantalla de bloqueo del iPhone</a> tiene los pasos.</p>
       </section>
 
@@ -273,7 +273,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Afirmações para ler, escrever e gravar, e sessões guiadas</td><td>A página dele não descreve</td><td>iPhone, iPad, Apple Watch</td><td>4,8 com 35 mil avaliações</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Afirmações que você grava e escuta, com música</td><td>Nenhum listado</td><td>iPhone, Apple Watch, Android</td><td>4,7 com 7,5 mil avaliações</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Playlists de afirmações para escutar, com vozes e batidas</td><td>Nenhum listado</td><td>iPhone, Android</td><td>4,8 com 12 mil avaliações</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frases dos temas específicos que você segue, e as suas próprias</td><td>Sim</td><td>iPhone, iPad, Android</td><td>Novo, ainda com poucas avaliações para dizer muita coisa</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frases dos temas que você escolhe, e as suas próprias</td><td>Sim</td><td>iPhone, iPad, Android</td><td>Novo, ainda com poucas avaliações para dizer muita coisa</td></tr>
           </table>
         </div>
         <p>Os cinco são gratuitos para baixar, com um plano pago por cima. Os preços nesta categoria passam por muitos testes, então estão na página de comparação de cada app, com data, e não aqui.</p>
@@ -305,7 +305,7 @@ _page(c, dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Não é um app de afirmações, e está nesta lista por um motivo: algumas pessoas acham difícil dizer uma frase sobre si mesmas num dia ruim, e uma frase escrita por outra pessoa faz mais. O Dailies manda frases dos temas específicos que você segue, como <em>você pode ser iniciante</em> ou <em>quando a preocupação não passa</em>, para widgets da Tela Bloqueada e da Tela de Início, e como notificações num momento diferente a cada dia, dentro dos horários que você definir. Se mesmo assim você quiser afirmações, escreva as suas em Minhas frases; com o Premium elas se revezam com as outras, ou aparecem sozinhas. Não há anúncios em nenhum plano nem precisa de conta.</p>
+        <p>Não é um app de afirmações, e está nesta lista por um motivo: algumas pessoas acham difícil dizer uma frase sobre si mesmas num dia ruim, e uma frase escrita por outra pessoa faz mais. O Dailies manda frases dos temas que você escolhe, como <em>você pode ser iniciante</em> ou <em>quando a preocupação não passa</em>, para widgets da Tela Bloqueada e da Tela de Início, e como notificações num momento diferente a cada dia, dentro dos horários que você definir. Se mesmo assim você quiser afirmações, escreva as suas em Minhas frases; com o Premium elas se revezam com as outras, ou aparecem sozinhas. Não há anúncios em nenhum plano nem precisa de conta.</p>
         <p><strong>Melhor para:</strong> quem quer um incentivo num relance sem ter que acreditar primeiro numa frase sobre si. A troca: ele é novo, não tem app para Apple Watch e não te dá nada para escutar. <a href="%(guide)s">Como colocar afirmações na Tela Bloqueada do iPhone</a> tem o passo a passo.</p>
       </section>
 
@@ -370,7 +370,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Affirmationen zum Lesen, Schreiben und Aufnehmen, dazu geführte Sitzungen</td><td>Im Eintrag nicht beschrieben</td><td>iPhone, iPad, Apple Watch</td><td>4,8 bei 35.000 Bewertungen</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmationen, die du aufnimmst und anhörst, mit Musik</td><td>Keines aufgeführt</td><td>iPhone, Apple Watch, Android</td><td>4,7 bei 7.500 Bewertungen</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Affirmations-Playlists zum Hören, mit Stimmen und Beats</td><td>Keines aufgeführt</td><td>iPhone, Android</td><td>4,8 bei 12.000 Bewertungen</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Zitate aus engen Themen, denen du folgst, und deine eigenen Zeilen</td><td>Ja</td><td>iPhone, iPad, Android</td><td>Neu, noch zu wenige Bewertungen, um viel zu sagen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Zitate aus Themen, die du wählst, und deine eigenen Zeilen</td><td>Ja</td><td>iPhone, iPad, Android</td><td>Neu, noch zu wenige Bewertungen, um viel zu sagen</td></tr>
           </table>
         </div>
         <p>Alle fünf lassen sich kostenlos laden und haben eine Bezahlstufe obendrauf. Die Preise in dieser Kategorie werden stark getestet, deshalb stehen sie datiert auf der Vergleichsseite jeder App und nicht hier.</p>
@@ -402,7 +402,7 @@ _page(c, dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Keine Affirmations-App, und aus einem Grund auf dieser Liste: Manchen fällt ein Satz über sich selbst an einem schlechten Tag schwer, und eine Zeile von jemand anderem bewirkt mehr. Dailies schickt Zitate aus engen Themen, denen du folgst, etwa <em>Du darfst am Anfang stehen</em> oder <em>Wenn die Sorge keine Ruhe gibt</em>, auf Widgets für Sperrbildschirm und Home-Bildschirm und als Mitteilungen jeden Tag zu einem anderen Zeitpunkt, innerhalb der Stunden, die du festlegst. Willst du trotzdem Affirmationen, schreib eigene unter Meine Zitate; mit Premium wechseln sie sich mit den anderen ab oder erscheinen allein. Werbung gibt es in keiner Stufe, ein Konto braucht es nicht.</p>
+        <p>Keine Affirmations-App, und aus einem Grund auf dieser Liste: Manchen fällt ein Satz über sich selbst an einem schlechten Tag schwer, und eine Zeile von jemand anderem bewirkt mehr. Dailies schickt Zitate aus Themen, die du wählst, etwa <em>Du darfst am Anfang stehen</em> oder <em>Wenn die Sorge keine Ruhe gibt</em>, auf Widgets für Sperrbildschirm und Home-Bildschirm und als Mitteilungen jeden Tag zu einem anderen Zeitpunkt, innerhalb der Stunden, die du festlegst. Willst du trotzdem Affirmationen, schreib eigene unter Meine Zitate; mit Premium wechseln sie sich mit den anderen ab oder erscheinen allein. Werbung gibt es in keiner Stufe, ein Konto braucht es nicht.</p>
         <p><strong>Am besten für:</strong> alle, die Ermutigung auf einen Blick wollen, ohne vorher einen Satz über sich selbst glauben zu müssen. Der Preis dafür: Die App ist neu, hat keine Apple-Watch-App und gibt dir nichts zum Hören. <a href="%(guide)s">So bringst du Affirmationen auf deinen iPhone-Sperrbildschirm</a> zeigt die Schritte.</p>
       </section>
 
@@ -467,7 +467,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Affermazioni da leggere, scrivere e registrare, e sessioni guidate</td><td>Non descritto nella scheda</td><td>iPhone, iPad, Apple Watch</td><td>4,8 su 35 mila valutazioni</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affermazioni che registri e ascolti, con la musica</td><td>Nessuno indicato</td><td>iPhone, Apple Watch, Android</td><td>4,7 su 7.500 valutazioni</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Playlist di affermazioni da ascoltare, con voci e basi</td><td>Nessuno indicato</td><td>iPhone, Android</td><td>4,8 su 12 mila valutazioni</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frasi da temi specifici che segui, e le tue frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppe poche valutazioni per dire molto</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frasi da temi che scegli tu, e le tue frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppe poche valutazioni per dire molto</td></tr>
           </table>
         </div>
         <p>Tutte e cinque si scaricano gratis e hanno un livello a pagamento in più. In questa categoria i prezzi vengono testati molto, quindi sono nella pagina di confronto di ogni app, con la data, e non qui.</p>
@@ -499,7 +499,7 @@ _page(c, dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Non è un’app di affermazioni, ed è in questa lista per un motivo: ad alcune persone una frase su di sé risulta difficile da dire in una giornata storta, e una riga scritta da qualcun altro fa di più. Dailies manda frasi da temi specifici che segui, come <em>Puoi essere alle prime armi</em> o <em>Quando l’ansia non si calma</em>, nei widget della schermata di blocco e della schermata Home, e come notifiche in un momento diverso ogni giorno, dentro le ore che imposti. Se vuoi comunque delle affermazioni, scrivi le tue in Le mie frasi; con Premium si alternano alle altre, oppure compaiono da sole. Nessuna pubblicità a nessun livello e nessun account.</p>
+        <p>Non è un’app di affermazioni, ed è in questa lista per un motivo: ad alcune persone una frase su di sé risulta difficile da dire in una giornata storta, e una riga scritta da qualcun altro fa di più. Dailies manda frasi da temi che scegli tu, come <em>Puoi essere alle prime armi</em> o <em>Quando l’ansia non si calma</em>, nei widget della schermata di blocco e della schermata Home, e come notifiche in un momento diverso ogni giorno, dentro le ore che imposti. Se vuoi comunque delle affermazioni, scrivi le tue in Le mie frasi; con Premium si alternano alle altre, oppure compaiono da sole. Nessuna pubblicità a nessun livello e nessun account.</p>
         <p><strong>Ideale per:</strong> chi vuole incoraggiamento a colpo d’occhio senza dover prima credere a una frase su di sé. Il compromesso: è nuova, non ha un’app per Apple Watch e non ti dà niente da ascoltare. <a href="%(guide)s">Come mettere le affermazioni sulla schermata di blocco dell’iPhone</a> spiega i passaggi.</p>
       </section>
 
@@ -564,7 +564,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>読む、書く、録音するアファメーションと、ガイドつきセッション</td><td>ページに記載なし</td><td>iPhone、iPad、Apple Watch</td><td>4.8（評価3.5万件）</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>自分で録音して、音楽にのせて聴くアファメーション</td><td>記載なし</td><td>iPhone、Apple Watch、Android</td><td>4.7（評価7500件）</td></tr>
             <tr><td><strong>Innertune</strong></td><td>声とビートつきの、聴くアファメーションのプレイリスト</td><td>記載なし</td><td>iPhone、Android</td><td>4.8（評価1.2万件）</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>フォローした細かなトピックの名言と、自分の言葉</td><td>あり</td><td>iPhone、iPad、Android</td><td>新しいアプリのため、まだ評価が少なく参考になりません</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>自分で選んだトピックの名言と、自分の言葉</td><td>あり</td><td>iPhone、iPad、Android</td><td>新しいアプリのため、まだ評価が少なく参考になりません</td></tr>
           </table>
         </div>
         <p>5つとも無料でダウンロードでき、その上に有料プランがあります。このカテゴリの価格は頻繁にテストされているので、ここではなく、各アプリとの比較ページに日付つきで載せています。</p>
@@ -596,7 +596,7 @@ _page(c, dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>アファメーションアプリではありませんが、このリストに入れた理由があります。つらい日に、自分についての一文を口にするのが難しいと感じる人がいて、そういうときは誰かが書いた一行のほうが力になることがあるからです。Dailies は、たとえば「初心者でいい」や「心配が止まらないとき」のような、フォローした細かなトピックから名言を届けます。ロック画面とホーム画面のウィジェットに表示され、設定した時間帯の中で、毎日ちがうタイミングに通知でも届きます。それでもアファメーションがほしいときは、「自分の言葉」に書いておけば、Premium でほかの言葉と交代で、またはそれだけで表示されます。どのプランにも広告はなく、アカウントもありません。</p>
+        <p>アファメーションアプリではありませんが、このリストに入れた理由があります。つらい日に、自分についての一文を口にするのが難しいと感じる人がいて、そういうときは誰かが書いた一行のほうが力になることがあるからです。Dailies は、たとえば「初心者でいい」や「心配が止まらないとき」のような、自分で選んだトピックから名言を届けます。ロック画面とホーム画面のウィジェットに表示され、設定した時間帯の中で、毎日ちがうタイミングに通知でも届きます。それでもアファメーションがほしいときは、「自分の言葉」に書いておけば、Premium でほかの言葉と交代で、またはそれだけで表示されます。どのプランにも広告はなく、アカウントもありません。</p>
         <p><strong>向いている人：</strong>自分についての一文をまず信じなくても、ひと目で励ましがほしい人。そのかわり、まだ新しいアプリで、Apple Watch 版はなく、聴くものもありません。手順は <a href="%(guide)s">iPhone のロック画面にアファメーションを表示する方法</a> にあります。</p>
       </section>
 
@@ -661,7 +661,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>可以讀、寫、錄音的肯定語，還有引導練習</td><td>頁面未說明</td><td>iPhone、iPad、Apple Watch</td><td>4.8（3.5萬則評分）</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>自己錄音、配上音樂來聽的肯定語</td><td>未列出</td><td>iPhone、Apple Watch、Android</td><td>4.7（7500則評分）</td></tr>
             <tr><td><strong>Innertune</strong></td><td>用聽的肯定語播放清單，有人聲和節拍</td><td>未列出</td><td>iPhone、Android</td><td>4.8（1.2萬則評分）</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>來自你追蹤的細緻主題的句子，還有你自己的句子</td><td>有</td><td>iPhone、iPad、Android</td><td>新上架，評分還太少，參考價值不大</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>來自你自己挑的主題的句子，還有你寫的句子</td><td>有</td><td>iPhone、iPad、Android</td><td>新上架，評分還太少，參考價值不大</td></tr>
           </table>
         </div>
         <p>五個都可以免費下載，另有付費方案。這個類別的價格常在測試，所以價格放在各 App 的比較頁上並附上日期，不放在這裡。</p>
@@ -693,7 +693,7 @@ _page(c, dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>它不是肯定語 App，放進這份清單是有原因的：有些人在不順的日子裡，很難說出一句關於自己的話，而別人寫的一句話反而更有力量。Dailies 會從你追蹤的細緻主題送來句子，例如當新手也沒關係或擔心停不下來的時候，顯示在鎖定畫面和主畫面小工具上，也會在你設定的時段內，每天挑不同的時刻用通知送來。如果你還是想要肯定語，可以寫在「我的句子」裡；有 Premium 時，它們會和其他句子輪流出現，或單獨出現。任何方案都沒有廣告，也不需要帳號。</p>
+        <p>它不是肯定語 App，放進這份清單是有原因的：有些人在不順的日子裡，很難說出一句關於自己的話，而別人寫的一句話反而更有力量。Dailies 會從你自己挑的主題送來句子，例如當新手也沒關係或擔心停不下來的時候，顯示在鎖定畫面和主畫面小工具上，也會在你設定的時段內，每天挑不同的時刻用通知送來。如果你還是想要肯定語，可以寫在「我的句子」裡；有 Premium 時，它們會和其他句子輪流出現，或單獨出現。任何方案都沒有廣告，也不需要帳號。</p>
         <p><strong>最適合：</strong>想看一眼就得到鼓勵，又不必先相信一句關於自己的話的人。取捨在於：它是新的，沒有 Apple Watch App，也沒有可以聽的內容。步驟請見<a href="%(guide)s">如何把肯定語放到 iPhone 的鎖定畫面</a>。</p>
       </section>
 

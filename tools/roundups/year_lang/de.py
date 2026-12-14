@@ -25,7 +25,7 @@ PAGE = dict(
       <section id="short">
         <h2>Die kurze Antwort</h2>
         <ul>
-          <li><strong>Dailies</strong>, wenn du Zitate willst, die jeden Tag zu einem anderen Moment kommen, aus engen Themen, die du wählst, auf einem Widget mit ruhigen Effekten, die sich bewegen, ohne Werbung und ohne Anmeldung.</li>
+          <li><strong>Dailies</strong>, wenn du Zitate willst, die jeden Tag zu einem anderen Moment kommen, aus Themen, die du wählst, auf einem Widget mit ruhigen Effekten, die sich bewegen, ohne Werbung und ohne Anmeldung.</li>
           <li><strong>Motivation</strong>, wenn du die größte, etablierteste Zitate-App willst, auch auf der Apple Watch, mit Serien.</li>
           <li><strong>Daily Quote</strong>, wenn du jeden Morgen ein Zitat des Tages willst und nichts einrichten möchtest.</li>
           <li><strong>Motivational Quotes Daily</strong>, wenn du Zitate neben Reden, Schlafklängen, Meditationen und einem Gewohnheitstracker willst, alles in einer App.</li>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Eine Zitate-App, die um zwei Entscheidungen herum gebaut ist: welche Zitate dich erreichen und wie sie aussehen. Statt breiter Kategorien folgst du engen Themen, etwa <em>Wenn die Sorge keine Ruhe gibt</em> oder <em>Du darfst am Anfang stehen</em>, und dein Feed besteht nur aus diesen. Du legst fest, wie viele Zitate am Tag kommen und in welchen Stunden, und die App wählt jeden Tag einen anderen Moment, damit dir jedes Zitat noch auffällt. Zwischen den Mitteilungen wartet das aktuelle Zitat in einem Widget auf dem Home-Bildschirm und, auf iPhone und iPad, in einem Widget auf dem Sperrbildschirm, auf einem Foto und in einer Schrift, die du gewählt hast, mit ruhigen Effekten, die sich bewegen, wenn du magst. Es gibt in keiner Stufe Werbung und kein Konto.</p>
+        <p>Eine Zitate-App, die um zwei Entscheidungen herum gebaut ist: welche Zitate dich erreichen und wie sie aussehen. Du folgst Themen, die du wählst, etwa <em>Wenn die Sorge keine Ruhe gibt</em> oder <em>Du darfst am Anfang stehen</em>, und dein Feed besteht nur aus diesen. Du legst fest, wie viele Zitate am Tag kommen und in welchen Stunden, und die App wählt jeden Tag einen anderen Moment, damit dir jedes Zitat noch auffällt. Zwischen den Mitteilungen wartet das aktuelle Zitat in einem Widget auf dem Home-Bildschirm und, auf iPhone und iPad, in einem Widget auf dem Sperrbildschirm, auf einem Foto und in einer Schrift, die du gewählt hast, mit ruhigen Effekten, die sich bewegen, wenn du magst. Es gibt in keiner Stufe Werbung und kein Konto.</p>
         <p><strong>Am besten für:</strong> alle, die eine ruhige App wollen, die ihnen jedes Mal, wenn sie zum Handy greifen, einen kleinen Motivationsschub gibt. Und wenn dich ein Zitat an jemanden aus deinem Freundeskreis oder an den Menschen an deiner Seite denken lässt, kannst du es in einem <a href="/de/aufmunternde-worte/">Umschlag</a> verschicken: Die Person bekommt einen kleinen Umschlag, der sich zu deinem Satz öffnet, ganz ohne App. Der Haken: Sie ist neu und hat keine App für die Apple Watch.</p>
       </section>
 
@@ -111,7 +111,7 @@ PAGE = dict(
     faq_h2='Fragen',
     faq=[
         ('Welche ist die beste App für Motivationszitate 2026?',
-         'Das hängt davon ab, was dich erreichen soll. Dailies, wenn du Zitate jeden Tag zu einem anderen Moment willst, aus engen Themen, die du wählst, auf einem Widget, das du selbst gestaltest, ohne Werbung. Motivation ist die größte und am besten bewertete, mit über einer Million Bewertungen, und läuft auf der Apple Watch. Daily Quote bleibt bei einem Zitat jeden Morgen. I am führt, wenn du Affirmationen statt Zitaten willst.'),
+         'Das hängt davon ab, was dich erreichen soll. Dailies, wenn du Zitate jeden Tag zu einem anderen Moment willst, aus Themen, die du wählst, auf einem Widget, das du selbst gestaltest, ohne Werbung. Motivation ist die größte und am besten bewertete, mit über einer Million Bewertungen, und läuft auf der Apple Watch. Daily Quote bleibt bei einem Zitat jeden Morgen. I am führt, wenn du Affirmationen statt Zitaten willst.'),
         ('Welche App schickt mir jeden Tag ein Motivationszitat?',
          'Dailies, Motivation, Daily Quote und Motivational Quotes Daily schicken alle jeden Tag Motivationszitate. Dailies schickt sie jeden Tag zu einem anderen Moment innerhalb der Stunden, die du festlegst, aus den Themen, denen du folgst. Motivation schickt Erinnerungen über den Tag verteilt nach Kategorien, Daily Quote schickt ein Zitat des Tages, und Motivational Quotes Daily schickt Zitat-Erinnerungen nach einem Zeitplan, den du festlegst.'),
         ('Welche Apps für Motivationszitate sind kostenlos?',

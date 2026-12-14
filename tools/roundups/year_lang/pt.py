@@ -25,7 +25,7 @@ PAGE = dict(
       <section id="short">
         <h2>A resposta curta</h2>
         <ul>
-          <li><strong>Dailies</strong> se você quer frases que chegam num momento diferente a cada dia, dos temas específicos que você escolhe, num widget com efeitos discretos que se mexem, sem anúncios e sem login.</li>
+          <li><strong>Dailies</strong> se você quer frases que chegam num momento diferente a cada dia, dos temas que você escolhe, num widget com efeitos discretos que se mexem, sem anúncios e sem login.</li>
           <li><strong>Motivation</strong> se você quer o app de frases maior e mais consolidado, também no Apple Watch, com sequências de dias.</li>
           <li><strong>Daily Quote</strong> se você quer uma frase do dia toda manhã e nada para configurar.</li>
           <li><strong>Motivational Quotes Daily</strong> se você quer frases ao lado de discursos, sons para dormir, meditações e um registro de hábitos, tudo num app só.</li>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Um app de frases construído em torno de duas escolhas: quais frases chegam até você e como elas aparecem. Em vez de categorias amplas, você segue temas específicos, como <em>quando a preocupação não passa</em> ou <em>você pode ser iniciante</em>, e o seu feed é feito só deles. Você define quantas frases por dia e os horários em que elas podem chegar, e o app escolhe um momento diferente a cada dia, para que cada frase ainda chame a sua atenção. Entre as notificações, a frase do momento fica esperando num widget da Tela de Início e, no iPhone e no iPad, num widget da Tela Bloqueada, sobre uma fotografia e numa fonte que você escolheu, com efeitos discretos, se quiser, que se mexem. Não há anúncios em nenhum plano e não há conta.</p>
+        <p>Um app de frases construído em torno de duas escolhas: quais frases chegam até você e como elas aparecem. Você segue temas que você escolhe, como <em>quando a preocupação não passa</em> ou <em>você pode ser iniciante</em>, e o seu feed é feito só deles. Você define quantas frases por dia e os horários em que elas podem chegar, e o app escolhe um momento diferente a cada dia, para que cada frase ainda chame a sua atenção. Entre as notificações, a frase do momento fica esperando num widget da Tela de Início e, no iPhone e no iPad, num widget da Tela Bloqueada, sobre uma fotografia e numa fonte que você escolheu, com efeitos discretos, se quiser, que se mexem. Não há anúncios em nenhum plano e não há conta.</p>
         <p><strong>Melhor para:</strong> quem quer um app tranquilo que dê um pequeno empurrão de motivação sempre que pega o celular. E quando uma frase faz você pensar numa pessoa amiga ou em quem você ama, dá para mandar a frase num <a href="/pt/palavras-de-incentivo/">envelope</a>: a pessoa recebe um pequeno envelope que se abre na sua frase, sem precisar de app. A contrapartida: ele é novo e não tem app para Apple Watch.</p>
       </section>
 
@@ -111,7 +111,7 @@ PAGE = dict(
     faq_h2='Perguntas',
     faq=[
         ('Qual é o melhor app de frases motivacionais em 2026?',
-         'Depende do que você quer receber. O Dailies, se você quer frases num momento diferente a cada dia, dos temas específicos que você escolhe, num widget que você personaliza, sem anúncios. O Motivation é o maior e o mais bem avaliado, com mais de um milhão de avaliações, e funciona no Apple Watch. O Daily Quote fica numa frase toda manhã. O I am é o líder se você quer afirmações em vez de frases.'),
+         'Depende do que você quer receber. O Dailies, se você quer frases num momento diferente a cada dia, dos temas que você escolhe, num widget que você personaliza, sem anúncios. O Motivation é o maior e o mais bem avaliado, com mais de um milhão de avaliações, e funciona no Apple Watch. O Daily Quote fica numa frase toda manhã. O I am é o líder se você quer afirmações em vez de frases.'),
         ('Qual app me manda uma frase motivacional todo dia?',
          'Dailies, Motivation, Daily Quote e Motivational Quotes Daily enviam frases motivacionais todo dia. O Dailies envia as frases num momento diferente a cada dia dentro dos horários que você define, dos temas que você segue. O Motivation envia lembretes ao longo do dia por categoria, o Daily Quote envia uma frase do dia e o Motivational Quotes Daily envia lembretes de frases numa programação que você define.'),
         ('Quais apps de frases motivacionais são gratuitos?',
