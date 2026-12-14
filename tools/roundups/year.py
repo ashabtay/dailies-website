@@ -174,7 +174,7 @@ PAGES = {
 # The other languages, one module each in year_lang/, in the same shape.
 import importlib  # noqa: E402
 
-for _code in ("es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "sv", "ar", "es-es", "no"):
+for _code in ("es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "sv", "ar", "es-es", "no", "pl"):
     _page = dict(importlib.import_module("roundups.year_lang." + _code.replace("-", "_")).PAGE)
     _page.update(published=PUBLISHED, modified=MODIFIED)
     PAGES[_code] = _page

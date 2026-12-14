@@ -51,8 +51,10 @@ KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 # Spanish quotes the same Spanish columns as Mexico (the app has one Spanish
 # corpus), so lines/blog-es-es.json is the Spanish file under Spain's name.
 # Norwegian is the app's Bokmål, whose columns end in Nb; its pages are /no/.
+# Polish is Pl, on /pl/.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es", "no": "Nb"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es", "no": "Nb",
+       "pl": "Pl"}
 
 WALL_MAX = 140   # the maker's own-words limit (wallpaper.js)
 ENV_MAX = 200    # the envelope's (play.js, MAX_OWN)
@@ -72,6 +74,7 @@ LABELS = {
     "ar": ("تحويلها إلى خلفية", "إرسالها في ظرف"),
     "es-es": ("Hazla fondo de pantalla", "Envíala en un sobre"),
     "no": ("Gjør det til bakgrunnsbilde", "Send det i en konvolutt"),
+    "pl": ("Zrób z tego tapetę", "Wyślij w kopercie"),
 }
 
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py
@@ -104,10 +107,16 @@ def play_urls():
 
 
 def lookup(db):
-    """{lang: {text: (quoteId, source, author)}}"""
+    """{lang: {text: (quoteId, source, author)}}. A language whose columns
+    this quotes.db does not have yet (an app that has not shipped it) gets
+    no lines, so its pages stop the run but the other languages' do not."""
     out = {}
+    have = {r[1] for r in db.execute("pragma table_info(quotes)")}
     for l, s in COL.items():
         m = {}
+        if "text" + s not in have:
+            out[l] = m
+            continue
         q = (f"select q.quoteId, q.text{s}, q.sourceDbId, coalesce(a.name{s}, a.name) "
              f"from quotes q left join authors a using(authorId) where q.text{s} is not null") if s else (
              "select q.quoteId, q.text, q.sourceDbId, a.name "

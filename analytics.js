@@ -77,6 +77,10 @@
       // spelled out the way the /no/ slugs spell them (kjope, kjaere), and
       // a word is not split in two at them. The a-ring went with the accents.
       .replace(/\u00f8/g, 'o').replace(/\u00e6/g, 'ae')
+      // Polish l-stroke has no accent to take off either: it is spelled l,
+      // as the /pl/ slugs spell it (milosc). The ogonek and the kreska went
+      // with the accents.
+      .replace(/\u0142/g, 'l')
       // Kana, hanzi/kanji, Hangul and Arabic letters are kept: a /ja/,
       // /zh-hant/, /ko/ or /ar/ question has no Latin letters, and without
       // them every one of them would be `unnamed`. (Dutch and Swedish lose

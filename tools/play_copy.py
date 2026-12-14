@@ -14,7 +14,9 @@ system's own wording in each language.
 # Spain Spanish ("es-es") joins at the end of the file, built from the Mexican.
 # Norwegian ("no", the app's Bokmål) is written out beside the others; its
 # iOS labels are Apple's Norwegian (support.apple.com/no-no, iOS 27).
-LANGS = ["en", "es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "sv", "ar", "no"]
+# Polish ("pl") the same way: iOS labels from support.apple.com/pl-pl (iOS 27,
+# "ekran główny"); Android steps name no menu item until one is verified.
+LANGS = ["en", "es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "sv", "ar", "no", "pl"]
 
 # The two pages' URLs, and the wallpaper guide each language links to.
 WALL = {
@@ -31,6 +33,7 @@ WALL = {
     "sv": "/sv/motiverande-bakgrundsbilder/",
     "ar": "/ar/motivational-wallpapers/",
     "no": "/no/motiverende-bakgrunnsbilder/",
+    "pl": "/pl/tapety-motywacyjne/",
 }
 ENC = {
     "en": "/words-of-encouragement/",
@@ -46,6 +49,7 @@ ENC = {
     "sv": "/sv/uppmuntrande-ord/",
     "ar": "/ar/words-of-encouragement/",
     "no": "/no/oppmuntrende-ord/",
+    "pl": "/pl/slowa-otuchy/",
 }
 GUIDE = {
     "en": "/guides/quote-wallpaper-iphone/",
@@ -61,6 +65,7 @@ GUIDE = {
     "sv": "/sv/guider/bakgrundsbild-med-citat-iphone/",
     "ar": "/ar/guides/quote-wallpaper-iphone/",
     "no": "/no/guider/bakgrunnsbilde-med-sitat-iphone/",
+    "pl": "/pl/poradniki/tapeta-z-cytatem-iphone/",
 }
 
 MOODS = ["motivation", "confidence", "calm", "selflove", "fresh"]
@@ -813,6 +818,68 @@ WP = {
             "fileName": "dailies-bakgrunnsbilde",
         },
     },
+    "pl": {
+        "title": "Tapety motywacyjne z cytatami na ekran blokady | Dailies",
+        "desc": "Darmowe tapety motywacyjne z cytatem. Wybierz zdanie i tło, zapisz na telefonie i ustaw na ekranie blokady w minutę. Bez rejestracji.",
+        "og_title": "Tapety motywacyjne na ekran blokady",
+        "og_desc": "Wybierz zdanie, wybierz tło, zapisz. Za darmo, a słowa nie wchodzą pod zegar.",
+        "og_alt": "Trzy tapety na telefon, każda z krótkim motywującym zdaniem na zdjęciu krajobrazu",
+        "eyebrow": "Darmowe tapety",
+        "h1": "Tapety motywacyjne na ekran blokady",
+        "lede": "Wybierz zdanie, wybierz tło, zapisz. Słowa są pod zegarem, więc nic ich nie zasłania.",
+        "moods": {"motivation": "Motywacja", "confidence": "Pewność siebie", "calm": "Spokój", "selflove": "Miłość do siebie", "fresh": "Nowy początek"},
+        "mood_label": "Nastrój",
+        "bg_label": "Tło",
+        "prev": "Poprzednie zdanie", "next": "Następne zdanie", "another": "Inne zdanie",
+        "save": "Zapisz tę tapetę",
+        "note": "Za darmo, bez rejestracji. Obrazek powstaje na twoim urządzeniu.",
+        "alt": "Tapeta, {mood}: {text}",
+        "gallery_h2": "Gotowe tapety",
+        "gallery_p": "Stuknij w jedną, aby otworzyć ją powyżej, a potem zapisz ją w pełnym rozmiarze. Każde zdanie to jedno z tych, które Dailies pokazuje w aplikacji.",
+        "mood_h3": {"motivation": "Tapety z motywacją", "confidence": "Tapety o pewności siebie", "calm": "Tapety na spokój", "selflove": "Tapety o miłości do siebie", "fresh": "Tapety na nowy początek"},
+        "use": "Użyj tego zdania",
+        "how_h2": "Jak ustawić ją jako tapetę ekranu blokady",
+        "iphone_h3": "Na iPhonie",
+        "iphone": [
+            "Stuknij w <strong>Zapisz tę tapetę</strong>, a następnie w <strong>Zachowaj obrazek</strong>. Obrazek trafi do aplikacji Zdjęcia.",
+            "Otwórz <strong>Ustawienia &rarr; Tapeta</strong> i stuknij w <strong>Dodaj nową tapetę</strong>.",
+            "Stuknij w <strong>Zdjęcia</strong> i wybierz obrazek.",
+            "Stuknij w <strong>Dodaj</strong>, a następnie w <strong>Ustaw jako parę tapet</strong> albo w <strong>Dostosuj ekran główny</strong>, jeśli za aplikacjami wolisz coś spokojniejszego.",
+        ],
+        "android_h3": "Na Androidzie",
+        "android": [
+            "Stuknij w <strong>Zapisz tę tapetę</strong>. Obrazek trafi do pobranych plików.",
+            "Otwórz go w Zdjęciach Google albo w aplikacji z galerią.",
+            "Otwórz menu (trzy kropki) i wybierz ustawienie obrazka jako tapety.",
+            "Wybierz ekran blokady.",
+        ],
+        "how_more": "Pełny poradnik, ze wskazówkami, jak trzymać zegar z dala od słów i jak zmieniać kilka obrazków dzięki funkcji Mieszanie zdjęć: {guide}.",
+        "guide_text": "jak zrobić tapetę z cytatem na iPhonie",
+        "faq_h2": "Pytania",
+        "faq": [
+            ("Czy te tapety są darmowe?", "Tak. Zapisz ich tyle, ile chcesz. Każda ma mały znak mydailies.app przy dolnej krawędzi."),
+            ("Jaki mają rozmiar?", "1080 na 2340 pikseli, czyli wysoki kształt ekranu współczesnego telefonu. Telefon dopasowuje obrazek, a słowa nie wchodzą pod zegar."),
+            ("Czy zegar zasłoni cytat?", "Nie. Słowa są w dolnej połowie obrazka, pod zegarem i pod rzędem, w którym są widżety ekranu blokady. Jeśli zegar jest bardzo wysoki, zmniejsz go podczas dostosowywania ekranu blokady."),
+            ("Kto napisał te zdania?", "Większość powstała dla Dailies. Pozostałe są autorstwa pisarzy, których dzieła są w domenie publicznej, a ich nazwiska są pod zdaniem."),
+            ("Czy mogę wysłać tapetę komuś?", "Tak. Zapisz ją i wyślij obrazek albo zapieczętuj zdanie w kopercie na stronie {other}."),
+        ],
+        "other_text": "słowa otuchy",
+        "cross": "Znasz kogoś, komu przydałoby się takie zdanie? {other}.",
+        "cross_text": "Wyślij je w kopercie",
+        "strip_h2": "Nowe zdanie każdego dnia, bez zmieniania tapety",
+        "strip_p": "Tapeta mówi to samo każdego dnia. Dailies codziennie daje ci nowe zdanie na ekranie blokady, dobrane do tego, co jest dla ciebie ważne.",
+        "js": {
+            "savedTitle": "Zapisane. Teraz ją ustaw.",
+            "savedDesk": "Jest w pobranych plikach. Wyślij ją na telefon przez AirDrop, w wiadomości albo e-mailem do siebie, a potem wykonaj kroki dla swojego telefonu.",
+            "saving": "Tworzymy twoją tapetę",
+            "failed": "Nie udało się. Dotknij i przytrzymaj obrazek, aby go zapisać.",
+            "iphone": "Na iPhonie", "android": "Na Androidzie",
+            "bridgeTitle": "Jutro inne zdanie",
+            "bridgeBody": "Dailies codziennie daje ci nowe na ekranie blokady, dobrane do tego, co jest dla ciebie ważne.",
+            "close": "Zamknij",
+            "fileName": "dailies-tapeta",
+        },
+    },
     "ar": {
         "title": "خلفيات تحفيزية باقتباسات لشاشة القفل | Dailies",
         "desc": "خلفيات شاشة تحفيزية مجانية عليها اقتباس. يكفي اختيار سطر وخلفية، وحفظها على الهاتف، ثم تعيينها لشاشة القفل في دقيقة. دون تسجيل.",
@@ -1480,6 +1547,56 @@ EN = {
         "strip_h2": "En linje som denne, hver morgen",
         "strip_p": "Dailies legger en ny på låst skjerm hver dag, valgt etter det som betyr noe for deg.",
     },
+    "pl": {
+        "title": "Słowa otuchy do wysłania bliskiej osobie | Dailies",
+        "desc": "Słowa otuchy na trudny dzień, ważny dzień albo nowy początek. Wybierz zdanie, wpisz imię i wyślij je w małej kopercie, która otwiera się w przeglądarce. Za darmo.",
+        "og_title": "Słowa otuchy zapieczętowane w kopercie",
+        "og_desc": "Wybierz zdanie, wpisz imię, zapieczętuj. Otwiera się w przeglądarce, aplikacja nie jest potrzebna.",
+        "og_alt": "Zapieczętowana koperta obok słów: słowa otuchy",
+        "eyebrow": "Wyślij trochę otuchy",
+        "h1": "Słowa otuchy do wysłania bliskiej osobie",
+        "lede": "Wybierz zdanie, wpisz imię i zapieczętuj. Dociera koperta, która otwiera się na twoim zdaniu. Aplikacja nie jest potrzebna.",
+        "occ": {"hard": "Trudny dzień", "big": "Ważny dzień", "fresh": "Nowy początek", "friend": "Bez okazji", "named": "Z imieniem"},
+        "occ_label": "Okazja",
+        "their": "Dla (imię)", "yours": "Od (twoje imię, opcjonalnie)",
+        "need": "Do tego zdania wpisz imię",
+        "prev": "Poprzednie zdanie", "next": "Następne zdanie",
+        "h2": {
+            "hard": "Słowa otuchy na trudny dzień",
+            "big": "Słowa otuchy przed ważnym dniem",
+            "fresh": "Słowa otuchy na nowy początek",
+            "friend": "Słowa otuchy dla bliskiej osoby, bez okazji",
+            "named": "Słowa otuchy z imieniem w środku",
+        },
+        "intro": {
+            "hard": "Na tydzień, który nie odpuszcza, albo dzień, który nie poszedł po myśli.",
+            "big": "Na egzamin, rozmowę o pracę, pierwszy dzień albo rozmowę, która od dni nie daje spokoju.",
+            "fresh": "Na nową pracę, nowe miasto albo nowy początek, gdy coś się skończyło.",
+            "friend": "Okazja nie jest potrzebna. Te zdania mówią to, czego rzadko mówi się na głos.",
+            "named": "Imię trafia do samego zdania.",
+        },
+        "name_ph": "imię",
+        "send": "Wyślij to zdanie",
+        "how_h2": "Jak działa koperta",
+        "how": [
+            "Wybierz zdanie i wpisz imię. Twoje imię jest opcjonalne.",
+            "Przytrzymaj wosk, aby zapieczętować kopertę, a potem wyślij link w wiadomości, przez WhatsApp albo e-mailem.",
+            "Osoba, która ją dostanie, stuka w kopertę, żeby ją otworzyć, i może odesłać własną.",
+        ],
+        "how_p": "Imiona i zdanie są zapisane w samym linku. Nic nie jest przechowywane i nikt nie potrzebuje konta.",
+        "faq_h2": "Pytania",
+        "faq": [
+            ("Czy to jest darmowe?", "Tak, dla ciebie i dla osoby, która dostanie kopertę."),
+            ("Czy do otwarcia potrzebna jest aplikacja?", "Nie. Koperta otwiera się w każdej przeglądarce, na telefonie albo na komputerze."),
+            ("Czy przechowujecie imiona?", "Nie. Imiona i zdanie są w linku, w tej jego części, której przeglądarka nigdy nie wysyła do serwera. Nigdy ich nie widzimy i nic nie jest przechowywane."),
+            ("Czy mogę wysłać ją SMS-em albo przez WhatsApp?", "Tak. Po zapieczętowaniu możesz udostępnić ją do dowolnej aplikacji w telefonie, skopiować link albo wysłać go przez WhatsApp lub e-mailem."),
+            ("Czy mogę napisać własną wiadomość?", "Nie w kopercie. Wybierz pasujące zdanie, a resztę napisz w wiadomości, z którą wysyłasz link."),
+        ],
+        "cross": "Wolisz zachować jedno dla siebie? {other}.",
+        "cross_text": "Zrób z niego tapetę",
+        "strip_h2": "Takie zdanie każdego ranka",
+        "strip_p": "Dailies codziennie daje ci nowe na ekranie blokady, dobrane do tego, co jest dla ciebie ważne.",
+    },
     "ar": {
         "title": "كلمات تشجيع تُرسَل إلى شخص عزيز | Dailies",
         "desc": "كلمات تشجيع ليوم صعب، أو يوم كبير، أو بداية جديدة. يكفي اختيار سطر وإضافة الاسم، ثم إرساله في ظرف صغير يُفتح في المتصفح. مجانًا.",
@@ -1551,6 +1668,7 @@ _WP_ADD = {
     "nl": dict(prev_t="Terug", next_t="Volgende zin", own="Je eigen woorden", own_label="Je woorden", own_ph="Typ een eigen zin"),
     "sv": dict(prev_t="Tillbaka", next_t="Nästa rad", own="Egna ord", own_label="Dina ord", own_ph="Skriv en egen rad"),
     "no": dict(prev_t="Tilbake", next_t="Neste linje", own="Egne ord", own_label="Dine ord", own_ph="Skriv en egen linje"),
+    "pl": dict(prev_t="Wstecz", next_t="Następne zdanie", own="Własne słowa", own_label="Twoje słowa", own_ph="Wpisz własne zdanie"),
     "ar": dict(prev_t="رجوع", next_t="السطر التالي", own="كلماتك", own_label="كلماتك", own_ph="سطر من كلماتك"),
 }
 _WP_JS = {
@@ -1566,6 +1684,7 @@ _WP_JS = {
     "nl": dict(holdTitle="Houd je vinger erop om te bewaren", hold="Houd je vinger op de afbeelding en tik dan op Bewaar in Foto's. Hij komt in je fotobibliotheek terecht.", ownEmpty="Jouw woorden hier"),
     "sv": dict(holdTitle="Håll fingret på bilden för att spara", hold="Håll fingret på bilden och tryck sedan på Spara i Bilder. Den hamnar i ditt bildbibliotek.", ownEmpty="Dina ord här"),
     "no": dict(holdTitle="Trykk og hold på bildet for å lagre", hold="Trykk og hold på bildet, og trykk deretter på Lagre i Bilder. Det havner i bildebiblioteket ditt.", ownEmpty="Dine ord her"),
+    "pl": dict(holdTitle="Dotknij i przytrzymaj, aby zapisać", hold="Dotknij i przytrzymaj obrazek, a potem wybierz zapisanie go w Zdjęciach. Trafi do twojej biblioteki zdjęć.", ownEmpty="Tu twoje słowa"),
     "ar": dict(holdTitle="لمسة مطوّلة للحفظ", hold="لمس الصورة مطولًا، ثم الضغط على «حفظ في الصور». تُحفظ في مكتبة الصور.", ownEmpty="كلماتك هنا"),
 }
 _EN_ADD = {
@@ -1593,6 +1712,8 @@ _EN_ADD = {
                steps=["Välj en rad eller skriv själv", "Skriv namnet", "Skicka"]),
     "no": dict(own="Skriv selv", own_label="Din linje", own_ph="Skriv dine egne ord", prev_t="Tilbake", next_t="Neste linje",
                steps=["Velg en linje eller skriv selv", "Skriv navnet", "Send"]),
+    "pl": dict(own="Napisz własne", own_label="Twoje zdanie", own_ph="Napisz własne zdanie", prev_t="Wstecz", next_t="Następne zdanie",
+               steps=["Wybierz zdanie albo napisz własne", "Wpisz imię", "Wyślij"]),
     "ar": dict(own="كتابة كلماتك", own_label="سطرك", own_ph="كلماتك هنا", prev_t="رجوع", next_t="السطر التالي",
                steps=["اختيار سطر، أو كتابة كلماتك", "إضافة الاسم", "الإرسال"]),
 }
@@ -1623,6 +1744,8 @@ _FAQ = {
            ("Kan jag skriva ett eget meddelande?", "Ja. Välj Skriv själv och skriv det. Det hamnar i kuvertet precis som du skrev det.")],
     "no": [("Kan jeg sende den på SMS eller WhatsApp?", "Ja. Når du har forseglet den, sender du den som en melding, på WhatsApp eller på e-post, eller med delingsknappen på mobilen."),
            ("Kan jeg skrive en egen melding?", "Ja. Velg Skriv selv og skriv den. Den havner i konvolutten akkurat slik du skrev den.")],
+    "pl": [("Czy mogę wysłać ją SMS-em albo przez WhatsApp?", "Tak. Po zapieczętowaniu wyślij ją w wiadomości, przez WhatsApp albo e-mailem, albo przyciskiem udostępniania w telefonie."),
+           ("Czy mogę napisać własną wiadomość?", "Tak. Wybierz Napisz własne i wpisz ją. Trafi do koperty dokładnie w takim brzmieniu, w jakim ją wpisano.")],
     "ar": [("هل يمكن إرساله في رسالة أو عبر WhatsApp؟", "نعم. بعد الختم يمكن إرساله في رسالة، أو عبر WhatsApp، أو بالبريد الإلكتروني، أو بزر المشاركة في الهاتف."),
            ("هل يمكن كتابة رسالة خاصة؟", "نعم. باختيار «كتابة كلماتك» وكتابتها. تدخل الظرف تمامًا كما كتبتها.")],
 }
@@ -1647,7 +1770,8 @@ EN["en"]["h2"]["big"] = "Encouraging words before a big day"
 # wallpaper" (the searches are "quote wallpaper" and "motivational
 # wallpaper"). And the words for the press-and-hold hint on an iPhone.
 _STEP3 = {"en": "Send it", "es": "Mándalo", "pt": "Mande", "fr": "Envoie-la", "de": "Schick ihn los", "ja": "送る",
-          "it": "Inviala", "ko": "보내기", "zh-hant": "寄出", "nl": "Stuur hem", "sv": "Skicka", "ar": "الإرسال", "no": "Send"}
+          "it": "Inviala", "ko": "보내기", "zh-hant": "寄出", "nl": "Stuur hem", "sv": "Skicka", "ar": "الإرسال", "no": "Send",
+          "pl": "Wyślij"}
 _WP_H1 = {
     "en": "Motivational quote wallpaper for your Lock Screen",
     "es": "Fondos de pantalla con frases motivadoras para tu pantalla de bloqueo",
@@ -1661,6 +1785,7 @@ _WP_H1 = {
     "nl": "Achtergrond met motiverende quotes voor je toegangsscherm",
     "sv": "Bakgrundsbild med motiverande citat för din låsskärm",
     "no": "Bakgrunnsbilde med motiverende sitater til låst skjerm",
+    "pl": "Tapeta z cytatami motywacyjnymi na ekran blokady",
     "ar": "خلفيات باقتباسات تحفيزية لشاشة القفل",
 }
 _WP_TITLE = {
@@ -1676,13 +1801,17 @@ _WP_TITLE = {
     "nl": "Achtergronden met motiverende quotes, gratis | Dailies",
     "sv": "Bakgrundsbilder med motiverande citat, gratis | Dailies",
     "no": "Bakgrunnsbilder med motiverende sitater, gratis | Dailies",
+    "pl": "Tapety z cytatami motywacyjnymi, za darmo | Dailies",
     "ar": "خلفيات باقتباسات تحفيزية، مجانًا | Dailies",
 }
 _HOLD_MENU = {"en": "Save to Photos", "es": "Guardar en Fotos", "pt": "Salvar em Fotos",
               "fr": "Enregistrer dans Photos", "de": "In Fotos sichern", "ja": "写真に保存",
               "it": "Salva in Foto", "ko": "사진에 저장", "zh-hant": "儲存到照片",
               "nl": "Bewaar in Foto's", "sv": "Spara i Bilder", "ar": "حفظ في الصور",
-              "no": "Lagre i Bilder"}
+              "no": "Lagre i Bilder",
+              # Polish: Apple's own string for Safari's press-and-hold item
+              # (WebCore Localizable.strings, "Save to Photos", iOS 27.1).
+              "pl": "Zachowaj w Zdjęciach"}
 for _l in LANGS:
     EN[_l]["steps"][2] = _STEP3[_l]
     WP[_l]["h1"] = _WP_H1[_l]
@@ -1704,7 +1833,7 @@ RELATED = {"en": "More free things to make and send", "es": "Más para crear y e
            "fr": "D’autres choses à créer et à envoyer", "de": "Mehr zum Gestalten und Verschicken", "ja": "ほかにもこんな使い方",
            "it": "Altro da creare e inviare", "ko": "더 만들고 보낼 수 있는 것들", "zh-hant": "還可以製作和寄出這些",
            "nl": "Meer om te maken en te versturen", "sv": "Mer att skapa och skicka", "ar": "المزيد مما يمكن صنعه وإرساله",
-           "no": "Mer å lage og sende"}
+           "no": "Mer å lage og sende", "pl": "Więcej do stworzenia i wysłania"}
 
 def _wp(lang, **kw):
     d = dict(WP[lang])
@@ -1721,30 +1850,30 @@ INSP_URL = {"en": "/inspirational-quotes-lock-screen/", "es": "/es/frases-inspir
             "de": "/de/inspirierende-zitate-sperrbildschirm/", "ja": "/ja/inspirational-quotes-lock-screen/",
             "it": "/it/frasi-ispiranti-schermata-di-blocco/", "ko": "/ko/inspirational-quotes-lock-screen/", "zh-hant": "/zh-hant/inspirational-quotes-lock-screen/",
             "nl": "/nl/inspirerende-quotes-vergrendelscherm/", "sv": "/sv/inspirerande-citat-laskarm/", "ar": "/ar/inspirational-quotes-lock-screen/",
-            "no": "/no/inspirerende-sitater-laseskjerm/"}
+            "no": "/no/inspirerende-sitater-laseskjerm/", "pl": "/pl/inspirujace-cytaty-ekran-blokady/"}
 POS_URL = {"en": "/positive-quotes-lock-screen/", "es": "/es/frases-positivas-pantalla-de-bloqueo/",
            "pt": "/pt/frases-positivas-tela-bloqueada/", "fr": "/fr/citations-positives-ecran-verrouille/",
            "de": "/de/positive-sprueche-sperrbildschirm/", "ja": "/ja/positive-quotes-lock-screen/",
             "it": "/it/frasi-positive-schermata-di-blocco/", "ko": "/ko/positive-quotes-lock-screen/", "zh-hant": "/zh-hant/positive-quotes-lock-screen/",
             "nl": "/nl/positieve-quotes-vergrendelscherm/", "sv": "/sv/positiva-citat-laskarm/", "ar": "/ar/positive-quotes-lock-screen/",
-            "no": "/no/positive-sitater-laseskjerm/"}
+            "no": "/no/positive-sitater-laseskjerm/", "pl": "/pl/pozytywne-cytaty-ekran-blokady/"}
 FRIEND_URL = {"en": "/motivational-quotes-for-a-friend/", "es": "/es/frases-motivadoras-para-enviar/",
               "pt": "/pt/frases-motivacionais-para-enviar/", "fr": "/fr/citations-motivantes-a-envoyer/",
               "de": "/de/motivierende-sprueche-zum-verschicken/", "ja": "/ja/motivational-quotes-for-a-friend/",
             "it": "/it/frasi-motivazionali-da-inviare/", "ko": "/ko/motivational-quotes-for-a-friend/", "zh-hant": "/zh-hant/motivational-quotes-for-a-friend/",
             "nl": "/nl/motiverende-quotes-om-te-sturen/", "sv": "/sv/motiverande-citat-att-skicka/", "ar": "/ar/motivational-quotes-for-a-friend/",
-            "no": "/no/motiverende-sitater-a-sende/"}
+            "no": "/no/motiverende-sitater-a-sende/", "pl": "/pl/cytaty-motywacyjne-do-wyslania/"}
 LOVE_URL = {"en": "/love-quotes-for-your-partner/", "es": "/es/frases-de-amor-para-tu-pareja/",
             "pt": "/pt/frases-de-amor-para-enviar/", "fr": "/fr/citations-d-amour-a-envoyer/",
             "de": "/de/liebesspruche-zum-verschicken/", "ja": "/ja/love-quotes-for-your-partner/",
             "it": "/it/frasi-d-amore-da-dedicare/", "ko": "/ko/love-quotes-for-your-partner/", "zh-hant": "/zh-hant/love-quotes-for-your-partner/",
             "nl": "/nl/liefdesquotes-voor-je-partner/", "sv": "/sv/karlekscitat-till-din-partner/", "ar": "/ar/love-quotes-for-your-partner/",
-            "no": "/no/kjaerlighetssitater-til-kjaeresten/"}
+            "no": "/no/kjaerlighetssitater-til-kjaeresten/", "pl": "/pl/cytaty-o-milosci-dla-ukochanej-osoby/"}
 MORNING_URL = {"en": "/good-morning-quotes/", "es": "/es/frases-de-buenos-dias/", "pt": "/pt/frases-de-bom-dia/",
                "fr": "/fr/messages-de-bonjour/", "de": "/de/guten-morgen-sprueche/", "ja": "/ja/good-morning-quotes/",
             "it": "/it/frasi-del-buongiorno/", "ko": "/ko/good-morning-quotes/", "zh-hant": "/zh-hant/good-morning-quotes/",
             "nl": "/nl/goedemorgen-spreuken/", "sv": "/sv/god-morgon-halsningar/", "ar": "/ar/good-morning-quotes/",
-            "no": "/no/god-morgen-hilsener/"}
+            "no": "/no/god-morgen-hilsener/", "pl": "/pl/cytaty-na-dzien-dobry/"}
 
 INSP = {
     "en": _wp("en", title="Inspirational quotes for your Lock Screen, free wallpapers | Dailies",
@@ -1864,6 +1993,16 @@ INSP = {
               mood_h3={"hope": "Inspirerende sitater om håp", "courage": "Inspirerende sitater om mot",
                        "wonder": "Inspirerende sitater om undring", "purpose": "Inspirerende sitater om mening i livet"},
               gallery_h2="Bakgrunnsbilder med inspirerende sitater", gallery_p="Trykk på et for å åpne det her oppe, og lagre det deretter i full størrelse."),
+    "pl": _wp("pl", title="Inspirujące cytaty na ekran blokady, darmowe tapety | Dailies",
+              desc="Darmowe tapety z inspirującymi cytatami na telefon. Wybierz zdanie o nadziei, odwadze, zachwycie albo sensie, wybierz tło i ustaw je na ekranie blokady.",
+              og_title="Inspirujące cytaty na ekran blokady", og_desc="Wybierz zdanie, wybierz tło, zapisz. Za darmo.",
+              og_alt="Trzy tapety na telefon z inspirującymi cytatami na zdjęciach krajobrazów",
+              h1="Inspirujące cytaty na ekran blokady",
+              lede="Wybierz inspirujący cytat i tło, zapisz i ustaw. Słowa są pod zegarem.",
+              moods={"hope": "Nadzieja", "courage": "Odwaga", "wonder": "Zachwyt", "purpose": "Sens"},
+              mood_h3={"hope": "Inspirujące cytaty o nadziei", "courage": "Inspirujące cytaty o odwadze",
+                       "wonder": "Inspirujące cytaty o zachwycie", "purpose": "Inspirujące cytaty o sensie życia"},
+              gallery_h2="Tapety z inspirującymi cytatami", gallery_p="Stuknij w jedną, aby otworzyć ją powyżej, a potem zapisz ją w pełnym rozmiarze."),
     "ar": _wp("ar", title="اقتباسات ملهمة لشاشة القفل، خلفيات مجانية | Dailies",
               desc="خلفيات مجانية باقتباسات ملهمة للهاتف. يكفي اختيار سطر عن الأمل أو الشجاعة أو الدهشة أو المعنى، واختيار خلفية، ثم تعيينها لشاشة القفل.",
               og_title="اقتباسات ملهمة لشاشة القفل", og_desc="اختيار سطر، ثم خلفية، ثم الحفظ. مجانًا.",
@@ -1994,6 +2133,16 @@ POS = {
               mood_h3={"gooddays": "Positive sitater for en god dag", "joy": "Positive sitater om glede",
                        "believe": "Positive sitater om å tro på deg selv", "people": "Positive sitater om menneskene rundt deg"},
               gallery_h2="Bakgrunnsbilder med korte positive sitater", gallery_p="Trykk på et for å åpne det her oppe, og lagre det deretter i full størrelse."),
+    "pl": _wp("pl", title="Pozytywne cytaty na ekran blokady, darmowe tapety | Dailies",
+              desc="Darmowe tapety z pozytywnymi cytatami na telefon: krótkie, ciepłe zdania o dobrych dniach, radości i wierze w siebie. Wybierz jedno, wybierz tło i ustaw.",
+              og_title="Pozytywne cytaty na ekran blokady", og_desc="Krótkie pozytywne cytaty na wybranym tle. Za darmo.",
+              og_alt="Trzy tapety na telefon z krótkimi pozytywnymi cytatami na zdjęciach krajobrazów",
+              h1="Pozytywne cytaty na ekran blokady",
+              lede="Krótkie pozytywne cytaty na wybranym tle. Zapisz, ustaw, a słowa będą pod zegarem.",
+              moods={"gooddays": "Dobre dni", "joy": "Radość", "believe": "Uwierz w siebie", "people": "Twoi bliscy"},
+              mood_h3={"gooddays": "Pozytywne cytaty na dobry dzień", "joy": "Pozytywne cytaty o radości",
+                       "believe": "Pozytywne cytaty o wierze w siebie", "people": "Pozytywne cytaty o ludziach wokół ciebie"},
+              gallery_h2="Tapety z krótkimi pozytywnymi cytatami", gallery_p="Stuknij w jedną, aby otworzyć ją powyżej, a potem zapisz ją w pełnym rozmiarze."),
     "ar": _wp("ar", title="اقتباسات إيجابية لشاشة القفل، خلفيات مجانية | Dailies",
               desc="خلفيات مجانية باقتباسات إيجابية للهاتف: أسطر قصيرة دافئة عن الأيام الجميلة، والفرح، والإيمان بالنفس. يكفي اختيار سطر وخلفية، ثم التعيين.",
               og_title="اقتباسات إيجابية لشاشة القفل", og_desc="اقتباسات إيجابية قصيرة على خلفية من اختيارك. مجانًا.",
@@ -2139,6 +2288,17 @@ FRIEND = {
               intro={"keepgoing": "Til vennen midt i noe langt.", "believe": "Til vennen som tviler på det alle andre ser.",
                      "goforit": "For en ny jobb, en stor flytting, et første forsøk.", "proud": "Til vennen som aldri får høre det ofte nok."},
               more="Flere motiverende sitater å sende"),
+    "pl": _en("pl", title="Cytaty motywacyjne do wysłania bliskiej osobie | Dailies",
+              desc="Cytaty motywacyjne dla kogoś, komu przyda się wsparcie: nie poddawaj się, uwierz w siebie, do dzieła. Wybierz jeden albo napisz własny, wpisz imię i wyślij. Za darmo.",
+              og_title="Cytaty motywacyjne do wysłania", og_desc="Wybierz zdanie, wpisz imię, wyślij. Otwiera się w przeglądarce.",
+              og_alt="Zapieczętowana koperta obok słów: cytaty motywacyjne do wysłania",
+              eyebrow="Wyślij trochę motywacji", h1="Cytaty motywacyjne do wysłania bliskiej osobie",
+              occ={"keepgoing": "Nie poddawaj się", "believe": "Uwierz w siebie", "goforit": "Do dzieła", "proud": "Powód do dumy"},
+              h2={"keepgoing": "Cytaty motywacyjne, by bliska osoba szła dalej", "believe": "Cytaty motywacyjne, które pomogą bliskiej osobie uwierzyć w siebie",
+                  "goforit": "Cytaty motywacyjne dla osoby, która sięga po coś wielkiego", "proud": "Cytaty, by powiedzieć bliskiej osobie, że jest powodem do dumy"},
+              intro={"keepgoing": "Dla osoby, która jest w połowie długiej drogi.", "believe": "Dla osoby, która wątpi w to, co widzą wszyscy inni.",
+                     "goforit": "Na nową pracę, wielką przeprowadzkę, pierwszą próbę.", "proud": "Dla osoby, która słyszy to zbyt rzadko."},
+              more="Więcej cytatów motywacyjnych do wysłania"),
     "ar": _en("ar", title="اقتباسات تحفيزية تُرسَل إلى شخص عزيز | Dailies",
               desc="اقتباسات تحفيزية لمن يحتاج إلى دفعة: الاستمرار، والإيمان بالنفس، والإقدام. يكفي اختيار سطر أو كتابة كلماتك، وإضافة الاسم، ثم الإرسال. مجانًا.",
               og_title="اقتباسات تحفيزية تُرسَل إلى شخص عزيز", og_desc="اختيار سطر، وإضافة الاسم، ثم الإرسال. يُفتح في المتصفح.",
@@ -2282,6 +2442,17 @@ LOVE = {
               intro={"iloveyou": "Helt uten grunn, som er den beste grunnen.", "missing": "For netter fra hverandre, lange reiser og enda lengre uker.",
                      "thanks": "For alt kjæresten din gjør som ingen andre ser.", "always": "For hele veien sammen."},
               more="Flere kjærlighetssitater å sende"),
+    "pl": _en("pl", title="Cytaty o miłości do wysłania ukochanej osobie | Dailies",
+              desc="Cytaty o miłości dla ukochanej osoby: kocham cię, tęsknię, dziękuję, na zawsze. Wybierz jeden albo napisz własny, wpisz imię i wyślij w małej kopercie. Za darmo.",
+              og_title="Cytaty o miłości dla ukochanej osoby", og_desc="Wybierz zdanie, wpisz imię, wyślij. Otwiera się w przeglądarce.",
+              og_alt="Zapieczętowana koperta obok słów: cytaty o miłości dla ukochanej osoby",
+              eyebrow="Wyślij trochę miłości", h1="Cytaty o miłości do wysłania ukochanej osobie",
+              occ={"iloveyou": "Kocham cię", "missing": "Tęsknię", "thanks": "Dziękuję", "always": "Na zawsze"},
+              h2={"iloveyou": "Cytaty o miłości, by powiedzieć kocham cię", "missing": "Cytaty o miłości na czas tęsknoty",
+                  "thanks": "Cytaty o miłości, by podziękować", "always": "Cytaty o miłości, która trwa"},
+              intro={"iloveyou": "Bez żadnego powodu, a to najlepszy powód.", "missing": "Na noce osobno, długie wyjazdy i jeszcze dłuższe tygodnie.",
+                     "thanks": "Za wszystko, co ukochana osoba robi, a czego nikt inny nie widzi.", "always": "Na całą wspólną drogę."},
+              more="Więcej cytatów o miłości do wysłania"),
     "ar": _en("ar", title="اقتباسات حب تُرسَل إلى نصفك الآخر | Dailies",
               desc="اقتباسات حب تُرسَل إلى نصفك الآخر: أحبك، اشتقت إليك، شكرًا، إلى الأبد. يكفي اختيار سطر أو كتابة كلماتك، وإضافة الاسم، ثم الإرسال في ظرف صغير. مجانًا.",
               og_title="اقتباسات حب تُرسَل إلى نصفك الآخر", og_desc="اختيار سطر، وإضافة الاسم، ثم الإرسال. يُفتح في المتصفح.",
@@ -2428,6 +2599,17 @@ MORNING = {
               intro={"goodmorning": "Så det blir dagens første fine linje å lese.", "bigday": "For morgenen før en eksamen, et jobbintervju eller en lang vakt.",
                      "gentle": "For morgener som kommer sakte i gang.", "newday": "For mandager, første dager og nye sjanser."},
               more="Flere god morgen-hilsener"),
+    "pl": _en("pl", title="Cytaty na dzień dobry do wysłania bliskiej osobie | Dailies",
+              desc="Cytaty na dzień dobry i motywujące poranne wiadomości do wysłania: dobry start, ważny dzień, spokojny poranek, nowy dzień. Wybierz jeden, wpisz imię i wyślij. Za darmo.",
+              og_title="Cytaty na dzień dobry do wysłania", og_desc="Wybierz zdanie, wpisz imię, wyślij. Otwiera się w przeglądarce.",
+              og_alt="Zapieczętowana koperta obok słów: cytaty na dzień dobry do wysłania",
+              eyebrow="Umil komuś poranek", h1="Cytaty na dzień dobry do wysłania",
+              occ={"goodmorning": "Dzień dobry", "bigday": "Ważny dzień", "gentle": "Spokojny poranek", "newday": "Nowy dzień"},
+              h2={"goodmorning": "Cytaty na dzień dobry, które rozjaśnią dzień", "bigday": "Motywujące cytaty na dzień dobry przed ważnym dniem",
+                  "gentle": "Spokojne wiadomości na dzień dobry", "newday": "Cytaty na dzień dobry na nowy początek"},
+              intro={"goodmorning": "Żeby to była pierwsza miła rzecz, którą ta osoba dziś przeczyta.", "bigday": "Na poranek przed egzaminem, rozmową o pracę albo długą zmianą.",
+                     "gentle": "Na poranki, które zaczynają się powoli.", "newday": "Na poniedziałki, pierwsze dni i drugie szanse."},
+              more="Więcej cytatów na dzień dobry"),
     "ar": _en("ar", title="عبارات صباح الخير تُرسَل إلى شخص عزيز | Dailies",
               desc="عبارات صباح الخير ورسائل صباحية محفزة للإرسال: بداية مشرقة، أو يوم كبير، أو صباح هادئ، أو يوم جديد. يكفي اختيار سطر وإضافة الاسم ثم الإرسال. مجانًا.",
               og_title="عبارات صباح الخير للإرسال", og_desc="اختيار سطر، وإضافة الاسم، ثم الإرسال. يُفتح في المتصفح.",
@@ -2445,7 +2627,7 @@ for _l in LANGS:
                       "fr": "D’autres mots d’encouragement", "de": "Mehr aufmunternde Worte", "ja": "ほかの励ましの言葉",
                       "it": "Altre parole di incoraggiamento", "ko": "격려의 말 더 보기", "zh-hant": "更多鼓勵的話",
                       "nl": "Meer bemoedigende woorden", "sv": "Fler uppmuntrande ord", "ar": "المزيد من كلمات التشجيع",
-                      "no": "Flere oppmuntrende ord"}[_l]
+                      "no": "Flere oppmuntrende ord", "pl": "Więcej słów otuchy"}[_l]
 
 
 # =========================================================== Spain Spanish
