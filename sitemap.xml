@@ -762,7 +762,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -1238,7 +1238,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/compare/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -1258,7 +1258,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/compare/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -1278,7 +1278,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/compare/best-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -1317,8 +1317,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/compare/best-motivational-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/compare/motivation-app-alternatives/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/compare/best-daily-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -1349,7 +1389,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/compare/best-affirmation-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -2158,7 +2198,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -2625,7 +2665,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/comparar/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -2645,7 +2685,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/comparar/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -2665,7 +2705,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -2704,8 +2744,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/es/comparar/mejores-apps-de-motivacion/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -2736,7 +2816,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -3529,7 +3609,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -3993,7 +4073,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/comparar/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -4013,7 +4093,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/comparar/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -4033,7 +4113,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -4072,8 +4152,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/pt/comparar/melhores-apps-motivacionais/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -4104,7 +4224,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -4897,7 +5017,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -5357,7 +5477,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/comparer/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -5377,7 +5497,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/comparer/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -5397,7 +5517,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/fr/comparer/meilleures-applis-de-citations-motivantes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -5436,8 +5556,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/fr/comparer/meilleures-applis-de-citations-motivantes-quotidiennes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -6237,7 +6397,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -6697,7 +6857,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/vergleich/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -6717,7 +6877,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/vergleich/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -6737,7 +6897,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/vergleich/beste-apps-fuer-motivationszitate/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -6776,8 +6936,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/de/vergleich/beste-motivations-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/de/vergleich/motivation-app-alternativen/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -6808,7 +7008,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/de/vergleich/beste-affirmations-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -7601,7 +7801,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ja/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -8061,7 +8261,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ja/compare/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -8081,7 +8281,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ja/compare/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -8101,7 +8301,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ja/compare/best-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -8140,8 +8340,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/ja/compare/best-motivational-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ja/compare/motivation-app-alternatives/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/ja/compare/best-daily-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -8161,7 +8401,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ja/compare/best-affirmation-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -8954,7 +9194,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -9414,7 +9654,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/confronto/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -9434,7 +9674,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/confronto/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -9454,7 +9694,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/confronto/migliori-app-di-frasi-motivazionali/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -9493,8 +9733,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/it/confronto/migliori-app-motivazionali/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/it/confronto/alternative-app-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/it/confronto/migliori-app-di-frasi-motivazionali-quotidiane/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -9525,7 +9805,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/it/confronto/migliori-app-di-affermazioni/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -10318,7 +10598,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -10778,7 +11058,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/compare/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -10798,7 +11078,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/compare/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -10818,7 +11098,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ko/compare/best-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -10857,8 +11137,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/ko/compare/best-motivational-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ko/compare/motivation-app-alternatives/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/ko/compare/best-daily-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -11658,7 +11978,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -12118,7 +12438,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/compare/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -12138,7 +12458,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/compare/dailies-vs-motivation/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -12158,7 +12478,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/compare/best-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -12197,8 +12517,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/zh-hant/compare/best-motivational-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/zh-hant/compare/motivation-app-alternatives/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/zh-hant/compare/best-daily-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -12218,7 +12578,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/zh-hant/compare/best-affirmation-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -13011,7 +13371,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -13471,7 +13831,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/vergelijken/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -13491,7 +13851,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/vergelijken/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -13511,7 +13871,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/nl/vergelijken/beste-apps-met-motiverende-quotes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -13550,8 +13910,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/nl/vergelijken/beste-motivatie-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -14351,7 +14751,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -14811,7 +15211,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/jamfor/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -14831,7 +15231,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/jamfor/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -14851,7 +15251,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/sv/jamfor/basta-apparna-for-motiverande-citat/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -14890,8 +15290,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/sv/jamfor/basta-motivationsapparna/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -15691,7 +16131,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -16151,7 +16591,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/compare/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -16171,7 +16611,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/compare/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -16191,7 +16631,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/ar/compare/best-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -16230,8 +16670,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/ar/compare/best-motivational-apps/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/ar/compare/motivation-app-alternatives/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/ar/compare/best-daily-motivational-quote-apps/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -17031,7 +17511,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es-es/blog/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -17498,7 +17978,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es-es/comparar/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -17518,7 +17998,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es-es/comparar/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -17538,7 +18018,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es-es/comparar/mejores-apps-de-frases-motivadoras/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -17577,8 +18057,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/es-es/comparar/mejores-apps-de-frases-motivadoras-diarias/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -17609,7 +18129,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/es-es/comparar/mejores-apps-de-afirmaciones/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-affirmation-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-afirmaciones/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-afirmacoes/"/>
@@ -18402,7 +18922,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/no/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/blog/"/>
@@ -18862,7 +19382,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/no/sammenlign/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/"/>
@@ -18882,7 +19402,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/no/sammenlign/dailies-vs-motivation/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/dailies-vs-motivation/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/dailies-vs-motivation/"/>
@@ -18902,7 +19422,7 @@
   </url>
   <url>
     <loc>https://mydailies.app/no/sammenlign/beste-apper-for-motiverende-sitater/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais/"/>
@@ -18941,8 +19461,48 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
   </url>
   <url>
+    <loc>https://mydailies.app/no/sammenlign/beste-motivasjonsapper/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/no/sammenlign/alternativer-til-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+  </url>
+  <url>
     <loc>https://mydailies.app/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-daily-motivational-quote-apps/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-frases-motivadoras-diarias/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/"/>
@@ -20279,6 +20839,46 @@
     <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/topp-10-sitatwidget-apper/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/top-10-aplikacji-z-widzetem-cytatow/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/top-10-quote-widget-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/melhores-apps-motivacionais/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/meilleures-applis-de-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/beste-motivations-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/migliori-app-motivazionali/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/beste-motivatie-apps/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/basta-motivationsapparna/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/best-motivational-apps/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/mejores-apps-de-motivacion/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/beste-motivasjonsapper/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/najlepsze-aplikacje-motywacyjne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/best-motivational-apps/"/>
+  </url>
+  <url>
+    <loc>https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mydailies.app/es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://mydailies.app/pt/comparar/alternativas-ao-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mydailies.app/fr/comparer/alternatives-a-l-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mydailies.app/de/vergleich/motivation-app-alternativen/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mydailies.app/ja/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mydailies.app/it/confronto/alternative-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mydailies.app/ko/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mydailies.app/zh-hant/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://mydailies.app/nl/vergelijken/alternatieven-voor-de-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://mydailies.app/sv/jamfor/alternativ-till-appen-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mydailies.app/ar/compare/motivation-app-alternatives/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://mydailies.app/es-es/comparar/alternativas-a-la-app-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="no" href="https://mydailies.app/no/sammenlign/alternativer-til-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://mydailies.app/pl/porownania/alternatywy-dla-aplikacji-motivation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mydailies.app/compare/motivation-app-alternatives/"/>
   </url>
   <url>
     <loc>https://mydailies.app/pl/porownania/najlepsze-aplikacje-z-codziennymi-cytatami/</loc>

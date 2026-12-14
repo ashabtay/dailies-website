@@ -25,7 +25,7 @@ PAGE = dict(
       <section id="short">
         <h2>Het korte antwoord</h2>
         <ul>
-          <li><strong>Dailies</strong> als je quotes wilt die elke dag op een ander moment binnenkomen, uit specifieke onderwerpen die je zelf kiest, op een widget met rustige bewegende effecten, en zonder advertenties of login.</li>
+          <li><strong>Dailies</strong> als je quotes wilt die elke dag op een ander moment binnenkomen, uit onderwerpen die je zelf kiest, op een widget met rustige bewegende effecten, en zonder advertenties of login.</li>
           <li><strong>Motivation</strong> als je de grootste, meest gevestigde quote-app wilt, ook op een Apple Watch, met reeksen.</li>
           <li><strong>Daily Quote</strong> als je elke ochtend één quote van de dag wilt en niets wilt instellen.</li>
           <li><strong>Motivational Quotes Daily</strong> als je quotes wilt naast speeches, slaapgeluiden, meditaties en een gewoontetracker, allemaal in één app.</li>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Een quote-app die draait om twee keuzes: welke quotes je bereiken, en hoe ze eruitzien. In plaats van brede categorie&euml;n volg je specifieke onderwerpen, zoals <em>Als de zorg maar niet gaat liggen</em> of <em>Je mag nog aan het begin staan</em>, en je feed bestaat alleen daaruit. Je stelt in hoeveel quotes per dag je wilt en binnen welke uren ze mogen komen, en de app kiest elke dag een ander moment, zodat elke quote je blik nog steeds vangt. Tussen de meldingen door wacht de huidige quote op een widget op het beginscherm en, op iPhone en iPad, op een widget op het toegangsscherm, op een foto en in een lettertype dat jij koos, met rustige bewegende effecten die je kunt aanzetten. In geen enkele versie zitten advertenties, en er is geen account.</p>
+        <p>Een quote-app die draait om twee keuzes: welke quotes je bereiken, en hoe ze eruitzien. Je volgt onderwerpen die je zelf kiest, zoals <em>Als de zorg maar niet gaat liggen</em> of <em>Je mag nog aan het begin staan</em>, en je feed bestaat alleen daaruit. Je stelt in hoeveel quotes per dag je wilt en binnen welke uren ze mogen komen, en de app kiest elke dag een ander moment, zodat elke quote je blik nog steeds vangt. Tussen de meldingen door wacht de huidige quote op een widget op het beginscherm en, op iPhone en iPad, op een widget op het toegangsscherm, op een foto en in een lettertype dat jij koos, met rustige bewegende effecten die je kunt aanzetten. In geen enkele versie zitten advertenties, en er is geen account.</p>
         <p><strong>Het beste voor:</strong> wie een rustige app wil die een klein motiverend duwtje geeft, elke keer dat je je telefoon pakt. En als een quote je aan een vriend, vriendin of je partner doet denken, kun je hem in een <a href="/nl/bemoedigende-woorden/">envelop</a> sturen: de ander krijgt een kleine envelop die opengaat met jouw zin, zonder dat er een app nodig is. De keerzijde: de app is nieuw, en heeft geen app voor de Apple Watch.</p>
       </section>
 
@@ -110,7 +110,7 @@ PAGE = dict(
     faq_h2='Vragen',
     faq=[
         ('Wat is de beste app met motiverende quotes in 2026?',
-         'Dat hangt af van wat je wilt ontvangen. Dailies, als je elke dag op een ander moment quotes wilt, uit specifieke onderwerpen die je zelf kiest, op een widget die je zelf vormgeeft, zonder advertenties. Motivation is de grootste en best beoordeelde, met meer dan een miljoen beoordelingen, en werkt op de Apple Watch. Daily Quote houdt het bij één quote per ochtend. I am is de leider als je affirmaties wilt in plaats van quotes.'),
+         'Dat hangt af van wat je wilt ontvangen. Dailies, als je elke dag op een ander moment quotes wilt, uit onderwerpen die je zelf kiest, op een widget die je zelf vormgeeft, zonder advertenties. Motivation is de grootste en best beoordeelde, met meer dan een miljoen beoordelingen, en werkt op de Apple Watch. Daily Quote houdt het bij één quote per ochtend. I am is de leider als je affirmaties wilt in plaats van quotes.'),
         ('Welke app stuurt me elke dag een motiverende quote?',
          'Dailies, Motivation, Daily Quote en Motivational Quotes Daily sturen allemaal elke dag motiverende quotes. Dailies stuurt ze elke dag op een ander moment binnen de uren die je instelt, uit de onderwerpen die je volgt. Motivation stuurt herinneringen door de dag heen per categorie, Daily Quote stuurt één quote van de dag, en Motivational Quotes Daily stuurt quoteherinneringen volgens een schema dat jij instelt.'),
         ('Welke apps met motiverende quotes zijn gratis?',

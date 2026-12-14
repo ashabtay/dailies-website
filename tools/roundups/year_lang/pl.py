@@ -25,7 +25,7 @@ PAGE = dict(
       <section id="short">
         <h2>Krótka odpowiedź</h2>
         <ul>
-          <li><strong>Dailies</strong>, jeśli chcesz dostawać cytaty każdego dnia o innej porze, z wąskich tematów, które wybierasz, na widżecie z subtelnymi efektami ruchu, bez reklam i bez logowania.</li>
+          <li><strong>Dailies</strong>, jeśli chcesz dostawać cytaty każdego dnia o innej porze, z tematów, które wybierasz, na widżecie z subtelnymi efektami ruchu, bez reklam i bez logowania.</li>
           <li><strong>Motivation</strong>, jeśli chcesz największej i najbardziej uznanej aplikacji z cytatami, także na Apple Watch, z seriami dni.</li>
           <li><strong>Daily Quote</strong>, jeśli chcesz jednego cytatu dnia każdego ranka i niczego do ustawiania.</li>
           <li><strong>Motivational Quotes Daily</strong>, jeśli chcesz mieć cytaty obok przemówień, dźwięków do snu, medytacji i trackera nawyków, wszystko w jednej aplikacji.</li>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Aplikacja z cytatami zbudowana wokół dwóch wyborów: które cytaty do ciebie docierają i jak wyglądają. Zamiast szerokich kategorii obserwujesz wąskie tematy, takie jak <em>Kiedy niepokój nie odpuszcza</em> czy <em>Wolno ci dopiero zaczynać</em>, a twój kanał składa się tylko z nich. Ustawiasz, ile cytatów dziennie chcesz i w jakich godzinach mogą przychodzić, a aplikacja każdego dnia wybiera inną porę, więc każdy cytat wciąż przyciąga wzrok. Między powiadomieniami bieżący cytat czeka na widżecie na ekranie głównym oraz, na iPhonie i iPadzie, na widżecie na ekranie blokady, na zdjęciu i w kroju pisma, który wybierasz, z opcjonalnymi subtelnymi efektami ruchu. Nie ma reklam w żadnym wariancie i nie ma konta.</p>
+        <p>Aplikacja z cytatami zbudowana wokół dwóch wyborów: które cytaty do ciebie docierają i jak wyglądają. Obserwujesz tematy, które wybierasz, takie jak <em>Kiedy niepokój nie odpuszcza</em> czy <em>Wolno ci dopiero zaczynać</em>, a twój kanał składa się tylko z nich. Ustawiasz, ile cytatów dziennie chcesz i w jakich godzinach mogą przychodzić, a aplikacja każdego dnia wybiera inną porę, więc każdy cytat wciąż przyciąga wzrok. Między powiadomieniami bieżący cytat czeka na widżecie na ekranie głównym oraz, na iPhonie i iPadzie, na widżecie na ekranie blokady, na zdjęciu i w kroju pisma, który wybierasz, z opcjonalnymi subtelnymi efektami ruchu. Nie ma reklam w żadnym wariancie i nie ma konta.</p>
         <p><strong>Dla kogo:</strong> dla osób, które chcą spokojnej aplikacji, dającej odrobinę motywacji za każdym razem, gdy sięgają po telefon. A gdy cytat przypomni ci kogoś z przyjaciół albo ukochaną osobę, możesz wysłać go w <a href="/pl/slowa-otuchy/">kopercie</a>: ta osoba dostanie małą kopertę, która otwiera się na twoich słowach, bez żadnej aplikacji. Minusy: to nowa aplikacja i nie ma wersji na Apple Watch.</p>
       </section>
 
@@ -110,7 +110,7 @@ PAGE = dict(
     faq_h2='Pytania',
     faq=[
         ('Jaka jest najlepsza aplikacja z cytatami motywacyjnymi w 2026?',
-         'To zależy od tego, co ma do ciebie docierać. Dailies, jeśli chcesz cytatów każdego dnia o innej porze, z wąskich tematów, które wybierasz, na widżecie, który stylizujesz po swojemu, bez reklam. Motivation jest największa i najlepiej oceniana, z ponad milionem ocen, i działa na Apple Watch. Daily Quote ogranicza się do jednego cytatu każdego ranka. I am prowadzi, jeśli zamiast cytatów wolisz afirmacje.'),
+         'To zależy od tego, co ma do ciebie docierać. Dailies, jeśli chcesz cytatów każdego dnia o innej porze, z tematów, które wybierasz, na widżecie, który stylizujesz po swojemu, bez reklam. Motivation jest największa i najlepiej oceniana, z ponad milionem ocen, i działa na Apple Watch. Daily Quote ogranicza się do jednego cytatu każdego ranka. I am prowadzi, jeśli zamiast cytatów wolisz afirmacje.'),
         ('Która aplikacja codziennie wysyła mi cytat motywacyjny?',
          'Dailies, Motivation, Daily Quote i Motivational Quotes Daily codziennie wysyłają cytaty motywacyjne. Dailies wysyła je każdego dnia o innej porze w ustawionych przez ciebie godzinach, z obserwowanych tematów. Motivation wysyła przypomnienia w ciągu dnia według kategorii, Daily Quote wysyła jeden cytat dnia, a Motivational Quotes Daily wysyła przypomnienia z cytatami według ustawionego harmonogramu.'),
         ('Które aplikacje z cytatami motywacyjnymi są darmowe?',

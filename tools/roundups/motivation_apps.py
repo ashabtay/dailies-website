@@ -194,3 +194,15 @@ PAGES = {
         "modified": MODIFIED,
     },
 }
+
+# The other languages, one module each in motivation_apps_lang/, in the same shape.
+import importlib  # noqa: E402
+import os  # noqa: E402
+
+_HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "motivation_apps_lang")
+for _code in ("es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "sv", "ar", "es-es", "no", "pl"):
+    if not os.path.exists(os.path.join(_HERE, _code.replace("-", "_") + ".py")):
+        continue
+    _page = dict(importlib.import_module("roundups.motivation_apps_lang." + _code.replace("-", "_")).PAGE)
+    _page.update(published=PUBLISHED, modified=MODIFIED)
+    PAGES[_code] = _page

@@ -25,7 +25,7 @@ PAGE = dict(
       <section id="short">
         <h2>Det korte svaret</h2>
         <ul>
-          <li><strong>Dailies</strong> hvis du vil ha sitater sendt på et nytt tidspunkt hver dag, fra smale emner du velger, på en widget med rolige effekter som beveger seg, uten reklame og uten pålogging.</li>
+          <li><strong>Dailies</strong> hvis du vil ha sitater sendt på et nytt tidspunkt hver dag, fra emner du velger, på en widget med rolige effekter som beveger seg, uten reklame og uten pålogging.</li>
           <li><strong>Motivation</strong> hvis du vil ha den største og mest etablerte sitatappen, også på Apple Watch, med rekker av dager på rad.</li>
           <li><strong>Daily Quote</strong> hvis du vil ha ett dagens sitat hver morgen og ingenting å stille inn.</li>
           <li><strong>Motivational Quotes Daily</strong> hvis du vil ha sitater ved siden av taler, søvnlyder, meditasjoner og en vanesporer, alt i én app.</li>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>En sitatapp bygget rundt to valg: hvilke sitater som når deg, og hvordan de ser ut. I stedet for brede kategorier følger du smale emner, som <em>Når uroen ikke vil legge seg</em> eller <em>Du har lov til å være nybegynner</em>, og strømmen din består bare av dem. Du bestemmer hvor mange sitater du vil ha om dagen og timene de kan komme i, og appen velger et nytt tidspunkt hver dag, så hvert av dem fortsatt fanger blikket ditt. Mellom varslingene venter det gjeldende sitatet i en widget på Hjem-skjermen og, på iPhone og iPad, i en widget på låst skjerm, på et fotografi og i en skrift du har valgt, med rolige effekter som beveger seg hvis du vil. Det finnes ingen reklame i noen versjon og ingen konto.</p>
+        <p>En sitatapp bygget rundt to valg: hvilke sitater som når deg, og hvordan de ser ut. Du følger emner du velger, som <em>Når uroen ikke vil legge seg</em> eller <em>Du har lov til å være nybegynner</em>, og strømmen din består bare av dem. Du bestemmer hvor mange sitater du vil ha om dagen og timene de kan komme i, og appen velger et nytt tidspunkt hver dag, så hvert av dem fortsatt fanger blikket ditt. Mellom varslingene venter det gjeldende sitatet i en widget på Hjem-skjermen og, på iPhone og iPad, i en widget på låst skjerm, på et fotografi og i en skrift du har valgt, med rolige effekter som beveger seg hvis du vil. Det finnes ingen reklame i noen versjon og ingen konto.</p>
         <p><strong>Passer best for:</strong> deg som vil ha en rolig app som gir deg en liten dose motivasjon hver gang du tar opp telefonen. Og når et sitat får deg til å tenke på en venn eller kjæresten din, kan du sende det i en <a href="/no/oppmuntrende-ord/">konvolutt</a>: mottakeren får en liten konvolutt som åpnes til linjen din, uten å trenge noen app. Avveiningen: den er ny, og den har ingen app for Apple Watch.</p>
       </section>
 
@@ -110,7 +110,7 @@ PAGE = dict(
     faq_h2='Spørsmål',
     faq=[
         ('Hva er den beste appen for motiverende sitater i 2026?',
-         'Det kommer an på hva du vil skal nå deg. Dailies, hvis du vil ha sitater på et nytt tidspunkt hver dag, fra smale emner du velger, i en widget du utformer selv, uten reklame. Motivation er størst og best anmeldt, med over en million vurderinger, og den finnes for Apple Watch. Daily Quote holder seg til ett sitat hver morgen. I am leder hvis du vil ha affirmasjoner heller enn sitater.'),
+         'Det kommer an på hva du vil skal nå deg. Dailies, hvis du vil ha sitater på et nytt tidspunkt hver dag, fra emner du velger, i en widget du utformer selv, uten reklame. Motivation er størst og best anmeldt, med over en million vurderinger, og den finnes for Apple Watch. Daily Quote holder seg til ett sitat hver morgen. I am leder hvis du vil ha affirmasjoner heller enn sitater.'),
         ('Hvilken app sender meg et motiverende sitat hver dag?',
          'Dailies, Motivation, Daily Quote og Motivational Quotes Daily sender alle motiverende sitater hver dag. Dailies sender dem på et nytt tidspunkt hver dag innenfor timene du har stilt inn, fra emnene du følger. Motivation sender påminnelser gjennom dagen etter kategori, Daily Quote sender ett dagens sitat, og Motivational Quotes Daily sender sitatpåminnelser etter en plan du stiller inn.'),
         ('Hvilke apper for motiverende sitater er gratis?',
