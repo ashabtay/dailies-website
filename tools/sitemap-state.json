@@ -1,15 +1,15 @@
 {
   "/": {
-    "lastmod": "2026-12-09",
-    "sig": "2791f2c011c0eb26976b8f85b0eed500ef4c8edf3af16d191196062dbaaa2280"
+    "lastmod": "2026-12-14",
+    "sig": "cacfde495921b0fcbd7dd27d7a593b3160dc32e9fdc19baf7b7a243e38ceade7"
   },
   "/about/": {
     "lastmod": "2026-11-26",
     "sig": "e42d2a7aa5db3187eb1071b78a19ab33a73f7dd37d5e953144054cd3b780b232"
   },
   "/ar/": {
-    "lastmod": "2026-12-09",
-    "sig": "edf23f4bfa2bfaaab506ab5cf96d38261d07d3e2678747df3cf5c3f1c4df8e54"
+    "lastmod": "2026-12-14",
+    "sig": "963e8e30ed95ed8180afac8b70c776b41bc4f330d55b344ba6918435153dc001"
   },
   "/ar/about/": {
     "lastmod": "2026-11-28",
@@ -416,8 +416,8 @@
     "sig": "f7d76eecdf14c56d4c214239bf40b2aa162952caf3cd8f589969e9999b93138f"
   },
   "/de/": {
-    "lastmod": "2026-11-26",
-    "sig": "5f320924fbd0d0e6e47527a2fb2a337bf855af847eee6220dc0851a277a5b09b"
+    "lastmod": "2026-12-14",
+    "sig": "c6b4920ee44bcb7ed5c5ccf51781e7f74bee4e6f60d31313b9071dfa03876722"
   },
   "/de/anleitungen/": {
     "lastmod": "2026-12-03",
@@ -692,8 +692,8 @@
     "sig": "ebf6893890c59585cf34d721aa28a00eda21f39de52ea1f2120da8f05acbd6bb"
   },
   "/es-es/": {
-    "lastmod": "2026-12-05",
-    "sig": "4e12c99ffee5bb6ee8cf8fb0060d7e87ea08b500b7fd620670dfaffa01641e81"
+    "lastmod": "2026-12-14",
+    "sig": "f76cc82427f03b6b162f81eb7165f05b1f0ff1793574822937ff5dad8c85de6b"
   },
   "/es-es/acerca-de/": {
     "lastmod": "2026-12-05",
@@ -972,8 +972,8 @@
     "sig": "457248f2518734207a22e07f532a06bde992e2614a21a7b1ed11bc32efa4aa93"
   },
   "/es/": {
-    "lastmod": "2026-11-26",
-    "sig": "272f137a6c6293a80306c2dc14b8f059ad3cb191477350cd8bd42f3b8d195bae"
+    "lastmod": "2026-12-14",
+    "sig": "e490dd0774cde159a236a3bc2654cd371e17c0e4d1eb0198daa67eb676c150c8"
   },
   "/es/acerca-de/": {
     "lastmod": "2026-11-26",
@@ -1252,8 +1252,8 @@
     "sig": "1476569f0c3536bec9a89c8877bc89312f5863e3c6235b22e951ee36478078fa"
   },
   "/fr/": {
-    "lastmod": "2026-11-26",
-    "sig": "e68715eaf45d62a2c9830b1b88a0e4cb40c7fa040b2ac8ea04274d78d99e2899"
+    "lastmod": "2026-12-14",
+    "sig": "e505d13a1c4b421243e7f1b7e5c4b039ef31eebaa9644339c5e0ede4d193d2e1"
   },
   "/fr/a-propos/": {
     "lastmod": "2026-11-26",
@@ -1648,8 +1648,8 @@
     "sig": "92289b3ea73c5309c675a9739d3eb36a9bbdb15472ac07be0e0d837bc222f65d"
   },
   "/it/": {
-    "lastmod": "2026-12-09",
-    "sig": "b40824366665d75e1c9f652c0f28c7b712eeed40c04b8c40d01002b28fc67974"
+    "lastmod": "2026-12-14",
+    "sig": "9e1cd62af13f0c4541a9cd82fc98e0f6348261bea99932cdc67ea09dc887d8c5"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-03",
@@ -1924,8 +1924,8 @@
     "sig": "406de25fd9901a85c67e17394179ab2f341bad8d43e866fa50281379be65fdf1"
   },
   "/ja/": {
-    "lastmod": "2026-12-09",
-    "sig": "9639a12ae6308fb100f5e68a8fa82bf16f9ca14f69fbe042dbb7023df3aec490"
+    "lastmod": "2026-12-14",
+    "sig": "335b0b9619c4a9b78f6071bf6e6c71e314b543d8f1d3b5e22f828331be51f19c"
   },
   "/ja/about/": {
     "lastmod": "2026-12-03",
@@ -2196,8 +2196,8 @@
     "sig": "47ba9f040c81102825e0114e2f255ed0d236c6a6f89c1523c8394327cf88ab35"
   },
   "/ko/": {
-    "lastmod": "2026-12-09",
-    "sig": "73caae3bcf68f91287532d556b0f08db214560fa1c89c96a719d8b93ee29666f"
+    "lastmod": "2026-12-14",
+    "sig": "bdd6ba68597e36fc62b62041e1c02e67ad47089047872aa72c0dc9b353ab6885"
   },
   "/ko/about/": {
     "lastmod": "2026-11-26",
@@ -2476,8 +2476,8 @@
     "sig": "f1dd578c905c8e4b7a60ee200b149916634a4912c55e3a1690890a7e555d66bb"
   },
   "/nl/": {
-    "lastmod": "2026-12-09",
-    "sig": "a82a7260d4f33dfa249d5d61203f89b6f709e77808a272a69d24e638455cb784"
+    "lastmod": "2026-12-14",
+    "sig": "9a9b76ea365404035a57e01d1055f5edca7949c8de8da1a24bbac524a03a4186"
   },
   "/nl/bemoedigende-woorden/": {
     "lastmod": "2026-11-28",
@@ -2744,8 +2744,8 @@
     "sig": "0cc9a57c42fab22b2d09a9968ff9ec04856ea0bb1a1848adff6a37cd70abd45a"
   },
   "/no/": {
-    "lastmod": "2026-12-13",
-    "sig": "262a86ee7eeb2790329082067381b3ae50616c41176ee569237a00bc0668d1dd"
+    "lastmod": "2026-12-14",
+    "sig": "2cc7b4ea764582f390915c33fd56619d2c3f8e6009c75f6b544cc0ee2df02ac1"
   },
   "/no/blog/": {
     "lastmod": "2026-12-13",
@@ -3013,7 +3013,7 @@
   },
   "/pl/": {
     "lastmod": "2026-12-14",
-    "sig": "15df8daadee1a5d0ed8d3ee2021f24337a6fd28d732d549501b32422d59ac508"
+    "sig": "f14a75ff32432e160d59d0ebda4e86abc57d829ffc744008252996b75395dbad"
   },
   "/pl/blog/": {
     "lastmod": "2026-12-14",
@@ -3149,7 +3149,7 @@
   },
   "/pl/poradniki/cytaty-na-ekranie-blokady-iphone/": {
     "lastmod": "2026-12-14",
-    "sig": "abbcf9e1dc0f36a4280ac7711e33a38e90a79e80d30230630b49234494f4c47c"
+    "sig": "4b4aa81bc21eb41f721eab58d2bac63f2a0ddeda3856934021f8864c2a222233"
   },
   "/pl/poradniki/cytaty-na-ekranie-glownym-androida/": {
     "lastmod": "2026-12-14",
@@ -3157,7 +3157,7 @@
   },
   "/pl/poradniki/estetyczny-widzet-z-cytatami-iphone/": {
     "lastmod": "2026-12-14",
-    "sig": "f2376cb1b3b78c1df66d7ef37504abe344624bdc012793f06d62c98a2ea61e03"
+    "sig": "a5331ac542ba3acc09040942f55f64c3db642ce09e3264ecb530d14eec8be73e"
   },
   "/pl/poradniki/jak-dodac-widzet-na-androidzie/": {
     "lastmod": "2026-12-14",
@@ -3165,7 +3165,7 @@
   },
   "/pl/poradniki/jak-dodac-widzet-na-ekran-glowny/": {
     "lastmod": "2026-12-14",
-    "sig": "24747ca572d09363d3de1d90ba45d9420caabb4563927af78324f4093a288110"
+    "sig": "258297eadd18b63b8daf967a090b30594f79d228e9b4c038222ca36f815ee5c1"
   },
   "/pl/poradniki/jak-dodac-widzety-na-ipadzie/": {
     "lastmod": "2026-12-14",
@@ -3221,7 +3221,7 @@
   },
   "/pl/poradniki/styl-banerow-powiadomien-iphone/": {
     "lastmod": "2026-12-14",
-    "sig": "1f6bd32faef184bc0f79b664f7b1307b3dba79cf6b0291f3bc830a12a326a152"
+    "sig": "06ce28f3b96f3bfd72303bff5ec4ffe674b820ce4aebf06b492f72309d817962"
   },
   "/pl/poradniki/tapeta-z-cytatem-iphone/": {
     "lastmod": "2026-12-14",
@@ -3233,15 +3233,15 @@
   },
   "/pl/poradniki/tryb-skupienia-ekran-blokady-iphone/": {
     "lastmod": "2026-12-14",
-    "sig": "885e497f2ee831cf19c30a1ce605949204796d903c7aba790b4457d7623a37cd"
+    "sig": "eaf9f77a8b16c6380a9960fa0e2b7ccf5c4a1395ff95e4c835a25255a2a44da4"
   },
   "/pl/poradniki/werset-z-biblii-na-ekranie-blokady-iphone/": {
     "lastmod": "2026-12-14",
-    "sig": "c84bfa26042c10bf59172f10539a695289f5dc8ea63c9fdd4b031383f265e38b"
+    "sig": "1356e50ce795db9567326220274ca999b7cb6fd1b49cc11b7289e78ee7cfad1e"
   },
   "/pl/poradniki/widzet-iphone-nie-aktualizuje-sie/": {
     "lastmod": "2026-12-14",
-    "sig": "38a0df14dd8333cb28b683eb0348c7afa193d18f33ba4b8a5b43de9a3ec52b39"
+    "sig": "4314d39b01279da7d3850b87a88a9a076273f9d40946d996dee601bc22c8d9b0"
   },
   "/pl/poradniki/zabawne-cytaty-na-kazdy-dzien-iphone/": {
     "lastmod": "2026-12-14",
@@ -3292,8 +3292,8 @@
     "sig": "b10329f341ee04b778f43e493edc0f9697d2aa4df2e95923b840070d011ecaa9"
   },
   "/pt/": {
-    "lastmod": "2026-11-26",
-    "sig": "399c542fbf1cd25570d86e49c5089d5ff91de22a95a81c1c4a1db596d67f0768"
+    "lastmod": "2026-12-14",
+    "sig": "a5202cb42df953e56c1434202916a59dbf61aaac51b2acd34928885c38a000fa"
   },
   "/pt/ajuda/": {
     "lastmod": "2026-11-28",
@@ -3572,8 +3572,8 @@
     "sig": "1b41dc105013f8ff2fcdbb94e6df70096684eba04704ec1ae8c977272b0bf5d9"
   },
   "/sv/": {
-    "lastmod": "2026-12-09",
-    "sig": "73a1451e13b8ef00318e80b990656b9b22c9dd8e2c87b7eea8cbb1434ce3b38a"
+    "lastmod": "2026-12-14",
+    "sig": "0cd5f0f7ae88a10618f8ad2d7c997b902e6ec43ea395de741410db45e65e53bd"
   },
   "/sv/blog/": {
     "lastmod": "2026-12-11",
@@ -3848,8 +3848,8 @@
     "sig": "0d39d8b366eb1ef0b173ac8f10d23e83c881f9d75044f12bc02425c4fe0e6612"
   },
   "/zh-hant/": {
-    "lastmod": "2026-12-09",
-    "sig": "e0d83e88b3c9011479739a316ddf7aa26b630c38fba872475bd265681bffbdbd"
+    "lastmod": "2026-12-14",
+    "sig": "b5d37939607096b71c0b951994a20fbc017f003c612e9892ddda0debae6acfd2"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-11-26",
