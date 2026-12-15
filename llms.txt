@@ -10,6 +10,7 @@ Key facts:
 - Styling: backgrounds, typefaces and effects behind each quote, including quiet moving effects on the widget, and your own photos and colors with Premium.
 - Price: free to download, with a free set of topics, backgrounds and typefaces. Dailies Premium is an optional subscription that opens every topic, background, typeface and effect.
 - No account needed to start.
+- Open When letters: on the website, anyone can write a free Open When letter (a line from the app or their own words, for a moment such as "open when you need a little push"), seal it with wax and send it as a link. It opens in any browser, no app needed.
 - Languages: English, Spanish, Brazilian Portuguese, French, German, Italian, Dutch, Swedish, Japanese, Korean, Arabic, and Simplified and Traditional Chinese.
 - Devices: iPhone, iPad and Android, in portrait or landscape.
 - Made by Amit Shabtay with his son Itamar, with editorial rules for which quotes get in (see About).
@@ -21,6 +22,12 @@ Key facts:
 - [Help](https://mydailies.app/help/): setting up, notifications that stopped arriving, the widget, changing what you get
 - [About](https://mydailies.app/about/): who makes Dailies, how quotes and comparisons are chosen, how to reach a human
 - [Press kit](https://mydailies.app/press/): facts, ready-to-use descriptions, the founders, the app icon, screenshots, Asides and press coverage
+
+## Free tools
+
+- [Open When letters](https://mydailies.app/open-when-letters/): write an Open When letter online for free, with the words already written or your own, sealed with wax and sent as a link
+- [Words of encouragement to send a friend](https://mydailies.app/words-of-encouragement/)
+- [Motivational quote wallpaper for your Lock Screen](https://mydailies.app/motivational-wallpapers/)
 
 ## Comparisons
 
