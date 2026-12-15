@@ -223,8 +223,14 @@
     var name = h('p', 'ea-for');
     name.setAttribute('dir', 'auto');
     front.appendChild(name);
+    // "Open when you need a smile", above the name (PREVIEW). Empty and
+    // hidden on an envelope that is not for a moment.
+    var when = h('p', 'ea-when');
+    when.setAttribute('dir', 'auto');
+    when.hidden = true;
+    front.appendChild(when);
     el.appendChild(front);
-    var parts = { el: el, flap: flap, glow: glow, inside: inside, letter: letter, name: name, stamp: stamp };
+    var parts = { el: el, flap: flap, glow: glow, inside: inside, letter: letter, name: name, stamp: stamp, when: when };
 
     if (mode === 'compose') {
       var ghost = h('span', 'ea-ghost');
@@ -280,6 +286,18 @@
     Array.from(String(text || '')).forEach(function (c) { n += /[\u3000-\u9fff\uac00-\ud7af\uff00-\uffef]/.test(c) ? 1.8 : 1; });
     var size = Math.max(5.5, Math.min(9.5, 84 / (0.37 * Math.max(1, n))));
     el.style.setProperty('--nfs', size.toFixed(2) + 'cqw');
+  }
+
+  /* The moment an Open When letter is for, on the front above the name.
+     Null or empty takes it off. */
+  function paintWhen(parts, text) {
+    var el = parts.when;
+    if (!el) return;
+    el.textContent = text || '';
+    el.hidden = !text;
+    parts.el.classList.toggle('has-when', !!text);
+    var n = Array.from(String(text || '')).length;
+    el.style.setProperty('--wfs', Math.max(4.2, Math.min(6.4, 150 / (0.37 * Math.max(1, n)))).toFixed(2) + 'cqw');
   }
 
   /* "Hold to seal" round the lower edge of the wax, never more than about
@@ -446,7 +464,13 @@
       });
     }
 
-    holdable(hit, SEAL_MS, seal, progress, released);
+    // On a page whose envelope only starts the letter (opts.onTap), one tap
+    // on the wax opens the Open When composer, which seals it at its end.
+    if (opts.onTap) {
+      hit.addEventListener('click', function () { if (st.ready && !st.sealed) opts.onTap(); });
+    } else {
+      holdable(hit, SEAL_MS, seal, progress, released);
+    }
     return { setReady: setReady, seal: seal, unseal: unseal, swap: swap, state: st };
   }
 
@@ -582,7 +606,7 @@
   }
 
   window.DailiesEnvelopeArt = {
-    build: build, composer: composer, open: open, paintName: paintName,
+    build: build, composer: composer, open: open, paintName: paintName, paintWhen: paintWhen,
     textSize: textSize, chars: chars, sparkles: sparkles, reduce: reduce
   };
 })();

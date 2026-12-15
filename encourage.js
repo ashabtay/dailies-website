@@ -8,9 +8,9 @@
    that line in the composer.
 
    The preview is the app's envelope (envelope-art.js): the line stands in it
-   as a letter, their name is written on the front, and holding the wax seals
-   it, as in the app. Once the wax has landed, play.js shows the ways to send
-   the link and the App Store badge; closing that opens the envelope again.
+   as a letter and their name is written on the front. One tap on the wax
+   (or "Send this one") takes the letter on into the Open When composer
+   (play.js openLetter, PREVIEW), which seals it to open on /sealed/.
 
    An opened envelope's "Send one back" arrives here as #to=<name>&from=<name>
    (the names swapped round), fills them in, and clears them from the address.
@@ -43,7 +43,10 @@
   var PS = P.strings();
   // The envelope takes the place of the plain card the page is written with.
   var stage = form.querySelector('.en-stage');
-  var parts = A.build('compose', { holdLabel: PS.holdToSeal });
+  // One tap on the wax opens the Open When composer (PREVIEW: English only).
+  var TAP = PS.tapToWrite || 'Tap to write';
+  var TAP_HINT = PS.tapHint || 'Tap the wax to write your letter.';
+  var parts = A.build('compose', { holdLabel: TAP });
   var room = P.h('div', 'ea-room');
   room.appendChild(parts.el);
   stage.textContent = '';
@@ -60,8 +63,8 @@
   card.appendChild(cardQ);
   parts.letter.appendChild(card);
   var env = A.composer(parts, {
-    holdLabel: PS.holdToSeal,
-    onSeal: send
+    holdLabel: TAP,
+    onTap: send
   });
   var own = form.querySelector('.pl-own');
   var nav = form.querySelector('.pl-linenav');
@@ -69,6 +72,12 @@
   var from = form.querySelector('input[name="from"]');
   var hint = form.querySelector('.pl-hint');
   var chips = Array.prototype.slice.call(form.querySelectorAll('.pl-chip'));
+  // An Open When letters page (PREVIEW): each chip is a moment, written on
+  // the envelope's front, and the sender can add words of their own under
+  // the line. Both travel in the link (play.js w and x).
+  var isWhen = pageKey === 'openwhen';
+  var wordsEl = form.querySelector('.ow-words');
+  function moment() { return isWhen && !isOwn() && G[state.occ] ? state.occ : ''; }
 
   function locate(q) {
     for (var o in G) {
@@ -133,15 +142,17 @@
     card.style.setProperty('--fs', A.textSize(A.chars(t)));
     if (name) A.paintName(parts.name, fillName(name), false);
     else A.paintName(parts.name, PS.forYou, false);
+    if (A.paintWhen) A.paintWhen(parts, moment() && PS.when ? PS.when[moment()] : '');
     var cite = cardQ.querySelector('cite');
     if (a) {
       if (!cite) { cite = P.h('cite'); cardQ.appendChild(cite); }
       cite.textContent = a;
     } else if (cite) cite.remove();
     chips.forEach(function (c) { c.setAttribute('aria-pressed', String(!state.away && c.getAttribute('data-occ') === state.occ)); });
-    var ok = mine ? !!ownText() : (!P.isNamed(state.q) || !!name);
+    // Their names are asked for in the composer's last step.
+    var ok = mine ? !!ownText() : true;
     env.setReady(ok);
-    hint.textContent = ok ? PS.sealHint : mine ? '' : S.need;
+    hint.textContent = ok ? TAP_HINT : '';
     hint.classList.toggle('is-ready', ok);
   }
 
@@ -195,32 +206,58 @@
       P.ev('envelope_picked', { from: 'list' });
       draw();
       if (env.state.sealed) env.unseal();
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
-      setTimeout(function () { to.focus({ preventScroll: true }); }, reduce ? 0 : 450);
+      // Straight into the Open When composer on that line; should it not
+      // load, the line waits in the envelope at the top as before.
+      P.openLetter(picked()).catch(function () {
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        form.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+        setTimeout(function () { to.focus({ preventScroll: true }); }, reduce ? 0 : 450);
+      });
     });
   });
 
-  // Return in a name field seals it the way the keyboard does on the wax:
-  // the envelope closes, then the wax lands. (The form has no submit
-  // button; the wax is the one way to seal.)
+  // Return in a name field does what a tap on the wax does: it opens the
+  // Open When composer. (The form has no submit button.)
   form.addEventListener('submit', function (e) { e.preventDefault(); });
   [to, from].forEach(function (input) {
     input.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' || e.isComposing) return;
       e.preventDefault();
-      if (env.state.sealed) return;
-      if (!env.state.ready) { (isOwn() ? own : to).focus(); return; }
-      env.seal('key');
+      if (!env.state.ready) { own.focus(); return; }
+      send();
     });
   });
 
-  // The wax has landed: the link, and the ways to send it.
+  /* What the page has picked, for the Open When composer (play.js
+     openLetter, PREVIEW): the line or their own words, the background, the
+     names, and on the Open When page the moment and their words. */
+  function picked() {
+    var mine = isOwn();
+    return {
+      line: mine ? { t: ownText(), own: true } : P.letterLine(state.q),
+      // The lines of the moment they are on, to step through in the composer.
+      lines: (G[state.occ] || G[Object.keys(G)[0]]).map(function (e) { return P.letterLine(e[0]); }).filter(Boolean),
+      k: state.k,
+      to: P.clean(to.value, P.MAX_NAME), from: P.clean(from.value, P.MAX_NAME),
+      moment: moment(), words: wordsEl ? P.words(wordsEl.value) : '',
+      mode: mine ? 'own' : P.isBlog(state.q) ? 'blog' : 'page'
+    };
+  }
+
+  // A tap on the wax: the letter goes on in the Open When composer, where it
+  // is dressed, given its moment, addressed and sealed. Should the composer
+  // not load, the envelope goes as it always has (an /e/ link).
   function send() {
-    var e = { to: P.clean(to.value, P.MAX_NAME), f: P.clean(from.value, P.MAX_NAME), l: lang, k: state.k, p: pageKey };
-    if (isOwn()) e.t = ownText(); else e.q = state.q;
-    P.ev('envelope_sealed', { mode: isOwn() ? 'own' : P.isBlog(state.q) ? 'blog' : 'page', has_to: !!e.to, has_from: !!e.f });
-    P.sent(null, e, isOwn() ? 'own' : 'page', function () { env.unseal(); });
+    var o = picked();
+    o.onClose = function () { env.unseal(); };
+    P.openLetter(o).catch(function () {
+      var e = { to: o.to, f: o.from, l: lang, k: state.k, p: pageKey };
+      if (isOwn()) e.t = ownText(); else e.q = state.q;
+      if (o.moment) e.w = o.moment;
+      if (o.words) e.x = o.words;
+      P.ev('envelope_sealed', { mode: o.mode, has_to: !!e.to, has_from: !!e.f });
+      P.sent(null, e, isOwn() ? 'own' : 'page', function () { env.unseal(); });
+    });
   }
 
   draw();

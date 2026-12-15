@@ -1,0 +1,366 @@
+/* ============================================================================
+   The Open When composer (PREVIEW): styles for open-when-composer.js
+
+   The app's three-step composer, full screen on its dark table
+   (lib/screens/envelope_screen.dart and lib/open_when/letter_kit.dart in the
+   app repo). Every page that makes an envelope opens this one. Every class
+   here starts with owc- so nothing on the page it opens over (doc.css,
+   envelope-art.css, /sealed/'s own) reaches in, and nothing here reaches
+   out. The light on the table is the app's _onDark (#F7F2EA), at full, 70%
+   and 40%; gold is its kSparkleGold (#FFD48A).
+
+   The envelope is the app's, from the same pictures /sealed/ uses
+   (/img/envelope/*.webp), sized in cqw of its width (1.36 wide to 1 tall).
+   The letter is the app's OpenWhenLetter, sized in cqw of its width, the
+   same as /sealed/ draws it.
+   ========================================================================= */
+.owc{
+  --owc-ink:#1F2A44; --owc-pencil:#7A7264; --owc-wax:#A82E1E; --owc-wax-deep:#6E1A10; --owc-postmark:#9C3B2A;
+  --owc-hand:Caveat,"Bradley Hand","Segoe Print",cursive;
+  --owc-body:Figtree,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
+  --owc-display:Fraunces,Georgia,"Times New Roman",serif;
+  --owc-head:Caprasimo,Fraunces,Georgia,serif;
+  position:fixed; inset:0; z-index:2147483000; display:flex; flex-direction:column; color:#F7F2EA;
+  font-family:var(--owc-body); font-size:16px; line-height:1.4; text-align:left; -webkit-font-smoothing:antialiased;
+  background:#0E0C0A radial-gradient(95% 95% at 50% 40%,#2E2620 0%,#1A1613 50%,#0C0A09 100%);
+  padding-top:env(safe-area-inset-top); opacity:0; transform:translateY(22px);
+  transition:opacity .28s, transform .38s cubic-bezier(.2,.8,.2,1); color-scheme:dark
+}
+.owc *,.owc *::before,.owc *::after{box-sizing:border-box}
+.owc[hidden],.owc [hidden]{display:none !important}
+.owc.on{opacity:1; transform:none}
+.owc :where(p,h2,h3){margin:0; max-width:none}
+:where(.owc) button{font:inherit; color:inherit}
+.owc :focus-visible{outline:2px solid #FFD48A; outline-offset:3px}
+html.owc-open,html.owc-open body{overflow:hidden}
+
+.owc-head{flex:none; display:flex; align-items:center; gap:4px; width:min(100%,600px); margin:0 auto; padding:4px 20px 0 8px; min-height:58px}
+.owc-icon{flex:none; width:48px; height:48px; display:grid; place-items:center; border:0; padding:0; background:none; color:#F7F2EA; cursor:pointer; border-radius:50%}
+.owc-icon svg{width:24px; height:24px}
+.owc-head h2{flex:1; min-width:0; font-family:var(--owc-head); font-weight:400; font-size:20px; line-height:1.1; letter-spacing:-.25px;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.owc-dots{flex:none; display:flex}
+.owc-dots i{width:7px; height:7px; margin:0 3px; border-radius:4px; background:rgba(247,242,234,.4); transition:width .22s, background .22s}
+.owc-dots i.on{background:#F7F2EA}
+.owc-dots i.cur{width:18px}
+.owc[data-sealed] .owc-dots{visibility:hidden}
+.owc-step{flex:1; min-height:0; display:none; flex-direction:column}
+.owc[data-step="0"] .owc-step[data-p="0"],.owc[data-step="1"] .owc-step[data-p="1"],.owc[data-step="2"] .owc-step[data-p="2"],.owc[data-step="3"] .owc-step[data-p="3"]{display:flex; animation:owcIn .32s ease-out}
+@keyframes owcIn{from{opacity:0}to{opacity:1}}
+.owc-scroll{flex:1; min-height:0; overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; -webkit-overflow-scrolling:touch}
+.owc-col{width:min(100% - 40px,400px); margin:0 auto}
+.owc-mid{min-height:100%; display:flex; flex-direction:column; justify-content:center; padding:14px 0}
+/* The bar along the bottom, on the dark table. */
+.owc-bar{flex:none; padding:14px 16px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(rgba(14,12,10,0),rgba(14,12,10,.92) 25%)}
+.owc-bar > *{max-width:560px; margin-inline:auto}
+/* The trays open over the page above the bar, so the letter never moves. */
+.owc-bar{position:relative}
+/* The line step: Back / Next line, or their own words, in one slot that
+   keeps its height either way, then the switch between them. */
+.owc-lineslot{height:64px; display:flex; flex-direction:column; justify-content:center}
+.owc-linenav{display:flex; gap:12px}
+.owc-linenav button{flex:1 1 0; display:flex; align-items:center; justify-content:center; gap:6px; height:52px; margin:0; padding:0 14px;
+  border:1px solid rgba(255,255,255,.14); border-radius:999px; background:rgba(255,255,255,.07); color:#F7F2EA;
+  font:600 16px/1 var(--owc-body); cursor:pointer; -webkit-tap-highlight-color:transparent}
+.owc-linenav button:active{transform:scale(.985)}
+.owc-linenav svg{width:20px; height:20px; flex:none}
+.owc-ownline{height:64px; padding:10px 16px; cursor:text}
+.owc-ownline textarea{height:100%; line-height:1.3}
+.owc-ownbtn{display:block; margin:12px auto 0; padding:8px 14px; border:0; background:none; color:rgba(247,242,234,.85);
+  font:600 15px/1.2 var(--owc-body); text-decoration:underline; text-underline-offset:4px; cursor:pointer}
+.owc-l-line.ph{opacity:.55; font-style:italic}
+.owc-next{display:block; width:100%; height:52px; border:0; border-radius:999px; background:#F7F2EA; color:#1B1F1C !important;
+  font:700 17px/1 var(--owc-body) !important; cursor:pointer; -webkit-tap-highlight-color:transparent; transition:background .2s, transform .15s}
+.owc-next:active{transform:scale(.985)}
+.owc-next:disabled{background:rgba(247,242,234,.3); cursor:default; transform:none}
+.owc-bar .owc-next{margin-top:14px}
+.owc-bar .owc-next:first-child{margin-top:0}
+/* Every box the writer types in, as the app's seal step form. */
+.owc-box{display:block; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12); border-radius:18px}
+.owc-box input,.owc-box textarea{display:block; width:100%; margin:0; padding:0; border:0; border-radius:0; outline:none; background:none; resize:none;
+  font:600 17px/1.3 var(--owc-body); color:#F7F2EA; caret-color:#FFD48A; box-shadow:none; min-height:0}
+.owc-box input:focus,.owc-box textarea:focus{outline:none}
+.owc-box input::placeholder,.owc-box textarea::placeholder{color:rgba(247,242,234,.4); font-weight:400; opacity:1}
+.owc-words{margin-top:16px; padding:14px 16px; cursor:text}
+.owc-words textarea{min-height:1.3em; max-height:calc(5 * 1.3em); overflow-y:auto}
+
+/* ---------------------------------------------------------- the letter */
+/* The app's OpenWhenLetter, in cqw of the letter's width (the app's sheet is
+   340 wide, so one app unit is 100/340 cqw). */
+.owc-l{position:relative; width:100%; container-type:inline-size; text-align:start; color:var(--owc-ink)}
+.owc-l-sheet{position:relative; min-height:max(122cqw, var(--need, 0cqw))}
+.owc-l.live .owc-l-sheet{min-height:max(110cqw, var(--need, 0cqw))}
+.owc-l-paper{position:absolute; inset:0; overflow:hidden; border-radius:1.76cqw; background-color:var(--paper,#F6EFE2);
+  box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.owc-l-paper.tx{background-size:256px 256px; background-repeat:repeat; background-position:0 0; background-blend-mode:multiply}
+.owc-l-rules{position:absolute; left:5.25cqw; right:5.25cqw; top:82.35cqw; bottom:3.4cqw;
+  background:linear-gradient(var(--rule) 1px, transparent 1px) 0 0/100% 8.5cqw repeat-y}
+.owc-l-body{position:relative; display:flex; flex-direction:column; padding:7.5cqw 7.5cqw 6cqw}
+.owc-l-print{align-self:center; width:84cqw; height:67.2cqw; padding:2.26cqw; background:#fff; border-radius:.97cqw; box-shadow:0 3px 8px rgba(0,0,0,.2)}
+.owc-l-pic{position:relative; width:100%; height:100%; overflow:hidden; isolation:isolate; border-radius:.65cqw; background:#3a3a33 center/cover no-repeat}
+.owc-l-pic img{position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; display:block; border-radius:0}
+.owc-l-scrim{position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.23) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.63) 100%)}
+.owc-l-say{position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:5.17cqw; overflow:hidden; color:#fff}
+.owc-l-line{margin:0; min-height:0; overflow:hidden; font-family:var(--owc-display); font-optical-sizing:auto; font-weight:400;
+  font-size:var(--qs,6.8cqw); line-height:1.25; letter-spacing:-.005em; white-space:pre-line; overflow-wrap:break-word; text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.owc-l-by{margin:1.94cqw 0 0; font-family:var(--owc-body); font-weight:500; font-size:3.55cqw; line-height:1.3; color:rgba(255,255,255,.82)}
+.owc-l-words{margin:5.29cqw 0 0; font-family:var(--owc-hand); font-weight:400; font-size:6.8cqw; line-height:8.5cqw;
+  color:var(--owc-ink); white-space:pre-line; overflow-wrap:break-word}
+.owc-l.live .owc-l-words{min-height:25.5cqw; cursor:text}
+/* Stickers, 0.19 of the letter's width, die-cut. */
+.owc-l-st{position:absolute; width:19cqw; height:19cqw; display:grid; place-items:center; pointer-events:none; font-size:12.54cqw; line-height:1;
+  user-select:none; -webkit-user-select:none}
+.owc-l-st > span{transform:rotate(var(--a,0rad))}
+.owc-l.live .owc-l-st{pointer-events:auto; cursor:grab; touch-action:none}
+.owc-l.live .owc-l-st.drag{cursor:grabbing; z-index:2}
+/* The little gray x that peels a sticker off. */
+.owc-l-x{position:absolute; top:-1.14cqw; right:-1.14cqw; padding:1.14cqw; border:0; background:none; cursor:pointer; line-height:0;
+  -webkit-tap-highlight-color:transparent}
+.owc-l-x i{display:grid; place-items:center; width:5.7cqw; height:5.7cqw; border-radius:50%; background:rgba(156,150,141,.8)}
+.owc-l-x svg{width:3.8cqw; height:3.8cqw}
+/* An emoji as a die-cut sticker: a white edge round its own shape and a
+   soft shadow under it (the app's DieCutSticker). */
+.owc-dc{display:block; line-height:1; font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; text-shadow:
+  .0833em 0 0 #fff, .0722em .0417em 0 #fff, .0417em .0722em 0 #fff, 0 .0833em 0 #fff,
+  -.0417em .0722em 0 #fff, -.0722em .0417em 0 #fff, -.0833em 0 0 #fff, -.0722em -.0417em 0 #fff,
+  -.0417em -.0722em 0 #fff, 0 -.0833em 0 #fff, .0417em -.0722em 0 #fff, .0722em -.0417em 0 #fff,
+  0 .06em .13em rgba(0,0,0,.3)}
+
+/* ------------------------------------------------------ 1. the letter */
+.owc-dress{display:flex; gap:12px}
+.owc-dress button{flex:1 1 0; min-width:0; display:flex; align-items:center; justify-content:center; gap:10px; padding:15px 16px 15px 14px; margin:0;
+  border:0; border-radius:999px; background:rgba(255,255,255,.07); color:#F7F2EA; font:600 16.5px/1.2 var(--owc-body); cursor:pointer;
+  -webkit-tap-highlight-color:transparent; transition:background .2s}
+.owc-dress button[aria-expanded="true"]{background:rgba(255,255,255,.16)}
+.owc-dot{width:22px; height:22px; border-radius:50%; border:1px solid rgba(255,255,255,.38); flex:none}
+.owc-emo{font-size:18px; line-height:1; width:22px; text-align:center; flex:none}
+.owc-chev{width:18px; height:18px; color:rgba(247,242,234,.7); margin-left:-8px; transition:transform .2s; flex:none}
+.owc-dress button[aria-expanded="true"] .owc-chev{transform:rotate(180deg)}
+.owc-tray{position:absolute; left:16px; right:16px; bottom:calc(100% - 4px); z-index:5; animation:owcTray .24s cubic-bezier(.2,.8,.3,1)}
+.owc-tray[data-k="paperTray"]{padding:14px 10px 12px; border-radius:18px; background:rgba(22,19,16,.97);
+  border:1px solid rgba(255,255,255,.1); box-shadow:0 8px 20px rgba(0,0,0,.45)}
+@keyframes owcTray{from{opacity:0; transform:translateY(10px)}to{opacity:1; transform:none}}
+/* Paper: the textures as swatches with their names, then one strip that
+   starts at plain cream and runs round the rainbow. */
+.owc-txrow{display:flex; justify-content:space-evenly}
+.owc-tx{display:flex; flex-direction:column; align-items:center; gap:4px; border:0; padding:0; margin:0; background:none; cursor:pointer;
+  font:500 11.5px/1.3 var(--owc-body); color:rgba(247,242,234,.7); -webkit-tap-highlight-color:transparent}
+.owc-sw{width:50px; height:50px; padding:3px; box-sizing:content-box !important; border:2px solid transparent; border-radius:12px; transition:border-color .16s}
+.owc-sw i{display:block; width:100%; height:100%; border-radius:8px; background-color:var(--paper,#F6EFE2);
+  background-size:256px 256px; background-repeat:repeat; background-blend-mode:multiply}
+.owc-tx[aria-pressed="true"]{color:#F7F2EA; font-weight:700}
+.owc-tx[aria-pressed="true"] .owc-sw{border-color:#F7F2EA}
+.owc-strip{position:relative; height:38px; margin-top:14px; touch-action:none; cursor:pointer}
+.owc-strip-bar{position:absolute; left:0; right:0; top:4px; height:30px; border-radius:15px; border:1px solid rgba(255,255,255,.24)}
+.owc-strip-thumb{position:absolute; top:0; width:38px; height:38px; border-radius:50%; border:3px solid #fff; box-shadow:0 0 8px rgba(0,0,0,.4); pointer-events:none}
+/* Stickers: a sheet of die-cut ones, two rows, swiped sideways. */
+.owc-stk{height:136px; padding:10px; border-radius:16px; background:#EDE8DE; box-shadow:0 6px 14px rgba(0,0,0,.33);
+  display:grid; grid-auto-flow:column; grid-template-rows:repeat(2,58px); grid-auto-columns:58px;
+  overflow-x:auto; overflow-y:hidden; scrollbar-width:none; overscroll-behavior-x:contain}
+.owc-stk::-webkit-scrollbar{display:none}
+.owc-stk button{display:grid; place-items:center; border:0; padding:0; margin:0; background:none; cursor:pointer; -webkit-tap-highlight-color:transparent}
+.owc-stk .owc-dc{font-size:33px; transition:transform .12s}
+.owc-stk button:active .owc-dc{transform:scale(.9)}
+
+/* ----------------------------------------------- 2. when to open it */
+.owc-sub{margin:6px 20px 0; text-align:center; font-size:14.5px; line-height:1.4; color:rgba(247,242,234,.7)}
+/* The hand of envelopes, fanned like playing cards; the one in front is the one. */
+.owc-fan{position:relative; width:100%; max-width:640px; margin:0 auto; touch-action:pan-y; user-select:none; -webkit-user-select:none; cursor:grab}
+.owc-card{position:absolute; left:0; top:0; transform-origin:50% 50%; will-change:transform,opacity; -webkit-tap-highlight-color:transparent}
+.owc-card .owc-e-back{box-shadow:0 4cqw 7cqw -1.5cqw rgba(0,0,0,.6), 0 .5cqw 1cqw rgba(0,0,0,.25)}
+.owc-lab{position:absolute; left:8%; width:84%; top:57%; height:36%; z-index:7; display:flex; flex-direction:column; align-items:center;
+  justify-content:center; pointer-events:none; font-family:var(--owc-hand); font-weight:400; line-height:1.15; text-align:center; overflow:hidden}
+.owc-lab .a{font-size:6.2cqw; color:rgba(31,42,68,.6)}
+.owc-lab .b{font-size:var(--bfs,9.2cqw); color:var(--owc-ink); white-space:nowrap; max-width:100%; overflow:hidden; text-overflow:ellipsis}
+.owc-lab .b.ph{color:rgba(122,114,100,.7)}
+.owc-pen{position:absolute; right:7%; top:8%; width:8%; z-index:7; color:var(--owc-pencil); pointer-events:none}
+.owc-pen svg{display:block; width:100%; height:auto}
+.owc-own.is-off{visibility:hidden}
+.owc-own{display:flex; align-items:center; gap:12px; padding:14px 16px; margin-bottom:18px; cursor:text}
+.owc-own > span{flex:none; font:600 15px/1.3 var(--owc-body); color:rgba(247,242,234,.7)}
+.owc-set{padding:0 0 16px}
+/* No lock, or not to be opened before a time: two tiles side by side. */
+.owc-locks{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.owc-lt{display:flex; flex-direction:column; align-items:flex-start; text-align:left; padding:12px 12px 12px 14px; margin:0; border-radius:16px; cursor:pointer;
+  background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); color:#F7F2EA; -webkit-tap-highlight-color:transparent;
+  transition:background .18s, border-color .18s}
+.owc-lt[aria-pressed="true"]{background:rgba(255,255,255,.13); border:2px solid #FFD48A; padding:11px 11px 11px 13px}
+.owc-lt svg{width:24px; height:24px; color:rgba(247,242,234,.7)}
+.owc-lt[aria-pressed="true"] svg{color:#FFD48A}
+.owc-lt b{margin-top:6px; font:700 16px/1.25 var(--owc-body)}
+.owc-lt span{margin-top:2px; font:400 13px/1.25 var(--owc-body); color:rgba(247,242,234,.7)}
+/* The time picker: a sheet from the bottom, as the app's. */
+.owc-pscrim{position:absolute; inset:0; z-index:4; background:rgba(0,0,0,.55)}
+.owc-pick{position:absolute; left:50%; bottom:0; z-index:5; width:min(100%,520px); transform:translateX(-50%); text-align:center;
+  background:#1E1B18; border-radius:22px 22px 0 0; padding:18px 16px calc(10px + env(safe-area-inset-bottom));
+  box-shadow:0 -20px 60px rgba(0,0,0,.5); animation:owcPick .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes owcPick{from{transform:translate(-50%,100%)}to{transform:translate(-50%,0)}}
+.owc-pick h3{font-family:var(--owc-head); font-weight:400; font-size:20px; line-height:1.2; color:#F7F2EA}
+.owc-pin{display:block; width:min(100%,340px); margin:20px auto 18px; padding:14px; border-radius:14px; text-align:center;
+  font:500 20px/1.2 var(--owc-body); color:#F7F2EA; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.14);
+  color-scheme:dark; outline:none; min-height:56px}
+.owc-pin:focus{border-color:rgba(255,212,138,.6)}
+.owc-zone{display:flex; align-items:center; justify-content:center; gap:6px; font-size:14px; color:rgba(247,242,234,.7)}
+.owc-zone svg{width:16px; height:16px; flex:none}
+.owc-pick .owc-next{margin-top:14px}
+
+/* ---------------------------------------------------- the envelope */
+.owc-env{position:relative; width:100%; aspect-ratio:1.36; container-type:inline-size; user-select:none; -webkit-user-select:none;
+  -webkit-tap-highlight-color:transparent}
+.owc-e-back{position:absolute; inset:0; z-index:1; border-radius:1cqw; background:url("/img/envelope/back.webp") 0 0/100% 100% no-repeat;
+  box-shadow:0 18px 34px -12px rgba(0,0,0,.6), 0 2px 5px rgba(0,0,0,.25)}
+.owc-e-flap{position:absolute; inset:0; z-index:5; transform-origin:50% 0; pointer-events:none}
+.owc-e-fo,.owc-e-fi{position:absolute; left:0; top:0; width:100%; height:58.93%; background-size:100% 100%; background-repeat:no-repeat}
+.owc-e-fo{background-image:url("/img/envelope/flap_out.webp")}
+.owc-e-fi{background-image:url("/img/envelope/flap_in.webp"); opacity:0}
+.owc-e-inside{position:absolute; inset:0; z-index:3; clip-path:inset(-400% 0 0 0)}
+.owc-e-letter{position:absolute; left:8%; width:84%; top:6%}
+.owc-e-pocket{position:absolute; inset:0; z-index:4; pointer-events:none; background:url("/img/envelope/pocket.webp") 0 0/100% 100% no-repeat}
+.owc-e-front{position:absolute; inset:0; z-index:7; pointer-events:none}
+.owc-e-for{position:absolute; left:7%; right:7%; top:77.5%; transform:translateY(-50%); margin:0; text-align:center;
+  font-family:var(--owc-hand); font-weight:400; font-size:var(--nfs,11cqw); line-height:1.1; color:var(--owc-ink);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.owc-e-for.ph{color:var(--owc-pencil); opacity:.45}
+.owc-e-from{position:absolute; left:19%; right:36%; top:12%; transform:translateY(-50%); margin:0; text-align:left;
+  font-family:var(--owc-hand); font-weight:400; font-size:var(--ffs,7cqw); line-height:1.1; color:rgba(31,42,68,.88);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.owc-e-note{position:absolute; left:7%; right:7%; top:90.5%; transform:translateY(-50%); margin:0; text-align:center;
+  font-family:var(--owc-hand); font-weight:400; font-size:var(--mfs,6cqw); line-height:1.1; color:rgba(31,42,68,.82);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.owc-e-stamp{position:absolute; right:6.5%; top:7.5%; width:13.5%; aspect-ratio:100/122; transform:rotate(4deg); filter:drop-shadow(0 1.5px 1.6px rgba(0,0,0,.24))}
+.owc-e-stamp svg{display:block; width:100%; height:100%}
+.owc-e-pm{position:absolute; left:55.5%; top:20%; width:30.3%; color:var(--owc-postmark); transform:rotate(-11.5deg); transform-origin:78.67% 50%; mix-blend-mode:multiply}
+.owc-e-pm svg{display:block; width:100%; height:auto; overflow:visible}
+.owc-e-pm .w{fill:none; stroke:currentColor; stroke-opacity:.45; stroke-width:1.8; stroke-linecap:round}
+.owc-e-pm .r1{fill:none; stroke:currentColor; stroke-opacity:.6; stroke-width:2.1}
+.owc-e-pm .r2{fill:none; stroke:currentColor; stroke-opacity:.6; stroke-width:1.2}
+.owc-e-pm text{fill:currentColor; fill-opacity:.78; font-family:var(--owc-body); font-weight:700; font-size:13.5px}
+.owc-e-seal{position:absolute; left:50%; top:50%; width:24%; aspect-ratio:1; z-index:6; transform:translate(-50%,-50%); pointer-events:none}
+.owc-e-sbody{position:absolute; inset:0}
+.owc-e-half{position:absolute; inset:0}
+.owc-e-half img{position:absolute; inset:0; width:100%; height:100%; max-width:none; pointer-events:none; -webkit-user-drag:none}
+.owc-e-half.l{clip-path:polygon(-20% -20%,53% -20%,53% 2%,46% 17%,55% 31%,45% 47%,54% 63%,47% 79%,52% 98%,52% 120%,-20% 120%)}
+.owc-e-half.r{clip-path:polygon(53% -20%,120% -20%,120% 120%,52% 120%,52% 98%,47% 79%,54% 63%,45% 47%,55% 31%,46% 17%,53% 2%)}
+.owc-e-ghost{position:absolute; left:50%; top:50%; width:24%; aspect-ratio:1; z-index:6; transform:translate(-50%,-50%);
+  background:url("/img/envelope/seal_drop.webp") center/100% 100% no-repeat; pointer-events:none}
+
+/* The composer's envelope: the letter stands in it, and the wax on it is
+   the one way to seal. --down (the letter going in) and --fold (the flap
+   coming over) run 0 to 1; a hold drives them, .is-sealed sets both to 1,
+   and the transitions are for every other way they change. The letter is
+   square and cut off at its foot like the app's, standing 0.6 of the
+   envelope's width above it; stickers may stand out past its edges. */
+.owc-stage{position:relative; width:100%; padding-top:62%; transition:padding-top .5s cubic-bezier(.4,0,.2,1)}
+.owc-stage:has(.is-sealed){padding-top:6%; transition-delay:.35s}
+.owc-mini{--down:0; --fold:0}
+.owc-mini.is-sealed{--down:1; --fold:1}
+.owc-mini .owc-e-letter{transform:translateY(calc(-77% * (1 - var(--down)))); transition:transform .5s cubic-bezier(.3,.7,.2,1) .34s}
+.owc-mini.intro .owc-e-letter{transition:none}
+.owc-inletter{aspect-ratio:1; min-height:0; clip-path:inset(-30% -30% 0 -30%)}
+.owc-inletter .owc-l-paper{box-shadow:0 -1px 8px rgba(40,30,20,.18)}
+.owc-mini .owc-e-flap{transform:perspective(700px) rotateX(calc(180deg * (1 - var(--fold)))); z-index:2;
+  transition:transform .45s cubic-bezier(.45,0,.3,1), z-index 0s linear .22s}
+.owc-mini .owc-e-fi{opacity:1; transition:opacity 0s linear .22s}
+.owc-mini .owc-e-seal{opacity:0}
+.owc-mini.past .owc-e-flap{z-index:5}
+.owc-mini.past .owc-e-fi{opacity:0}
+.owc-mini.holding .owc-e-letter,.owc-mini.holding .owc-e-flap,.owc-mini.holding .owc-e-fi{transition:none}
+.owc-mini.spring .owc-e-letter,.owc-mini.spring .owc-e-flap{transition:transform .38s cubic-bezier(.3,1.45,.5,1)}
+.owc-mini.spring .owc-e-fi{transition:none}
+.owc-mini .owc-e-stamp{opacity:0; transform:rotate(4deg) scale(1.35); transition:opacity .2s, transform .2s}
+.owc-mini .owc-e-pm{opacity:0; transition:opacity .2s}
+.owc-mini.is-sealed .owc-e-letter{transition:transform .42s cubic-bezier(.5,0,.4,1)}
+.owc-mini.is-sealed .owc-e-flap{z-index:5; transition:transform .5s cubic-bezier(.3,0,.2,1) .3s, z-index 0s linear .55s}
+.owc-mini.is-sealed .owc-e-fi{opacity:0; transition:opacity 0s linear .55s}
+.owc-mini.is-sealed .owc-e-seal{opacity:1}
+.owc-mini.is-sealed .owc-e-stamp{opacity:1; transform:rotate(4deg); transition:opacity .25s .7s, transform .5s cubic-bezier(.3,1.5,.5,1) .7s}
+.owc-mini.is-sealed .owc-e-pm{opacity:1; transition:opacity .3s 1s}
+.owc-mini.held.is-sealed .owc-e-stamp{transition-delay:.45s}
+.owc-mini.held.is-sealed .owc-e-pm{transition-delay:.75s}
+/* The wax waiting on the flap's tip, "Hold to seal" set round it, two
+   ripples while it is ready and a ring that fills as it is held. */
+.owc-mini .owc-e-ghost{transform:translate(-50%,-50%) scale(calc(var(--drop,1) * (1 - .07 * var(--press,0)))); opacity:1;
+  transition:transform .5s cubic-bezier(.3,1.6,.5,1), opacity .25s}
+.owc-mini:not(.ready) .owc-e-ghost{--drop:.25; opacity:0}
+.owc-mini.ready:not(.holding):not(.is-sealed) .owc-e-ghost{animation:owcBreathe 2.4s ease-in-out infinite}
+.owc-mini.holding .owc-e-ghost{transition:none}
+@keyframes owcBreathe{0%,100%{transform:translate(-50%,-50%) scale(1)} 30%{transform:translate(-50%,-50%) scale(1.025)} 60%{transform:translate(-50%,-50%) scale(1)}}
+.owc-mini.is-sealed .owc-e-ghost{opacity:0; transition-duration:.15s}
+.owc-e-label{position:absolute; left:25%; top:50%; width:50%; aspect-ratio:1; transform:translateY(-50%); z-index:6; overflow:visible; pointer-events:none; transition:opacity .3s}
+.owc-mini:not(.ready) .owc-e-label,.owc-mini.is-sealed .owc-e-label{opacity:0}
+.owc-e-label .rp{fill:none; stroke:var(--owc-wax); opacity:0; transform-box:fill-box; transform-origin:center}
+.owc-mini.ready:not(.holding) .owc-e-label .rp{animation:owcRipple 2.4s cubic-bezier(.2,.6,.4,1) infinite}
+.owc-mini.ready:not(.holding) .owc-e-label .rp.r2{animation-delay:.5s}
+@keyframes owcRipple{0%{transform:scale(1); opacity:.9; stroke-width:3} 60%,100%{transform:scale(1.52); opacity:0; stroke-width:1.05}}
+.owc-e-label .ht{fill:none; stroke:var(--owc-wax-deep); stroke-opacity:.4; stroke-width:2}
+.owc-e-label .ha{fill:none; stroke:var(--owc-wax); stroke-width:3.2; stroke-linecap:round; stroke-dasharray:100; stroke-dashoffset:100;
+  transform:rotate(-90deg); transform-origin:100px 100px}
+.owc-e-label text{font-family:var(--owc-body); font-weight:700; font-size:13px; letter-spacing:2px; fill:#4A0F08; text-transform:uppercase}
+.owc-e-hit{position:absolute; left:50%; top:50%; width:29%; aspect-ratio:1; transform:translate(-50%,-50%); z-index:8;
+  border:0; padding:0; margin:0; background:none; border-radius:50%; cursor:pointer; touch-action:none;
+  -webkit-tap-highlight-color:transparent; -webkit-touch-callout:none; user-select:none; -webkit-user-select:none}
+.owc-mini:not(.ready) .owc-e-hit,.owc-mini.is-sealed .owc-e-hit{pointer-events:none}
+.owc-e-impact{position:absolute; left:50%; top:50%; width:18%; aspect-ratio:1; z-index:7; pointer-events:none; opacity:0;
+  transform:translate(-50%,-50%); border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,230,184,.75),rgba(255,176,112,.25) 40%,rgba(255,176,112,0))}
+.owc-e-impact::after{content:""; position:absolute; inset:-4%; border-radius:50%; border:2px solid rgba(255,243,220,.8)}
+.owc-e-sheen{position:absolute; inset:0; z-index:7; pointer-events:none; border-radius:1cqw; overflow:hidden; opacity:0}
+.owc-e-sheen::before{content:""; position:absolute; inset:0 -60%; background:linear-gradient(115deg,transparent 38%,rgba(255,246,226,.42) 50%,transparent 62%)}
+
+/* ------------------------------------------ 3. address and seal it */
+.owc-seal{padding:4px 0 24px}
+.owc-say{margin:12px auto 0; max-width:34ch; text-align:center; font-size:14.5px; line-height:1.45; color:rgba(247,242,234,.7);
+  text-wrap:balance; min-height:1.45em; transition:color .25s}
+.owc-say.ready{color:#FFD48A; font-weight:700}
+.owc-form{margin-top:14px; overflow:hidden}
+.owc-row{display:flex; align-items:center; padding:14px 16px; cursor:text}
+.owc-row + .owc-row{border-top:1px solid rgba(255,255,255,.1); margin-left:16px; padding-left:0}
+.owc-row > span{flex:none; width:76px; font:600 15px/1.3 var(--owc-body); color:rgba(247,242,234,.7); white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.owc-row input{flex:1; min-width:0}
+.owc-locktag{display:flex; justify-content:center; margin-top:14px}
+.owc-locktag p{display:inline-flex; align-items:center; gap:7px; padding:7px 15px 7px 11px; border-radius:999px;
+  background:rgba(217,164,65,.2); border:1px solid rgba(217,164,65,.5); color:#FFD48A;
+  font-size:14.5px; font-weight:700; line-height:1.3; text-align:left; text-wrap:balance}
+.owc-locktag svg{width:17px; height:17px; flex:none}
+.owc-explain{margin:12px 24px 0; text-align:center; font-size:13px; line-height:1.38; color:rgba(247,242,234,.4); text-wrap:balance}
+.owc[data-sealed] .owc-explain,.owc[data-sealed] .owc-form,.owc[data-sealed] .owc-say{display:none}
+.owc:not([data-sealed]) .owc-dest{display:none}
+/* Sealed: where it goes. */
+.owc-dest{margin-top:18px}
+.owc-dest-title{text-align:center; font-family:var(--owc-display); font-size:20px; letter-spacing:-.01em}
+.owc-grid{display:flex; gap:8px; margin-top:16px}
+.owc-grid > *{flex:1 1 0; min-width:0}
+.owc-db{display:flex; flex-direction:column; align-items:center; gap:8px; padding:14px 4px 12px; margin:0; white-space:nowrap; border-radius:16px; cursor:pointer;
+  background:rgba(240,230,210,.05); border:1px solid rgba(240,230,210,.07); color:#F7F2EA; text-decoration:none; font:500 13.5px/1.3 var(--owc-body);
+  transition:border-color .2s, background .2s, transform .15s; -webkit-tap-highlight-color:transparent}
+.owc-db:hover{border-color:rgba(240,230,210,.13); background:rgba(240,230,210,.08)}
+.owc-db:active{transform:scale(.97)}
+.owc-db svg{width:24px; height:24px; color:#9db081}
+.owc-link{background:none; border:0; padding:8px 4px; margin:0; cursor:pointer; font:500 15px/1.4 var(--owc-body); color:rgba(247,242,234,.7);
+  text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px}
+.owc-link:hover{color:#F7F2EA}
+.owc-editrow{display:flex; justify-content:center; margin-top:8px}
+.owc-sent{margin-top:18px; padding:18px; border-radius:18px; background:#101314; border:1px solid rgba(240,230,210,.07); text-align:center}
+.owc-sent-mark{display:inline-flex; align-items:center; gap:8px; font-family:"Courier Prime",ui-monospace,monospace; font-size:12px; letter-spacing:.16em;
+  text-transform:uppercase; color:#9db081}
+.owc-sent-mark svg{width:16px; height:16px}
+.owc-nudge{margin-top:10px; font-family:var(--owc-display); font-size:18px; line-height:1.3; letter-spacing:-.008em; text-wrap:balance}
+.owc-sentrow{display:flex; align-items:center; justify-content:center; gap:12px; margin-top:16px; flex-wrap:wrap}
+.owc-ghostbtn{display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:0 24px; border-radius:999px; cursor:pointer;
+  background:transparent; color:#F7F2EA; border:1px solid rgba(240,230,210,.13); font:600 15.5px/1 var(--owc-body)}
+.owc-getnote{font-size:14px; color:rgba(247,242,234,.7); text-align:center; max-width:34ch; margin:8px auto 0; text-wrap:balance}
+
+.owc-sparkles{position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:2147483001}
+
+@media (prefers-reduced-motion:reduce){
+  .owc *,.owc *::before,.owc *::after,.owc{animation:none !important; transition:none !important}
+}
+
+/* Addressed in the app's places (envelope_card.dart, showFrom): the name a
+   little higher and smaller to leave room, the moment under it, and the
+   sender top left on the closed flap, coming in only as the flap lands. */
+.owc-mini .owc-e-for{top:77.8%}
+.owc-mini .owc-e-note{top:86.8%}
+.owc-mini .owc-e-from{left:22%; right:auto; width:48%; top:10%; opacity:0; transition:opacity .2s}
+.owc-mini.is-sealed .owc-e-from{opacity:1; transition:opacity .35s .75s}

@@ -78,6 +78,15 @@
       email: 'Email',
       bridgeSent: 'Want a line like this for yourself every morning? Dailies puts one on your Lock Screen.',
       eTitle: 'An envelope for you', forName: 'For {to}', forYou: 'For you',
+      // Open When letters (PREVIEW, English only so far).
+      eTitleWhen: 'An Open When letter for you',
+      tapToWrite: 'Tap to write', tapHint: 'Tap the wax to write your letter.',
+      when: { push: 'Open when you need a little push', courage: 'Open when you need some courage',
+        corner: 'Open when you need someone in your corner', hug: 'Open when you need a hug',
+        smile: 'Open when you need a smile', big: 'Open before something big', fresh: 'Open when you start something new',
+        miss: 'Open when you miss me', friend: 'Open when you need a friend', hard: 'Open when it\u2019s a hard day',
+        night: 'Open when you can\u2019t sleep', win: 'Open when something goes right', doubt: 'Open when you doubt yourself' },
+
       fromName: 'from {from}', openIt: 'Open it', openNote: 'No app needed.',
       picked: '{from} picked this line for you.', pickedNoName: 'Someone picked this line for you.',
       sendBack: 'Send one back to {from}', sendBackNoName: 'Send one back',
@@ -602,10 +611,23 @@
   }
 
   var MAX_OWN = 200;
+  /* An Open When letter (PREVIEW): the moment it is for, written on the
+     envelope's front, and the sender's own words under the line. Both
+     optional; a page that does not know them shows the rest. `w` is the same
+     key the app's /sealed/ links carry. */
+  var MAX_WORDS = 300;
+  var WHEN = ['push', 'smile', 'courage', 'corner', 'hug', 'miss', 'big', 'fresh', 'friend', 'hard', 'night', 'win', 'doubt'];
+
+  function words(s) {
+    return String(s == null ? '' : s).replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ')
+      .replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim().slice(0, MAX_WORDS);
+  }
 
   function encode(env) {
     var o = { v: 2, to: env.to || '', f: env.f || '', l: env.l, k: env.k, p: env.p || 'encouragement' };
     if (env.t) o.t = clean(env.t, MAX_OWN); else o.q = env.q;
+    if (env.w && WHEN.indexOf(env.w) !== -1) o.w = env.w;
+    if (env.x && words(env.x)) o.x = words(env.x);
     return toB64Url(JSON.stringify(o));
   }
 
@@ -625,7 +647,9 @@
     var k = (typeof o.k === 'number' && o.k >= 0 && o.k < D.bg.length) ? Math.floor(o.k) : 0;
     return {
       env: { q: own ? '' : q, t: own, to: to, f: clean(o.f, MAX_NAME), l: LANGS.indexOf(o.l) === -1 ? 'en' : o.l, k: k,
-        p: typeof o.p === 'string' && D.sets[o.p] && D.sets[o.p].kind === 'enc' ? o.p : 'encouragement' }
+        p: typeof o.p === 'string' && D.sets[o.p] && D.sets[o.p].kind === 'enc' ? o.p : 'encouragement',
+        w: typeof o.w === 'string' && WHEN.indexOf(o.w) !== -1 ? o.w : '',
+        x: typeof o.x === 'string' ? words(o.x) : '' }
     };
   }
 
@@ -823,6 +847,106 @@
     o.body.appendChild(bridge);
   }
 
+  /* ------------------------------------------------ the Open When composer */
+  /* Every envelope made on the site is an Open When letter (PREVIEW): the
+     app's three-step composer (/open-when-composer.js), which seals it to
+     open on /sealed/. It needs /sealed.js (the letter's pure functions) and
+     its own styles; they load the first time it is opened, so no page has to
+     list them. The composer speaks English for now, but for the words this
+     page already has in its language (the wax, the send buttons, the
+     message the link goes in). */
+
+  var composerLoading = null;
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = resolve;
+      s.onerror = reject;
+      document.head.appendChild(s);
+    });
+  }
+  function loadComposer() {
+    if (window.OpenWhenComposer) return Promise.resolve();
+    if (composerLoading) return composerLoading;
+    if (!document.querySelector('link[href^="/open-when-composer.css"]')) {
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = '/open-when-composer.css';
+      document.head.appendChild(l);
+    }
+    composerLoading = (window.DailiesEnvelope ? Promise.resolve() : loadScript('/sealed.js'))
+      .then(function () { return window.OpenWhenComposer ? null : loadScript('/open-when-composer.js'); })
+      .then(function () { if (!window.OpenWhenComposer) throw new Error('composer'); });
+    composerLoading.catch(function () { composerLoading = null; });
+    return composerLoading;
+  }
+
+  /* The app's ids for the site's backgrounds: night-milky-way.jpg is
+     night_milky_way. */
+  function bgId(k) {
+    var f = D.bg[k];
+    return f ? String(f).replace(/\.[a-z]+$/, '').replace(/-/g, '_') : null;
+  }
+
+  /* A page line as the composer takes it: as it reads in this language, and
+     as its {name} template when it takes a name. */
+  function letterLine(q) {
+    if (!line(q)) return null;
+    return { id: q, t: lineText(q, lang, ''), p: isNamed(q) ? lineText(q, lang, '{name}') : null, a: lineAuthor(q, lang) || null };
+  }
+
+  /* o: line ({id, p, t, a, own}, or null for a house line), k (the page's
+     background), to, from, words, moment (the app's), own (an "Open when"
+     of their own), back + replyTo + thread (a reply), mode (for events:
+     page, own, blog, back), onClose. */
+  function openLetter(o) {
+    o = o || {};
+    var s = S();
+    var mode = o.mode || 'page';
+    // /sealed/ has English and Spanish words of its own; every other
+    // language lends the composer the words it has.
+    var mine = lang === 'en' || lang === 'es' || lang === 'es-es' ? {} : {
+      holdToSeal: s.holdToSeal, sealHint: s.sealHint, sealedTitle: s.sealed, share: s.share,
+      messages: s.message, close: s.close, getApp: s.getApp, forName: s.forName
+    };
+    return loadComposer().then(function () {
+      // A moment of this page's that the app's hand of envelopes does not
+      // have goes on as their own, when it is an "Open when" one.
+      var moment = o.moment || '', ownMoment = o.own || '';
+      if (moment && window.DailiesEnvelope.FAN_MOMENTS.indexOf(moment) === -1) {
+        var w = s.when && s.when[moment];
+        if (!ownMoment && w && /^Open when /.test(w)) ownMoment = w.slice(10);
+        moment = '';
+      }
+      window.OpenWhenComposer.open({
+        mode: o.back ? 'back' : 'new',
+        line: o.line || null,
+        lines: o.lines || null,
+        lang: lang,
+        to: o.to || '', from: o.from || '',
+        replyTo: o.replyTo || '', thread: o.thread || 1,
+        b: typeof o.k === 'number' ? bgId(o.k) : null,
+        words: o.words || '', moment: moment, own: ownMoment,
+        S: mine,
+        // own: whether the letter ended up with their own line.
+        message: function (to, link, own) {
+          var key = (own ? 'msgOwn' : 'msgRead') + (to ? '' : 'None');
+          return fillText(s[key], { to: to }) + '\n' + link;
+        },
+        getApp: { href: ANDROID ? playUrl('web-envelope') : storeUrl('web-envelope') },
+        track: function (action, p) {
+          // Both names are in before anything seals.
+          if (action === 'web_sealed') ev('envelope_sealed', { mode: mode, has_to: true, has_from: true });
+          if (action === 'web_sent') {
+            ev('envelope_shared', { method: p.destination === 'messages' ? 'message' : p.destination, mode: mode });
+          }
+        },
+        onClose: o.onClose
+      });
+    });
+  }
+
   /* ---------------------------------------------------------------- public */
 
   window.DailiesPlay = {
@@ -833,10 +957,10 @@
     fill: fill, h: h, badge: badge, card: card, sizeText: sizeText, ev: ev, clean: clean,
     MAX_NAME: MAX_NAME,
     sheet: sheet, closeSheet: closeSheet,
-    sent: sent, IOS: IOS, ANDROID: ANDROID, MAX_OWN: MAX_OWN,
+    sent: sent, IOS: IOS, ANDROID: ANDROID, MAX_OWN: MAX_OWN, MAX_WORDS: MAX_WORDS, WHEN: WHEN, words: words,
     decode: decode, encode: encode, wallLink: wallLink, replyLink: replyLink,
     envText: envText, envAuthor: envAuthor, moreLink: moreLink,
-    ready: ready, isBlog: isBlog,
+    ready: ready, isBlog: isBlog, openLetter: openLetter, letterLine: letterLine,
     line: line, isNamed: isNamed, lineText: lineText, lineAuthor: lineAuthor, bgUrl: bgUrl,
     data: D
   };

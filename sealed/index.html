@@ -25,6 +25,7 @@
 <link rel="preload" as="image" href="/img/envelope/pocket.webp" type="image/webp">
 <link rel="preload" as="image" href="/img/envelope/flap_out.webp" type="image/webp">
 <link rel="preload" as="image" href="/img/envelope/seal.webp" type="image/webp">
+<link rel="stylesheet" href="/open-when-composer.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Figtree:wght@300;400;500;600;700&family=Courier+Prime:wght@400&family=Caveat:wght@400;500&family=Yeseva+One&display=swap">
@@ -329,6 +330,77 @@ h1,h2,p{margin:0}
 .qc.land .qc-text{font-size:calc(var(--fs,27) * 100cqw / 402 * .86); display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden}
 .qc.land .qc-foot{bottom:5.5cqw; left:6.5cqw}
 
+/* ====================================================== OPEN WHEN LETTER */
+/* An Open When letter (PREVIEW), as the app's OpenWhenLetter draws it
+   (lib/widgets/open_when_letter.dart). Everything is in cqw of the letter's
+   width; the app's sheet is 340 wide, so one app unit is 100/340 cqw. */
+.ow{position:relative; width:100%; container-type:inline-size; text-align:start}
+.ow-sheet{position:relative; min-height:max(122cqw, var(--need, 0cqw)); color:var(--e-ink)}
+.ow-paper{position:absolute; inset:0; overflow:hidden; border-radius:1.76cqw; background-color:var(--paper,#F6EFE2);
+  box-shadow:0 8px 22px rgba(0,0,0,.4)}
+/* The texture: a 512px grayscale tile of real paper drawn at 256px,
+   multiplied by the paper's color, as the app's PaperTexture. */
+.ow-paper.tx{background-size:256px 256px; background-repeat:repeat; background-position:0 0; background-blend-mode:multiply}
+/* Ruled lines a shade of the paper, from just under the print to the foot. */
+.ow-rules{position:absolute; left:5.25cqw; right:5.25cqw; top:82.35cqw; bottom:3.4cqw;
+  background:linear-gradient(var(--rule) 1px, transparent 1px) 0 0/100% 8.5cqw repeat-y}
+.ow-body{position:relative; display:flex; flex-direction:column; padding:7.5cqw 7.5cqw 6cqw}
+/* The line, pasted on as a print in a white border: not taped, not tilted. */
+.ow-print{align-self:center; width:84cqw; height:67.2cqw; padding:2.26cqw; background:#fff; border-radius:.97cqw;
+  box-shadow:0 3px 8px rgba(0,0,0,.2)}
+.ow-pic{position:relative; width:100%; height:100%; overflow:hidden; isolation:isolate; border-radius:.65cqw;
+  background:#3a3a33 center/cover no-repeat}
+.ow-pic img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover}
+.ow-scrim{position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.23) 0%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.63) 100%)}
+.ow-pic.strong .ow-scrim{background:linear-gradient(180deg,rgba(0,0,0,.37) 0%,rgba(0,0,0,.29) 35%,rgba(0,0,0,.77) 100%)}
+.ow-say{position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:flex-start;
+  padding:5.17cqw; overflow:hidden; color:#fff}
+.ow-line{margin:0; min-height:0; overflow:hidden; font-family:var(--f-display); font-optical-sizing:auto; font-weight:400;
+  font-size:var(--qs,6.8cqw); line-height:1.25; letter-spacing:-.005em; white-space:pre-line; overflow-wrap:break-word;
+  text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.ow-by{margin:1.94cqw 0 0; font-family:var(--f-body); font-weight:500; font-size:3.55cqw; line-height:1.3; color:rgba(255,255,255,.82)}
+/* The sender's own words in their hand, sitting on the rules. */
+.ow-words{margin:5.29cqw 0 0; font-family:var(--f-hand); font-weight:400; font-size:6.8cqw; line-height:8.5cqw;
+  color:var(--e-ink); white-space:pre-line; overflow-wrap:break-word}
+/* Stickers, die-cut: a white edge round the emoji's own shape and a soft
+   shadow under it (the app's DieCutSticker), 0.19 of the letter's width. */
+.ow-st{position:absolute; width:19cqw; height:19cqw; display:grid; place-items:center; pointer-events:none;
+  font-size:12.54cqw; line-height:1; user-select:none; -webkit-user-select:none}
+.ow-st span{display:block; font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; text-shadow:
+  .0833em 0 0 #fff, .0722em .0417em 0 #fff, .0417em .0722em 0 #fff, 0 .0833em 0 #fff,
+  -.0417em .0722em 0 #fff, -.0722em .0417em 0 #fff, -.0833em 0 0 #fff, -.0722em -.0417em 0 #fff,
+  -.0417em -.0722em 0 #fff, 0 -.0833em 0 #fff, .0417em -.0722em 0 #fff, .0722em -.0417em 0 #fff,
+  0 .06em .13em rgba(0,0,0,.3)}
+/* One sticker from an earlier build, stuck on the top corner. */
+.ow-st1{position:absolute; top:-5cqw; right:-3.5cqw; font-size:15cqw; line-height:1.17; transform:rotate(.22rad);
+  text-shadow:0 3px 6px rgba(0,0,0,.33); pointer-events:none}
+/* In the envelope, the letter casts its own shadow. */
+.letter .ow-paper{box-shadow:0 -1px 8px rgba(40,30,20,.18)}
+
+/* The opened letter: on a phone it takes the width and the reply sits
+   under it, not on it. */
+.opened.is-letter .o-card{width:min(100%,420px); min-width:0}
+@media (max-width:859px){
+  .opened.is-letter{grid-template-areas:"head" "card" "actions"; row-gap:16px; padding-bottom:6px}
+  .opened.is-letter .o-card{width:min(100%,440px)}
+  .opened.is-letter .o-actions{grid-area:actions; align-self:auto; pointer-events:auto; z-index:auto;
+    width:min(100%,320px); min-width:0; align-items:center; padding:4px 0 0}
+  .opened.is-letter .o-actions .btn-big{width:100%; min-height:52px; padding:0 24px; font-size:15.5px; font-weight:600;
+    background:var(--text); color:var(--ground); border-color:transparent; -webkit-backdrop-filter:none; backdrop-filter:none}
+}
+
+/* A locked letter (PREVIEW): the day it opens, in the app's brass, and
+   the time left. */
+.lock{display:flex; flex-direction:column; align-items:center; gap:10px}
+.lock-tag{display:inline-flex; align-items:center; gap:7px; padding:7px 15px 7px 11px; border-radius:999px;
+  background:rgba(217,164,65,.2); border:1px solid rgba(217,164,65,.5); color:#FFD48A;
+  font-size:14.5px; font-weight:700; line-height:1.3; text-align:left; text-wrap:balance}
+.lock-tag svg{width:17px; height:17px; flex:none}
+.lock-nb{white-space:nowrap}
+.lock-count{font-size:14px; color:var(--text-dim); font-variant-numeric:tabular-nums}
+.env.is-locked{cursor:default}
+.sealed .env.is-locked:hover .seal-body{transform:none}
+
 /* =============================================================== INVALID */
 .invalid{display:flex; flex-direction:column; align-items:center; text-align:center}
 .torn-stage{width:min(78%,300px); margin:18px 0 44px; transform:rotate(-4deg)}
@@ -348,152 +420,10 @@ h1,h2,p{margin:0}
 .foot a{text-decoration:none}
 .foot a:hover{color:var(--accent)}
 
-/* ================================================================= SHEET */
-.scrim{position:fixed; inset:0; z-index:80; background:rgba(5,7,6,.6); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px); opacity:0; transition:opacity .3s}
-.scrim.on{opacity:1}
-.sheet{
-  position:fixed; z-index:81; left:50%; bottom:0; width:min(100%,480px); max-height:94vh; max-height:94svh; overflow-y:auto;
-  overscroll-behavior:contain; background:var(--panel); border:1px solid var(--rule-soft); border-bottom:0;
-  border-radius:26px 26px 0 0; padding:8px 20px calc(22px + env(safe-area-inset-bottom));
-  box-shadow:0 -24px 70px rgba(0,0,0,.55); transform:translate(-50%,100%); transition:transform .4s cubic-bezier(.2,.8,.2,1);
-}
-.sheet.on{transform:translate(-50%,0)}
-@media (min-width:720px){
-  .sheet{bottom:auto; top:50%; border-radius:26px; border-bottom:1px solid var(--rule-soft); padding-bottom:24px;
-    transform:translate(-50%,-46%); opacity:0; transition:transform .38s cubic-bezier(.2,.8,.2,1), opacity .25s}
-  .sheet.on{transform:translate(-50%,-50%); opacity:1}
-  .grab{display:none}
-}
-.grab{width:38px; height:5px; border-radius:3px; background:var(--rule); margin:2px auto 8px}
-.sheet-head{display:flex; align-items:center; justify-content:space-between; gap:12px; padding:6px 0 4px}
-.sheet-head h2{font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; font-size:24px; letter-spacing:-.012em}
-.x{width:38px; height:38px; border-radius:50%; border:1px solid var(--rule-soft); background:var(--chip); display:grid; place-items:center; cursor:pointer; color:var(--text-dim); flex:none}
-.x:hover{color:var(--text)}
-
-/* The small envelope is the composer's whole stage, as in the app: the
-   letter stands in it, and the wax on it is the one way to seal. --down
-   (the letter going in) and --fold (the flap coming over) run 0 to 1; a hold
-   drives them from sealed.js, .is-sealed sets both to 1, and the transitions
-   below are for every other way they change. */
-.mini-stage{position:relative; width:min(80%,300px); margin:4px auto 0; padding-top:46%; transition:padding-top .5s cubic-bezier(.4,0,.2,1)}
-.mini-stage:has(.is-sealed){padding-top:6%; transition-delay:.35s}
-.mini{--down:0; --fold:0}
-.mini.is-sealed{--down:1; --fold:1}
-.mini .letter{top:6%; left:8%; width:84%; transform:translateY(calc(-90% * (1 - var(--down)))); transition:transform .5s cubic-bezier(.3,.7,.2,1) .34s}
-.mini .env-flap{transform:perspective(700px) rotateX(calc(180deg * (1 - var(--fold)))); z-index:2; transition:transform .45s cubic-bezier(.45,0,.3,1), z-index 0s linear .22s}
-.mini .flap-in{opacity:1; transition:opacity 0s linear .22s}
-.mini .seal{opacity:0; pointer-events:none; cursor:default}
-.mini .env-back{box-shadow:0 18px 34px -12px rgba(0,0,0,.6), 0 2px 5px rgba(0,0,0,.25)}
-/* Past upright, the flap shows its outside and lies over the letter. */
-.mini.past .env-flap{z-index:5}
-.mini.past .flap-in{opacity:0}
-.mini.holding .letter,.mini.holding .env-flap,.mini.holding .flap-in{transition:none}
-/* Let go too soon: the paper springs back open. */
-.mini.spring .letter,.mini.spring .env-flap{transition:transform .38s cubic-bezier(.3,1.45,.5,1)}
-.mini.spring .flap-in{transition:none}
-/* Stamp and postmark go on once it is sealed, the way the app sticks them. */
-.mini .stamp{opacity:0; transform:rotate(4deg) scale(1.35); transition:opacity .2s, transform .2s}
-.mini .postmark{opacity:0; transition:opacity .2s}
-.mini.is-sealed .letter{transition:transform .42s cubic-bezier(.5,0,.4,1)}
-.mini.is-sealed .env-flap{z-index:5; transition:transform .5s cubic-bezier(.3,0,.2,1) .3s, z-index 0s linear .55s}
-.mini.is-sealed .flap-in{opacity:0; transition:opacity 0s linear .55s}
-.mini.is-sealed .seal{opacity:1}
-.mini.is-sealed .stamp{opacity:1; transform:rotate(4deg); transition:opacity .25s .7s, transform .5s cubic-bezier(.3,1.5,.5,1) .7s}
-.mini.is-sealed .postmark{opacity:1; transition:opacity .3s 1s}
-.mini.held.is-sealed .stamp{transition-delay:.45s}
-.mini.held.is-sealed .postmark{transition-delay:.75s}
-
-/* The wax waiting on the flap's tip: the app's drop, "Hold to seal" set
-   round it, two ripples while it is ready and a ring that fills as it is
-   held (lib/widgets/envelope_card.dart _HoldRing). It only arrives once
-   there is something to seal and somebody to seal it for. The label's box
-   is half the envelope's width, so one unit of its viewBox is one app unit. */
-.mini .seal-ghost{transform:translate(-50%,-50%) scale(calc(var(--drop,1) * (1 - .07 * var(--press,0)))); opacity:1;
-  transition:transform .5s cubic-bezier(.3,1.6,.5,1), opacity .25s}
-.mini:not(.ready) .seal-ghost{--drop:.25; opacity:0}
-.mini.ready:not(.holding):not(.is-sealed) .seal-ghost{animation:breathe 2.4s ease-in-out infinite}
-.mini.holding .seal-ghost{transition:none}
-@keyframes breathe{0%,100%{transform:translate(-50%,-50%) scale(1)} 30%{transform:translate(-50%,-50%) scale(1.025)} 60%{transform:translate(-50%,-50%) scale(1)}}
-.mini.is-sealed .seal-ghost{opacity:0; transition-duration:.15s}
-.seal-label{position:absolute; left:25%; top:50%; width:50%; aspect-ratio:1; transform:translateY(-50%); z-index:6;
-  overflow:visible; pointer-events:none; opacity:1; transition:opacity .3s}
-.mini:not(.ready) .seal-label,.mini.is-sealed .seal-label{opacity:0}
-.seal-label .ripple{fill:none; stroke:var(--wax); opacity:0; transform-box:fill-box; transform-origin:center}
-.mini.ready:not(.holding) .seal-label .ripple{animation:ripple 2.4s cubic-bezier(.2,.6,.4,1) infinite}
-.mini.ready:not(.holding) .seal-label .ripple.r2{animation-delay:.5s}
-@keyframes ripple{0%{transform:scale(1); opacity:.9; stroke-width:3} 60%,100%{transform:scale(1.52); opacity:0; stroke-width:1.05}}
-.seal-label .hold-track{fill:none; stroke:var(--wax-deep); stroke-opacity:.4; stroke-width:2}
-.seal-label .hold-arc{fill:none; stroke:var(--wax); stroke-width:3.2; stroke-linecap:round; stroke-dasharray:100; stroke-dashoffset:100;
-  transform:rotate(-90deg); transform-origin:100px 100px}
-.seal-label .hold-text{font-family:var(--f-body); font-weight:700; font-size:13px; letter-spacing:2px; fill:#4A0F08; text-transform:uppercase}
-/* The one way to seal: a press and hold on the wax. */
-.seal-hit{position:absolute; left:50%; top:50%; width:29%; aspect-ratio:1; transform:translate(-50%,-50%); z-index:8;
-  border:0; padding:0; background:none; border-radius:50%; cursor:pointer; touch-action:none;
-  -webkit-tap-highlight-color:transparent; -webkit-touch-callout:none; user-select:none; -webkit-user-select:none}
-.seal-hit:disabled{cursor:default}
-.mini:not(.ready) .seal-hit,.mini.is-sealed .seal-hit{pointer-events:none}
-/* The wax set: a warm bloom, a ring of light running out, and a sheen
-   across the paper (envelope_card.dart _Impact and the sheen). */
-.impact{position:absolute; left:50%; top:50%; width:18%; aspect-ratio:1; z-index:7; pointer-events:none; opacity:0;
-  transform:translate(-50%,-50%); border-radius:50%;
-  background:radial-gradient(closest-side,rgba(255,230,184,.75),rgba(255,176,112,.25) 40%,rgba(255,176,112,0)); }
-.impact::after{content:""; position:absolute; inset:-4%; border-radius:50%; border:2px solid rgba(255,243,220,.8)}
-.sheen{position:absolute; inset:0; z-index:7; pointer-events:none; border-radius:1cqw; overflow:hidden; opacity:0}
-.sheen::before{content:""; position:absolute; inset:0 -60%; background:linear-gradient(115deg,transparent 38%,rgba(255,246,226,.42) 50%,transparent 62%)}
-
-.seal-say{margin:12px auto 0; max-width:34ch; text-align:center; font-size:14.5px; color:var(--text-dim); text-wrap:balance; min-height:1.55em; transition:color .25s}
-.seal-say.ready{color:#FFD48A; font-weight:700}
-.line-row{display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin:14px 0 4px}
-.change{display:inline-flex; align-items:center; gap:8px; background:var(--chip); border:1px solid var(--rule); color:var(--text-dim);
-  font-family:var(--f-mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; padding:9px 15px; border-radius:999px; cursor:pointer; transition:color .2s,border-color .2s}
-.change:hover{color:var(--accent); border-color:var(--accent-dim)}
-.change svg{width:14px; height:14px}
-
-/* Your own words, written straight onto the letter. */
-.own-input{display:block; width:100%; margin:0; padding:0; border:0; outline:none; resize:none; overflow:hidden; background:none;
-  color:#F6EFE1; font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; line-height:1.22; letter-spacing:-.012em;
-  font-size:max(16px, calc(var(--fs,27) * 100cqw / 402 * .86)); text-shadow:0 1px 20px rgba(0,0,0,.5); caret-color:#fff}
-.own-input::placeholder{color:rgba(246,239,225,.6)}
-.qc.writing .qc-text,.qc.writing .qc-by{display:none}
-.qc:not(.writing) .own-input{display:none}
-
-.fields{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:16px}
-.field{display:flex; flex-direction:column; gap:6px; min-width:0}
-.field.wide{grid-column:1/-1}
-.field-label{font-family:var(--f-mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--text-faint)}
-.field input{
-  width:100%; font:500 16px/1.2 var(--f-body); color:var(--text); background:var(--ground-deep);
-  border:1px solid var(--rule); border-radius:13px; padding:13px 14px; min-height:48px; outline:none; transition:border-color .2s;
-}
-.field input:focus{border-color:var(--accent-dim)}
-.field input::placeholder{color:var(--text-faint)}
-
-.sheet[data-step="compose"] .dest{display:none}
-.sheet[data-step="sealed"] .compose{display:none}
-.sheet[data-step="sealed"] .seal-say{display:none}
-.dest{margin-top:18px}
-.dest-title{text-align:center; font-family:var(--f-display); font-size:20px; letter-spacing:-.01em}
-.dest-grid{display:flex; gap:8px; margin-top:16px}
-.dest-grid > *{flex:1 1 0; min-width:0}
-.dbtn{display:flex; flex-direction:column; align-items:center; gap:8px; padding:14px 4px 12px; white-space:nowrap; border-radius:16px; cursor:pointer;
-  background:var(--chip); border:1px solid var(--rule-soft); color:var(--text); text-decoration:none; font-size:13.5px; font-weight:500;
-  transition:border-color .2s, background .2s, transform .15s; -webkit-tap-highlight-color:transparent}
-.dbtn:hover{border-color:var(--rule); background:rgba(240,230,210,.08)}
-.dbtn:active{transform:scale(.97)}
-.dbtn svg{width:24px; height:24px; color:var(--accent)}
-.edit-row{display:flex; justify-content:center; margin-top:8px}
-.sent{margin-top:18px; padding:18px; border-radius:18px; background:var(--ground-deep); border:1px solid var(--rule-soft); text-align:center}
-.sent-mark{display:inline-flex; align-items:center; gap:8px; font-family:var(--f-mono); font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent)}
-.sent-mark svg{width:16px; height:16px}
-.nudge{margin-top:10px; font-family:var(--f-display); font-size:18px; line-height:1.3; letter-spacing:-.008em; text-wrap:balance}
-.sent-row{display:flex; align-items:center; justify-content:center; gap:12px; margin-top:16px; flex-wrap:wrap}
-.sent-row .btn{min-height:52px; padding-block:0}
+/* The composer (Send one back) is open-when-composer.css. */
 
 .nojs{max-width:30ch; margin:30vh auto 0; text-align:center; color:var(--text-dim)}
 
-@media (max-width:370px){
-  .fields{grid-template-columns:1fr}
-}
 @media (max-height:700px){
   .env-stage{width:min(100%,330px)}
   .open-row{margin-top:36px}
@@ -568,6 +498,13 @@ h1,h2,p{margin:0}
       <h1 class="vh" id="sealedHead"><span id="sealedA11y"></span></h1>
       <div class="open-row sealed-copy">
         <button class="btn btn-primary btn-big" id="openBtn" type="button" data-s="openIt"></button>
+        <div class="lock" id="lock" hidden>
+          <p class="lock-tag">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10.5V8a5 5 0 0 1 10 0v2.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="11" rx="3" fill="currentColor"/></svg>
+            <span id="lockText"></span>
+          </p>
+          <p class="lock-count" id="lockCount"></p>
+        </div>
       </div>
     </section>
 
@@ -625,143 +562,10 @@ h1,h2,p{margin:0}
   </footer>
 </div>
 
-<!-- ============================================ composer -->
-<div class="scrim" id="scrim" hidden></div>
-<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" data-step="compose" hidden>
-  <div class="grab"></div>
-  <header class="sheet-head">
-    <h2 id="sheetTitle"></h2>
-    <button class="x" id="sheetClose" type="button" data-s-aria="close">
-      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    </button>
-  </header>
-
-  <div class="mini-stage">
-    <div class="env mini is-open" id="miniEnv">
-      <div class="env-back"></div>
-      <div class="env-flap"><div class="flap-out"></div><div class="flap-in"></div></div>
-      <div class="env-inside">
-        <div class="letter">
-          <figure class="qc land" id="miniCard">
-            <img class="qc-img" alt="" decoding="async">
-            <div class="qc-scrim"></div>
-            <div class="qc-body">
-              <p class="qc-text" dir="auto"></p>
-              <p class="qc-by" dir="auto" hidden></p>
-              <textarea class="own-input" id="ownInput" rows="1" maxlength="200" dir="auto" autocapitalize="sentences" data-s-placeholder="ownHint" data-s-aria="writeOwn"></textarea>
-            </div>
-          </figure>
-        </div>
-      </div>
-      <div class="env-pocket">
-        <div class="pocket"></div>
-        <svg class="pocket-svg" viewBox="0 0 160 100" preserveAspectRatio="none" aria-hidden="true">
-          <path class="p-bottom" d="M0 100 L80 50 L160 100 Z"/>
-          <path class="p-crease" d="M1 99 L70.4 60 M159 99 L89.6 60"/>
-          <path class="p-mouth" d="M1.7 1 L80 42 L158.3 1"/>
-        </svg>
-      </div>
-      <div class="env-front">
-        <div class="stamp"></div>
-        <div class="postmark" hidden>
-          <svg viewBox="0 0 150 64" aria-hidden="true">
-            <path class="pm-wave" d="M82 23 q-4.5 -4.5 -9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0"/>
-            <path class="pm-wave" d="M82 32 q-4.5 -4.5 -9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0"/>
-            <path class="pm-wave" d="M82 41 q-4.5 -4.5 -9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0 t-9 0"/>
-            <circle class="pm-ring" cx="118" cy="32" r="30"/>
-            <circle class="pm-ring2" cx="118" cy="32" r="24.75"/>
-            <text class="pm-n" x="118" y="36.7" text-anchor="middle"></text>
-          </svg>
-        </div>
-        <p class="env-from" dir="auto" hidden></p>
-        <p class="env-for" dir="auto"></p>
-        <p class="env-note" dir="auto" hidden></p>
-      </div>
-      <span class="seal-ghost" aria-hidden="true">&#8221;</span>
-      <svg class="seal-label" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
-        <defs><path id="sealArc" d="M39.7,100 A60.3,60.3 0 0,0 160.3,100"/></defs>
-        <circle class="ripple" cx="100" cy="100" r="38.7"/>
-        <circle class="ripple r2" cx="100" cy="100" r="38.7"/>
-        <circle class="hold-track" cx="100" cy="100" r="44.7"/>
-        <circle class="hold-arc" cx="100" cy="100" r="44.7" pathLength="100"/>
-        <text class="hold-text"><textPath href="#sealArc" startOffset="50%" text-anchor="middle" id="holdText"></textPath></text>
-      </svg>
-      <span class="seal" aria-hidden="true">
-        <span class="seal-body">
-          <span class="seal-half l"><img src="/img/envelope/seal.webp" alt="" draggable="false"></span>
-          <span class="seal-half r"><img src="/img/envelope/seal.webp" alt="" draggable="false"></span>
-        </span>
-      </span>
-      <span class="impact"></span>
-      <span class="sheen"></span>
-      <button class="seal-hit" id="miniSeal" type="button" data-s-aria="holdToSeal"></button>
-    </div>
-  </div>
-  <p class="seal-say" id="sealHint" aria-live="polite"></p>
-
-  <div class="compose">
-    <div class="line-row">
-      <button class="change" id="changeLine" type="button">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 6.5A5.6 5.6 0 0 0 3 5M2.5 9.5A5.6 5.6 0 0 0 13 11" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 1.8V5h3.2M13 14.2V11H9.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <span data-s="changeLine"></span>
-      </button>
-      <button class="change" id="ownToggle" type="button">
-        <svg viewBox="0 0 16 16" aria-hidden="true" class="i-own"><path d="M10.6 2.6l2.8 2.8-7.6 7.6-3.4.6.6-3.4z M9.2 4l2.8 2.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-        <span id="ownToggleLabel"></span>
-      </button>
-    </div>
-    <div class="fields">
-      <label class="field">
-        <span class="field-label" data-s="toLabel"></span>
-        <input id="toInput" type="text" maxlength="40" autocomplete="off" autocapitalize="words" spellcheck="false" dir="auto" data-s-placeholder="theirName">
-      </label>
-      <label class="field">
-        <span class="field-label" data-s="yourName"></span>
-        <input id="fromInput" type="text" maxlength="40" autocomplete="given-name" autocapitalize="words" spellcheck="false" dir="auto">
-      </label>
-      <label class="field wide">
-        <span class="field-label" data-s="noteLabel"></span>
-        <input id="noteInput" type="text" maxlength="60" autocomplete="off" autocapitalize="sentences" dir="auto" data-s-placeholder="noteHint">
-      </label>
-    </div>
-  </div>
-
-  <div class="dest">
-    <p class="dest-title" data-s="sealedTitle"></p>
-    <div class="dest-grid">
-      <button class="dbtn" id="shareBtn" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5"/><path d="M8 11H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-2"/></svg>
-        <span data-s="share"></span>
-      </button>
-      <a class="dbtn" id="waBtn" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.2A8.5 8.5 0 1 1 20.5 11.6z"/><path d="M9 8.6c0 3.3 2.9 6.4 6.3 6.4l.9-1.6-1.9-1-.9.8a4.6 4.6 0 0 1-2.8-2.8l.8-.9-1-1.9L9 8.6z" stroke-width="1.2"/></svg>
-        <span data-s="whatsapp"></span>
-      </a>
-      <a class="dbtn" id="smsBtn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4c4.97 0 9 3.13 9 7s-4.03 7-9 7c-.9 0-1.8-.1-2.6-.3L5 20l1.1-3.6C4.2 15.1 3 13.2 3 11c0-3.87 4.03-7 9-7z"/></svg>
-        <span data-s="messages"></span>
-      </a>
-      <button class="dbtn" id="copyBtn" type="button">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
-        <span class="lbl"></span>
-      </button>
-    </div>
-    <div class="edit-row"><button class="textlink" id="editBtn" type="button" data-s="edit"></button></div>
-    <div class="sent" id="sentBlock" hidden>
-      <p class="sent-mark"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg><span data-s="sent"></span></p>
-      <p class="nudge" data-s="nudge"></p>
-      <div class="sent-row">
-        <a class="textlink" data-get-app target="_blank" rel="noopener" data-s="getApp"></a>
-        <button class="btn btn-ghost" id="doneBtn" type="button" data-s="done"></button>
-      </div>
-      <p class="get-note" hidden data-s="getNote"></p>
-    </div>
-  </div>
-</section>
-
 <script src="/analytics.js"></script>
 <script src="/consent.js"></script>
 <script src="/envelope-seal.js"></script>
 <script src="/sealed.js"></script>
+<script src="/open-when-composer.js"></script>
 </body>
 </html>
