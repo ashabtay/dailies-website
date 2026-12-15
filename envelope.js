@@ -9,7 +9,7 @@
    the card, the line on one of the app's backgrounds. Then the ways onward:
 
      Send one back       - the Open When composer, here on the page (play.js
-                           openLetter, PREVIEW), addressed back to the sender;
+                           openLetter), addressed back to the sender;
                            the encouragement page with the names swapped
                            round when it cannot load
      Make it a wallpaper - the wallpaper maker, in this language, on this line
@@ -48,7 +48,7 @@
   if (lang === 'ar') document.documentElement.dir = 'rtl';
   var s = P.strings();
 
-  // An Open When letter (PREVIEW) says so in the tab and on the page.
+  // An Open When letter says so in the tab and on the page.
   var eTitle = env && env.w && s.eTitleWhen ? s.eTitleWhen : s.eTitle;
   document.title = eTitle + ' | Dailies';
   var home = document.getElementById('env-home');
@@ -152,7 +152,7 @@
     c.classList.add('env-card');
     box.appendChild(c);
 
-    // The sender's own words (PREVIEW), under the card like a note in the
+    // The sender's own words, under the card like a note in the
     // letter, signed with their name. Without words, the line saying who
     // picked it, as before.
     if (env.x) {
@@ -181,7 +181,7 @@
     else back.textContent = s.sendBackNoName;
     back.addEventListener('click', function (e) {
       P.ev('envelope_cta', { action: 'send_back' });
-      // A letter back in the Open When composer (PREVIEW), here on the
+      // A letter back in the Open When composer, here on the
       // page: addressed to the sender and signed with the reader's name, on
       // a house line. Should the composer not load, the link goes to the
       // encouragement page as before.

@@ -78,7 +78,7 @@
       email: 'Email',
       bridgeSent: 'Want a line like this for yourself every morning? Dailies puts one on your Lock Screen.',
       eTitle: 'An envelope for you', forName: 'For {to}', forYou: 'For you',
-      // Open When letters (PREVIEW, English only so far).
+      // Open When letters.
       eTitleWhen: 'An Open When letter for you',
       tapToWrite: 'Tap to write', tapHint: 'Tap the wax to write your letter.',
       when: { push: 'Open when you need a little push', courage: 'Open when you need some courage',
@@ -99,6 +99,7 @@
       badgeAlt: 'Download on the App Store', privacy: 'Privacy', cookies: 'Cookie settings'
     },
     es: {
+      tapToWrite: "Toca para escribir", tapHint: "Toca la cera para escribir tu carta.",
       getApp: 'Descarga Dailies',
       holdToSeal: 'Mantén presionado para sellar', sealHint: 'Mantén presionada la cera para sellarlo.',
       msgRead: '{to}, pensé en ti cuando leí esto.', msgReadNone: 'Pensé en ti cuando leí esto.', msgOwn: '{to}, escribí algo para ti.', msgOwnNone: 'Escribí algo para ti.', subject: 'Pensé en ti',
@@ -122,6 +123,7 @@
       badgeAlt: 'Descárgalo en el App Store', privacy: 'Privacidad', cookies: 'Configuración de cookies'
     },
     pt: {
+      tapToWrite: "Toque para escrever", tapHint: "Toque na cera para escrever sua carta.",
       getApp: 'Baixe o Dailies',
       holdToSeal: 'Segure para selar', sealHint: 'Segure a cera para selar.',
       msgRead: '{to}, pensei em você quando li isto.', msgReadNone: 'Pensei em você quando li isto.', msgOwn: '{to}, escrevi uma coisa para você.', msgOwnNone: 'Escrevi uma coisa para você.', subject: 'Pensei em você',
@@ -145,6 +147,7 @@
       badgeAlt: 'Baixar na App Store', privacy: 'Privacidade', cookies: 'Configurações de cookies'
     },
     fr: {
+      tapToWrite: "Touche pour écrire", tapHint: "Touche la cire pour écrire ta lettre.",
       getApp: 'Télécharger Dailies',
       holdToSeal: 'Maintiens pour sceller', sealHint: 'Maintiens la cire pour sceller.',
       msgRead: '{to}, j’ai pensé à toi en lisant ceci.', msgReadNone: 'J’ai pensé à toi en lisant ceci.', msgOwn: '{to}, j’ai écrit quelque chose pour toi.', msgOwnNone: 'J’ai écrit quelque chose pour toi.', subject: 'J’ai pensé à toi',
@@ -168,6 +171,7 @@
       badgeAlt: 'Télécharger dans l’App Store', privacy: 'Confidentialité', cookies: 'Paramètres des cookies'
     },
     de: {
+      tapToWrite: "Zum Schreiben tippen", tapHint: "Tippe auf das Wachs, um deinen Brief zu schreiben.",
       getApp: 'Dailies laden',
       holdToSeal: 'Zum Versiegeln gedrückt halten', sealHint: 'Halte das Wachs gedrückt, um zu versiegeln.',
       msgRead: '{to}, ich musste an dich denken, als ich das gelesen habe.', msgReadNone: 'Ich musste an dich denken, als ich das gelesen habe.', msgOwn: '{to}, ich habe dir etwas geschrieben.', msgOwnNone: 'Ich habe dir etwas geschrieben.', subject: 'Ich habe an dich gedacht',
@@ -191,6 +195,7 @@
       badgeAlt: 'Laden im App Store', privacy: 'Datenschutz', cookies: 'Cookie-Einstellungen'
     },
     ja: {
+      tapToWrite: "タップして書く", tapHint: "封蝋をタップして、手紙を書きましょう。",
       getApp: 'Dailies を入手',
       holdToSeal: '長押しで封をする', sealHint: '封蝋を長押しして封をしましょう。',
       msgRead: '{to}さん、これを読んで、あなたのことを思い出しました。', msgReadNone: 'これを読んで、あなたのことを思い出しました。', msgOwn: '{to}さん、あなたに書いたものがあります。', msgOwnNone: 'あなたに書いたものがあります。', subject: 'あなたのことを思い出して',
@@ -214,6 +219,7 @@
       badgeAlt: 'App Store からダウンロード', privacy: 'プライバシーポリシー', cookies: 'Cookie 設定'
     },
     it: {
+      tapToWrite: "Tocca per scrivere", tapHint: "Tocca la ceralacca per scrivere la tua lettera.",
       getApp: 'Scarica Dailies',
       holdToSeal: 'Tieni premuto per sigillare', sealHint: 'Tieni premuta la ceralacca per sigillare.',
       msgRead: '{to}, ho pensato a te leggendo questa frase.', msgReadNone: 'Ho pensato a te leggendo questa frase.', msgOwn: '{to}, ho scritto una cosa per te.', msgOwnNone: 'Ho scritto una cosa per te.', subject: 'Ho pensato a te',
@@ -237,6 +243,7 @@
       badgeAlt: 'Scarica su App Store', privacy: 'Privacy', cookies: 'Impostazioni cookie'
     },
     ko: {
+      tapToWrite: "탭해서 쓰기", tapHint: "밀랍을 탭해서 편지를 써 보세요.",
       getApp: 'Dailies 받기',
       holdToSeal: '길게 눌러 봉하기', sealHint: '밀랍을 길게 눌러 봉하세요.',
       msgRead: '{to}님, 이 글을 읽다가 생각이 났어요.', msgReadNone: '이 글을 읽다가 당신 생각이 났어요.', msgOwn: '{to}님께 쓴 글이 있어요.', msgOwnNone: '당신에게 쓴 글이 있어요.', subject: '생각이 나서요',
@@ -260,6 +267,7 @@
       badgeAlt: 'App Store에서 다운로드하기', privacy: '개인정보 처리방침', cookies: '쿠키 설정'
     },
     'zh-hant': {
+      tapToWrite: "點一下開始寫", tapHint: "點一下火漆，開始寫信。",
       getApp: '下載 Dailies',
       holdToSeal: '按住封口', sealHint: '按住火漆封口。',
       msgRead: '{to}，讀到這句話時我想到了你。', msgReadNone: '讀到這句話時我想到了你。', msgOwn: '{to}，我寫了點東西給你。', msgOwnNone: '我寫了點東西給你。', subject: '我想到了你',
@@ -283,6 +291,7 @@
       badgeAlt: '在 App Store 下載', privacy: '隱私權政策', cookies: 'Cookie 設定'
     },
     nl: {
+      tapToWrite: "Tik om te schrijven", tapHint: "Tik op het lakzegel om je brief te schrijven.",
       getApp: 'Download Dailies',
       holdToSeal: 'Vasthouden om te verzegelen', sealHint: 'Houd je vinger op het lakzegel om te verzegelen.',
       msgRead: '{to}, ik dacht aan je toen ik dit las.', msgReadNone: 'Ik dacht aan je toen ik dit las.', msgOwn: '{to}, ik heb iets voor je geschreven.', msgOwnNone: 'Ik heb iets voor je geschreven.', subject: 'Ik dacht aan je',
@@ -306,6 +315,7 @@
       badgeAlt: 'Download in de App Store', privacy: 'Privacy', cookies: 'Cookie-instellingen'
     },
     sv: {
+      tapToWrite: "Tryck för att skriva", tapHint: "Tryck på vaxet för att skriva ditt brev.",
       getApp: 'Hämta Dailies',
       holdToSeal: 'Håll för att försegla', sealHint: 'Håll fingret på vaxet för att försegla.',
       msgRead: '{to}, jag tänkte på dig när jag läste det här.', msgReadNone: 'Jag tänkte på dig när jag läste det här.', msgOwn: '{to}, jag skrev något till dig.', msgOwnNone: 'Jag skrev något till dig.', subject: 'Jag tänkte på dig',
@@ -330,6 +340,7 @@
     },
     /* Norwegian Bokmål (/no/, <html lang="nb">). */
     no: {
+      tapToWrite: "Trykk for å skrive", tapHint: "Trykk på voksen for å skrive brevet ditt.",
       getApp: 'Last ned Dailies',
       holdToSeal: 'Hold for å forsegle', sealHint: 'Trykk og hold på voksen for å forsegle.',
       msgRead: '{to}, jeg tenkte på deg da jeg leste dette.', msgReadNone: 'Jeg tenkte på deg da jeg leste dette.', msgOwn: '{to}, jeg skrev noe til deg.', msgOwnNone: 'Jeg skrev noe til deg.', subject: 'Jeg tenkte på deg',
@@ -358,6 +369,7 @@
        never after a preposition that would decline them). The envelope's
        words are the app's own (strings_pl.dart). */
     pl: {
+      tapToWrite: "Stuknij, aby napisać", tapHint: "Stuknij w wosk, aby napisać list.",
       getApp: 'Pobierz Dailies',
       holdToSeal: 'Przytrzymaj, aby zapieczętować', sealHint: 'Dotknij i przytrzymaj wosk, aby zapieczętować.',
       msgRead: '{to}, to od razu skojarzyło mi się z tobą.', msgReadNone: 'To od razu skojarzyło mi się z tobą.', msgOwn: '{to}, mam dla ciebie kilka słów od siebie.', msgOwnNone: 'Mam dla ciebie kilka słów od siebie.', subject: 'Myślę o tobie',
@@ -384,6 +396,7 @@
        verbal nouns for the buttons, nominal or passive sentences for what
        {from} did, and the neutral ـك for "you". */
     ar: {
+      tapToWrite: "لمسة للكتابة", tapHint: "لمسة على الشمع لكتابة رسالتك.",
       getApp: 'تنزيل Dailies',
       holdToSeal: 'لمسة مطوّلة للختم', sealHint: 'لمسة مطوّلة على الشمع لختمه.',
       msgRead: '{to}، تذكّرتك حين قرأت هذا.', msgReadNone: 'تذكّرتك حين قرأت هذا.', msgOwn: '{to}، كتبت لك شيئًا.', msgOwnNone: 'كتبت لك شيئًا.', subject: 'تذكّرتك',
@@ -611,7 +624,7 @@
   }
 
   var MAX_OWN = 200;
-  /* An Open When letter (PREVIEW): the moment it is for, written on the
+  /* An Open When letter: the moment it is for, written on the
      envelope's front, and the sender's own words under the line. Both
      optional; a page that does not know them shows the rest. `w` is the same
      key the app's /sealed/ links carry. */
@@ -848,13 +861,12 @@
   }
 
   /* ------------------------------------------------ the Open When composer */
-  /* Every envelope made on the site is an Open When letter (PREVIEW): the
+  /* Every envelope made on the site is an Open When letter: the
      app's three-step composer (/open-when-composer.js), which seals it to
      open on /sealed/. It needs /sealed.js (the letter's pure functions) and
      its own styles; they load the first time it is opened, so no page has to
-     list them. The composer speaks English for now, but for the words this
-     page already has in its language (the wax, the send buttons, the
-     message the link goes in). */
+     list them. The composer has its words in every language the site
+     speaks; this page lends it the message the link goes in. */
 
   var composerLoading = null;
   function loadScript(src) {
@@ -904,8 +916,8 @@
     o = o || {};
     var s = S();
     var mode = o.mode || 'page';
-    // /sealed/ has English and Spanish words of its own; every other
-    // language lends the composer the words it has.
+    // The composer has its own words in every language; these are the
+    // ones this page already says its way.
     var mine = lang === 'en' || lang === 'es' || lang === 'es-es' ? {} : {
       holdToSeal: s.holdToSeal, sealHint: s.sealHint, sealedTitle: s.sealed, share: s.share,
       messages: s.message, close: s.close, getApp: s.getApp, forName: s.forName

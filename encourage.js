@@ -10,7 +10,7 @@
    The preview is the app's envelope (envelope-art.js): the line stands in it
    as a letter and their name is written on the front. One tap on the wax
    (or "Send this one") takes the letter on into the Open When composer
-   (play.js openLetter, PREVIEW), which seals it to open on /sealed/.
+   (play.js openLetter), which seals it to open on /sealed/.
 
    An opened envelope's "Send one back" arrives here as #to=<name>&from=<name>
    (the names swapped round), fills them in, and clears them from the address.
@@ -43,7 +43,7 @@
   var PS = P.strings();
   // The envelope takes the place of the plain card the page is written with.
   var stage = form.querySelector('.en-stage');
-  // One tap on the wax opens the Open When composer (PREVIEW: English only).
+  // One tap on the wax opens the Open When composer.
   var TAP = PS.tapToWrite || 'Tap to write';
   var TAP_HINT = PS.tapHint || 'Tap the wax to write your letter.';
   var parts = A.build('compose', { holdLabel: TAP });
@@ -72,7 +72,7 @@
   var from = form.querySelector('input[name="from"]');
   var hint = form.querySelector('.pl-hint');
   var chips = Array.prototype.slice.call(form.querySelectorAll('.pl-chip'));
-  // An Open When letters page (PREVIEW): each chip is a moment, written on
+  // An Open When letters page: each chip is a moment, written on
   // the envelope's front, and the sender can add words of their own under
   // the line. Both travel in the link (play.js w and x).
   var isWhen = pageKey === 'openwhen';
@@ -229,7 +229,7 @@
   });
 
   /* What the page has picked, for the Open When composer (play.js
-     openLetter, PREVIEW): the line or their own words, the background, the
+     openLetter): the line or their own words, the background, the
      names, and on the Open When page the moment and their words. */
   function picked() {
     var mine = isOwn();
