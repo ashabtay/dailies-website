@@ -41,6 +41,9 @@ import re
 import sqlite3
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from play_copy import OPEN_WHEN  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # $DAILIES_DB points it at another quotes.db (an app worktree's), else the
 # dailies repo next to this one.
@@ -76,6 +79,12 @@ LABELS = {
     "no": ("Gjør det til bakgrunnsbilde", "Send det i en konvolutt"),
     "pl": ("Zrób z tego tapetę", "Wyślij w kopercie"),
 }
+
+# On the Open When posts, a line sits in a <section data-w="<moment>">, and
+# its envelope button opens the Open When letters page on that line and that
+# moment (encourage.js reads w), in the languages that have the page.
+OW_LABEL = {"en": "Put it in an Open When letter"}
+WHEN_AT = re.compile(r'<section [^>]*data-w="([a-z_]+)"')
 
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py
 # writes these; their paths are its AUTHORS' slugs, in every language.
@@ -138,13 +147,16 @@ def kept():
     return out
 
 
-def row(l, sid, text, wall, enc, fig):
+def row(l, sid, text, wall, enc, fig, w=""):
     a, b = LABELS[l]
+    if w and l in OW_LABEL and l in OPEN_WHEN:
+        enc, b = OPEN_WHEN[l][0], OW_LABEL[l]
     links = []
     if len(text) <= WALL_MAX:
         links.append('<a class="qa-wall" href="%s#q=b-%s">%s</a>' % (wall, sid, html.escape(a)))
     if len(text) <= ENV_MAX:
-        links.append('<a class="qa-env" href="%s#q=b-%s">%s</a>' % (enc, sid, html.escape(b)))
+        links.append('<a class="qa-env" href="%s#q=b-%s%s">%s</a>' % (
+            enc, sid, "&amp;w=" + w if w and l in OW_LABEL and l in OPEN_WHEN else "", html.escape(b)))
     if not links:
         return ""
     return '\n<div class="qa%s">%s</div>' % (" qa-fig" if fig else "", "".join(links))
@@ -184,7 +196,10 @@ def main():
             if seen and seen[0] != text:
                 sys.exit("Two quotes share the short id %s in %s" % (sid, l))
             lines[l][sid] = [text, author]
-            r = row(l, sid, text, wall_url[l], enc_url[l], bool(m.group(2)))
+            before = body[:m.start()]
+            sec = before[before.rfind("<section "):]
+            when = WHEN_AT.match(sec)
+            r = row(l, sid, text, wall_url[l], enc_url[l], bool(m.group(2)), when.group(1) if when else "")
             buttons += bool(r)
             return m.group(0) + r
 

@@ -244,6 +244,16 @@ PAGES = [
      "/es-es/frases-de-buenos-dias/",
      "/no/god-morgen-hilsener/",
      "/pl/cytaty-na-dzien-dobry/"),
+    # The Open When letters page and its posts: English first, translated
+    # once the English is approved.
+    ("/open-when-letters/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/how-to-write-open-when-letters/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/open-when-letters-for-him/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/open-when-letters-for-best-friend/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/open-when-letters-for-mom/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/blog/open-when-letters-valentines-day/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/compare/best-open-when-letter-websites/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
+    ("/compare/digital-vs-paper-open-when-letters/", None, None, None, None, None, None, None, None, None, None, None, None, None, None),
     ("/help/",
      "/es/ayuda/",
      "/pt/ajuda/",

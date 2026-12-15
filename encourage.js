@@ -77,7 +77,13 @@
   // the line. Both travel in the link (play.js w and x).
   var isWhen = pageKey === 'openwhen';
   var wordsEl = form.querySelector('.ow-words');
-  function moment() { return isWhen && !isOwn() && G[state.occ] ? state.occ : ''; }
+  // A link from a blog post can name the moment too (#q=b-<id>&w=<moment>):
+  // state.w holds it until the sender picks a chip of their own.
+  function moment() {
+    if (!isWhen || isOwn()) return '';
+    if (state.w) return state.w;
+    return G[state.occ] ? state.occ : '';
+  }
 
   function locate(q) {
     for (var o in G) {
@@ -92,6 +98,7 @@
   function readHash() {
     var raw = location.hash.slice(1);
     if (!raw || raw.indexOf('=') === -1) return;
+    var w = '';
     raw.split('&').forEach(function (kv) {
       var i = kv.indexOf('=');
       if (i < 1) return;
@@ -99,6 +106,7 @@
       try { v = P.clean(decodeURIComponent(kv.slice(i + 1)), P.MAX_NAME); } catch (e) {}
       if (kv.slice(0, i) === 'to') to.value = v;
       if (kv.slice(0, i) === 'from') from.value = v;
+      if (kv.slice(0, i) === 'w') w = v;
       if (kv.slice(0, i) === 'q' && P.line(v) && !P.isNamed(v)) {
         // A line from elsewhere on the site: no occasion is picked until
         // the visitor picks one.
@@ -108,6 +116,10 @@
         P.ev('envelope_picked', { from: P.isBlog(v) ? 'blog' : 'link' });
       }
     });
+    if (w && isWhen && PS.when && Object.prototype.hasOwnProperty.call(PS.when, w)) {
+      state.w = w;
+      if (G[w]) state.occ = w;
+    }
     try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
   }
 
@@ -148,7 +160,7 @@
       if (!cite) { cite = P.h('cite'); cardQ.appendChild(cite); }
       cite.textContent = a;
     } else if (cite) cite.remove();
-    chips.forEach(function (c) { c.setAttribute('aria-pressed', String(!state.away && c.getAttribute('data-occ') === state.occ)); });
+    chips.forEach(function (c) { c.setAttribute('aria-pressed', String((state.w ? state.w : !state.away && state.occ) === c.getAttribute('data-occ'))); });
     // Their names are asked for in the composer's last step.
     var ok = mine ? !!ownText() : true;
     env.setReady(ok);
@@ -171,6 +183,7 @@
       state.occ = c.getAttribute('data-occ');
       state.i = 0;
       state.away = false;
+      state.w = '';
       if (!isOwn()) set(G[state.occ][0]);
       if (++counts <= 3) P.ev('envelope_picked', { from: isOwn() ? 'own' : 'occasion' });
       redraw();

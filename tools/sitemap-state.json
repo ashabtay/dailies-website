@@ -285,7 +285,7 @@
   },
   "/blog/": {
     "lastmod": "2026-12-15",
-    "sig": "bcd38da41b56a6652f31f65394dcba55cee77550a2b8d34b472c17178732e0a9"
+    "sig": "d91b4c6f53cec3f87dbdc8e9b81d86676258029604854879aadf3a192b91c3d8"
   },
   "/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -310,6 +310,10 @@
   "/blog/how-to-motivate-yourself/": {
     "lastmod": "2026-12-11",
     "sig": "1340a102e2f607fa0c4aefc047318a23527024289e23b9a8abe925dd5ae41626"
+  },
+  "/blog/how-to-write-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "62da553b23c51f2440c62aa8c221df937979429af27ebec56389df1658367e71"
   },
   "/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-11-28",
@@ -342,6 +346,22 @@
   "/blog/new-years-resolutions/": {
     "lastmod": "2026-12-11",
     "sig": "7cc46d0ae98cc10faf6e2ce9d5eeaf073a7d9ddd3aac44aa7a816770d538bfb7"
+  },
+  "/blog/open-when-letters-for-best-friend/": {
+    "lastmod": "2026-12-15",
+    "sig": "9da23f22ba00c00668aa72043642ad162f8f3a582c956a26c036424c9258dd54"
+  },
+  "/blog/open-when-letters-for-him/": {
+    "lastmod": "2026-12-15",
+    "sig": "033a0d29cb0f53b0c11253c49d727ff1a94bac1652aeedaf76fea2a89e8ecb71"
+  },
+  "/blog/open-when-letters-for-mom/": {
+    "lastmod": "2026-12-15",
+    "sig": "7f584bd9ee817f93800d6a08380d2febea88f8a6fa9e83b99a9ac0b29bb20d0c"
+  },
+  "/blog/open-when-letters-valentines-day/": {
+    "lastmod": "2026-12-15",
+    "sig": "c0cfe905b047a8d149ccf2428cadee38f7ced272117deb58f226477849b18157"
   },
   "/blog/quotes-about-ego/": {
     "lastmod": "2026-11-28",
@@ -392,8 +412,8 @@
     "sig": "fc747bfef5f36fe00d10d18e6d6c439835d1e856fa2a753294b14ec9de53fc07"
   },
   "/compare/": {
-    "lastmod": "2026-12-14",
-    "sig": "98117bd89e65ff1cfac5719e3b267d9ed7a53dd59b1093599694afef3bff399b"
+    "lastmod": "2026-12-15",
+    "sig": "701dabcd5b893fb2e83b6afdb1292b31984129354b559d42519c40392308c11b"
   },
   "/compare/best-affirmation-apps/": {
     "lastmod": "2026-12-14",
@@ -415,9 +435,17 @@
     "lastmod": "2026-12-14",
     "sig": "70477254b6021dc15fc31ce901e802bff59957eebae7256fd7a0b8a5844d7fb9"
   },
+  "/compare/best-open-when-letter-websites/": {
+    "lastmod": "2026-12-15",
+    "sig": "285fea21182696739c7facf19b1e169668fab3a12d6dffa31a01b5842ce70b0b"
+  },
   "/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "66bd1f184bfa806985dbd047bda37e949cef6da3593d06a5f8aa9edff756fba6"
+  },
+  "/compare/digital-vs-paper-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "54d9e46dd3dc6d2d481709a2f028ae655922e84f64de2ccedd71c87c7ce5feef"
   },
   "/compare/motivation-app-alternatives/": {
     "lastmod": "2026-12-14",
@@ -3099,9 +3127,13 @@
     "lastmod": "2026-12-13",
     "sig": "7fc98480ef28ce22d80132a854e3f685b50cd021eec8c491bad311a87928781e"
   },
+  "/open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "edf5b69b457020a2716e432b36e97fceb738f6715272150e222f9d185f692711"
+  },
   "/pl/": {
     "lastmod": "2026-12-15",
-    "sig": "3e1f564c9cd0fe8d1ee5b205a559c7a11f926bf65e831c8c2601fc8f03621c0b"
+    "sig": "250a79eec7f30b227ec78ea2d6a7fb56f4e983fb8febb1f9b2e9a4ecfda1aeea"
   },
   "/pl/blog/": {
     "lastmod": "2026-12-14",
