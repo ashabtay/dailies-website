@@ -1,7 +1,7 @@
 {
   "/": {
     "lastmod": "2026-12-15",
-    "sig": "d44456af7ea857aead738f693ba2a3cdf95d2246c4b1a7bebcadd96b5f588ce5"
+    "sig": "f90eb2b206e384fb178661a38021da1a2c11e375d4b893670283ed536e3304a2"
   },
   "/about/": {
     "lastmod": "2026-11-26",
@@ -9,7 +9,7 @@
   },
   "/ar/": {
     "lastmod": "2026-12-15",
-    "sig": "d8911a450ee18fa5b0eafa95c1d3238df2a6f2f3a81428b17b4ff7a5ca868c16"
+    "sig": "50f5596c27a10302ae072b18205ecc16962e878a97ff2c541eb544c4ac665b4e"
   },
   "/ar/about/": {
     "lastmod": "2026-11-28",
@@ -461,7 +461,7 @@
   },
   "/de/": {
     "lastmod": "2026-12-15",
-    "sig": "26a28a7841877c69dc15299923a560b4c3d21548dc01698001b0b9617feea15d"
+    "sig": "b3ac4da72ab7ed27f3e6997fff828fbb6a7a76d1b3239cf17d58f32f209089ee"
   },
   "/de/anleitungen/": {
     "lastmod": "2026-12-03",
@@ -745,7 +745,7 @@
   },
   "/es-es/": {
     "lastmod": "2026-12-15",
-    "sig": "5877644862b2f7edfcf14c960b817907caade02a16a4ed4daa77330d1b714f26"
+    "sig": "726076ffa4a50a1235b16558fa1597c1de1f236de8681e972b04dc39f5de4bd9"
   },
   "/es-es/acerca-de/": {
     "lastmod": "2026-12-05",
@@ -1033,7 +1033,7 @@
   },
   "/es/": {
     "lastmod": "2026-12-15",
-    "sig": "2a1f87ba6035444290423316c78a25bed91995894e59f4f4680d5b6d8815230a"
+    "sig": "94275c51aa9853f4cde2d9593b986f6ac956f852aca12bb3ff1835c4446d3208"
   },
   "/es/acerca-de/": {
     "lastmod": "2026-11-26",
@@ -1321,7 +1321,7 @@
   },
   "/fr/": {
     "lastmod": "2026-12-15",
-    "sig": "dc15a45540c5caa94022afacfe4676a6e210c157411aaa3e787460ab5d9384f9"
+    "sig": "e0eeaed445c888edc3c11d67d47ba687e77449385bdc8d86e988565da25ff807"
   },
   "/fr/a-propos/": {
     "lastmod": "2026-11-26",
@@ -1725,7 +1725,7 @@
   },
   "/it/": {
     "lastmod": "2026-12-15",
-    "sig": "7f91b912e87111c59fbdd35457f37395e967694519cb73c6b8b7fb613c070ef5"
+    "sig": "6740198a06aa16be2cd0409c95cab3d3c9428f8815a386579ad06b72c10ea3a7"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-03",
@@ -2009,7 +2009,7 @@
   },
   "/ja/": {
     "lastmod": "2026-12-15",
-    "sig": "173c4615bea85393b8bfbed3de27e7f03ee1440b777a5adafb3907aa82736ca5"
+    "sig": "9b06d7697627864824ea32ec1c0c00cf0fba26a484971c8941bda348633cd632"
   },
   "/ja/about/": {
     "lastmod": "2026-12-03",
@@ -2289,7 +2289,7 @@
   },
   "/ko/": {
     "lastmod": "2026-12-15",
-    "sig": "3446b241013afd8e703a3398799d06f3e8082ce226b963c716b3ea06ab9f2a8d"
+    "sig": "fb76291f803e982aa59c60a6f95258308e29a5cb24c5bd1854337b2a34d04ad6"
   },
   "/ko/about/": {
     "lastmod": "2026-11-26",
@@ -2577,7 +2577,7 @@
   },
   "/nl/": {
     "lastmod": "2026-12-15",
-    "sig": "a0f2d65149b2a429c9c730cbe473345dcfc027e4cbf61183349a2691ba6267e7"
+    "sig": "0d25cb568a4d1df15b5e4fdf98d3c7e9e4ae89bcd4c1587836c4d03bba177802"
   },
   "/nl/bemoedigende-woorden/": {
     "lastmod": "2026-11-28",
@@ -2853,7 +2853,7 @@
   },
   "/no/": {
     "lastmod": "2026-12-15",
-    "sig": "37c475a64d578d7d1ceaf8b7d480341d15849d43d1eafeeb785c26ca0325f11a"
+    "sig": "96f58ed71e8f775ea97c6b3c7db0057136155a9733a8d1ad66a0b3db42eccdea"
   },
   "/no/blog/": {
     "lastmod": "2026-12-14",
@@ -3129,7 +3129,7 @@
   },
   "/pl/": {
     "lastmod": "2026-12-15",
-    "sig": "3b042e8760a5fbe331e4daad114f8e5144bb858620e3b2460c0bb76431aca535"
+    "sig": "f7b1501febd48efc5cf9e9eb85081079720f13616c8cfb0a6642e08f821f8f74"
   },
   "/pl/blog/": {
     "lastmod": "2026-12-14",
@@ -3417,7 +3417,7 @@
   },
   "/pt/": {
     "lastmod": "2026-12-15",
-    "sig": "f471ad1bdc282dbe700b187d67011872254dd3aaa5c427a95307f8166de2af23"
+    "sig": "7059497c79d02caebf5b275ada64866d0dc58aa4b847306661b23ade4f98ff3d"
   },
   "/pt/ajuda/": {
     "lastmod": "2026-11-28",
@@ -3705,7 +3705,7 @@
   },
   "/sv/": {
     "lastmod": "2026-12-15",
-    "sig": "ff60ed23cb10345c519c43c4cf98fb4b86e0dd2aa592fd98132e66a8eaa219ce"
+    "sig": "c402b55ca46ae1671a6e958433b83ef49d3846c8aecdfb74688209781b651542"
   },
   "/sv/blog/": {
     "lastmod": "2026-12-14",
@@ -3989,7 +3989,7 @@
   },
   "/zh-hant/": {
     "lastmod": "2026-12-15",
-    "sig": "27bc470723cd2282310bf455e015085901ca638fe5cfe1398cfe37c2ceac8dc3"
+    "sig": "4f5cecfffaadc5d1442b7022dfbedddb8b07aa7f18b4011d719ee43e1382e526"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-11-26",
