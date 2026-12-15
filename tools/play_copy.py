@@ -1835,6 +1835,18 @@ RELATED = {"en": "More free things to make and send", "es": "Más para crear y e
            "nl": "Meer om te maken en te versturen", "sv": "Mer att skapa och skicka", "ar": "المزيد مما يمكن صنعه وإرساله",
            "no": "Mer å lage og sende", "pl": "Więcej do stworzenia i wysłania"}
 
+# The Open When posts a send page points to, by its English URL, in the
+# languages that have the posts: a sentence above the cross link.
+OPEN_WHEN_LEAD = {"en": "Send it as an Open When letter. Ideas, already written:"}
+OPEN_WHEN_POSTS = {
+    "/love-quotes-for-your-partner/": {"en": [("/blog/open-when-letters-for-him/", "for him"),
+                                              ("/blog/open-when-letters-valentines-day/", "for Valentine's Day")]},
+    "/motivational-quotes-for-a-friend/": {"en": [("/blog/open-when-letters-for-best-friend/", "for a best friend"),
+                                                  ("/blog/open-when-letters-for-mom/", "for Mom")]},
+    "/words-of-encouragement/": {"en": [("/blog/how-to-write-open-when-letters/", "how to write them"),
+                                        ("/blog/open-when-letters-for-mom/", "for Mom")]},
+}
+
 def _wp(lang, **kw):
     d = dict(WP[lang])
     d.update(kw)
