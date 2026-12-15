@@ -102,7 +102,7 @@
   var MAX_NAME = 40;
   var MAX_TEXT = 600;
   // Open When letters add smile, big, fresh and miss: the moments
-  // the app and /open-when-letters/ offer. hard, doubt, night and win stay
+  // the app and the site's composer offer. hard, doubt, night and win stay
   // for older links.
   var WHEN_KEYS = ['hard', 'doubt', 'night', 'win', 'friend', 'smile', 'big', 'fresh', 'miss',
     'push', 'big_day', 'done', 'corner', 'courage', 'hug'];

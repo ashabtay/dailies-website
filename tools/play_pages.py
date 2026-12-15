@@ -588,9 +588,8 @@ def strings_json(d):
 def related(page, lang):
     """Links to every other page in this language: how a visitor (and a
     crawler) finds the rest."""
-    links = [C.OPEN_WHEN[lang]] if lang in C.OPEN_WHEN else []
-    links += [(p["url"][lang], p["copy"][lang]["h1"]) for p in C.PAGES if p is not page]
-    lis = "\n".join('        <li><a href="%s">%s</a></li>' % (u, esc(t)) for u, t in links)
+    lis = "\n".join('        <li><a href="%s">%s</a></li>' % (p["url"][lang], esc(p["copy"][lang]["h1"]))
+                    for p in C.PAGES if p is not page)
     return """    <nav class="wp-related" aria-label="%s">
       <h2>%s</h2>
       <ul>

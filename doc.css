@@ -255,6 +255,7 @@ td strong{color:var(--text)}
 /* `.prose a` sets an underline and outranks `.card` on specificity, and the
    decoration would inherit down into the card's heading and blurb. */
 .prose a.card,.prose a.card:hover{text-decoration:none}
+.prose a.btn-primary{color:var(--ground); text-decoration:none}
 .card .card-icon{font-size:21px; line-height:1; margin-bottom:4px}
 .card p{color:var(--text-dim); font-size:14.5px; margin:0}
 

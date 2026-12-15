@@ -1,7 +1,7 @@
 {
   "/": {
     "lastmod": "2026-12-15",
-    "sig": "945c919e03722349ec5f3b4208434023bfb445b20ab7a993cf5e741d52d09784"
+    "sig": "d44456af7ea857aead738f693ba2a3cdf95d2246c4b1a7bebcadd96b5f588ce5"
   },
   "/about/": {
     "lastmod": "2026-11-26",
@@ -9,7 +9,7 @@
   },
   "/ar/": {
     "lastmod": "2026-12-15",
-    "sig": "c6e904d97cf296275d4ec3ed9e5855d5c889e5925d6ebfe9511c932f6adff4ae"
+    "sig": "d8911a450ee18fa5b0eafa95c1d3238df2a6f2f3a81428b17b4ff7a5ca868c16"
   },
   "/ar/about/": {
     "lastmod": "2026-11-28",
@@ -285,7 +285,7 @@
   },
   "/blog/": {
     "lastmod": "2026-12-15",
-    "sig": "d91b4c6f53cec3f87dbdc8e9b81d86676258029604854879aadf3a192b91c3d8"
+    "sig": "68dabcb6f678c29b53abb4f054f698e7553bffc97a913a80b1975320595220c4"
   },
   "/blog/christmas-quotes/": {
     "lastmod": "2026-11-28",
@@ -313,7 +313,7 @@
   },
   "/blog/how-to-write-open-when-letters/": {
     "lastmod": "2026-12-15",
-    "sig": "62da553b23c51f2440c62aa8c221df937979429af27ebec56389df1658367e71"
+    "sig": "7b5873bab32a7e7d7ed80a6a7a4c4df4ff137149196756642c1836a755704b0d"
   },
   "/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-11-28",
@@ -349,19 +349,19 @@
   },
   "/blog/open-when-letters-for-best-friend/": {
     "lastmod": "2026-12-15",
-    "sig": "9da23f22ba00c00668aa72043642ad162f8f3a582c956a26c036424c9258dd54"
+    "sig": "bb798ca291cff223c59aac31c6fd7f18c02c765977cf266fcac44ae114825704"
   },
   "/blog/open-when-letters-for-him/": {
     "lastmod": "2026-12-15",
-    "sig": "033a0d29cb0f53b0c11253c49d727ff1a94bac1652aeedaf76fea2a89e8ecb71"
+    "sig": "b407b0e147562e3dc435a52022a926239ffc69171ab7a9be4a3d9bc03d0f6eb9"
   },
   "/blog/open-when-letters-for-mom/": {
     "lastmod": "2026-12-15",
-    "sig": "7f584bd9ee817f93800d6a08380d2febea88f8a6fa9e83b99a9ac0b29bb20d0c"
+    "sig": "70369009ea2f1b6c547407176359423445d7684266c421bf01fb84b9b4ca1579"
   },
   "/blog/open-when-letters-valentines-day/": {
     "lastmod": "2026-12-15",
-    "sig": "c0cfe905b047a8d149ccf2428cadee38f7ced272117deb58f226477849b18157"
+    "sig": "0cc3b795e11d92b17a8771390eb4a1ba902bc48b4f35062ab607207eac0a25ba"
   },
   "/blog/quotes-about-ego/": {
     "lastmod": "2026-11-28",
@@ -437,7 +437,7 @@
   },
   "/compare/best-open-when-letter-websites/": {
     "lastmod": "2026-12-15",
-    "sig": "285fea21182696739c7facf19b1e169668fab3a12d6dffa31a01b5842ce70b0b"
+    "sig": "638b92daa7fc72f30292c3ef98c6d838593f9e921168b07e51d0f4d364187c04"
   },
   "/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
@@ -445,7 +445,7 @@
   },
   "/compare/digital-vs-paper-open-when-letters/": {
     "lastmod": "2026-12-15",
-    "sig": "54d9e46dd3dc6d2d481709a2f028ae655922e84f64de2ccedd71c87c7ce5feef"
+    "sig": "bdb7bc901a8748bebdbde0e9b25ac314e9e9f60bd0fe0322ebb2215d6219b5f3"
   },
   "/compare/motivation-app-alternatives/": {
     "lastmod": "2026-12-14",
@@ -461,7 +461,7 @@
   },
   "/de/": {
     "lastmod": "2026-12-15",
-    "sig": "739ccdc6fe8c482a8a6322549c84e40829137a7fe105b22b861171b8ef76a234"
+    "sig": "26a28a7841877c69dc15299923a560b4c3d21548dc01698001b0b9617feea15d"
   },
   "/de/anleitungen/": {
     "lastmod": "2026-12-03",
@@ -745,7 +745,7 @@
   },
   "/es-es/": {
     "lastmod": "2026-12-15",
-    "sig": "2463d5cc2866c31227aef3f43b123d399ac19715054608fb21d7251d1b68c2f7"
+    "sig": "5877644862b2f7edfcf14c960b817907caade02a16a4ed4daa77330d1b714f26"
   },
   "/es-es/acerca-de/": {
     "lastmod": "2026-12-05",
@@ -1033,7 +1033,7 @@
   },
   "/es/": {
     "lastmod": "2026-12-15",
-    "sig": "13890be8e7a023d770fb30a2b3d1b85d791ca71fa98a96bb1570905951b1d7be"
+    "sig": "2a1f87ba6035444290423316c78a25bed91995894e59f4f4680d5b6d8815230a"
   },
   "/es/acerca-de/": {
     "lastmod": "2026-11-26",
@@ -1321,7 +1321,7 @@
   },
   "/fr/": {
     "lastmod": "2026-12-15",
-    "sig": "b1fd6bf705d541ca4167085d527a3debb4c741fc99de550bff1c87177a48116c"
+    "sig": "dc15a45540c5caa94022afacfe4676a6e210c157411aaa3e787460ab5d9384f9"
   },
   "/fr/a-propos/": {
     "lastmod": "2026-11-26",
@@ -1596,8 +1596,8 @@
     "sig": "3ac8ab86ae4b9c2d247957032f533755cb64e573f8b410d81981ccac3c6e7434"
   },
   "/good-morning-quotes/": {
-    "lastmod": "2026-12-15",
-    "sig": "95d896c7252300963d5313888cb7f531470c7b736d36ef83a82a065ae22ae15d"
+    "lastmod": "2026-11-26",
+    "sig": "c1cb1992d2afeb7d91da0eab933415582b1f429ac696159d34f904a681e31abc"
   },
   "/guides/": {
     "lastmod": "2026-12-03",
@@ -1720,12 +1720,12 @@
     "sig": "9be47e91c3221f077d2d6d232c9ea750fb14ea6912c06bb6a2ff1d804b0783b9"
   },
   "/inspirational-quotes-lock-screen/": {
-    "lastmod": "2026-12-15",
-    "sig": "3f242f0a4bbad72b02b8b964cd11c7e4df5663c92d0622cd27456d69f86d7086"
+    "lastmod": "2026-11-26",
+    "sig": "92289b3ea73c5309c675a9739d3eb36a9bbdb15472ac07be0e0d837bc222f65d"
   },
   "/it/": {
     "lastmod": "2026-12-15",
-    "sig": "3ecf837bf4f168fd536e371f62037f8ab3de06651203f4dfa5bc5645055f00c9"
+    "sig": "7f91b912e87111c59fbdd35457f37395e967694519cb73c6b8b7fb613c070ef5"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-03",
@@ -2009,7 +2009,7 @@
   },
   "/ja/": {
     "lastmod": "2026-12-15",
-    "sig": "fd16ba6ade8ffcc88d5f973b2a8949626298c9ce0f671d0823666d309df05b52"
+    "sig": "173c4615bea85393b8bfbed3de27e7f03ee1440b777a5adafb3907aa82736ca5"
   },
   "/ja/about/": {
     "lastmod": "2026-12-03",
@@ -2289,7 +2289,7 @@
   },
   "/ko/": {
     "lastmod": "2026-12-15",
-    "sig": "a047014444cbfd5207ea8684459f4a6e9ff23ba9a225100b5d2a41a043e79213"
+    "sig": "3446b241013afd8e703a3398799d06f3e8082ce226b963c716b3ea06ab9f2a8d"
   },
   "/ko/about/": {
     "lastmod": "2026-11-26",
@@ -2564,20 +2564,20 @@
     "sig": "e10b71288e9e267a53cfb7f17a14144ae6356e57d80f0fd377fe15fea4027892"
   },
   "/love-quotes-for-your-partner/": {
-    "lastmod": "2026-12-15",
-    "sig": "d609b0015938d636a9f444a0998aadc8d55992e0e4617d418f0e5b95cc84640a"
+    "lastmod": "2026-11-26",
+    "sig": "953f803b8d9974b22163ba0023f141ca57dfe974b5dfc84bdcc1a06654231c94"
   },
   "/motivational-quotes-for-a-friend/": {
-    "lastmod": "2026-12-15",
-    "sig": "5ebd7bf070babd034ca56d0cd76a0e02579ec6a7a3e9a735cd7769a7e1b2542e"
+    "lastmod": "2026-11-26",
+    "sig": "8b198dd55668ad47e54fe9a1baa3f40b05722495e31b5080016eccc7415c6a5d"
   },
   "/motivational-wallpapers/": {
-    "lastmod": "2026-12-15",
-    "sig": "bb920a642ebbf2dd1e879fc193efe94af728b6cde2f6171aefe4d98f1b057a0d"
+    "lastmod": "2026-11-26",
+    "sig": "f1dd578c905c8e4b7a60ee200b149916634a4912c55e3a1690890a7e555d66bb"
   },
   "/nl/": {
     "lastmod": "2026-12-15",
-    "sig": "978632919be571e69363e419aaad21df1102613d394b0f586b44098da56c39f3"
+    "sig": "a0f2d65149b2a429c9c730cbe473345dcfc027e4cbf61183349a2691ba6267e7"
   },
   "/nl/bemoedigende-woorden/": {
     "lastmod": "2026-11-28",
@@ -2853,7 +2853,7 @@
   },
   "/no/": {
     "lastmod": "2026-12-15",
-    "sig": "037ef55618ea2435b0eb235978d94e7aee2f2fc42e9b00e4a9e32060c2413187"
+    "sig": "37c475a64d578d7d1ceaf8b7d480341d15849d43d1eafeeb785c26ca0325f11a"
   },
   "/no/blog/": {
     "lastmod": "2026-12-14",
@@ -3127,13 +3127,9 @@
     "lastmod": "2026-12-13",
     "sig": "7fc98480ef28ce22d80132a854e3f685b50cd021eec8c491bad311a87928781e"
   },
-  "/open-when-letters/": {
-    "lastmod": "2026-12-15",
-    "sig": "edf5b69b457020a2716e432b36e97fceb738f6715272150e222f9d185f692711"
-  },
   "/pl/": {
     "lastmod": "2026-12-15",
-    "sig": "250a79eec7f30b227ec78ea2d6a7fb56f4e983fb8febb1f9b2e9a4ecfda1aeea"
+    "sig": "3b042e8760a5fbe331e4daad114f8e5144bb858620e3b2460c0bb76431aca535"
   },
   "/pl/blog/": {
     "lastmod": "2026-12-14",
@@ -3408,8 +3404,8 @@
     "sig": "09ee609f7df0a558a17d96cc4afa8913b01f961b8e32a3a53c70641e03e17c95"
   },
   "/positive-quotes-lock-screen/": {
-    "lastmod": "2026-12-15",
-    "sig": "6df99fab0380247f16ebbcebbd95296ed45f1fa359580580dde4bb66dea60b01"
+    "lastmod": "2026-11-26",
+    "sig": "882f7c98ea47ab97a93c5814c98936450b0ac5df03375855d940d8972c020163"
   },
   "/press/": {
     "lastmod": "2026-11-28",
@@ -3421,7 +3417,7 @@
   },
   "/pt/": {
     "lastmod": "2026-12-15",
-    "sig": "e1f3651d6b47b3b24dfa1f5e858bef61872f26375e0bd28be1637cee66b33144"
+    "sig": "f471ad1bdc282dbe700b187d67011872254dd3aaa5c427a95307f8166de2af23"
   },
   "/pt/ajuda/": {
     "lastmod": "2026-11-28",
@@ -3709,7 +3705,7 @@
   },
   "/sv/": {
     "lastmod": "2026-12-15",
-    "sig": "bb882619ef7f1817dba80f3e5903dc9d7d98914e29a716eb44123acfd8ac669e"
+    "sig": "ff60ed23cb10345c519c43c4cf98fb4b86e0dd2aa592fd98132e66a8eaa219ce"
   },
   "/sv/blog/": {
     "lastmod": "2026-12-14",
@@ -3988,12 +3984,12 @@
     "sig": "ec7f6ef8b7993bbc859a0edc4c495e9eb1b214e714903d8837033ab1657524fb"
   },
   "/words-of-encouragement/": {
-    "lastmod": "2026-12-15",
-    "sig": "ad7e62523d54d247c59af27dbb09e7a5bfec128f290d7e0137a5e54acf00ec22"
+    "lastmod": "2026-11-26",
+    "sig": "0d39d8b366eb1ef0b173ac8f10d23e83c881f9d75044f12bc02425c4fe0e6612"
   },
   "/zh-hant/": {
     "lastmod": "2026-12-15",
-    "sig": "a23c78b59d32d97a1706e9f4cf20eb9f52470fdc11b93dcef02e82cbc3231bc8"
+    "sig": "27bc470723cd2282310bf455e015085901ca638fe5cfe1398cfe37c2ceac8dc3"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-11-26",

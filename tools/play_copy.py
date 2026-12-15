@@ -1835,10 +1835,6 @@ RELATED = {"en": "More free things to make and send", "es": "Más para crear y e
            "nl": "Meer om te maken en te versturen", "sv": "Mer att skapa och skicka", "ar": "المزيد مما يمكن صنعه وإرساله",
            "no": "Mer å lage og sende", "pl": "Więcej do stworzenia i wysłania"}
 
-# The Open When letters page, listed first under RELATED in the languages
-# that have it (hand-written, not one of PAGES).
-OPEN_WHEN = {"en": ("/open-when-letters/", "Open When letters, already written")}
-
 def _wp(lang, **kw):
     d = dict(WP[lang])
     d.update(kw)

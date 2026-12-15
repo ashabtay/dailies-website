@@ -41,9 +41,6 @@ import re
 import sqlite3
 import sys
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from play_copy import OPEN_WHEN  # noqa: E402
-
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # $DAILIES_DB points it at another quotes.db (an app worktree's), else the
 # dailies repo next to this one.
@@ -81,8 +78,9 @@ LABELS = {
 }
 
 # On the Open When posts, a line sits in a <section data-w="<moment>">, and
-# its envelope button opens the Open When letters page on that line and that
-# moment (encourage.js reads w), in the languages that have the page.
+# its envelope button opens the Open When composer in place on that line at
+# that moment (data-write, /write-letter.js), in the languages that have the
+# posts. Without the script it is the usual link to the envelope page.
 OW_LABEL = {"en": "Put it in an Open When letter"}
 WHEN_AT = re.compile(r'<section [^>]*data-w="([a-z_]+)"')
 
@@ -149,14 +147,15 @@ def kept():
 
 def row(l, sid, text, wall, enc, fig, w=""):
     a, b = LABELS[l]
-    if w and l in OW_LABEL and l in OPEN_WHEN:
-        enc, b = OPEN_WHEN[l][0], OW_LABEL[l]
+    ow = bool(w and l in OW_LABEL)
+    if ow:
+        b = OW_LABEL[l]
     links = []
     if len(text) <= WALL_MAX:
         links.append('<a class="qa-wall" href="%s#q=b-%s">%s</a>' % (wall, sid, html.escape(a)))
     if len(text) <= ENV_MAX:
-        links.append('<a class="qa-env" href="%s#q=b-%s%s">%s</a>' % (
-            enc, sid, "&amp;w=" + w if w and l in OW_LABEL and l in OPEN_WHEN else "", html.escape(b)))
+        links.append('<a class="qa-env" href="%s#q=b-%s"%s>%s</a>' % (
+            enc, sid, ' data-write data-q="%s" data-w="%s"' % (sid, w) if ow else "", html.escape(b)))
     if not links:
         return ""
     return '\n<div class="qa%s">%s</div>' % (" qa-fig" if fig else "", "".join(links))

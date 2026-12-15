@@ -11,6 +11,7 @@
   try { t = t || m[decodeURI(p)]; } catch (e) {}
   if (t) l.replace(t + l.search + l.hash);
 })({
+  "/open-when-letters/": "/blog/how-to-write-open-when-letters/",
   "/blog/how-to-stop-procrastinating/": "/blog/discipline-and-consistency-quotes/",
   "/es/blog/como-dejar-de-procrastinar/": "/es/blog/frases-de-disciplina-y-constancia/",
   "/pt/blog/como-parar-de-procrastinar/": "/pt/blog/frases-de-disciplina-e-constancia/",

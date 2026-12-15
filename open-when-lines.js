@@ -1,4 +1,7 @@
-/* The Open When letters page's lines, by moment (PREVIEW).
+/* The lines of the retired /open-when-letters/ page, by moment.
+
+   /e/ still loads this, so a letter sealed there before the page was taken
+   off reads as it did; its More link now goes to the encouragement page.
 
    Built from sets play-lines.js already has, so every line is still word for
    word from the app's corpus. Each moment is also the "open when" key the
@@ -23,7 +26,7 @@
       hug: s.morning.groups.gentle,
       miss: s.love.groups.missing
     },
-    url: { en: '/open-when-letters/' },
-    more: { en: 'More Open When letters' }
+    url: s.encouragement.url,
+    more: s.encouragement.more
   };
 })();
