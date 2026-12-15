@@ -8,9 +8,10 @@
    a burst of gold, the flap lifts, the letter rises out in light and becomes
    the card, the line on one of the app's backgrounds. Then the ways onward:
 
-     Send one back       - the encouragement page, the names already swapped
-                           round, so they pick a line (or write their own) for
-                           the sender
+     Send one back       - the Open When composer, here on the page (play.js
+                           openLetter), addressed back to the sender;
+                           the encouragement page with the names swapped
+                           round when it cannot load
      Make it a wallpaper - the wallpaper maker, in this language, on this line
      More words of encouragement - the same page, without the names
      the App Store badge (web-envelope)
@@ -47,7 +48,9 @@
   if (lang === 'ar') document.documentElement.dir = 'rtl';
   var s = P.strings();
 
-  document.title = s.eTitle + ' | Dailies';
+  // An Open When letter says so in the tab and on the page.
+  var eTitle = env && env.w && s.eTitleWhen ? s.eTitleWhen : s.eTitle;
+  document.title = eTitle + ' | Dailies';
   var home = document.getElementById('env-home');
   if (home) home.href = HOMES[lang];
   relabelFooter();
@@ -69,6 +72,7 @@
     var parts = A.build('sealed');
     parts.el.setAttribute('aria-hidden', 'true');
     A.paintName(parts.name, env.to ? s.forName.split('{to}').join(env.to) : s.forYou, false);
+    if (A.paintWhen && env.w && s.when) A.paintWhen(parts, s.when[env.w] || '');
     parts.letter.appendChild(letterCard());
     // The sender's initial pressed into the wax (the quote mark without a
     // name, or when the name does not start with a letter).
@@ -77,7 +81,7 @@
     stage.appendChild(float);
     box.appendChild(stage);
 
-    var title = h('h1', 'env-for', s.eTitle);
+    var title = h('h1', 'env-for', eTitle);
     box.appendChild(title);
     var chrome = [title];
     if (env.f) {
@@ -148,18 +152,45 @@
     c.classList.add('env-card');
     box.appendChild(c);
 
-    var picked = h('p', 'env-picked');
-    var key = env.t ? (env.f ? 'wrote' : 'wroteNoName') : (env.f ? 'picked' : 'pickedNoName');
-    if (env.f) P.fill(picked, s[key], { from: env.f });
-    else picked.textContent = s[key];
-    box.appendChild(picked);
+    // The sender's own words, under the card like a note in the
+    // letter, signed with their name. Without words, the line saying who
+    // picked it, as before.
+    if (env.x) {
+      var note = h('div', 'env-words');
+      var wp = h('p', 'env-words-text', env.x);
+      wp.setAttribute('dir', 'auto');
+      note.appendChild(wp);
+      if (env.f) {
+        var sig = h('p', 'env-words-by', env.f);
+        sig.setAttribute('dir', 'auto');
+        note.appendChild(sig);
+      }
+      box.appendChild(note);
+    } else {
+      var picked = h('p', 'env-picked');
+      var key = env.t ? (env.f ? 'wrote' : 'wroteNoName') : (env.f ? 'picked' : 'pickedNoName');
+      if (env.f) P.fill(picked, s[key], { from: env.f });
+      else picked.textContent = s[key];
+      box.appendChild(picked);
+    }
 
     var row = h('div', 'env-actions');
     var back = h('a', 'pl-primary');
     back.href = P.replyLink(env, lang);
     if (env.f) back.appendChild(P.fill(h('span'), s.sendBack, { from: env.f }));
     else back.textContent = s.sendBackNoName;
-    back.addEventListener('click', function () { P.ev('envelope_cta', { action: 'send_back' }); });
+    back.addEventListener('click', function (e) {
+      P.ev('envelope_cta', { action: 'send_back' });
+      // A letter back in the Open When composer, here on the
+      // page: addressed to the sender and signed with the reader's name, on
+      // a house line. Should the composer not load, the link goes to the
+      // encouragement page as before.
+      if (!P.openLetter) return;
+      e.preventDefault();
+      var href = back.href;
+      P.openLetter({ back: true, mode: 'back', to: env.f, from: env.to, replyTo: env.f, thread: 1 })
+        .catch(function () { location.href = href; });
+    });
     row.appendChild(back);
 
     var wall = h('a', 'pl-btn', s.makeWall);

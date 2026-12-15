@@ -140,6 +140,40 @@
   eq('composer: no open-when chips left', ['en', 'es'].some(function (l) { return 'chips' in E.STRINGS[l] || 'whenLabel' in E.STRINGS[l]; }), false);
 
   // ---- every invalid reason
+  // ---- Open When letters (PREVIEW): every new key is decoration, so a bad
+  // one is dropped and the letter still opens (the app's EnvelopePayload).
+  function ow(extra) { return E.decode(raw(Object.assign({}, good, { w: undefined }, extra))); }
+  var letter = ow({ w: 'courage', x: 'Go get it.', g: '#cfdff2', tx: 'linen', u: 1800000000,
+    s: [['muscle', 84, 10], ['sunflower', 12, 104]] });
+  eq('ow: a full letter decodes', [letter.w, letter.x, letter.g, letter.tx, letter.u, letter.s],
+    ['courage', 'Go get it.', '#cfdff2', 'linen', 1800000000, [['muscle', 84, 10], ['sunflower', 12, 104]]]);
+  eq('ow: a full letter is a letter', E.isLetter(letter), true);
+  eq('ow: an older link is not a letter', E.isLetter(E.decode(E.encode(good))), false);
+  eq('ow: a letter moment alone makes a letter', E.isLetter(ow({ w: 'push' })), true);
+  eq('ow: old moments still decode', [ow({ w: 'friend' }).w, ow({ w: 'big_day' }).w, ow({ w: 'done' }).w], ['friend', 'big_day', 'done']);
+  eq('ow: preset paper', ow({ g: 'blush' }).g, 'blush');
+  eq('ow: unknown paper dropped', ow({ g: 'tartan' }).g, undefined);
+  eq('ow: bad hex paper dropped', ow({ g: '#12345' }).g, undefined);
+  eq('ow: paper color from hex, cream by default', [E.paperColor({ g: '#cfdff2' }), E.paperColor({ g: 'sky' }), E.paperColor({})],
+    ['#CFDFF2', '#E1EBF4', '#F6EFE2']);
+  eq('ow: rules a shade toward blue (cream)', E.ruleColor('#F6EFE2'), '#D8D8D7');
+  eq('ow: unknown texture dropped', ow({ tx: 'velvet' }).tx, undefined);
+  eq('ow: words over 300 dropped', ow({ x: 'y'.repeat(301) }).x, undefined);
+  eq('ow: words tidied, blank lines capped', ow({ x: '  a  \n\n\n\n b ' }).x, 'a\n\nb');
+  eq('ow: legacy sticker key', ow({ s: 'tulip' }).s, 'tulip');
+  eq('ow: unknown legacy sticker dropped', ow({ s: 'dragon' }).s, undefined);
+  eq('ow: only the first four stickers, bad ones dropped',
+    ow({ s: [['heart', 1, 1], ['nope', 1, 1], ['star', 101, 5], ['sun', 5, 201], ['moon', 5, 5], ['bee', 5, 5]] }).s, [['heart', 1, 1]]);
+  eq('ow: sticker positions must be whole numbers', ow({ s: [['heart', 1.5, 1]] }).s, undefined);
+  eq('ow: sticker tilt from its place in the list', [E.stickerAngle('sunflower').toFixed(3), E.stickerAngle('heart').toFixed(3), E.stickerAngle('nope')],
+    ['-0.225', '-0.045', 0]);
+  eq('ow: sticker emoji', E.stickerGlyph('muscle'), '\u{1F4AA}');
+  eq('ow: a lock before 2020 or after 2100 is dropped', [ow({ u: 1500000000 }).u, ow({ u: 4200000000 }).u, ow({ u: '1800000000' }).u],
+    [undefined, undefined, undefined]);
+  eq('ow: bad keys never break the letter', ow({ g: 5, tx: [], s: { a: 1 }, u: null, x: 7 }).t, good.t);
+  eq('ow: countdown words', [E.countdown(86400000 * 2 + 3600000 * 3, E.STRINGS.en.units), E.countdown(61000, E.STRINGS.en.units),
+    E.countdown(1000, E.STRINGS.en.units)], ['2 days, 3 hours', '1 minute, 1 second', '1 second']);
+
   function reason(frag) { return E.decode(frag).error; }
   eq('empty: nothing after #', reason(''), 'empty');
   eq('empty: only #', reason('#'), 'empty');
@@ -219,6 +253,81 @@
   eq('seal: a digit first gives no initial', I('2Pac'), null);
   eq('seal: empty gives no initial', I(''), null);
   eq('seal: no name gives no initial', I(undefined), null);
+
+  // ---- the Open When composer's letter (open-when-composer.js)
+  eq('composer: plain cream has no hex', E.paperHex(null), null);
+  eq('composer: a hue gives #rrggbb', /^#[0-9a-f]{6}$/.test(E.paperHex(200)), true);
+  eq('composer: hue 360 is hue 0', E.paperHex(360), E.paperHex(0));
+  eq('composer: a nameless line, name last', E.namelessLine('You are not behind, {name}.'), 'You are not behind.');
+  eq('composer: a nameless line, name first', E.namelessLine('{name}, you are early.'), 'You are early.');
+  var at = new Date(2026, 11, 15, 15, 47, 31).getTime();
+  eq('composer: the picker starts at the next five minutes', new Date(E.nextFive(at)).getMinutes(), 50);
+  eq('composer: on a five it moves on to the next', new Date(E.nextFive(new Date(2026, 11, 15, 15, 50, 0).getTime())).getMinutes(), 55);
+  var st = E.addSticker([], 'muscle');
+  eq('composer: the first sticker goes top right', JSON.stringify(st), '[["muscle",0.86,0.1]]');
+  st = E.addSticker(st, 'trophy');
+  eq('composer: the second goes to the next free spot', JSON.stringify(st[1]), '["trophy",0.14,0.62]');
+  st = E.addSticker(E.addSticker(E.addSticker(st, 'rocket'), 'fire'), 'seedling');
+  eq('composer: never more than four', st.length, 4);
+  eq('composer: a fifth takes the first one\'s place', st[3][0] + ' ' + st[0][0], 'seedling trophy');
+  eq('composer: the fan is the app\'s order', E.FAN_MOMENTS.join(','), 'push,smile,courage,corner,hug,miss');
+
+  var HOUSE_LINE = { id: E.LINES[0][0], p: E.LINES[0][1] };
+  var lj = E.letterJson({ to: 'Dana', from: 'Amit', line: HOUSE_LINE, n: 2, l: 'en', words: '  Proud of you\n\n\n\nalways ', paper: '#CFDFF2',
+    texture: 'linen', stickers: [['muscle', 0.86, 0.1], ['trophy', 0.5, 1.9]], moment: 'courage', lockAt: Date.UTC(2027, 0, 1) });
+  eq('composer: a full letter seals', !!lj, true);
+  eq('composer: the house line keeps its corpus id', lj.q, E.LINES[0][0]);
+  eq('composer: the {name} line travels with the name in', lj.t, E.personalize(E.LINES[0][1], 'Dana'));
+  eq('composer: and as its template', lj.p, E.LINES[0][1]);
+  eq('composer: words, paper, texture', [lj.x, lj.g, lj.tx].join('|'), 'Proud of you\n\nalways|#cfdff2|linen');
+  eq('composer: stickers in hundredths', JSON.stringify(lj.s), '[["muscle",86,10],["trophy",50,190]]');
+  eq('composer: the moment', lj.w + ' ' + (lj.m === undefined), 'courage true');
+  eq('composer: the lock in seconds', lj.u, Date.UTC(2027, 0, 1) / 1000);
+  eq('composer: thread and language', lj.n + ' ' + lj.l, '2 en');
+  var back = E.decode(E.encode(lj));
+  eq('composer: it opens', !back.error, true);
+  eq('composer: it opens as a letter', E.isLetter(back), true);
+  eq('composer: it opens with its words, paper and stickers', [back.x, back.tx, back.s && back.s.length, back.u].join('|'),
+    ['Proud of you\n\nalways', 'linen', 2, lj.u].join('|'));
+
+  var bare = E.letterJson({ to: 'Dana', from: 'Amit', line: HOUSE_LINE });
+  eq('composer: plain cream still says so', bare.g, 'cream');
+  eq('composer: so a bare letter still opens as a letter', E.isLetter(E.decode(E.encode(bare))), true);
+  eq('composer: a bare letter has nothing else', [bare.x, bare.tx, bare.s, bare.w, bare.m, bare.u, bare.n].join(''), '');
+
+  var own = E.letterJson({ to: 'Sam', from: 'Maya', line: HOUSE_LINE, own: 'you land in Tokyo' });
+  eq('composer: their own moment goes as m', own.m, 'Open when you land in Tokyo');
+  eq('composer: and no w with it', own.w, undefined);
+  eq('composer: it opens with it on the front', E.decode(E.encode(own)).m, 'Open when you land in Tokyo');
+  eq('composer: a picked moment wins over typed words', E.letterJson({ to: 'Sam', from: 'Maya', line: HOUSE_LINE, moment: 'hug', own: 'x' }).m, undefined);
+  eq('composer: an empty own moment adds nothing', E.letterJson({ to: 'Sam', from: 'Maya', line: HOUSE_LINE, own: '  ' }).m, undefined);
+  eq('composer: an unknown moment adds nothing', E.letterJson({ to: 'Sam', from: 'Maya', line: HOUSE_LINE, moment: 'birthday' }).w, undefined);
+
+  var page = E.letterJson({ to: 'Noa', from: 'Amit', line: { id: '3fa2c1d0', t: 'Small steps still move you.', a: 'Dailies' }, b: 'night_milky_way', l: 'fr' });
+  eq('composer: a page line has no corpus id', page.q, null);
+  eq('composer: it keeps its words and author', page.t + ' / ' + page.a, 'Small steps still move you. / Dailies');
+  eq('composer: and the background it was picked on', page.b, 'night_milky_way');
+  eq('composer: a language /sealed/ does not speak is left out', page.l, undefined);
+  eq('composer: a page line opens', !E.decode(E.encode(page)).error, true);
+  var mine = E.letterJson({ to: 'Noa', from: 'Amit', line: { t: 'You make Mondays easier.', own: true } });
+  eq('composer: their own line is marked as theirs', mine.o, true);
+  var named = E.letterJson({ to: 'Noa', from: 'Amit', line: { id: 'ab12', p: 'Keep going, {name}.', a: null } });
+  eq('composer: a page line with {name} gets the name', named.t, 'Keep going, Noa.');
+
+  eq('composer: no name, no letter', E.letterJson({ to: ' ', from: 'Amit', line: HOUSE_LINE }), null);
+  eq('composer: no sender, no letter', E.letterJson({ to: 'Dana', from: '', line: HOUSE_LINE }), null);
+  eq('composer: no line, no letter', E.letterJson({ to: 'Dana', from: 'Amit', line: null }), null);
+  var capped = E.letterJson({ to: 'Dana', from: 'Amit', line: HOUSE_LINE, words: new Array(400).join('a'),
+    stickers: [['muscle', 0.1, 0.1], ['trophy', 0.2, 0.2], ['rocket', 0.3, 0.3], ['fire', 0.4, 0.4], ['seedling', 0.5, 0.5]],
+    texture: 'velvet', paper: 'red', lockAt: Date.UTC(2300, 0, 1), b: '../x' });
+  eq('composer: words past 300 are left out', capped.x, undefined);
+  eq('composer: at most four stickers', capped.s.length, 4);
+  eq('composer: an unknown texture is dropped', capped.tx, undefined);
+  eq('composer: a paper that is no color is cream', capped.g, 'cream');
+  eq('composer: a lock past the cap is dropped', capped.u, undefined);
+  eq('composer: a background that is no id is dropped', capped.b, undefined);
+  eq('composer: an unknown sticker is dropped', E.letterJson({ to: 'Dana', from: 'Amit', line: HOUSE_LINE, stickers: [['nope', 0.5, 0.5]] }).s, undefined);
+  eq('composer: no em-dash in the English', JSON.stringify(E.STRINGS.en).indexOf('\u2014'), -1);
 
   function summary() {
     var s = document.getElementById('summary');

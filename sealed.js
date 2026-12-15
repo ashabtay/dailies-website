@@ -4,8 +4,8 @@
    Somebody sealed a quote for a friend in the app and sent it as a text
    message. This file opens it: decodes the link, shows the sealed envelope,
    plays the opening, shows the quote, and offers the way back - "Send one
-   back", which hands off to the app when it is installed and falls back to a
-   small composer on this page when it is not.
+   back", which hands off to the app when it is installed and falls back to
+   the site's Open When composer (open-when-composer.js) when it is not.
 
    ---------------------------------------------------------------------------
    The link
@@ -48,6 +48,21 @@
            key. Fetched and opened here; if it cannot be, the house
            photograph stands in.
 
+   Open When letters add these, all optional and all decoration:
+   a bad one is dropped, never the envelope (the app's EnvelopePayload does
+   the same):
+
+     w     also the letters' moments: push, courage, corner, smile, hug,
+           miss (and big, fresh, big_day, done from earlier builds)
+     m     a moment the sender wrote: "Open when you land in Tokyo"
+     x     the sender's own words, handwritten under the line (300 max)
+     g     the paper: cream, blush, sky, mint, butter, or #rrggbb
+     tx    the paper's texture: cotton, linen, laid, handmade
+     s     stickers: up to 4 of [key, x, y], the center as a percentage of
+           the letter's width (x 0-100, y 0-200), or one legacy key
+     u     not to be opened before this moment, in seconds since the epoch
+           (2020 to 2100); a client-side lock for now
+
    A malformed b or c is dropped, not fatal: the envelope still opens on the
    house photograph. The background shows on the letter and the opened card
    (the postage stamp is the same Dailies stamp on every envelope); only ids
@@ -86,7 +101,35 @@
 
   var MAX_NAME = 40;
   var MAX_TEXT = 600;
-  var WHEN_KEYS = ['hard', 'doubt', 'night', 'win', 'friend'];
+  // Open When letters add smile, big, fresh and miss: the moments
+  // the app and /open-when-letters/ offer. hard, doubt, night and win stay
+  // for older links.
+  var WHEN_KEYS = ['hard', 'doubt', 'night', 'win', 'friend', 'smile', 'big', 'fresh', 'miss',
+    'push', 'big_day', 'done', 'corner', 'courage', 'hug'];
+  // Moments only an Open When letter carries: a link with one is a letter.
+  var LETTER_WHEN = ['smile', 'big', 'fresh', 'miss', 'push', 'big_day', 'done', 'corner', 'courage', 'hug'];
+
+  /* Open When letters: what the sender dresses the letter in, as
+     the app draws it (lib/widgets/open_when_letter.dart LetterLook). Keep in
+     step with the app. */
+  var PAPERS = { cream: '#F6EFE2', blush: '#F7E2DC', sky: '#E1EBF4', mint: '#E0EFE5', butter: '#F8EBC4' };
+  var TEXTURES = ['cotton', 'linen', 'laid', 'handmade'];
+  // In the app's LetterSticker order: a sticker's tilt comes from its place
+  // in this list, so the order matters.
+  var STICKERS = [
+    ['sunflower', '\u{1F33B}'], ['heart', '\u2764\uFE0F'], ['star', '\u2B50'], ['rainbow', '\u{1F308}'],
+    ['clover', '\u{1F340}'], ['balloon', '\u{1F388}'], ['coffee', '\u2615'], ['tulip', '\u{1F337}'],
+    ['blossom', '\u{1F338}'], ['butterfly', '\u{1F98B}'], ['bee', '\u{1F41D}'], ['sun', '\u2600\uFE0F'],
+    ['sparkles', '\u2728'], ['love_letter', '\u{1F48C}'], ['strawberry', '\u{1F353}'], ['cake', '\u{1F382}'],
+    ['party', '\u{1F389}'], ['rocket', '\u{1F680}'], ['crown', '\u{1F451}'], ['moon', '\u{1F319}'],
+    ['teddy', '\u{1F9F8}'], ['hug', '\u{1FAF6}'], ['muscle', '\u{1F4AA}'], ['glowing_star', '\u{1F31F}'],
+    ['trophy', '\u{1F3C6}'], ['target', '\u{1F3AF}'], ['mountain', '\u26F0\uFE0F'], ['seedling', '\u{1F331}'],
+    ['fire', '\u{1F525}'], ['raised_hands', '\u{1F64C}'], ['clap', '\u{1F44F}'], ['yellow_heart', '\u{1F49B}'],
+    ['hugging', '\u{1F917}'], ['confetti', '\u{1F38A}']
+  ];
+  var MAX_STICKERS = 4;
+  // A lock outside 2020 to 2100 is not a real one.
+  var LOCK_MIN = 1577836800, LOCK_MAX = 4102444800;
 
   /* Every background the app offers, so an envelope is printed with exactly
      what its sender sees. Photographs live at /img/wallpapers/bg/<id with
@@ -155,6 +198,7 @@
   var STRINGS = {
     en: {
       title: 'An envelope for you',
+      titleWhen: 'An Open When letter for you',
       forName: 'For {to}',
       forYou: 'For you',
       youWord: 'you',
@@ -167,8 +211,25 @@
         doubt: 'Open when you doubt yourself',
         night: 'Open when you can’t sleep',
         win: 'Open when something goes right',
-        friend: 'Open when you need a friend'
+        friend: 'Open when you need a friend',
+        smile: 'Open when you need a smile',
+        big: 'Open before something big',
+        fresh: 'Open when you start something new',
+        miss: 'Open when you miss me',
+        push: 'Open when you need a little push',
+        big_day: 'Open when the big day comes',
+        done: 'Open when you’ve done it',
+        corner: 'Open when you need someone in your corner',
+        courage: 'Open when you need some courage',
+        hug: 'Open when you need a hug'
       },
+      // Open When letters.
+      letterFrom: 'A letter from {from}',
+      lockedUntil: 'Locked until {moment} {zone}',
+      lockedAria: 'This letter is locked until {moment} {zone}',
+      opensIn: 'Opens in {t}',
+      readyNow: 'It’s time. Open it.',
+      units: { d: ['day', 'days'], h: ['hour', 'hours'], m: ['minute', 'minutes'], s: ['second', 'seconds'] },
       postmark: 'No. {n}',
       picked: '{from} picked this one for you.',
       thread: 'Your {ord} envelope with {from}',
@@ -191,6 +252,9 @@
       noteHint: 'Optional, under their name',
       yourName: 'Your name',
       someone: 'someone',
+      lineTitle: 'Pick a line',
+      prevLine: 'Back',
+      nextLine: 'Next line',
       changeLine: 'Change line',
       writeOwn: 'Write your own',
       useLine: 'Use a line',
@@ -210,9 +274,47 @@
       done: 'Done',
       // The text message the link rides in: the words /e/ sends (play.js
       // msgRead), so neither envelope says "envelope" before it is opened.
-      message: '{to}, I thought of you when I read this.'
+      message: '{to}, I thought of you when I read this.',
+      // The Open When composer: the app's
+      // own words (lib/l10n/app_strings.dart, letter_kit.dart and
+      // envelope_screen.dart).
+      owTitle: 'Open When letter',
+      whenTitle: 'When to open it',
+      addressTitle: 'Address and seal it',
+      back: 'Back',
+      wordsHint: 'Optional: Write them a message',
+      paper: 'Paper',
+      stickers: 'Stickers',
+      remove: 'Remove',
+      next: 'Next',
+      textures: { none: 'None', cotton: 'Cotton', linen: 'Linen', laid: 'Laid', handmade: 'Handmade' },
+      swipeHint: 'Swipe through the envelopes and pick one.',
+      openWhen: 'Open when',
+      youWriteIt: 'you write it…',
+      ownMomentHint: 'it’s your birthday',
+      noLock: 'No lock',
+      noLockBody: 'Open it any time',
+      timeLock: 'Time lock',
+      timeLockBody: 'Not before a time you pick',
+      timeLockSet: 'Not before {moment}, {zone}',
+      pickTitle: 'Not to be opened before…',
+      yourZone: 'Your time zone: {zone}',
+      lockIt: 'Lock it till then',
+      fromLabel: 'From',
+      needName: 'Add their name, then hold the wax to seal it.',
+      explainer: 'They open it in any browser, no app needed: your line, your words, and when to open it on the front.'
     },
     es: {
+      // Open When letters: generated by gen_web.py.
+      titleWhen: "Una carta para ti, para abrir en su momento",
+      letterFrom: "Una carta de {from}",
+      lockedUntil: "Con candado hasta {moment} {zone}",
+      lockedAria: "Esta carta tiene candado hasta {moment} {zone}",
+      opensIn: "Se abre en {t}",
+      readyNow: "Llegó el momento. Ábrela.",
+      units: {"d": ["día", "días"], "h": ["hora", "horas"], "m": ["minuto", "minutos"], "s": ["segundo", "segundos"]},
+      whenAll: {"push": "Ábrela cuando necesites un empujoncito", "smile": "Ábrela cuando necesites una sonrisa", "courage": "Ábrela cuando necesites valor", "corner": "Ábrela cuando necesites a alguien de tu lado", "hug": "Ábrela cuando necesites un abrazo", "miss": "Ábrela cuando me extrañes", "big": "Ábrela antes de algo grande", "fresh": "Ábrela cuando empieces algo nuevo", "friend": "Ábrela cuando necesites compañía", "hard": "Ábrela cuando tengas un día difícil", "doubt": "Ábrela cuando dudes de ti", "night": "Ábrela cuando no puedas dormir", "win": "Ábrela cuando algo salga bien", "big_day": "Ábrela cuando llegue el gran día", "done": "Ábrela cuando lo hayas logrado"},
+      // end Open When letters
       title: 'Un sobre para ti',
       forName: 'Para {to}',
       forYou: 'Para ti',
@@ -266,13 +368,26 @@
       sent: 'Enviado',
       nudge: 'Dailies puede poner una frase así en tu pantalla bloqueada cada día, algunas con tu nombre.',
       done: 'Listo',
-      message: '{to}, pensé en ti cuando leí esto.'
+      message: '{to}, pensé en ti cuando leí esto.',
+      // The app's own words for the seal step. The rest of the Open When
+      // composer is English for now (said() falls back).
+      needName: 'Escribe su nombre y mantén presionada la cera para sellarlo.'
     }
   };
   /* Spain: the Mexican words with Spain's (Mantén pulsado, the present
      perfect for what has just happened), as the app's StringsEsEs and the
      site's play.js. The house lines stay the Spanish column of LINES. */
   STRINGS['es-es'] = Object.assign({}, STRINGS.es, {
+    // Open When letters (Spain): generated by gen_web.py.
+    titleWhen: "Una carta para ti, para abrir en su momento",
+    letterFrom: "Una carta de {from}",
+    lockedUntil: "Con candado hasta {moment} {zone}",
+    lockedAria: "Esta carta tiene candado hasta {moment} {zone}",
+    opensIn: "Se abre en {t}",
+    readyNow: "Ha llegado el momento. Ábrela.",
+    units: {"d": ["día", "días"], "h": ["hora", "horas"], "m": ["minuto", "minutos"], "s": ["segundo", "segundos"]},
+    whenAll: {"push": "Ábrela cuando necesites un empujoncito", "smile": "Ábrela cuando necesites una sonrisa", "courage": "Ábrela cuando necesites valor", "corner": "Ábrela cuando necesites a alguien de tu lado", "hug": "Ábrela cuando necesites un abrazo", "miss": "Ábrela cuando me eches de menos", "big": "Ábrela antes de algo grande", "fresh": "Ábrela cuando empieces algo nuevo", "friend": "Ábrela cuando necesites compañía", "hard": "Ábrela cuando tengas un día difícil", "doubt": "Ábrela cuando dudes de ti", "night": "Ábrela cuando no puedas dormir", "win": "Ábrela cuando algo salga bien", "big_day": "Ábrela cuando llegue el gran día", "done": "Ábrela cuando lo hayas logrado"},
+    // end Open When letters (Spain)
     sealAria: 'Mantén pulsado el sello para romperlo',
     picked: '{from} ha elegido esta frase para ti.',
     badTitle: 'Este sobre no ha sobrevivido al viaje.',
@@ -280,7 +395,14 @@
     holdToSeal: 'Mantén pulsado para sellar',
     sealHint: 'Mantén pulsada la cera para sellarlo.',
     needNames: 'Escribe los dos nombres y mantén pulsada la cera para sellarlo.',
+    needName: 'Escribe su nombre y mantén pulsada la cera para sellarlo.',
     message: '{to}, he pensado en ti al leer esto.'
+  });
+  // The moments the letters added, in each language's words; an older
+  // envelope's moments keep the words they were sent with.
+  Object.keys(STRINGS).forEach(function (l) {
+    var s = STRINGS[l];
+    if (s.whenAll) s.when = Object.assign({}, s.whenAll, s.when);
   });
   /* Spain Spanish reads Mexico's Spanish wherever it has nothing of its own
      (the house lines' column). */
@@ -392,11 +514,107 @@
     if (typeof obj.c === 'string' && HEX.test(obj.c)) env.c = obj.c;
     var m = cleanNote(obj.m);
     if (m) env.m = m;
+    // The sender's own words: a few lines under the line, kept
+    // as written. Decoration too: a bad one is dropped, never the letter.
+    var x = cleanWords(obj.x);
+    if (x) env.x = x;
     if (typeof obj.i === 'string' && PHOTO_ID.test(obj.i)) env.i = obj.i;
     // Addressed to nobody in particular: "For you", and `to` is only a
     // placeholder for a page that does not know this.
     if (obj.y === true) env.y = true;
+    // Open When letters: the paper, its texture, the stickers
+    // and the lock. Each is decoration: a bad one is dropped.
+    if (typeof obj.g === 'string' && (HEX.test(obj.g) || PAPERS.hasOwnProperty(obj.g))) env.g = obj.g;
+    if (typeof obj.tx === 'string' && TEXTURES.indexOf(obj.tx) !== -1) env.tx = obj.tx;
+    if (Array.isArray(obj.s)) {
+      // The first four, as the app takes them, then any it cannot place left off.
+      var placed = obj.s.slice(0, MAX_STICKERS).map(placedSticker).filter(Boolean);
+      if (placed.length) env.s = placed;
+    } else if (typeof obj.s === 'string' && stickerIndex(obj.s) !== -1) env.s = obj.s;
+    if (typeof obj.u === 'number' && Number.isInteger(obj.u) && obj.u >= LOCK_MIN && obj.u <= LOCK_MAX) env.u = obj.u;
     return env;
+  }
+
+  function stickerIndex(key) {
+    for (var i = 0; i < STICKERS.length; i++) if (STICKERS[i][0] === key) return i;
+    return -1;
+  }
+
+  /* [key, x, y] to a placed sticker, or null: x 0-100 and y 0-200, both
+     whole percentages of the letter's width, as the app's PlacedSticker. */
+  function placedSticker(raw) {
+    if (!Array.isArray(raw) || raw.length !== 3) return null;
+    var k = raw[0], x = raw[1], y = raw[2];
+    if (typeof k !== 'string' || stickerIndex(k) === -1) return null;
+    if (typeof x !== 'number' || typeof y !== 'number' || !Number.isInteger(x) || !Number.isInteger(y)) return null;
+    if (x < 0 || x > 100 || y < 0 || y > 200) return null;
+    return [k, x, y];
+  }
+
+  /* An Open When letter rather than an older envelope: anything a
+     letter carries and an envelope never did. */
+  function isLetter(env) {
+    if (!env || env.error) return false;
+    return !!(env.x || env.g || env.tx || env.s || env.u || (env.w && LETTER_WHEN.indexOf(env.w) !== -1));
+  }
+
+  /* The paper's color, and the ruled lines a shade of it toward blue (the
+     app's LetterLook.ruleOn). */
+  function paperColor(env) {
+    var g = env && env.g;
+    if (g && HEX.test(g)) return g.toUpperCase();
+    return PAPERS[g] || PAPERS.cream;
+  }
+  function ruleColor(paper) {
+    var a = parseInt(paper.slice(1), 16), b = 0x6C86B0, t = 0.22, out = '#';
+    for (var sh = 16; sh >= 0; sh -= 8) {
+      var c = Math.round(((a >> sh) & 255) + (((b >> sh) & 255) - ((a >> sh) & 255)) * t);
+      out += (c < 16 ? '0' : '') + c.toString(16);
+    }
+    return out.toUpperCase();
+  }
+
+  /* A sticker's emoji, and its tilt in radians: a little crooked, each its
+     own way, from its place in the app's list. */
+  function stickerGlyph(key) { var i = stickerIndex(key); return i === -1 ? '' : STICKERS[i][1]; }
+  function stickerAngle(key) {
+    var i = stickerIndex(key);
+    return i === -1 ? 0 : ((i * 37) % 11 - 5) * 0.045;
+  }
+
+  /* "Fri, Dec 25, 9:00 AM" in the reader's own clock (the year when it is
+     not this one), and their time zone as the app's lockZone writes it:
+     "GMT (UTC+0)", "PST (UTC-8)", or just "UTC+1" when the zone has no
+     short name of its own. */
+  function lockMoment(u, locale, now) {
+    var d = new Date(u * 1000), n = now ? new Date(now) : new Date();
+    var opts = { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' };
+    if (d.getFullYear() !== n.getFullYear()) opts.year = 'numeric';
+    try { return new Intl.DateTimeFormat(locale, opts).format(d); }
+    catch (e) { return d.toLocaleString(); }
+  }
+  function lockZone(u, locale) {
+    var d = new Date(u * 1000);
+    var o = -d.getTimezoneOffset(), a = Math.abs(o);
+    var utc = 'UTC' + (o < 0 ? '-' : '+') + Math.floor(a / 60) + (a % 60 ? ':' + (a % 60 < 10 ? '0' : '') + (a % 60) : '');
+    var name = '';
+    try {
+      var parts = new Intl.DateTimeFormat(locale, { timeZoneName: 'short' }).formatToParts(d);
+      for (var i = 0; i < parts.length; i++) if (parts[i].type === 'timeZoneName') name = parts[i].value;
+    } catch (e) {}
+    if (name === 'UTC') return 'UTC';
+    return !name || /^(GMT|UTC)[+-]/.test(name) ? utc : name + ' (' + utc + ')';
+  }
+
+  /* What is left before a lock opens, in words: "2 days, 3 hours". */
+  function countdown(ms, units) {
+    var t = Math.max(0, Math.ceil(ms / 1000));
+    var d = Math.floor(t / 86400), h = Math.floor(t % 86400 / 3600), m = Math.floor(t % 3600 / 60), s = t % 60;
+    function say(n, u) { return n + ' ' + units[u][n === 1 ? 0 : 1]; }
+    if (d) return say(d, 'd') + (h ? ', ' + say(h, 'h') : '');
+    if (h) return say(h, 'h') + (m ? ', ' + say(m, 'm') : '');
+    if (m) return say(m, 'm') + (s ? ', ' + say(s, 's') : '');
+    return say(s, 's');
   }
 
   /* A short line written under the name: one line, at most MAX_NOTE
@@ -407,6 +625,15 @@
     if (typeof raw !== 'string') return null;
     var s = raw.replace(/\s+/g, ' ').trim();
     if (!s || chars(s) > MAX_NOTE) return null;
+    return s;
+  }
+
+  var MAX_WORDS = 300;
+  function cleanWords(raw) {
+    if (typeof raw !== 'string') return null;
+    var s = raw.replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, ' ').replace(/[ \t]+/g, ' ')
+      .replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+    if (!s || chars(s) > MAX_WORDS) return null;
     return s;
   }
 
@@ -597,7 +824,135 @@
     return 'desktop';
   }
 
+  /* ------------------------------------------ the Open When composer */
+  /* What the web composer offers and sends, in the app's terms:
+     lib/models/envelope.dart (OpenWhen.offered, the payload's keys),
+     lib/widgets/open_when_letter.dart (LetterLook.sheet, LetterLook.mixed)
+     and lib/screens/envelope_screen.dart (_spots, _addSticker). Keep in step
+     with the app. */
+
+  // The hand of envelopes, in its order; then no moment, then their own.
+  var FAN_MOMENTS = ['push', 'smile', 'courage', 'corner', 'hug', 'miss'];
+  // The sticker sheet, in its order.
+  var STICKER_SHEET = ['muscle', 'glowing_star', 'trophy', 'rocket', 'target', 'mountain', 'seedling', 'fire',
+    'raised_hands', 'clap', 'heart', 'confetti', 'hug', 'hugging', 'love_letter', 'sunflower', 'sun', 'rainbow',
+    'clover', 'sparkles', 'butterfly', 'party', 'moon'];
+  // Where a new sticker goes: the first spot with no sticker near it, as
+  // shares of the letter's width.
+  var STICKER_SPOTS = [[0.86, 0.1], [0.14, 0.62], [0.86, 0.98], [0.12, 0.1], [0.5, 1.02]];
+
+  /* A paper of the writer's own: [hue] round the wheel at the app's strength
+     (0.45), from LetterLook.mixed, as #rrggbb. Null hue is plain cream. */
+  function paperHex(hue) {
+    if (hue === null || hue === undefined) return null;
+    var H = ((hue % 360) + 360) % 360, s = 0.25 + 0.6 * 0.45, l = 0.95 - 0.17 * 0.45;
+    var a = s * Math.min(l, 1 - l);
+    function f(n) {
+      var k = (n + H / 30) % 12;
+      var c = Math.round((l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))) * 255);
+      return (c < 16 ? '0' : '') + c.toString(16);
+    }
+    return '#' + f(0) + f(8) + f(4);
+  }
+
+  /* A house line with no name in it yet: "{name}, you are early" reads
+     "You are early", "You are not behind, {name}." reads "You are not
+     behind." */
+  function namelessLine(p) {
+    return String(p)
+      .replace(/^\{name\},\s*(\S)/, function (m, c) { return c.toLocaleUpperCase(); })
+      .replace(/,\s*\{name\}(?=[.!?…]|$)/g, '')
+      .split('{name}').join('')
+      .replace(/ {2,}/g, ' ').trim();
+  }
+
+  /* The next whole five minutes after [ms] (the app's LockChooser._round5). */
+  function nextFive(ms) {
+    var d = new Date(ms);
+    d.setSeconds(0, 0);
+    d.setMinutes(d.getMinutes() + 5 - d.getMinutes() % 5);
+    return d.getTime();
+  }
+
+  /* A sticker put on: the list after it, as the app's _addSticker. Each is
+     [key, x, y], the center as shares of the letter's width. A fifth takes
+     the first one's place. */
+  function addSticker(list, key) {
+    var spot = null;
+    for (var i = 0; i < STICKER_SPOTS.length && !spot; i++) {
+      var p = STICKER_SPOTS[i];
+      var clear = list.every(function (o) { return Math.abs(o[1] - p[0]) + Math.abs(o[2] - p[1]) > 0.2; });
+      if (clear) spot = p;
+    }
+    if (!spot) spot = STICKER_SPOTS[0];
+    var out = list.slice();
+    if (out.length >= MAX_STICKERS) { spot = [out[0][1], out[0][2]]; out.shift(); }
+    out.push([key, spot[0], spot[1]]);
+    return out;
+  }
+
+  /* The envelope a letter written on this page goes out as, in the app's
+     field order, or null when it would not open. o is:
+       to, from      the names as typed
+       line          {id, p, t, a, own}: the line, with its {name}
+                     template (p) or as it reads (t), its author, and own
+                     when the writer wrote it themselves; id only when it
+                     is a corpus id
+       n, l          the thread's count and the page's language
+       b             the background the line was picked on, by the app's id
+       words         the writer's own words (x)
+       paper         #rrggbb, or null for plain cream
+       texture       cotton, linen, laid, handmade or null (tx)
+       stickers      [[key, x, y]] with x and y as shares of the width (s)
+       moment        one of FAN_MOMENTS (w), or null
+       own           their own moment's words after "Open when" (m)
+       lockAt        not before this, in ms since the epoch (u)
+     Plain cream travels as g: "cream", which the app leaves out: a letter
+     with nothing else on it would otherwise read on /sealed/ as an older
+     envelope, and the app reads cream the same either way. */
+  function letterJson(o) {
+    var to = validName(o.to), from = validName(o.from), line = o.line;
+    if (!to || !from || !line || !(line.p || line.t)) return null;
+    var p = line.p && line.p.indexOf('{name}') !== -1 ? line.p : null;
+    var obj = { v: 1, to: to, from: from, t: p ? personalize(p, to) : (line.t || line.p), a: line.a || null,
+      q: line.id && UUID.test(line.id) ? line.id.toLowerCase() : null, o: !!line.own };
+    if (p) obj.p = p;
+    if (o.n) obj.n = o.n;
+    if (o.moment && FAN_MOMENTS.indexOf(o.moment) !== -1) obj.w = o.moment;
+    if (o.l === 'en' || o.l === 'es' || o.l === 'es-es') obj.l = o.l;
+    if (o.b && BG_ID.test(o.b)) obj.b = o.b;
+    if (!obj.w && o.own) {
+      var m = cleanNote('Open when ' + o.own);
+      if (m && m !== 'Open when') obj.m = m;
+    }
+    var x = cleanWords(o.words);
+    if (x) obj.x = x;
+    obj.g = o.paper && HEX.test(o.paper) ? o.paper.toLowerCase() : 'cream';
+    if (o.texture && TEXTURES.indexOf(o.texture) !== -1) obj.tx = o.texture;
+    var s = (o.stickers || []).slice(0, MAX_STICKERS).map(function (st) {
+      return [st[0], Math.round(Math.max(0, Math.min(1, st[1])) * 100), Math.round(Math.max(0, Math.min(2, st[2])) * 100)];
+    }).filter(placedSticker);
+    if (s.length) obj.s = s;
+    if (o.lockAt) {
+      var u = Math.floor(o.lockAt / 1000);
+      if (u >= LOCK_MIN && u <= LOCK_MAX) obj.u = u;
+    }
+    return validate(obj).error ? null : obj;
+  }
+
   window.DailiesEnvelope = {
+    paperHex: paperHex,
+    namelessLine: namelessLine,
+    nextFive: nextFive,
+    addSticker: addSticker,
+    letterJson: letterJson,
+    FAN_MOMENTS: FAN_MOMENTS,
+    STICKER_SHEET: STICKER_SHEET,
+    shorten: shorten,
+    validName: validName,
+    cleanNote: cleanNote,
+    PAPERS: PAPERS,
+    HOUSE: HOUSE,
     decode: decode,
     encode: encode,
     validate: validate,
@@ -607,6 +962,14 @@
     readerLang: readerLang,
     pageLang: pageLang,
     lookFor: lookFor,
+    isLetter: isLetter,
+    paperColor: paperColor,
+    ruleColor: ruleColor,
+    stickerGlyph: stickerGlyph,
+    stickerAngle: stickerAngle,
+    lockMoment: lockMoment,
+    lockZone: lockZone,
+    countdown: countdown,
     gradientCss: gradientCss,
     GRADIENTS: GRADIENTS,
     messageFor: messageFor,
@@ -647,7 +1010,8 @@
   var shownAt = Date.now();
 
   document.documentElement.lang = LANG === 'es-es' ? 'es-ES' : LANG;
-  document.title = S.title;
+  var LETTER = isLetter(ENV);
+  document.title = LETTER && S.titleWhen ? S.titleWhen : S.title;
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
   function $all(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
@@ -708,13 +1072,12 @@
   function releaseConsent() {
     consentWanted = true;
     if (consentReleased || AUTO) return;
-    if (sheetIsOpen()) return; // closeComposer() calls back in
+    if (sheetIsOpen()) return; // the composer's onClose calls back in
     consentReleased = true;
     document.dispatchEvent(new CustomEvent('dailies:consent-ready'));
   }
   function sheetIsOpen() {
-    var sh = document.getElementById('sheet');
-    return !!(sh && !sh.hidden);
+    return !!(window.OpenWhenComposer && window.OpenWhenComposer.isOpen());
   }
 
   // Static chrome.
@@ -859,6 +1222,86 @@
     } else pm.hidden = true;
   }
 
+  /* ------------------------------------------------ the Open When letter */
+  /* The app's OpenWhenLetter, drawn in cqw of the letter's width (the app's
+     340-wide sheet, so 1 app unit at that width is 100/340 cqw): paper in
+     its color and texture, the line pasted on as a white-bordered print,
+     the sender's words in their hand on ruled lines (unsigned, like the
+     app's: the name is on the envelope), and the stickers where they were put. */
+  function buildLetter() {
+    function el(tag, cls, parent) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (parent) parent.appendChild(e);
+      return e;
+    }
+    var wrap = el('div', 'ow');
+    wrap.setAttribute('aria-hidden', 'true');
+    var sheet = el('div', 'ow-sheet', wrap);
+    var paper = paperColor(ENV);
+    sheet.style.setProperty('--paper', paper);
+    sheet.style.setProperty('--rule', ruleColor(paper));
+    var bg = el('div', 'ow-paper', sheet);
+    if (ENV.tx) {
+      bg.classList.add('tx');
+      bg.style.backgroundImage = 'url("/img/paper/' + ENV.tx + '.png")';
+    }
+    el('div', 'ow-rules', bg);
+
+    var body = el('div', 'ow-body', sheet);
+    var print = el('div', 'ow-print', body);
+    var pic = el('div', 'ow-pic', print);
+    // The app's stronger scrim for a background of the sender's own.
+    if (PHOTO || LOOK.color) pic.classList.add('strong');
+    if (LOOK.src) {
+      var img = el('img', '', pic);
+      img.alt = '';
+      img.decoding = 'async';
+      img.src = LOOK.src;
+    } else if (LOOK.gradient) {
+      pic.style.backgroundImage = gradientCss(LOOK.gradient, 79.5, 62.7);
+    } else if (LOOK.color) {
+      pic.style.backgroundColor = LOOK.color;
+    }
+    el('div', 'ow-scrim', pic);
+    var say = el('div', 'ow-say', pic);
+    var line = el('p', 'ow-line', say);
+    line.setAttribute('dir', 'auto');
+    line.textContent = ENV.t;
+    // The app's steps, by the line's length: 21, 17, 14 or 12 on a 260-wide print.
+    var n = ENV.t.length;
+    line.style.setProperty('--qs', ((n <= 60 ? 21 : n <= 120 ? 17 : n <= 220 ? 14 : 12) * 84 / 260).toFixed(3) + 'cqw');
+    if (ENV.a) {
+      var by = el('p', 'ow-by', say);
+      by.setAttribute('dir', 'auto');
+      by.textContent = ENV.a;
+    }
+    if (ENV.x) {
+      var words = el('p', 'ow-words', body);
+      words.setAttribute('dir', 'auto');
+      words.textContent = ENV.x;
+    }
+
+    // Stickers where they were put, their centers in % of the width.
+    var need = 0;
+    if (Array.isArray(ENV.s)) {
+      ENV.s.forEach(function (p) {
+        var st = el('span', 'ow-st', sheet);
+        st.style.left = (p[1] - 9.5) + 'cqw';
+        st.style.top = (p[2] - 9.5) + 'cqw';
+        st.style.transform = 'rotate(' + stickerAngle(p[0]).toFixed(3) + 'rad)';
+        el('span', '', st).textContent = stickerGlyph(p[0]);
+        need = Math.max(need, p[2] + 12);
+      });
+    } else if (typeof ENV.s === 'string') {
+      // One sticker from an earlier build, in the top corner.
+      el('span', 'ow-st1', sheet).textContent = stickerGlyph(ENV.s);
+    }
+    // Tall enough for the lowest sticker.
+    if (need) sheet.style.setProperty('--need', need + 'cqw');
+    return wrap;
+  }
+
   /* --------------------------------------------------------------- sealed */
 
   var env = $('#env');
@@ -876,7 +1319,12 @@
   paintName($('.env-for', env), ENV.to, ENV.y);
   paintFrom($('.env-from', env), ENV.from);
   // The sender's own line, or, on an older link, its "open when".
-  paintNote($('.env-note', env), ENV.m || (ENV.w ? S.when[ENV.w] : null));
+  // An Open When letter's moment comes first, then the sender's
+  // own short line.
+  // A letter's moment that this page's language does not have yet is
+  // written in English rather than left off.
+  var whenLine = ENV.w ? (S.when[ENV.w] || (LETTER ? STRINGS.en.when[ENV.w] : null)) : null;
+  paintNote($('.env-note', env), whenLine || ENV.m || null);
   paintStamp($('.stamp', env));
   paintPostmark($('.postmark', env), ENV.n || 1);
   // The sender's initial pressed into the wax (the quote mark when their
@@ -889,7 +1337,20 @@
   paintLook($('#letterCard'), LOOK);
   paintLook($('#card'), LOOK);
 
-  fill($('#picked'), S.picked, { from: ENV.from });
+  // An Open When letter: the letter itself goes in the envelope
+  // and comes out of it, in place of the card. "Open when" is on the
+  // envelope only, never on the letter.
+  var openedLetter = null;
+  if (LETTER) {
+    $('#letterCard').hidden = true;
+    $('.letter', env).appendChild(buildLetter());
+    openedLetter = buildLetter();
+    openedLetter.id = 'letter';
+    $('#card').hidden = true;
+    $('.o-card', opened).appendChild(openedLetter);
+    opened.classList.add('is-letter');
+    fill($('#picked'), S.letterFrom || S.picked, { from: ENV.from });
+  } else fill($('#picked'), S.picked, { from: ENV.from });
   if (ENV.n && ENV.n >= 2) {
     var th = $('#thread');
     if (ENV.n <= 10) fill(th, S.thread.replace('{ord}', ordinal(ENV.n, LANG)), { from: ENV.from });
@@ -899,6 +1360,72 @@
   fill($('#sendBackLabel'), S.sendBack, { from: ENV.from });
 
   track('viewed', baseProps());
+
+  /* ------------------------------------------------------------ the lock */
+  /* An Open When letter can be locked until a moment: until then
+     the wax holds and the envelope says when it opens, in the reader's own
+     time, with the time left counting down. Client-side only for now. */
+
+  function said(key) { return S[key] || STRINGS.en[key]; }
+  var lockLocale = (function () {
+    var nav = String(navigator.language || '');
+    var want = S.lockedUntil ? (LANG === 'en' ? 'en' : 'es') : 'en';
+    return nav.toLowerCase().indexOf(want) === 0 ? nav : (want === 'en' ? 'en-US' : 'es');
+  })();
+  var lockTimer = 0;
+  function isLocked() { return !!ENV.u && Date.now() < ENV.u * 1000; }
+
+  function paintLock() {
+    var box = $('#lock');
+    var vars = { moment: lockMoment(ENV.u, lockLocale), zone: lockZone(ENV.u, lockLocale) };
+    // The day and the zone each kept whole when the line wraps.
+    var tag = $('#lockText');
+    tag.textContent = '';
+    said('lockedUntil').split(/(\{moment\}|\{zone\})/).forEach(function (part) {
+      var m = /^\{(moment|zone)\}$/.exec(part);
+      if (m) {
+        var span = document.createElement('span');
+        span.className = 'lock-nb';
+        span.textContent = vars[m[1]];
+        tag.appendChild(span);
+      } else if (part) tag.appendChild(document.createTextNode(part));
+    });
+    $('#seal').setAttribute('aria-label', said('lockedAria').replace('{moment}', vars.moment).replace('{zone}', vars.zone));
+    box.hidden = false;
+    $('#openBtn').hidden = true;
+    env.classList.add('is-locked');
+    tickLock();
+    lockTimer = setInterval(tickLock, 1000);
+  }
+  function tickLock() {
+    var left = ENV.u * 1000 - Date.now();
+    if (left <= 0) { unlock(); return; }
+    text($('#lockCount'), said('opensIn').replace('{t}', countdown(left, said('units'))));
+  }
+  /* The moment has come: the lock goes and the envelope opens as any
+     other. */
+  function unlock() {
+    clearInterval(lockTimer);
+    env.classList.remove('is-locked');
+    $('#seal').setAttribute('aria-label', S.sealAria);
+    $('#lock').hidden = true;
+    var btn = $('#openBtn');
+    btn.hidden = false;
+    anim(btn, [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }],
+      { duration: 420, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    var sc = centerOf($('#seal'));
+    sparkles.burst(sc.x, sc.y, { count: 18, speed: 160, size: 18, life: 1 });
+  }
+  /* A try at the wax while it is locked: it holds, with a little shake,
+     and the day it opens shows itself. */
+  function nudgeLock() {
+    anim($('.seal-body', $('#seal')), [
+      { transform: 'rotate(0)' }, { transform: 'rotate(-7deg)' }, { transform: 'rotate(6deg)' },
+      { transform: 'rotate(-4deg)' }, { transform: 'rotate(0)' }
+    ], { duration: 420, easing: 'ease-in-out' });
+    anim($('.lock-tag'), [{ transform: 'scale(1)' }, { transform: 'scale(1.05)' }, { transform: 'scale(1)' }],
+      { duration: 420, easing: 'ease-out' });
+  }
 
   /* ---------------------------------------------------- hold on the seal */
   /* A tap anywhere on the envelope opens it. Holding the seal fills a ring
@@ -948,6 +1475,8 @@
     sealEl.addEventListener('pointerdown', function (e) {
       if (sealEl.disabled || (e.button !== undefined && e.button > 0)) return;
       e.preventDefault();
+      // Locked: no ring to fill, the wax just holds.
+      if (opts.locked && opts.locked()) { if (onTap) onTap(); return; }
       // A name still being typed: let the keyboard go, so the envelope is
       // in full view while it closes.
       var ae = document.activeElement;
@@ -1100,6 +1629,7 @@
 
   function openEnvelope(how) {
     if (isOpen) return;
+    if (isLocked()) { nudgeLock(); return; }
     isOpen = true;
     var ms = Date.now() - shownAt;
     var p = baseProps();
@@ -1185,7 +1715,7 @@
       var from = letter.getBoundingClientRect();
       opened.hidden = false;
       opened.classList.add('arriving');
-      var card = $('#card');
+      var card = openedLetter || $('#card');
       var to = card.getBoundingClientRect();
       sealed.classList.add('gone');
       var dx = (from.left + from.width / 2) - (to.left + to.width / 2);
@@ -1197,7 +1727,7 @@
       ], { duration: 520, easing: 'cubic-bezier(.2,.8,.2,1)' });
     }).then(function () {
       // 5. A twinkle as the card settles.
-      var cr = $('#card').getBoundingClientRect();
+      var cr = (openedLetter || $('#card')).getBoundingClientRect();
       sparkles.dust(cr.left + cr.width / 2, cr.top + cr.height * 0.45,
         { count: 20, jitter: cr.width * 0.45, jitterY: cr.height * 0.45, size: 18, life: 1.4 });
       sealed.hidden = true;
@@ -1218,7 +1748,8 @@
   // reader users have the Open it button and the seal, both real buttons.
   env.addEventListener('click', function () { openEnvelope('tap'); });
   $('#openBtn').addEventListener('click', function () { openEnvelope('button'); });
-  holdable($('#seal'), function () { openEnvelope('hold'); }, function () { openEnvelope('tap'); });
+  holdable($('#seal'), function () { openEnvelope('hold'); }, function () { openEnvelope('tap'); }, { locked: isLocked });
+  if (isLocked()) paintLock();
 
   /* ------------------------------------------------------ send one back */
 
@@ -1294,457 +1825,42 @@
   });
 
   /* ============================================================ composer */
-  /* The app's composer, small: the letter stands in an open envelope, the
-     names are typed under it, and the wax on the flap's tip is the one way
-     to seal - press and hold, and the letter goes in and the flap comes
-     over as the ring fills (lib/screens/envelope_screen.dart). The letter is
-     one of the house lines, or the writer's own words. */
+  /* Send one back: the Open When composer (open-when-composer.js, the one
+     way to make an envelope on the site). It starts addressed back
+     to the sender and signed with the reader's name, on a house line other
+     than the one that just arrived; a reply keeps the thread's count while
+     it goes back to the sender. */
 
-  var sheet = $('#sheet');
-  var scrim = $('#scrim');
-  var mini = $('#miniEnv');
-  var miniCard = $('#miniCard');
-  var miniSeal = $('#miniSeal');
-  var ownInput = $('#ownInput');
-  var toInput = $('#toInput');
-  var fromInput = $('#fromInput');
-  var noteInput = $('#noteInput');
-  var holdArc = $('.hold-arc', mini);
-  var holdText = $('#holdText');
-  var C = null; // the composer's state
-  var SEAL_MS = 1000; // the app's hold
-
-  // An envelope sealed here carries no look of its own - the person writing
-  // it has none - so the small one is printed with the house photograph,
-  // which is what its reader will see. Painted on first open, so a page
-  // showing the sender's photo never fetches the house one for nothing.
-  var miniPainted = false;
-  function paintMini() {
-    if (miniPainted) return;
-    miniPainted = true;
-    var house = { src: HOUSE, color: null };
-    paintLook(miniCard, house);
-    paintStamp($('.stamp', mini));
-    fitHoldText();
-  }
-
-  /* "Hold to seal" round the lower edge of the wax, never more than about
-     two thirds of the way round, as the app sets it. */
-  function fitHoldText() {
-    text(holdText, S.holdToSeal.toUpperCase());
-    try {
-      var most = Math.PI * 60.3 * 1.15;
-      var len = holdText.getComputedTextLength();
-      if (len > most) {
-        var k = most / len;
-        holdText.parentNode.style.fontSize = (13 * k).toFixed(2) + 'px';
-        holdText.parentNode.style.letterSpacing = (2 * k).toFixed(2) + 'px';
-      }
-    } catch (e) {}
-  }
-
-  function currentTo() { return toInput.value.trim(); }
-  /* A reply keeps the thread's count only while it goes back to the sender;
-     renamed to someone else, it is a new envelope. */
-  function threadNo() {
-    var back = C.mode === 'back' && sameName(currentTo(), ENV.from);
-    return back ? (ENV.n || 1) + 1 : 1;
-  }
-  function sameName(a, b) {
-    return String(a || '').trim().toLocaleLowerCase() === String(b || '').trim().toLocaleLowerCase();
-  }
-  function currentFrom() { return fromInput.value.trim(); }
-  function ownText() { return ownInput.value.replace(/\s+/g, ' ').trim(); }
-
-  function currentLine() {
-    if (C.own) return { id: null, p: null, a: null, text: ownText(), own: true };
-    var line = C.lines[C.idx];
-    // No name typed yet: the line shows a gap where it will go.
-    var to = validName(currentTo()) || '___';
-    return {
-      id: line.id,
-      p: line.p,
-      a: line.a,
-      text: line.p ? personalize(line.p, to) : line.t,
-      own: false
-    };
-  }
-
-  function houseLines() {
-    var col = (SAME_AS[LANG] || LANG) === 'es' ? 2 : 1;
-    return LINES.map(function (l) { return { id: l[0], p: l[col], t: null, a: null }; });
-  }
+  var CTA_ACTIONS = ['composer_opened', 'hold_released', 'web_sealed', 'edit', 'web_sent', 'composer_closed'];
 
   function openComposer(mode) {
-    paintMini();
-    var lines = houseLines();
-    // Start somewhere fresh, never on the line that just arrived.
-    lines = lines.filter(function (l) { return l.id !== ENV.q; });
-    var start = Math.floor(Math.random() * lines.length);
-    lines = lines.slice(start).concat(lines.slice(0, start));
-    C = { mode: mode, lines: lines, idx: 0, sealed: false, own: false, swapping: false, step: 'compose', sent: false };
-
-    text($('#sheetTitle'), S.backTitle);
-    // Sending one back starts with the sender's name, and it can be changed
-    // to send this one to someone else.
-    toInput.value = mode === 'back' ? ENV.from : '';
-    // An envelope "For you" knows nothing to sign with.
-    fromInput.value = ENV.y ? '' : ENV.to;
-    noteInput.value = '';
-    ownInput.value = '';
-    miniCard.classList.remove('writing');
-
-    sheet.setAttribute('data-step', 'compose');
-    mini.classList.remove('is-sealed', 'held', 'past', 'holding', 'spring');
-    mini.classList.add('is-open');
-    $('#copyBtn .lbl').textContent = S.copy;
-    paintComposer();
-    cta('composer_opened', { mode: mode });
-
-    scrim.hidden = false;
-    sheet.hidden = false;
-    document.documentElement.classList.add('sheet-open');
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        scrim.classList.add('on');
-        sheet.classList.add('on');
-      });
+    if (!window.OpenWhenComposer) return;
+    var store = PLATFORM === 'android' ? 'google_play' : PLATFORM === 'ios' ? 'app_store' : 'get_page';
+    window.OpenWhenComposer.open({
+      mode: mode,
+      lang: LANG,
+      exclude: ENV.q,
+      to: mode === 'back' ? ENV.from : '',
+      // An envelope "For you" knows nothing to sign with.
+      from: ENV.y ? '' : ENV.to,
+      replyTo: ENV.from,
+      thread: ENV.n || 1,
+      S: S,
+      getApp: {
+        href: store === 'google_play' ? PLAY_URL : store === 'app_store' ? (LANG === 'es-es' ? APP_URL_ES_ES : APP_URL) : GET_URL,
+        onClick: function () { cta('get_app', { store: store }); }
+      },
+      track: function (action, p) {
+        if (CTA_ACTIONS.indexOf(action) === -1) return;
+        var extra = {};
+        for (var k in p) extra[k] = p[k];
+        if (action === 'web_sealed' || action === 'web_sent') extra.mode = 'letter';
+        if (action === 'composer_closed' && /^step_/.test(extra.step)) extra.step = 'compose';
+        if (action === 'web_sealed') delete extra.thread_n;
+        cta(action, extra);
+      },
+      onClose: function () { if (consentWanted) releaseConsent(); }
     });
-    lastFocus = document.activeElement;
-    setTimeout(function () {
-      var f = $('#changeLine');
-      try { f.focus({ preventScroll: true }); } catch (e) {}
-    }, reduceMotion ? 0 : 380);
-  }
-
-  var lastFocus = null;
-  function closeComposer() {
-    if (sheet.hidden) return;
-    if (C && !C.closed) {
-      C.closed = true;
-      cta('composer_closed', { step: C.sent ? 'sent' : C.step, mode: C.own ? 'own' : 'line' });
-    }
-    sheet.classList.remove('on');
-    scrim.classList.remove('on');
-    document.documentElement.classList.remove('sheet-open');
-    setTimeout(function () {
-      sheet.hidden = true;
-      scrim.hidden = true;
-      if (consentWanted) releaseConsent();
-    }, reduceMotion ? 0 : 320);
-    if (lastFocus && lastFocus.focus) try { lastFocus.focus({ preventScroll: true }); } catch (e) {}
-  }
-  $('#sheetClose').addEventListener('click', closeComposer);
-  $('#doneBtn').addEventListener('click', closeComposer);
-  scrim.addEventListener('click', closeComposer);
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && !sheet.hidden) closeComposer();
-  });
-
-  function ready() {
-    var line = currentLine();
-    return !!(validName(currentTo()) && validName(currentFrom()) && line.text);
-  }
-
-  function paintComposer() {
-    if (!C) return;
-    var to = validName(currentTo());
-    paintName($('.env-for', mini), to || S.someone);
-    $('.env-for', mini).classList.toggle('placeholder', !to);
-    paintFrom($('.env-from', mini), validName(currentFrom()));
-    // The wax takes the initial of whoever is sealing it, as they type.
-    if (window.DailiesSeal) window.DailiesSeal.apply(mini, currentFrom());
-    paintNote($('.env-note', mini), cleanNote(noteInput.value));
-    paintPostmark($('.postmark', mini), threadNo());
-
-    var line = currentLine();
-    if (C.own) sizeOwn();
-    else buildCard(miniCard, line.text, line.a);
-
-    $('#changeLine').hidden = C.own;
-    text($('#ownToggleLabel'), C.own ? S.useLine : S.writeOwn);
-
-    var ok = ready();
-    var was = mini.classList.contains('ready');
-    mini.classList.toggle('ready', ok);
-    miniSeal.disabled = !ok;
-    var say = $('#sealHint');
-    text(say, ok ? S.sealHint : C.own && !line.text ? S.ownHint : S.needNames);
-    say.classList.toggle('ready', ok);
-    // The wax arriving, with a glint.
-    if (ok && !was && !C.sealed) {
-      setTimeout(function () {
-        if (!C || !mini.classList.contains('ready')) return;
-        var g = centerOf($('.seal-ghost', mini));
-        sparkles.burst(g.x, g.y, { count: 12, speed: 100, size: 14, life: 0.9 });
-      }, 260);
-    }
-  }
-
-  /* The own words set the size the letter would set them at, and the box
-     grows with them. */
-  function sizeOwn() {
-    var n = chars(ownText()) || chars(S.ownHint);
-    miniCard.style.setProperty('--fs', textSize(n));
-    ownInput.style.height = 'auto';
-    ownInput.style.height = ownInput.scrollHeight + 'px';
-  }
-
-  toInput.addEventListener('input', paintComposer);
-  fromInput.addEventListener('input', paintComposer);
-  noteInput.addEventListener('input', paintComposer);
-  ownInput.addEventListener('input', paintComposer);
-  // A line, not a letter: return moves on.
-  ownInput.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter') {
-      e.preventDefault();
-      var next = C && !toInput.value.trim() ? toInput : fromInput;
-      try { next.focus(); } catch (err) {}
-    }
-  });
-
-  /* The letter goes down into the envelope, [swap] changes it, and it comes
-     back up with a little dust - the app's letter rising out of its pocket.
-     Taps while it is moving are ignored. */
-  function swapLetter(swap, then) {
-    if (!C || C.sealed || C.swapping) return;
-    if (reduceMotion || !miniCard.animate) { swap(); paintComposer(); if (then) then(); return; }
-    C.swapping = true;
-    anim(miniCard, [{ transform: 'translateY(0)' }, { transform: 'translateY(96%)' }],
-      { duration: 230, easing: 'cubic-bezier(.5,0,.75,0)', fill: 'forwards' }).then(function () {
-      swap();
-      paintComposer();
-      var m = mini.getBoundingClientRect();
-      sparkles.dust(m.left + m.width / 2, m.top + 4, { count: 10, jitter: m.width * 0.3, jitterY: 4, dy: -70, size: 14, life: 1.2 });
-      return anim(miniCard, [
-        { transform: 'translateY(96%)' },
-        { transform: 'translateY(-3%)', offset: 0.75 },
-        { transform: 'translateY(0)' }
-      ], { duration: 460, easing: 'cubic-bezier(.2,.75,.3,1)', fill: 'forwards' });
-    }).then(function () {
-      try { miniCard.getAnimations().forEach(function (a) { a.cancel(); }); } catch (e) {}
-      if (C) C.swapping = false;
-      if (then) then();
-    });
-  }
-
-  $('#changeLine').addEventListener('click', function () {
-    if (!C || C.sealed || C.swapping) return;
-    cta('change_line');
-    swapLetter(function () { C.idx = (C.idx + 1) % C.lines.length; });
-  });
-
-  $('#ownToggle').addEventListener('click', function () {
-    if (!C || C.sealed || C.swapping) return;
-    var toOwn = !C.own;
-    cta(toOwn ? 'write_own' : 'use_line');
-    swapLetter(function () {
-      C.own = toOwn;
-      miniCard.classList.toggle('writing', toOwn);
-      if (!toOwn) miniCard.style.removeProperty('--fs');
-    }, function () {
-      if (toOwn) try { ownInput.focus({ preventScroll: true }); } catch (e) {}
-    });
-  });
-
-  /* The new envelope, exactly as the app would build it. */
-  function buildLink() {
-    var line = currentLine();
-    var from = validName(currentFrom());
-    var to = validName(currentTo());
-    var obj = {
-      v: 1,
-      to: to,
-      from: from,
-      t: line.text,
-      a: line.a || null,
-      q: line.id || null,
-      o: !!line.own
-    };
-    if (line.p) obj.p = line.p;
-    obj.n = threadNo();
-    obj.l = LANG;
-    var note = cleanNote(noteInput.value);
-    if (note) obj.m = note;
-    var check = validate(obj);
-    if (check.error) return null;
-    var link = location.origin + '/sealed/#' + encode(obj);
-    return { link: link, message: messageFor(to, link, LANG), to: to, json: JSON.stringify(obj), short: false };
-  }
-
-  /* -------------------------------------------------- the hold on the wax */
-
-  function ease(t) { return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
-  function clamp01(t) { return Math.max(0, Math.min(1, t)); }
-
-  function holdProgress(p) {
-    if (!C || C.sealed) return;
-    mini.classList.toggle('holding', p > 0);
-    // Holding draws the letter down into the pocket and then folds the
-    // flap over it, as in the app.
-    var fold = ease(clamp01((p - 0.3) / 0.7));
-    mini.style.setProperty('--down', ease(clamp01(p / 0.45)).toFixed(4));
-    mini.style.setProperty('--fold', fold.toFixed(4));
-    mini.style.setProperty('--press', p.toFixed(4));
-    mini.classList.toggle('past', fold > 0.5);
-    holdArc.style.strokeDashoffset = String(100 - p * 100);
-    holdText.parentNode.style.opacity = String(1 - clamp01(p * 4));
-    // Heat coming off the wax while it is held.
-    if (p > 0.05 && !reduceMotion && Math.random() < 0.3 + 0.4 * p) {
-      var g = centerOf($('.seal-ghost', mini));
-      var a = Math.random() * 6.283, r = g.r.width * 0.42;
-      sparkles.dust(g.x + Math.cos(a) * r, g.y + Math.sin(a) * r, { count: 1, jitter: 2, dy: -40, size: 10 + 8 * p, life: 0.8 });
-    }
-  }
-
-  function holdReleased(p) {
-    if (!C || C.sealed) return;
-    if (p > 0 && p < 1) {
-      cta('hold_released', { progress: Math.round(p * 100) / 100 });
-      // Let go too soon: the paper springs back open.
-      mini.classList.add('spring');
-      setTimeout(function () { mini.classList.remove('spring'); }, 450);
-    }
-    mini.classList.remove('holding', 'past');
-    mini.style.removeProperty('--down');
-    mini.style.removeProperty('--fold');
-    mini.style.removeProperty('--press');
-    holdArc.style.strokeDashoffset = '100';
-    holdText.parentNode.style.opacity = '';
-  }
-
-  function sealIt(how) {
-    if (!C || C.sealed) return;
-    var built = buildLink();
-    if (!built) { holdReleased(0); paintComposer(); return; }
-    C.sealed = true;
-    C.built = built;
-    C.step = 'sealed';
-    cta('web_sealed', { mode: C.own ? 'own' : 'line', how: how === 'hold' ? 'hold' : 'key' });
-    try { if (navigator.vibrate) navigator.vibrate(20); } catch (e) {}
-
-    function setTargets(b) {
-      $('#waBtn').href = 'https://wa.me/?text=' + encodeURIComponent(b.message);
-      $('#smsBtn').href = (PLATFORM === 'android' ? 'sms:?body=' : 'sms:&body=') + encodeURIComponent(b.message);
-    }
-    setTargets(built);
-    // The short link replaces the long one as soon as it is stored; until
-    // then, and if storing fails, the long one goes.
-    var sealedC = C;
-    shorten(built.json, location.origin).then(function (link) {
-      if (C !== sealedC || C.built !== built) return;
-      built.link = link;
-      built.message = messageFor(built.to, link, LANG);
-      built.short = true;
-      setTargets(built);
-    }, function () {});
-    var sms = $('#smsBtn');
-    sms.hidden = !(PLATFORM === 'ios' || PLATFORM === 'android' || /Macintosh/.test(navigator.userAgent));
-    $('#shareBtn').hidden = !navigator.share;
-    $('#sentBlock').hidden = true;
-    if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-
-    var held = how === 'hold';
-    // After a hold the letter is already in and the flap already over, so
-    // the wax lands at once; from the keyboard the envelope closes first.
-    mini.classList.toggle('held', held);
-    mini.classList.remove('is-open', 'holding', 'past');
-    mini.classList.add('is-sealed');
-    mini.style.removeProperty('--down');
-    mini.style.removeProperty('--fold');
-    mini.style.removeProperty('--press');
-    holdArc.style.strokeDashoffset = '100';
-    holdText.parentNode.style.opacity = '';
-    sheet.setAttribute('data-step', 'sealed');
-
-    var delay = held ? 0 : 640;
-    var ms = $('.seal', mini);
-    setTimeout(function () {
-      var mc = centerOf(ms);
-      sparkles.burst(mc.x, mc.y, { count: 40, speed: 260, size: 26, life: 1.3 });
-      sparkles.burst(mc.x, mc.y, { count: 12, speed: 110, size: 12, life: 0.8, ember: true });
-      if (reduceMotion) return;
-      anim($('.impact', mini), [
-        { transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
-        { transform: 'translate(-50%,-50%) scale(3.6)', opacity: 0 }
-      ], { duration: 820, easing: 'cubic-bezier(.2,.7,.3,1)' });
-      anim($('.sheen', mini), [
-        { opacity: 1, transform: 'translateX(-100%)' },
-        { opacity: 1, transform: 'translateX(100%)' }
-      ], { duration: 900, delay: 280, easing: 'ease-in-out' });
-    }, delay);
-    if (!reduceMotion && ms.animate) {
-      // The app's wax: in large, pressed down, a small elastic settle.
-      anim(ms, held ? [
-        { transform: 'translate(-50%,-50%) scale(1.45)', opacity: 0 },
-        { transform: 'translate(-50%,-50%) scale(.95)', opacity: 1, offset: 0.35 },
-        { transform: 'translate(-50%,-50%) scale(1.02)', opacity: 1, offset: 0.7 },
-        { transform: 'translate(-50%,-50%) scale(1)', opacity: 1 }
-      ] : [
-        { transform: 'translate(-50%,-50%) scale(1.9)', opacity: 0 },
-        { transform: 'translate(-50%,-50%) scale(1.9)', opacity: 0, offset: 0.45 },
-        { transform: 'translate(-50%,-50%) scale(.9)', opacity: 1, offset: 0.8 },
-        { transform: 'translate(-50%,-50%) scale(1)', opacity: 1 }
-      ], { duration: held ? 520 : 820, easing: 'cubic-bezier(.3,0,.3,1)' });
-    }
-  }
-  holdable(miniSeal, sealIt, null, { ms: SEAL_MS, progress: holdProgress, release: holdReleased });
-
-  $('#editBtn').addEventListener('click', function () {
-    if (!C) return;
-    cta('edit');
-    C.sealed = false;
-    C.step = 'compose';
-    sheet.setAttribute('data-step', 'compose');
-    mini.classList.remove('is-sealed', 'held');
-    mini.classList.add('is-open');
-    paintComposer();
-  });
-
-  function markSent(dest) {
-    if (C) C.sent = true;
-    cta('web_sent', { destination: dest, mode: C && C.own ? 'own' : 'line', sent_short: !!(C && C.built && C.built.short) });
-    var sb = $('#sentBlock');
-    if (sb.hidden) {
-      sb.hidden = false;
-      if (!reduceMotion && sb.animate) {
-        anim(sb, [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }],
-          { duration: 360, easing: 'ease-out' });
-      }
-    }
-  }
-
-  $('#shareBtn').addEventListener('click', function () {
-    if (!C || !C.built || !navigator.share) return;
-    navigator.share({ text: C.built.message }).then(function () { markSent('share'); }, function () {});
-  });
-  $('#waBtn').addEventListener('click', function () { markSent('whatsapp'); });
-  $('#smsBtn').addEventListener('click', function () { markSent('messages'); });
-  $('#copyBtn').addEventListener('click', function () {
-    if (!C || !C.built) return;
-    var msg = C.built.message;
-    function done() {
-      $('#copyBtn .lbl').textContent = S.copied;
-      markSent('copy');
-      setTimeout(function () { $('#copyBtn .lbl').textContent = S.copy; }, 2200);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(msg).then(done, function () { legacyCopy(msg) && done(); });
-    } else if (legacyCopy(msg)) done();
-  });
-
-  function legacyCopy(s) {
-    var ta = document.createElement('textarea');
-    ta.value = s;
-    ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand('copy'); } catch (e) {}
-    ta.remove();
-    return ok;
   }
 
   /* ----------------------------------------------------------------- go */
