@@ -67,8 +67,15 @@ html.owc-open,html.owc-open body{overflow:hidden}
 .owc-linenav svg{width:20px; height:20px; flex:none}
 .owc-ownline{height:64px; padding:10px 16px; cursor:text}
 .owc-ownline textarea{height:100%; line-height:1.3}
-.owc-ownbtn{display:block; margin:12px auto 0; padding:8px 14px; border:0; background:none; color:rgba(247,242,234,.85);
-  font:600 15px/1.2 var(--owc-body); text-decoration:underline; text-underline-offset:4px; cursor:pointer}
+/* "Write your own": a chip on the picture's top corner, as in the app, so
+   it is seen; the same chip reads "Use a line" to go back. */
+.owc-l0{position:relative; container-type:inline-size}
+.owc-ownbtn{position:absolute; z-index:3; top:12.3cqw; inset-inline-end:12.3cqw; margin:0; padding:7px 13px;
+  border:1px solid rgba(255,255,255,.32); border-radius:999px; background:rgba(20,20,18,.55);
+  -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); color:#fff;
+  font:600 14px/1.2 var(--owc-body); white-space:nowrap; cursor:pointer; -webkit-tap-highlight-color:transparent;
+  box-shadow:0 2px 8px rgba(0,0,0,.22)}
+.owc-ownbtn:active{transform:scale(.97)}
 .owc-l-line.ph{opacity:.55; font-style:italic}
 .owc-next{display:block; width:100%; height:52px; border:0; border-radius:999px; background:#F7F2EA; color:#1B1F1C !important;
   font:700 17px/1 var(--owc-body) !important; cursor:pointer; -webkit-tap-highlight-color:transparent; transition:background .2s, transform .15s}
