@@ -81,7 +81,7 @@ LABELS = {
 # its envelope button opens the Open When composer in place on that line at
 # that moment (data-write, /write-letter.js), in the languages that have the
 # posts. Without the script it is the usual link to the envelope page.
-OW_LABEL = {"en": "Put it in an Open When letter"}
+OW_LABEL = {"en": "Put it in an Open When letter", "zh-hant": "把它放進一封 Open When 信", "sv": "Lägg det i ett öppna när-brev", "no": "Legg det i et åpne når-brev", "ja": "オープンウェンレターに入れる", "it": "Mettila in una lettera Apri quando…", "nl": "Zet hem in een Open when-brief", "pt": "Coloque numa carta Abra quando…", "fr": "Mets-la dans une lettre à ouvrir quand…", "ko": "Open When 편지에 담아 보세요", "de": "Steck es in einen Öffne-wenn-Brief", "ar": "وضعه في رسالة Open When", "pl": "Włóż do listu „Otwórz, gdy…”", "es": "Ponla en una carta «Ábrela cuando»", "es-es": "Ponla en una carta «Ábrela cuando»"}
 WHEN_AT = re.compile(r'<section [^>]*data-w="([a-z_]+)"')
 
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py

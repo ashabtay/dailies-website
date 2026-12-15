@@ -591,8 +591,9 @@ def open_when(page, lang):
     posts = C.OPEN_WHEN_POSTS.get(page["url"]["en"], {}).get(lang)
     if not posts:
         return ""
-    links = " and ".join('<a href="%s">%s</a>' % (u, esc(t)) for u, t in posts)
-    return '    <p class="wp-cross">%s %s.</p>\n' % (esc(C.OPEN_WHEN_LEAD[lang]), links)
+    links = C.OPEN_WHEN_AND[lang].join('<a href="%s">%s</a>' % (u, esc(t)) for u, t in posts)
+    cjk = lang in ("ja", "zh-hant")
+    return '    <p class="wp-cross">%s%s%s%s</p>\n' % (esc(C.OPEN_WHEN_LEAD[lang]), "" if cjk else " ", links, "。" if cjk else ".")
 
 
 def related(page, lang):
