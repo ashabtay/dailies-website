@@ -10,6 +10,7 @@ Key facts:
 - Styling: backgrounds, typefaces and effects behind each quote, including quiet moving effects on the widget, and your own photos and colors with Premium.
 - Price: free to download, with a free set of topics, backgrounds and typefaces. Dailies Premium is an optional subscription that opens every topic, background, typeface and effect.
 - No account needed to start.
+- Open When letters: on the website, anyone can write a free Open When letter (a line from the app or their own words, for a moment such as "open when you need a little push"), seal it with wax and send it as a link. It opens in any browser, no app needed.
 - Languages: English, Spanish, Brazilian Portuguese, French, German, Italian, Dutch, Swedish, Japanese, Korean, Arabic, and Simplified and Traditional Chinese.
 - Devices: iPhone, iPad and Android, in portrait or landscape.
 - Made by Amit Shabtay with his son Itamar, with editorial rules for which quotes get in (see About).
@@ -22,14 +23,24 @@ Key facts:
 - [About](https://mydailies.app/about/): who makes Dailies, how quotes and comparisons are chosen, how to reach a human
 - [Press kit](https://mydailies.app/press/): facts, ready-to-use descriptions, the founders, the app icon, screenshots, Asides and press coverage
 
+## Free tools
+
+- Open When letters: write one free from the home page or any Open When post, with the words already written or your own, sealed with wax and sent as a link
+  - [How to write Open When letters](https://mydailies.app/blog/how-to-write-open-when-letters/): what an Open When letter is, the rules, what to put inside, and example lines
+  - Ideas with lines already written: [for him](https://mydailies.app/blog/open-when-letters-for-him/), [for a best friend](https://mydailies.app/blog/open-when-letters-for-best-friend/), [for Mom](https://mydailies.app/blog/open-when-letters-for-mom/), [for Valentine's Day and Galentine's Day](https://mydailies.app/blog/open-when-letters-valentines-day/)
+- [Words of encouragement to send a friend](https://mydailies.app/words-of-encouragement/)
+- [Motivational quote wallpaper for your Lock Screen](https://mydailies.app/motivational-wallpapers/)
+
 ## Comparisons
 
-Dated, sourced side-by-side comparisons of Dailies and other quote and affirmation apps.
+Dated, sourced side-by-side comparisons of Dailies and other quote and affirmation apps, and of Open When letter websites.
 
 - [The best motivational quote apps for iPhone, compared](https://mydailies.app/compare/best-motivational-quote-apps/): Motivation, I am, Dailies, ThinkUp and Motivate side by side
 - [Dailies vs Motivation](https://mydailies.app/compare/dailies-vs-motivation/)
 - [The best motivational apps in 2026](https://mydailies.app/compare/best-motivational-apps/): quotes, affirmations, habits, self-care, focus and learning apps side by side
 - [The best Motivation app alternatives in 2026](https://mydailies.app/compare/motivation-app-alternatives/): seven apps people try next to or instead of Motivation
+- [The best Open When letter websites and apps](https://mydailies.app/compare/best-open-when-letter-websites/): Dailies, OpenWhen, Sealed, openwhenletters.app, openwhenletters.net, Attached and GiftFeels: quotes, price, date lock, accounts and apps
+- [Digital vs paper Open When letters](https://mydailies.app/compare/digital-vs-paper-open-when-letters/): which to send, and how to send one online
 
 ## Guides
 

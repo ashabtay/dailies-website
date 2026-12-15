@@ -585,6 +585,17 @@ def strings_json(d):
     return '<script type="application/json" id="play-strings">%s</script>' % json.dumps(d, ensure_ascii=False).replace("</", "<\\/")
 
 
+def open_when(page, lang):
+    """A sentence linking the Open When posts that fit this page, in the
+    languages that have them."""
+    posts = C.OPEN_WHEN_POSTS.get(page["url"]["en"], {}).get(lang)
+    if not posts:
+        return ""
+    links = C.OPEN_WHEN_AND[lang].join('<a href="%s">%s</a>' % (u, esc(t)) for u, t in posts)
+    cjk = lang in ("ja", "zh-hant")
+    return '    <p class="wp-cross">%s%s%s%s</p>\n' % (esc(C.OPEN_WHEN_LEAD[lang]), "" if cjk else " ", links, "。" if cjk else ".")
+
+
 def related(page, lang):
     """Links to every other page in this language: how a visitor (and a
     crawler) finds the rest."""
@@ -845,7 +856,7 @@ def page_enc(page, lang):
       </div>
     </section>
 
-    <p class="wp-cross">{fill_links(esc(c["cross"]), {"other": (C.WALL[lang], c["cross_text"])})}</p>
+{open_when(page, lang)}    <p class="wp-cross">{fill_links(esc(c["cross"]), {"other": (C.WALL[lang], c["cross_text"])})}</p>
 
 {related(page, lang)}
   </div>

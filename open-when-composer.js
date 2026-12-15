@@ -265,7 +265,10 @@
     '</header>' +
 
     '<div class="owc-step" data-p="0">' +
-      '<div class="owc-scroll"><div class="owc-col owc-mid"><div data-k="letter0"></div></div></div>' +
+      '<div class="owc-scroll"><div class="owc-col owc-mid"><div class="owc-l0">' +
+        '<div data-k="letter0"></div>' +
+        '<button class="owc-ownbtn" data-k="ownBtn" type="button"></button>' +
+      '</div></div></div>' +
       '<div class="owc-bar">' +
         '<div class="owc-lineslot">' +
           '<div class="owc-linenav" data-k="lineNav">' +
@@ -274,7 +277,6 @@
           '</div>' +
           '<label class="owc-box owc-ownline" data-k="ownLineBox" hidden><textarea data-k="ownLine" rows="2" maxlength="200" dir="auto" autocapitalize="sentences"></textarea></label>' +
         '</div>' +
-        '<button class="owc-ownbtn" data-k="ownBtn" type="button"></button>' +
         '<button class="owc-next" data-k="next0" type="button" data-s="next"></button>' +
       '</div>' +
     '</div>' +

@@ -77,6 +77,13 @@ LABELS = {
     "pl": ("Zrób z tego tapetę", "Wyślij w kopercie"),
 }
 
+# On the Open When posts, a line sits in a <section data-w="<moment>">, and
+# its envelope button opens the Open When composer in place on that line at
+# that moment (data-write, /write-letter.js), in the languages that have the
+# posts. Without the script it is the usual link to the envelope page.
+OW_LABEL = {"en": "Put it in an Open When letter", "zh-hant": "把它放進一封 Open When 信", "sv": "Lägg det i ett öppna när-brev", "no": "Legg det i et åpne når-brev", "ja": "オープンウェンレターに入れる", "it": "Mettila in una lettera Apri quando…", "nl": "Zet hem in een Open when-brief", "pt": "Coloque numa carta Abra quando…", "fr": "Mets-la dans une lettre à ouvrir quand…", "ko": "Open When 편지에 담아 보세요", "de": "Steck es in einen Öffne-wenn-Brief", "ar": "وضعه في رسالة Open When", "pl": "Włóż do listu „Otwórz, gdy…”", "es": "Ponla en una carta «Ábrela cuando»", "es-es": "Ponla en una carta «Ábrela cuando»"}
+WHEN_AT = re.compile(r'<section [^>]*data-w="([a-z_]+)"')
+
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py
 # writes these; their paths are its AUTHORS' slugs, in every language.
 AUTHOR_PAGES = os.path.join(ROOT, "tools", "authors", "pages.json")
@@ -138,13 +145,17 @@ def kept():
     return out
 
 
-def row(l, sid, text, wall, enc, fig):
+def row(l, sid, text, wall, enc, fig, w=""):
     a, b = LABELS[l]
+    ow = bool(w and l in OW_LABEL)
+    if ow:
+        b = OW_LABEL[l]
     links = []
     if len(text) <= WALL_MAX:
         links.append('<a class="qa-wall" href="%s#q=b-%s">%s</a>' % (wall, sid, html.escape(a)))
     if len(text) <= ENV_MAX:
-        links.append('<a class="qa-env" href="%s#q=b-%s">%s</a>' % (enc, sid, html.escape(b)))
+        links.append('<a class="qa-env" href="%s#q=b-%s"%s>%s</a>' % (
+            enc, sid, ' data-write data-q="%s" data-w="%s"' % (sid, w) if ow else "", html.escape(b)))
     if not links:
         return ""
     return '\n<div class="qa%s">%s</div>' % (" qa-fig" if fig else "", "".join(links))
@@ -184,7 +195,10 @@ def main():
             if seen and seen[0] != text:
                 sys.exit("Two quotes share the short id %s in %s" % (sid, l))
             lines[l][sid] = [text, author]
-            r = row(l, sid, text, wall_url[l], enc_url[l], bool(m.group(2)))
+            before = body[:m.start()]
+            sec = before[before.rfind("<section "):]
+            when = WHEN_AT.match(sec)
+            r = row(l, sid, text, wall_url[l], enc_url[l], bool(m.group(2)), when.group(1) if when else "")
             buttons += bool(r)
             return m.group(0) + r
 

@@ -1835,6 +1835,61 @@ RELATED = {"en": "More free things to make and send", "es": "Más para crear y e
            "nl": "Meer om te maken en te versturen", "sv": "Mer att skapa och skicka", "ar": "المزيد مما يمكن صنعه وإرساله",
            "no": "Mer å lage og sende", "pl": "Więcej do stworzenia i wysłania"}
 
+# The Open When posts a send page points to, by its English URL, in the
+# languages that have the posts: a sentence above the cross link.
+OPEN_WHEN_LEAD = {"en": "Send it as an Open When letter. Ideas, already written:", "zh-hant": "用 Open When 信寄出。點子，內容已經幫你寫好：", "sv": "Skicka det som ett öppna när-brev. Färdigskrivna idéer:", "no": "Send det som et åpne når-brev. Ideer, ferdig skrevet:", "ja": "オープンウェンレターで送ろう。名言つきのアイデア：", "it": "Mandala in una lettera Apri quando… Idee già scritte:", "nl": "Verstuur hem als Open when-brief. Kant-en-klare ideeën:", "pt": "Mande numa carta Abra quando… Ideias com textos prontos:", "fr": "Envoie-la dans une lettre à ouvrir quand… Des idées, déjà écrites :", "ko": "Open When 편지로 보내 보세요. 미리 써 둔 아이디어:", "de": "Schick es als Öffne-wenn-Brief. Ideen, schon fertig geschrieben:", "ar": "الإرسال في رسالة Open When. أفكار مكتوبة سلفًا:", "pl": "Wyślij jako list „Otwórz, gdy…”. Gotowe pomysły:", "es": "Mándala como carta «Ábrela cuando». Ideas ya escritas:", "es-es": "Mándala como carta «Ábrela cuando». Ideas ya escritas:"}
+OPEN_WHEN_AND = {"en": " and ", "zh-hant": "和", "sv": " och ", "no": " og ", "ja": "と", "it": " e ", "nl": " en ", "pt": " e ", "fr": " et ", "ko": ", ", "de": " und ", "ar": " و", "pl": " i ", "es": " y ", "es-es": " y "}
+OPEN_WHEN_POSTS = {
+    "/love-quotes-for-your-partner/": {"en": [("/blog/open-when-letters-for-him/", "for him"),
+                                              ("/blog/open-when-letters-valentines-day/", "for Valentine's Day")],
+                                     "zh-hant": [("/zh-hant/blog/open-when-letters-for-him/", "給他"), ("/zh-hant/blog/open-when-letters-valentines-day/", "給情人節")],
+                                     "sv": [("/sv/blog/oppna-nar-brev-till-honom/", "till honom"), ("/sv/blog/oppna-nar-brev-alla-hjartans-dag/", "till alla hjärtans dag")],
+                                     "no": [("/no/blog/apne-nar-brev-til-ham/", "til ham"), ("/no/blog/apne-nar-brev-til-valentinsdagen/", "til valentinsdagen")],
+                                     "ja": [("/ja/blog/open-when-letters-for-him/", "彼へ"), ("/ja/blog/open-when-letters-valentines-day/", "バレンタインデー")],
+                                     "it": [("/it/blog/lettere-apri-quando-per-lui/", "per lui"), ("/it/blog/lettere-apri-quando-san-valentino/", "per San Valentino")],
+                                     "nl": [("/nl/blog/open-when-brieven-voor-hem/", "voor hem"), ("/nl/blog/open-when-brieven-valentijnsdag/", "voor Valentijnsdag")],
+                                     "pt": [("/pt/blog/cartas-abra-quando-para-ele/", "para ele"), ("/pt/blog/cartas-abra-quando-valentines-day/", "para o Valentine's Day")],
+                                     "fr": [("/fr/blog/lettres-a-ouvrir-quand-pour-lui/", "pour lui"), ("/fr/blog/lettres-a-ouvrir-quand-saint-valentin/", "pour la Saint-Valentin")],
+                                     "ko": [("/ko/blog/open-when-letters-for-him/", "남자친구·남편에게"), ("/ko/blog/open-when-letters-valentines-day/", "밸런타인데이에")],
+                                     "de": [("/de/blog/oeffne-wenn-briefe-fuer-ihn/", "für ihn"), ("/de/blog/oeffne-wenn-briefe-valentinstag/", "zum Valentinstag")],
+                                     "ar": [("/ar/blog/open-when-letters-for-him/", "للحبيب"), ("/ar/blog/open-when-letters-valentines-day/", "لعيد الحب")],
+                                     "pl": [("/pl/blog/listy-otworz-gdy-dla-niego/", "dla niego"), ("/pl/blog/listy-otworz-gdy-na-walentynki/", "na walentynki")],
+                                     "es": [("/es/blog/cartas-abrela-cuando-para-el/", "para él"), ("/es/blog/cartas-abrela-cuando-san-valentin/", "para San Valentín")],
+                                     "es-es": [("/es-es/blog/cartas-abrela-cuando-para-el/", "para él"), ("/es-es/blog/cartas-abrela-cuando-san-valentin/", "para San Valentín")]},
+    "/motivational-quotes-for-a-friend/": {"en": [("/blog/open-when-letters-for-best-friend/", "for a best friend"),
+                                                  ("/blog/open-when-letters-for-mom/", "for Mom")],
+                                         "zh-hant": [("/zh-hant/blog/open-when-letters-for-best-friend/", "給最好的朋友"), ("/zh-hant/blog/open-when-letters-for-mom/", "給媽媽")],
+                                         "sv": [("/sv/blog/oppna-nar-brev-till-basta-vannen/", "till en bästa vän"), ("/sv/blog/oppna-nar-brev-till-mamma/", "till mamma")],
+                                         "no": [("/no/blog/apne-nar-brev-til-bestevennen/", "til en bestevenn"), ("/no/blog/apne-nar-brev-til-mamma/", "til mamma")],
+                                         "ja": [("/ja/blog/open-when-letters-for-best-friend/", "親友へ"), ("/ja/blog/open-when-letters-for-mom/", "お母さんへ")],
+                                         "it": [("/it/blog/lettere-apri-quando-migliore-amica-o-amico/", "per migliore amica o amico"), ("/it/blog/lettere-apri-quando-per-la-mamma/", "per la mamma")],
+                                         "nl": [("/nl/blog/open-when-brieven-voor-beste-vriend-of-vriendin/", "voor een beste vriend of vriendin"), ("/nl/blog/open-when-brieven-voor-mama/", "voor mama")],
+                                         "pt": [("/pt/blog/cartas-abra-quando-para-melhor-amiga-ou-amigo/", "para melhor amiga ou amigo"), ("/pt/blog/cartas-abra-quando-para-mae/", "para mãe")],
+                                         "fr": [("/fr/blog/lettres-a-ouvrir-quand-meilleure-amie-meilleur-ami/", "pour une amitié"), ("/fr/blog/lettres-a-ouvrir-quand-pour-maman/", "pour maman")],
+                                         "ko": [("/ko/blog/open-when-letters-for-best-friend/", "가장 친한 친구에게"), ("/ko/blog/open-when-letters-for-mom/", "엄마에게")],
+                                         "de": [("/de/blog/oeffne-wenn-briefe-beste-freunde/", "für die beste Freundin oder den besten Freund"), ("/de/blog/oeffne-wenn-briefe-fuer-mama/", "für Mama")],
+                                         "ar": [("/ar/blog/open-when-letters-for-best-friend/", "لأعز الأصدقاء"), ("/ar/blog/open-when-letters-for-mom/", "للأم")],
+                                         "pl": [("/pl/blog/listy-otworz-gdy-dla-przyjaciolki/", "dla przyjaciółki lub przyjaciela"), ("/pl/blog/listy-otworz-gdy-dla-mamy/", "dla mamy")],
+                                         "es": [("/es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/", "para tu mejor amigo o amiga"), ("/es/blog/cartas-abrela-cuando-para-mama/", "para mamá")],
+                                         "es-es": [("/es-es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/", "para tu mejor amigo o amiga"), ("/es-es/blog/cartas-abrela-cuando-para-mama/", "para mamá")]},
+    "/words-of-encouragement/": {"en": [("/blog/how-to-write-open-when-letters/", "how to write them"),
+                                        ("/blog/open-when-letters-for-mom/", "for Mom")],
+                               "zh-hant": [("/zh-hant/blog/how-to-write-open-when-letters/", "怎麼寫"), ("/zh-hant/blog/open-when-letters-for-mom/", "給媽媽")],
+                               "sv": [("/sv/blog/sa-skriver-du-oppna-nar-brev/", "så skriver du dem"), ("/sv/blog/oppna-nar-brev-till-mamma/", "till mamma")],
+                               "no": [("/no/blog/hvordan-skrive-apne-nar-brev/", "slik skriver du dem"), ("/no/blog/apne-nar-brev-til-mamma/", "til mamma")],
+                               "ja": [("/ja/blog/how-to-write-open-when-letters/", "書き方"), ("/ja/blog/open-when-letters-for-mom/", "お母さんへ")],
+                               "it": [("/it/blog/come-scrivere-lettere-apri-quando/", "come scriverle"), ("/it/blog/lettere-apri-quando-per-la-mamma/", "per la mamma")],
+                               "nl": [("/nl/blog/open-when-brieven-schrijven/", "hoe je ze schrijft"), ("/nl/blog/open-when-brieven-voor-mama/", "voor mama")],
+                               "pt": [("/pt/blog/como-escrever-cartas-abra-quando/", "como escrever"), ("/pt/blog/cartas-abra-quando-para-mae/", "para mãe")],
+                               "fr": [("/fr/blog/comment-ecrire-des-lettres-a-ouvrir-quand/", "comment les écrire"), ("/fr/blog/lettres-a-ouvrir-quand-pour-maman/", "pour maman")],
+                               "ko": [("/ko/blog/how-to-write-open-when-letters/", "쓰는 법"), ("/ko/blog/open-when-letters-for-mom/", "엄마에게")],
+                               "de": [("/de/blog/oeffne-wenn-briefe-schreiben/", "wie du sie schreibst"), ("/de/blog/oeffne-wenn-briefe-fuer-mama/", "für Mama")],
+                               "ar": [("/ar/blog/how-to-write-open-when-letters/", "طريقة كتابتها"), ("/ar/blog/open-when-letters-for-mom/", "للأم")],
+                               "pl": [("/pl/blog/jak-pisac-listy-otworz-gdy/", "jak je pisać"), ("/pl/blog/listy-otworz-gdy-dla-mamy/", "dla mamy")],
+                               "es": [("/es/blog/como-escribir-cartas-abrela-cuando/", "cómo escribirlas"), ("/es/blog/cartas-abrela-cuando-para-mama/", "para mamá")],
+                               "es-es": [("/es-es/blog/como-escribir-cartas-abrela-cuando/", "cómo escribirlas"), ("/es-es/blog/cartas-abrela-cuando-para-mama/", "para mamá")]},
+}
+
 def _wp(lang, **kw):
     d = dict(WP[lang])
     d.update(kw)

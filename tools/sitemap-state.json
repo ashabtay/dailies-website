@@ -1,15 +1,15 @@
 {
   "/": {
-    "lastmod": "2026-12-14",
-    "sig": "064effb278135b84443fcc0fbe634c467613b84646f66b69fdf7767248b81208"
+    "lastmod": "2026-12-15",
+    "sig": "f90eb2b206e384fb178661a38021da1a2c11e375d4b893670283ed536e3304a2"
   },
   "/about/": {
     "lastmod": "2026-11-26",
     "sig": "e42d2a7aa5db3187eb1071b78a19ab33a73f7dd37d5e953144054cd3b780b232"
   },
   "/ar/": {
-    "lastmod": "2026-12-14",
-    "sig": "4e5c4878abfd5fe4ac4ff9deda8b062d31f9bf01374374d41e2d496cd5e996ef"
+    "lastmod": "2026-12-15",
+    "sig": "93e6f41e2354a4ad7aa2c34a95d4b12a6e26be0d2d3ee0cbe0a14c23978bbfed"
   },
   "/ar/about/": {
     "lastmod": "2026-11-28",
@@ -20,8 +20,8 @@
     "sig": "f91f15aa33bbf14ec917b5fc59d429ee7ceb243b57c9469bf9e16b26a0d2011b"
   },
   "/ar/blog/christmas-quotes/": {
-    "lastmod": "2026-11-28",
-    "sig": "d55caf225a460c0e1ee9227719a13798e64315ee3adb1126f0c993810853f12a"
+    "lastmod": "2026-12-15",
+    "sig": "1a3c4b0c41c875c26d44c7f3150b201be114714f6f4cf69acca0591153d4388c"
   },
   "/ar/blog/daily-affirmations/": {
     "lastmod": "2026-12-11",
@@ -42,6 +42,10 @@
   "/ar/blog/how-to-motivate-yourself/": {
     "lastmod": "2026-12-11",
     "sig": "eff7c1bfbf81f9312b82c1e1c79f2dbd1c576b93ab6b900003465be790a3eb47"
+  },
+  "/ar/blog/how-to-write-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "703218b7f559dc98c0fe8c0aabb300d8ad7f890ce564a7c234c851020c507ea6"
   },
   "/ar/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-11-28",
@@ -66,6 +70,22 @@
   "/ar/blog/new-years-resolutions/": {
     "lastmod": "2026-12-11",
     "sig": "b0ed4295ed1a708ba7e3e5ac072bbdd0692c545dd454d64055fa480e9b3aa412"
+  },
+  "/ar/blog/open-when-letters-for-best-friend/": {
+    "lastmod": "2026-12-15",
+    "sig": "afce2dc3db5e1f5f7228be59d9c2d14aa8fc8a459ab570df76af0d06878c1275"
+  },
+  "/ar/blog/open-when-letters-for-him/": {
+    "lastmod": "2026-12-15",
+    "sig": "655910162ff3ceabca464a8a5b21508e3a79a0d804c0b279f4cbbd9cd11fb440"
+  },
+  "/ar/blog/open-when-letters-for-mom/": {
+    "lastmod": "2026-12-15",
+    "sig": "c25be1afa85a87111f2d80090ca120147b8383ba15c292ce3373bc04329f7c9f"
+  },
+  "/ar/blog/open-when-letters-valentines-day/": {
+    "lastmod": "2026-12-15",
+    "sig": "80ea49a8ef4cdf91128b2f60e48cc35d7cd18655310078c1897df365e873e045"
   },
   "/ar/blog/quotes-about-starting-over/": {
     "lastmod": "2026-12-11",
@@ -108,8 +128,8 @@
     "sig": "0a0ce09cea0ba2d5242e98c5fc71ce683da9abf745e1adc3348e95d5c6499f16"
   },
   "/ar/compare/": {
-    "lastmod": "2026-12-14",
-    "sig": "6201faf42964cada23bc796dbc1cb2525aef044b7567f6471079fbeba358d067"
+    "lastmod": "2026-12-15",
+    "sig": "6494dd6115327f0dc52ed696c47a73f187dc93bab125fd31114129c2791c833b"
   },
   "/ar/compare/best-daily-motivational-quote-apps/": {
     "lastmod": "2026-12-14",
@@ -123,9 +143,17 @@
     "lastmod": "2026-12-14",
     "sig": "e9dbf077885b3c333b1f70e7282015015ce0782121fa887facc51570fec39c6e"
   },
+  "/ar/compare/best-open-when-letter-websites/": {
+    "lastmod": "2026-12-15",
+    "sig": "832699c78be6dfc969f9ef33fd4f9e34171dc5d81dfd9629d7a7c05ade98ad86"
+  },
   "/ar/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "4643de70b3e3fd707ff1dabb72dc4aeb6457534d786bd6e87648e870f398a1d7"
+  },
+  "/ar/compare/digital-vs-paper-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "f81b4a3dfe03742b31e25909fdc2782135929241e31c28d0e91277ad44357387"
   },
   "/ar/compare/motivation-app-alternatives/": {
     "lastmod": "2026-12-14",
@@ -264,12 +292,12 @@
     "sig": "c4e09affd8dd5a7c8c30861e560101c035d2630fc36dc0c2252187243d701631"
   },
   "/ar/love-quotes-for-your-partner/": {
-    "lastmod": "2026-11-28",
-    "sig": "949ee8a90fc4569c1d59abea5861d489e8526afbd547776898ba70537fe1dfe0"
+    "lastmod": "2026-12-15",
+    "sig": "ff3a3594e01178189970ef4a1b11ccae7266e5eec9af7f9648ceb3ccbf6e3f94"
   },
   "/ar/motivational-quotes-for-a-friend/": {
-    "lastmod": "2026-11-28",
-    "sig": "d05883b31dfde06c2d0762c49325c314d1444513735e20017ee1378cc231c236"
+    "lastmod": "2026-12-15",
+    "sig": "9e7a4498e99879f36706a5a460e63eb9000e1e0d610290522c736378ac23065f"
   },
   "/ar/motivational-wallpapers/": {
     "lastmod": "2026-11-28",
@@ -280,16 +308,16 @@
     "sig": "1bfe3cd2c936a644b23c1d9c2b14f807b6c3c749d61b266d23bd45013b9f11c3"
   },
   "/ar/words-of-encouragement/": {
-    "lastmod": "2026-11-28",
-    "sig": "07933ac729a498f7c02efd9b3e5dbc822e568244810b08a77bfb6d4de27ab04b"
+    "lastmod": "2026-12-15",
+    "sig": "562b971b9b43a32dacec54a5c8a1b37004e7f710df542e220891986588e9f5de"
   },
   "/blog/": {
-    "lastmod": "2026-12-14",
+    "lastmod": "2026-12-15",
     "sig": "63579baa8c53850b748f27aad115709c58906bdc672b52ca93070a8e84661ea1"
   },
   "/blog/christmas-quotes/": {
-    "lastmod": "2026-11-28",
-    "sig": "2d124f4bd24ee8e4d1d5df4473982182a6b702463401284c4c7ccfd0402d7cd2"
+    "lastmod": "2026-12-15",
+    "sig": "b4aab29b421e360cbd36560551477913ce3b5dbfc7aa053db93dec18e52caa97"
   },
   "/blog/daily-affirmations/": {
     "lastmod": "2026-12-11",
@@ -310,6 +338,10 @@
   "/blog/how-to-motivate-yourself/": {
     "lastmod": "2026-12-11",
     "sig": "1340a102e2f607fa0c4aefc047318a23527024289e23b9a8abe925dd5ae41626"
+  },
+  "/blog/how-to-write-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "a7ec06dcdb9ca6fe9ea2400ad83860ced5aad3c4b654828aa1d80a5f98edb1e8"
   },
   "/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-11-28",
@@ -342,6 +374,22 @@
   "/blog/new-years-resolutions/": {
     "lastmod": "2026-12-11",
     "sig": "7cc46d0ae98cc10faf6e2ce9d5eeaf073a7d9ddd3aac44aa7a816770d538bfb7"
+  },
+  "/blog/open-when-letters-for-best-friend/": {
+    "lastmod": "2026-12-15",
+    "sig": "844d26115a1b77da89e014857151823459060f2646c4be73b26b8d920f631f98"
+  },
+  "/blog/open-when-letters-for-him/": {
+    "lastmod": "2026-12-15",
+    "sig": "e2ccd7f9516fc909a52d99ab19930f8f8c1f94ac8640491c30d6d4548e910e90"
+  },
+  "/blog/open-when-letters-for-mom/": {
+    "lastmod": "2026-12-15",
+    "sig": "3413941b2f212e8d1d54769e8f5f8ce7b6cac61d9d87bdb18b21903e577c112b"
+  },
+  "/blog/open-when-letters-valentines-day/": {
+    "lastmod": "2026-12-15",
+    "sig": "0087145b8937365b8225b8d0ecf717a6476cc873342eb8c85f3944f389fe8200"
   },
   "/blog/quotes-about-ego/": {
     "lastmod": "2026-11-28",
@@ -392,8 +440,8 @@
     "sig": "fc747bfef5f36fe00d10d18e6d6c439835d1e856fa2a753294b14ec9de53fc07"
   },
   "/compare/": {
-    "lastmod": "2026-12-14",
-    "sig": "98117bd89e65ff1cfac5719e3b267d9ed7a53dd59b1093599694afef3bff399b"
+    "lastmod": "2026-12-15",
+    "sig": "1a2e48211396d3d8591959bf183f9ba20d75a588858f1c8455fd1967f1148fd4"
   },
   "/compare/best-affirmation-apps/": {
     "lastmod": "2026-12-14",
@@ -415,9 +463,17 @@
     "lastmod": "2026-12-14",
     "sig": "70477254b6021dc15fc31ce901e802bff59957eebae7256fd7a0b8a5844d7fb9"
   },
+  "/compare/best-open-when-letter-websites/": {
+    "lastmod": "2026-12-15",
+    "sig": "3185379c9e373cfeef4024eab0faa22fceb9bbe52e0c44ac2b3b953aacc81753"
+  },
   "/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "66bd1f184bfa806985dbd047bda37e949cef6da3593d06a5f8aa9edff756fba6"
+  },
+  "/compare/digital-vs-paper-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "4e19a14a00eaac9e3abda9c7ffc3e5b350ba6deeddf5a30372997e50981a1576"
   },
   "/compare/motivation-app-alternatives/": {
     "lastmod": "2026-12-14",
@@ -432,8 +488,8 @@
     "sig": "f7d76eecdf14c56d4c214239bf40b2aa162952caf3cd8f589969e9999b93138f"
   },
   "/de/": {
-    "lastmod": "2026-12-14",
-    "sig": "5be13775514ec9a63555b60d7bfc5b60293791ce4527bd23682d5add5fd46dd3"
+    "lastmod": "2026-12-15",
+    "sig": "183191ce7dfccbac4e898b6424364a6d490c99dcd6bd7c2416357afc89b5a0ed"
   },
   "/de/anleitungen/": {
     "lastmod": "2026-12-03",
@@ -552,8 +608,8 @@
     "sig": "7095b31053fa1a12e6f978858144669a3299656feecc7dae6c817324e6b4936d"
   },
   "/de/aufmunternde-worte/": {
-    "lastmod": "2026-11-26",
-    "sig": "229b14b6d3e294d017f02eff6538f44ee325b0265c33dc39506fa41bbcc42af7"
+    "lastmod": "2026-12-15",
+    "sig": "c97ddc7296ac500fce98baa3ca83523787474eb113a63a9cf1ae51a5f903dd5e"
   },
   "/de/blog/": {
     "lastmod": "2026-12-14",
@@ -591,6 +647,26 @@
     "lastmod": "2026-11-28",
     "sig": "922669f85b247f4968b470141db08babefc49b7c37eba9c5e9ca79289957b800"
   },
+  "/de/blog/oeffne-wenn-briefe-beste-freunde/": {
+    "lastmod": "2026-12-15",
+    "sig": "76915fb189f3969ba65151ecdb3da2956a1b5ccfcfa52893ee6a24747a0b31d1"
+  },
+  "/de/blog/oeffne-wenn-briefe-fuer-ihn/": {
+    "lastmod": "2026-12-15",
+    "sig": "90f73e540c4fdba5b221d0738c797f0e51f7f864e8bc49c3dba74e8577654c01"
+  },
+  "/de/blog/oeffne-wenn-briefe-fuer-mama/": {
+    "lastmod": "2026-12-15",
+    "sig": "f8232660eeae832c9560dbc0245a556b680d96aee2067e2a7efe85193d4cb10b"
+  },
+  "/de/blog/oeffne-wenn-briefe-schreiben/": {
+    "lastmod": "2026-12-15",
+    "sig": "c22ad36e85f34e8d2371f256f4d6a95c51a320e94dcf7c762bec73dc1471eff0"
+  },
+  "/de/blog/oeffne-wenn-briefe-valentinstag/": {
+    "lastmod": "2026-12-15",
+    "sig": "85ba331e260f2e5c5e95ab6e0b6c09507e7cd3af6830f9edaa2c5f2d7e67540a"
+  },
   "/de/blog/rumi-zitate/": {
     "lastmod": "2026-11-28",
     "sig": "0b7bb958eeca8e18b6a80b25231ddebb1625c2f4271f9f26f1799d23cae8c1b8"
@@ -624,8 +700,8 @@
     "sig": "ea0141a934f28afbe3e87d86d445cb8e24d0043cf7483d41f8740dcdb7e0a4b7"
   },
   "/de/blog/weihnachtssprueche/": {
-    "lastmod": "2026-11-28",
-    "sig": "8eb4aed6127ef10e52dc6ea388401de8bf9c4ea07dc2e0ac1d4eebc7785685e3"
+    "lastmod": "2026-12-15",
+    "sig": "9e318b4ccc3052fdb58cf6f074083a59db63f63cd0f342328d062b79d965b546"
   },
   "/de/blog/zitate-gegen-angst-und-gedankenkarussell/": {
     "lastmod": "2026-12-11",
@@ -660,16 +736,16 @@
     "sig": "ee6b408354d9eb550ad2941eb0cd593e69789ffbc055232d687cf43b1721aae2"
   },
   "/de/liebesspruche-zum-verschicken/": {
-    "lastmod": "2026-11-26",
-    "sig": "adfd6d90face37dc7644e049c9d80b23536a2215e607479cb6987a7093979805"
+    "lastmod": "2026-12-15",
+    "sig": "151a1bc209cd5276808343e719e3c0f9994284dedb9711ec834ee6a2afe2e57f"
   },
   "/de/motivierende-hintergrundbilder/": {
     "lastmod": "2026-11-26",
     "sig": "f17109a5ec23c00539ae0d1b3f6665167ef6ed1c08ad923bb8dbb8f009468737"
   },
   "/de/motivierende-sprueche-zum-verschicken/": {
-    "lastmod": "2026-11-26",
-    "sig": "325bb9e3cc65d40c5ee14fafb230680cb8033a6e1d10f4ccdc4fd81df5601a64"
+    "lastmod": "2026-12-15",
+    "sig": "ecd4b3468fdb5438eb958596652fe31791c58e81dce61e53adec172a581060e2"
   },
   "/de/positive-sprueche-sperrbildschirm/": {
     "lastmod": "2026-11-26",
@@ -680,8 +756,8 @@
     "sig": "26141027438a1717c06bb70256751a3ea68467954c64b7eef10578aed6116473"
   },
   "/de/vergleich/": {
-    "lastmod": "2026-12-14",
-    "sig": "0a55eb2bcb39316ecb3395c42314db4bf4464f5c03f024c666da44eb67e31cd8"
+    "lastmod": "2026-12-15",
+    "sig": "82a278b11df9a6c6b4e833b19aa5f341611c436fedc79cd614d962003e8329cb"
   },
   "/de/vergleich/beste-affirmations-apps/": {
     "lastmod": "2026-12-14",
@@ -703,6 +779,10 @@
     "lastmod": "2026-12-14",
     "sig": "064591305395553cb9ebf0891ee24ea6a2281cd96a1be2e04a7dd505dd8d1588"
   },
+  "/de/vergleich/beste-websites-fuer-oeffne-wenn-briefe/": {
+    "lastmod": "2026-12-15",
+    "sig": "ca73fd3827163ab35f9477a28d4ba46b7c315e3d4c117ba993727ff423f4e1b6"
+  },
   "/de/vergleich/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "4cdb4e555891c264ed970cfad82c8a714c3f29b0af4f3415582d7dd84241fc61"
@@ -711,13 +791,17 @@
     "lastmod": "2026-12-14",
     "sig": "90e37bf99825a00250ec3b4b415b9b1ece4b8ba56468f8ce5937f31dc14fb5be"
   },
+  "/de/vergleich/oeffne-wenn-briefe-digital-oder-papier/": {
+    "lastmod": "2026-12-15",
+    "sig": "3681c6b88b4a568c0b20c2195916f448e8e01f6473c96bc6835c5519a7ead223"
+  },
   "/de/vergleich/top-10-zitate-widget-apps/": {
     "lastmod": "2026-12-11",
     "sig": "ebf6893890c59585cf34d721aa28a00eda21f39de52ea1f2120da8f05acbd6bb"
   },
   "/es-es/": {
-    "lastmod": "2026-12-14",
-    "sig": "6e1fd1deb4337269185f3df1b217e68ae5d9299ce0fa77d73dca70632331dc8b"
+    "lastmod": "2026-12-15",
+    "sig": "2a5efad825810b8e0ea33d7402858e83f0875eb51bf4696933b8577ad1ea94d5"
   },
   "/es-es/acerca-de/": {
     "lastmod": "2026-12-05",
@@ -734,6 +818,26 @@
   "/es-es/blog/afirmaciones-diarias/": {
     "lastmod": "2026-12-11",
     "sig": "e8193c4b359557e335e54ee286e05f120fce48f42d886d6f3f34373e070303cd"
+  },
+  "/es-es/blog/cartas-abrela-cuando-para-el/": {
+    "lastmod": "2026-12-15",
+    "sig": "bb9e322ed8c905f75bffbd481719db5a52dd8610f7e75f4a410822071080694e"
+  },
+  "/es-es/blog/cartas-abrela-cuando-para-mama/": {
+    "lastmod": "2026-12-15",
+    "sig": "3512ec168c6da165bc9542a52ae41214b3453ff3447624afc3677db8e4c477ae"
+  },
+  "/es-es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/": {
+    "lastmod": "2026-12-15",
+    "sig": "8515a41b07eb209403873b8066dff81118ac9708f54db76c32dad6c02c778659"
+  },
+  "/es-es/blog/cartas-abrela-cuando-san-valentin/": {
+    "lastmod": "2026-12-15",
+    "sig": "0960fd1cf0e0b757fe0490bba63f1b202e461d157840890791b5023c4e0142ad"
+  },
+  "/es-es/blog/como-escribir-cartas-abrela-cuando/": {
+    "lastmod": "2026-12-15",
+    "sig": "c503a3b906ca0c3ae97383b4f4a437bb38ea3ab415fd4e7aa1b25b643bb68218"
   },
   "/es-es/blog/como-motivarte/": {
     "lastmod": "2026-12-11",
@@ -760,8 +864,8 @@
     "sig": "b749e61f5809589c81e245c5e9e9c884be06357b814bea699ae1f811fb726dc1"
   },
   "/es-es/blog/frases-de-navidad/": {
-    "lastmod": "2026-12-05",
-    "sig": "21244a9a8dbf300b81d3570d86c5e8a920a605b2fd095fca24129b1cfc8b07ed"
+    "lastmod": "2026-12-15",
+    "sig": "e3f568904d98967e3ea94e16d3011edc5210bd55538d7c3b9e6db0c58c529a2e"
   },
   "/es-es/blog/frases-de-rumi/": {
     "lastmod": "2026-12-05",
@@ -824,12 +928,16 @@
     "sig": "840fc98024d631516a88cd3965523c6f2052d72fec80e50f904148ec70ef08b3"
   },
   "/es-es/comparar/": {
-    "lastmod": "2026-12-14",
-    "sig": "3472f49a629b8106e91239129d93ad7314f4eed9de75eb05d0463f717358019e"
+    "lastmod": "2026-12-15",
+    "sig": "87e21b8a97327dd2199b5e0269bd076131698865108dbe9d9eb1d476266365f4"
   },
   "/es-es/comparar/alternativas-a-la-app-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "6d244190b519884f3812289f35dd01f5c2f81c0a9cb12abafdffbd6bde2ef7fe"
+  },
+  "/es-es/comparar/cartas-abrela-cuando-digitales-o-en-papel/": {
+    "lastmod": "2026-12-15",
+    "sig": "64808d5a9e285296ca561a2f2ef972f3bdcc14b3d5d249c1e200ec8971594ccf"
   },
   "/es-es/comparar/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
@@ -855,6 +963,10 @@
     "lastmod": "2026-12-11",
     "sig": "f1727485b1c2df23227d0d44c7a376df7c693fdb207a8cef36da9e21007e644c"
   },
+  "/es-es/comparar/mejores-sitios-de-cartas-abrela-cuando/": {
+    "lastmod": "2026-12-15",
+    "sig": "fcbb7d276bd50950da5d4e6bd17aef1b2636c41e879b843b5112d2acc953bdde"
+  },
   "/es-es/comparar/top-10-apps-de-widgets-de-frases/": {
     "lastmod": "2026-12-11",
     "sig": "69bc244b036f08849f7be4ffe964bf00ec905ae955197f02326ad9825d29ae8a"
@@ -864,8 +976,8 @@
     "sig": "ad29f3d7c5e833f53170a5126af42631ec607d4739ca14d7fe9db7048ba62d77"
   },
   "/es-es/frases-de-amor-para-tu-pareja/": {
-    "lastmod": "2026-12-05",
-    "sig": "839cbfa7e9e06ef0509cf691d4712d285e3bdc4bd665d3868cfbee6adbc32f58"
+    "lastmod": "2026-12-15",
+    "sig": "13e7b27d0242beadb9e80e97d80caa310109de6250835458c1ab8d8515173091"
   },
   "/es-es/frases-de-buenos-dias/": {
     "lastmod": "2026-12-05",
@@ -876,8 +988,8 @@
     "sig": "b3e7fb93916acd47846199c75f36fd50a9a3d9b6d948a47219148d324b12d4b1"
   },
   "/es-es/frases-motivadoras-para-enviar/": {
-    "lastmod": "2026-12-05",
-    "sig": "12c3507d76d730b4f339215f35155183cc92ab9b39cf67a5e695aa8124686f62"
+    "lastmod": "2026-12-15",
+    "sig": "b2f3e45fb92bafa0a2204c7554114236d08d92947ff3a6264362d49e9927e03c"
   },
   "/es-es/frases-positivas-pantalla-de-bloqueo/": {
     "lastmod": "2026-12-05",
@@ -1000,12 +1112,12 @@
     "sig": "4a50e2cb826238556ce71ee224681704ef0337991f8db7242cdc41b02f09eb46"
   },
   "/es-es/palabras-de-aliento/": {
-    "lastmod": "2026-12-05",
-    "sig": "457248f2518734207a22e07f532a06bde992e2614a21a7b1ed11bc32efa4aa93"
+    "lastmod": "2026-12-15",
+    "sig": "8c394f688391a8754bd72e141a6fb6b7804ca816cdfd9c0d841d3940857099ab"
   },
   "/es/": {
-    "lastmod": "2026-12-14",
-    "sig": "75163830df21a9cd9089123943d1b4f53c2ce7bf497359d9587e975fde5a40ea"
+    "lastmod": "2026-12-15",
+    "sig": "70ecfc7ee311737a151530e04bdcd3e8f51b7ad17af4ab71a4ab8df1561243b6"
   },
   "/es/acerca-de/": {
     "lastmod": "2026-11-26",
@@ -1022,6 +1134,26 @@
   "/es/blog/afirmaciones-diarias/": {
     "lastmod": "2026-12-11",
     "sig": "dd2162de974faf6311f41fb934f471247935cc8219759f016440558627f19a07"
+  },
+  "/es/blog/cartas-abrela-cuando-para-el/": {
+    "lastmod": "2026-12-15",
+    "sig": "94ecf76b46f6714b93f1c541270a6c270aed644c1ea0edbd2f92b08b2192a098"
+  },
+  "/es/blog/cartas-abrela-cuando-para-mama/": {
+    "lastmod": "2026-12-15",
+    "sig": "63ed618b5997a4d52c3ae173fdc5c153c65b25bb82c3167b31dff49b5e5af4b5"
+  },
+  "/es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/": {
+    "lastmod": "2026-12-15",
+    "sig": "95af03410b0fb9e79733cdfd3cede0c6ed3e6e8956b8a33c7e040ea187200297"
+  },
+  "/es/blog/cartas-abrela-cuando-san-valentin/": {
+    "lastmod": "2026-12-15",
+    "sig": "f442e50108d6e26313dd440c8a958427924dee015a360646eb7c2dfebf6bbe89"
+  },
+  "/es/blog/como-escribir-cartas-abrela-cuando/": {
+    "lastmod": "2026-12-15",
+    "sig": "29ebc7271a447ef7c8c705fdf1a0fe12904d1a3ad0d7d74f6f8b7902fac1b9a4"
   },
   "/es/blog/como-motivarte/": {
     "lastmod": "2026-12-11",
@@ -1048,8 +1180,8 @@
     "sig": "2ba5193a3d0e847438e9d8aea4b70a6f809074893248ebcf3563ce97240456f2"
   },
   "/es/blog/frases-de-navidad/": {
-    "lastmod": "2026-11-28",
-    "sig": "3cd2a468945ea263bea5777c7d870e90bc759b77a4711990eafa873c7b6efcce"
+    "lastmod": "2026-12-15",
+    "sig": "0fbc24b8c77fdfb7734f74c9e5fe325542b90bd93494f36f7c8d626e429da582"
   },
   "/es/blog/frases-de-rumi/": {
     "lastmod": "2026-11-28",
@@ -1112,12 +1244,16 @@
     "sig": "5cdb4b2382a46aa9d9114615798574d325ebc01236dfd947e1d8013cca9417ec"
   },
   "/es/comparar/": {
-    "lastmod": "2026-12-14",
-    "sig": "6089adf0b300af32ee5ecf573d8a9165e880cd9e9e0b8d0bff47bef3a9049d9c"
+    "lastmod": "2026-12-15",
+    "sig": "4356686a0d58606fd7c7b40dd1eb94e204c5f519b6f251352008a72f7667a2b4"
   },
   "/es/comparar/alternativas-a-la-app-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "8a77c67091dfff8fb4fda987d2270a1f9437794229397c1cf1e73c1bcc634a6c"
+  },
+  "/es/comparar/cartas-abrela-cuando-digitales-o-en-papel/": {
+    "lastmod": "2026-12-15",
+    "sig": "4d5505b0068d53fa9a7bd17e7615c135968549994fed38ee3ae1b88e635e91e0"
   },
   "/es/comparar/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
@@ -1143,6 +1279,10 @@
     "lastmod": "2026-12-11",
     "sig": "2e2f1c56699d2fcc66997af6afb9a1716e5cab7ce9ee829631704a34938327d7"
   },
+  "/es/comparar/mejores-sitios-de-cartas-abrela-cuando/": {
+    "lastmod": "2026-12-15",
+    "sig": "30d91229ade7e6d64610576c14c45e9ba59f89f2f57f2787abe7af1b002668f5"
+  },
   "/es/comparar/top-10-apps-de-widgets-de-frases/": {
     "lastmod": "2026-12-11",
     "sig": "29e093758619b3f94e4e60f4d4444ee6bd12dac02ffada8a6313d39557968a0b"
@@ -1152,8 +1292,8 @@
     "sig": "5aff3a2dd3ceb52f07b3ed0b8da19d74a76010a04179f31ee32016fb2a932206"
   },
   "/es/frases-de-amor-para-tu-pareja/": {
-    "lastmod": "2026-11-26",
-    "sig": "e054a74eeb30b7634062afaed6d57f65963675334905c6036fffb7597ae32c73"
+    "lastmod": "2026-12-15",
+    "sig": "a390b034a45dc47de7f87266fef50de05fe609e1955ada031c77613639d105b6"
   },
   "/es/frases-de-buenos-dias/": {
     "lastmod": "2026-11-26",
@@ -1164,8 +1304,8 @@
     "sig": "0a4628f203cb142ec01d7de1f261f9b39f66a80215f92e6a47ae8747941bf5f3"
   },
   "/es/frases-motivadoras-para-enviar/": {
-    "lastmod": "2026-11-26",
-    "sig": "193cf9433c5c29300215f61a275d36cac8852cefc8c37d0a761df9e202aa07a1"
+    "lastmod": "2026-12-15",
+    "sig": "be6d7ebc5d89a2822e906bd76c779c90e2e258fc5196489c92d4609cd8865380"
   },
   "/es/frases-positivas-pantalla-de-bloqueo/": {
     "lastmod": "2026-11-26",
@@ -1288,12 +1428,12 @@
     "sig": "0edda24261809fd8d1f7aca5f092261a0a66d4c54c5a37214f836dc912333b1b"
   },
   "/es/palabras-de-aliento/": {
-    "lastmod": "2026-11-26",
-    "sig": "1476569f0c3536bec9a89c8877bc89312f5863e3c6235b22e951ee36478078fa"
+    "lastmod": "2026-12-15",
+    "sig": "f60ad71eb87a8dfb0d4e05a9ba81747557f921c1a30f6c6ce61a3f00151ab916"
   },
   "/fr/": {
-    "lastmod": "2026-12-14",
-    "sig": "7f7f166eb0a983b83c1c7daf8c4d121721f41e9c1495ff0eff2f69407ce2c472"
+    "lastmod": "2026-12-15",
+    "sig": "af5886719e59d7c8bbbc92e18b245197f5243ff4adf1e2cc124d547e2cf502bb"
   },
   "/fr/a-propos/": {
     "lastmod": "2026-11-26",
@@ -1332,8 +1472,8 @@
     "sig": "2ff1abd0df3b9cb2c5f25a531a06cb39cdeceb80888e44a3c1c9a1868e340a35"
   },
   "/fr/blog/citations-de-noel/": {
-    "lastmod": "2026-11-28",
-    "sig": "c215b1a158aabde81704678925cfe96d934d9a6e2fbd2844b5153f546b68a109"
+    "lastmod": "2026-12-15",
+    "sig": "ed44435b19ee648eaabb53cba903b72ecce34ebeb5774ba97447c8861447b0b3"
   },
   "/fr/blog/citations-de-rumi/": {
     "lastmod": "2026-11-28",
@@ -1383,9 +1523,29 @@
     "lastmod": "2026-11-28",
     "sig": "43354e47ac151264d6f4df27814c438c35b37c289a5d2e8e4ccb79d06cdfa3c6"
   },
+  "/fr/blog/comment-ecrire-des-lettres-a-ouvrir-quand/": {
+    "lastmod": "2026-12-15",
+    "sig": "4a6d6f0f71123f3a8ce7f5ab0af2b90e922b58f3abaec08c9317a623113aa29c"
+  },
   "/fr/blog/comment-se-motiver/": {
     "lastmod": "2026-12-11",
     "sig": "46c8ee03d9ebdf4b300418a30844ed3b7006f42266179c722e5a6f5ecf4c4f9a"
+  },
+  "/fr/blog/lettres-a-ouvrir-quand-meilleure-amie-meilleur-ami/": {
+    "lastmod": "2026-12-15",
+    "sig": "ec119971dfee468c1221c3bd656f32bd6fea2741f4243f1d03d7fd51f899f031"
+  },
+  "/fr/blog/lettres-a-ouvrir-quand-pour-lui/": {
+    "lastmod": "2026-12-15",
+    "sig": "cfe7b059111c9036d28e4802e3c83a7e40b3ff1f207aa18b35390e1b6358667a"
+  },
+  "/fr/blog/lettres-a-ouvrir-quand-pour-maman/": {
+    "lastmod": "2026-12-15",
+    "sig": "2e7ae2f8a448204eef7695ad494ea48e9cb62e9c241b98aadb79e793699368cf"
+  },
+  "/fr/blog/lettres-a-ouvrir-quand-saint-valentin/": {
+    "lastmod": "2026-12-15",
+    "sig": "fc07a1f80fbd2e2eb76a24c2bbd6375c8cfc1c488f0f9f0932f0c4acf69ee013"
   },
   "/fr/blog/motivation-ou-discipline/": {
     "lastmod": "2026-12-11",
@@ -1396,24 +1556,24 @@
     "sig": "aac8047bc40468cc24b9ab2164dc3de45be0eddbf748db4525195e3bcfaebbfd"
   },
   "/fr/citations-d-amour-a-envoyer/": {
-    "lastmod": "2026-11-26",
-    "sig": "368c50318ac1a6a03edf6f22319320cdb18f6b96c7a0a833afc16546b587ca7e"
+    "lastmod": "2026-12-15",
+    "sig": "d4d874549d2714c2d29b1ddd72929433a6e7bbd68232feb5a33b5c6152c65b7f"
   },
   "/fr/citations-inspirantes-ecran-verrouille/": {
     "lastmod": "2026-11-26",
     "sig": "e22e7f520f83ced6d215306e8e1844b100393ad82a8f038282f203f4b3605569"
   },
   "/fr/citations-motivantes-a-envoyer/": {
-    "lastmod": "2026-11-26",
-    "sig": "3680d9d8a625b84193797a10d91173437118935d2554f48085e1f39f63437f18"
+    "lastmod": "2026-12-15",
+    "sig": "8d4076dd5aa9c3b0a3e83037c7ff2da2097f644762e98d325b6c951ae5127fe6"
   },
   "/fr/citations-positives-ecran-verrouille/": {
     "lastmod": "2026-11-26",
     "sig": "02e849b46dcbbd9d31668656b7ffc50eb56c8a3c0fb7bbeac3afc866e1cbd817"
   },
   "/fr/comparer/": {
-    "lastmod": "2026-12-14",
-    "sig": "6e315dfac394c01fc55ba6ad48e0fceed0245da8e032be8604398a8e8102b6ec"
+    "lastmod": "2026-12-15",
+    "sig": "8ecdd14c64fb0a95bc61c3932a87f5ac8b1d353c495f13b343d257672dcc47f8"
   },
   "/fr/comparer/alternatives-a-l-app-motivation/": {
     "lastmod": "2026-12-14",
@@ -1422,6 +1582,10 @@
   "/fr/comparer/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "e9c91c10013da4b8758fca7ef2e1925eae87bdcb7759a0d636c7590e47259d19"
+  },
+  "/fr/comparer/lettres-a-ouvrir-quand-numeriques-ou-papier/": {
+    "lastmod": "2026-12-15",
+    "sig": "472261947ae50a3ce54f5e85c2737fbd91fd74e5bae5866e5a262cdbf2c456e2"
   },
   "/fr/comparer/meilleures-applis-de-citations-motivantes-quotidiennes/": {
     "lastmod": "2026-12-14",
@@ -1434,6 +1598,10 @@
   "/fr/comparer/meilleures-applis-de-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "d9a3649cfb6b8be0755e974fb1bcb3c1c0221a27624d6db4eed4f2ae5d9defd2"
+  },
+  "/fr/comparer/meilleurs-sites-de-lettres-a-ouvrir-quand/": {
+    "lastmod": "2026-12-15",
+    "sig": "5d214c2d5beccfd89bffc3b6bc543f31eee259d3f9715b4983efa99930d86108"
   },
   "/fr/comparer/top-10-applis-widget-de-citations/": {
     "lastmod": "2026-12-11",
@@ -1564,8 +1732,8 @@
     "sig": "5727f75e565b3df80f8076492c088ebaf0fca8ce8d4cde1c4fed71c3bae6f6ff"
   },
   "/fr/mots-d-encouragement/": {
-    "lastmod": "2026-11-26",
-    "sig": "3ac8ab86ae4b9c2d247957032f533755cb64e573f8b410d81981ccac3c6e7434"
+    "lastmod": "2026-12-15",
+    "sig": "a586f82c59e6ec99f52cc2753c3cd9639cd06845deb837247d3aa5472b22b4c6"
   },
   "/good-morning-quotes/": {
     "lastmod": "2026-11-26",
@@ -1696,8 +1864,8 @@
     "sig": "92289b3ea73c5309c675a9739d3eb36a9bbdb15472ac07be0e0d837bc222f65d"
   },
   "/it/": {
-    "lastmod": "2026-12-14",
-    "sig": "65c89d74a8424069b8599319533d889bc3821e6840ebc0369fdf7e61bb50a60a"
+    "lastmod": "2026-12-15",
+    "sig": "df7bd9fd996b9cb07a1f1528c3d86065f61766c960b8808b604dcc7c7d4a6f95"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-03",
@@ -1719,6 +1887,10 @@
     "lastmod": "2026-12-11",
     "sig": "05de4f050b2ee92d64228037fc580893f75697993f63c3e09328d755638b4cc2"
   },
+  "/it/blog/come-scrivere-lettere-apri-quando/": {
+    "lastmod": "2026-12-15",
+    "sig": "8eabb3390ddf698e79a4377c1909a3c4b1fd7d88fe8b829524e2de58ffa13bae"
+  },
   "/it/blog/frasi-contro-ansia-e-pensieri-eccessivi/": {
     "lastmod": "2026-12-11",
     "sig": "cb33dee72731e1576927a4b6a86a9dbc70efe763af8706d0e0bde3cff8a1520c"
@@ -1732,8 +1904,8 @@
     "sig": "70040faeddf79027d0a17e3d9f6cbae1e5d535f3ecd56e58cd91557394ec313d"
   },
   "/it/blog/frasi-di-natale/": {
-    "lastmod": "2026-11-28",
-    "sig": "76ec8cf3ae59f00ab62de179472c5d33af6540a555ed6239166dbf12f85f08f6"
+    "lastmod": "2026-12-15",
+    "sig": "8076266fdeacbed1bba7c7e102d509ae84c3ad305f4af60669b958d033f5ff7c"
   },
   "/it/blog/frasi-di-rumi/": {
     "lastmod": "2026-11-28",
@@ -1791,6 +1963,22 @@
     "lastmod": "2026-11-28",
     "sig": "a74fba8878bace24077d3d0bec4f89e756bff93268829ca8f3cbe2b2e28df089"
   },
+  "/it/blog/lettere-apri-quando-migliore-amica-o-amico/": {
+    "lastmod": "2026-12-15",
+    "sig": "519ef5d4128c77397e236b3ab864014dedcbad5d9a55ceb4f657be8537a4e6f3"
+  },
+  "/it/blog/lettere-apri-quando-per-la-mamma/": {
+    "lastmod": "2026-12-15",
+    "sig": "4130c52471672fd9ae0fc046382e861892bac1bc7332f69afaef447371a6763e"
+  },
+  "/it/blog/lettere-apri-quando-per-lui/": {
+    "lastmod": "2026-12-15",
+    "sig": "f7485c757d1618691976eb0a31cff7b8486e6dd5915b40bb420d51b04ebb3f99"
+  },
+  "/it/blog/lettere-apri-quando-san-valentino/": {
+    "lastmod": "2026-12-15",
+    "sig": "e51869e01dd9c8c434f4789ef55863ccff85abda4fb24787bd3edbfa8f9690da"
+  },
   "/it/blog/motivazione-o-disciplina/": {
     "lastmod": "2026-12-11",
     "sig": "d228d94feaa0976253627a5e452a5a7aea0b8ee6060418977ba669eb2625a977"
@@ -1800,8 +1988,8 @@
     "sig": "b3fc2b752c48ad8eaf87cd6610f565a4895e42f8262355d142dd207838f98a27"
   },
   "/it/confronto/": {
-    "lastmod": "2026-12-14",
-    "sig": "b85bf281d2cff500049cddfc555f13edf1f0fa54e7e840cf415b3b2f29791855"
+    "lastmod": "2026-12-15",
+    "sig": "f60aa802366343e6b16fdd6dcedc1dbba610ea822eccb06f97186b8957a85cb4"
   },
   "/it/confronto/alternative-app-motivation/": {
     "lastmod": "2026-12-14",
@@ -1810,6 +1998,10 @@
   "/it/confronto/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "0e8d054f66b4f42291dd0f4cf236167b382611c3efbf43b89b234bc8094bdac0"
+  },
+  "/it/confronto/lettere-apri-quando-digitali-o-di-carta/": {
+    "lastmod": "2026-12-15",
+    "sig": "fb55000c5db6c7d065576dbd067ca87c891edad419f8c4e2469557bfa14e6ef0"
   },
   "/it/confronto/migliori-app-di-affermazioni/": {
     "lastmod": "2026-12-14",
@@ -1831,13 +2023,17 @@
     "lastmod": "2026-12-14",
     "sig": "3b384aa3628941fb8ed1db6474b6bcf40c215e9ad22b33a291d48c47e055f2cf"
   },
+  "/it/confronto/migliori-siti-lettere-apri-quando/": {
+    "lastmod": "2026-12-15",
+    "sig": "5de773801d81f1bf6691c00b82ae8d8cc379ace63519173c0025f3e683939462"
+  },
   "/it/confronto/top-10-app-widget-di-frasi/": {
     "lastmod": "2026-12-11",
     "sig": "94a5922c6e149b78894f87e244ebec448538e5a52984433d9e4ccced49b094c4"
   },
   "/it/frasi-d-amore-da-dedicare/": {
-    "lastmod": "2026-11-26",
-    "sig": "783bc1a70a644e7ee7ccb928dc7da9210d96f733417e8609ba5138f0d8a3832c"
+    "lastmod": "2026-12-15",
+    "sig": "35b5387e74fc376c9cf35d95c72ea76b1db1a4c3b00670c9665f47132ba6b7ae"
   },
   "/it/frasi-del-buongiorno/": {
     "lastmod": "2026-11-26",
@@ -1848,8 +2044,8 @@
     "sig": "6f7867a73545e6454a31147654d64682c7fcbf67ee3d55bd399b83f84007c6b0"
   },
   "/it/frasi-motivazionali-da-inviare/": {
-    "lastmod": "2026-11-26",
-    "sig": "95d903b17b1290b660fa6883d48fa4e50acf926631837c1793bb23f6cf7bce46"
+    "lastmod": "2026-12-15",
+    "sig": "70424e028a1fc7a6336d80270cb765d29c3b7b358355563831533333dbf80932"
   },
   "/it/frasi-positive-schermata-di-blocco/": {
     "lastmod": "2026-11-26",
@@ -1972,16 +2168,16 @@
     "sig": "d4aeacaacfdee376a6c07ba33fdfd08675ea0cf7c49d64379aa0a6639739de5e"
   },
   "/it/parole-di-incoraggiamento/": {
-    "lastmod": "2026-11-26",
-    "sig": "c94ec4e34d6e861215d7db00a0518aa399726a9aaf8979d48eb5088aa6c68af4"
+    "lastmod": "2026-12-15",
+    "sig": "88b6b1cc3de902b21f58845a5a0d677a764a668e3da5017632b7e0115e046e1e"
   },
   "/it/sfondi-motivazionali/": {
     "lastmod": "2026-11-26",
     "sig": "406de25fd9901a85c67e17394179ab2f341bad8d43e866fa50281379be65fdf1"
   },
   "/ja/": {
-    "lastmod": "2026-12-14",
-    "sig": "140281cc38543bb6286dbf144f0ef1830430ec9c49ff4296cd9bb291b5af8da4"
+    "lastmod": "2026-12-15",
+    "sig": "9333b8ca8ee4e757e7059ef6c5eed4454e422a3e7e7fb72b237607e11d966e30"
   },
   "/ja/about/": {
     "lastmod": "2026-12-03",
@@ -1992,8 +2188,8 @@
     "sig": "90ed5f2993fc6c31633102bbf0c97296fa0355f61b2328b44cb9dbd7025c7bbd"
   },
   "/ja/blog/christmas-quotes/": {
-    "lastmod": "2026-12-03",
-    "sig": "44f330a1d215e96a09285b4d70f727511a11d570a0d2a16f43b5a786bd1c57b4"
+    "lastmod": "2026-12-15",
+    "sig": "b940c4959c030525a02cac75df64db9c72455ecd76ca3ff6102cd1103890d91d"
   },
   "/ja/blog/daily-affirmations/": {
     "lastmod": "2026-12-11",
@@ -2014,6 +2210,10 @@
   "/ja/blog/how-to-motivate-yourself/": {
     "lastmod": "2026-12-11",
     "sig": "e54dbd3db91dab12dca1cc0bc5fcd8ed7805743da3a7a967498f1104c5ee1a52"
+  },
+  "/ja/blog/how-to-write-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "effa85a784d187d1eafa7c8fb680a71352eafb4d7b9c2396b9d64e091265903a"
   },
   "/ja/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-12-03",
@@ -2038,6 +2238,22 @@
   "/ja/blog/new-years-resolutions/": {
     "lastmod": "2026-12-11",
     "sig": "1dbabf26b674442511d8d9a2a3e8408772ceb63cb87e58c385518c7db0663d74"
+  },
+  "/ja/blog/open-when-letters-for-best-friend/": {
+    "lastmod": "2026-12-15",
+    "sig": "dcab5fe86635d0b21a89fc2d44e579b02b4091864f429628276b06867f805b6a"
+  },
+  "/ja/blog/open-when-letters-for-him/": {
+    "lastmod": "2026-12-15",
+    "sig": "0d6f297c04ca0f69239aa56cb548e1baf8245646c28178e9a0b267e41a63108f"
+  },
+  "/ja/blog/open-when-letters-for-mom/": {
+    "lastmod": "2026-12-15",
+    "sig": "328b426bff5bb6e513131f4a918b28e89491b988508e3c1f1c430290689ef3ff"
+  },
+  "/ja/blog/open-when-letters-valentines-day/": {
+    "lastmod": "2026-12-15",
+    "sig": "d8e510479326067ffc38f9e5e229110f3d0dc2b8fbe00bdcf8495c50b938c449"
   },
   "/ja/blog/quotes-about-starting-over/": {
     "lastmod": "2026-12-11",
@@ -2080,8 +2296,8 @@
     "sig": "2288827205947cd17b6c9d76931b35e09c515e8d55198452caadd458707388bc"
   },
   "/ja/compare/": {
-    "lastmod": "2026-12-14",
-    "sig": "cb344f074e1ac90d8a578640b9ec8b826c124863f0795d42d5fc08a795dc2378"
+    "lastmod": "2026-12-15",
+    "sig": "8b5e539a0f6d2519191f7ef1ff54ba6d1a8cf3b896de3b67ce4cde8befb096b8"
   },
   "/ja/compare/best-affirmation-apps/": {
     "lastmod": "2026-12-14",
@@ -2099,9 +2315,17 @@
     "lastmod": "2026-12-14",
     "sig": "c508c6a541913e7fedb2739c78ea3f0a7a8f97a2b01d63d71175e8e1bf14b85f"
   },
+  "/ja/compare/best-open-when-letter-websites/": {
+    "lastmod": "2026-12-15",
+    "sig": "9244bf33a944a0ba86b2464081fdfce8ee234f3d79f68dbd55a8ba809abaedcf"
+  },
   "/ja/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "5459516c0ce639274c546d0d3559d1cde9c15689cff862ff26a33370dfd39b8d"
+  },
+  "/ja/compare/digital-vs-paper-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "71e8527d2fede25f23832c3a502b0c00269e72538e3123c5f04d3c28d158620f"
   },
   "/ja/compare/motivation-app-alternatives/": {
     "lastmod": "2026-12-14",
@@ -2240,12 +2464,12 @@
     "sig": "e842c2538237b7bd653f40f33d8e242d746ac74e348b05dca94bcaaccd823994"
   },
   "/ja/love-quotes-for-your-partner/": {
-    "lastmod": "2026-12-03",
-    "sig": "16c45551ba20fdf6eae43ebc4bdf77e3c50013b63fb2df2a3d70ad2cae33d4c2"
+    "lastmod": "2026-12-15",
+    "sig": "7cce3f138b3971b2bd5d98cc549d0500525fd6d38392904243164364c64ddec2"
   },
   "/ja/motivational-quotes-for-a-friend/": {
-    "lastmod": "2026-12-03",
-    "sig": "27b488cbe185e4c3a6f7ea8e518d850b30a936590b7608b3b1906b93289360da"
+    "lastmod": "2026-12-15",
+    "sig": "3851aaaf2bb690985c78bb6f4a131aa7aa0f9b94b724a273a455c2b86171eb15"
   },
   "/ja/motivational-wallpapers/": {
     "lastmod": "2026-12-03",
@@ -2256,12 +2480,12 @@
     "sig": "a673bc6f38f7d71b981ce8025a60f45691b9b03287035c2ca558017445bc0f02"
   },
   "/ja/words-of-encouragement/": {
-    "lastmod": "2026-12-03",
-    "sig": "47ba9f040c81102825e0114e2f255ed0d236c6a6f89c1523c8394327cf88ab35"
+    "lastmod": "2026-12-15",
+    "sig": "3ccb9ae2d5538d12045faacadbe2b03b8796d2c0522b990a7a8e6daebe03abe6"
   },
   "/ko/": {
-    "lastmod": "2026-12-14",
-    "sig": "729360ab6747a2ee9721cd1c21f5492e25d213a2c00c37c61227ccee41477c27"
+    "lastmod": "2026-12-15",
+    "sig": "22f75dfb6e318d3ea2f702f4f6d37de2d1c5ecb87607b97b35673469b18eedcf"
   },
   "/ko/about/": {
     "lastmod": "2026-11-26",
@@ -2272,8 +2496,8 @@
     "sig": "58815b282ca10898964f19701328ed4d8f8b90517c805b035ce945bd2195f5fc"
   },
   "/ko/blog/christmas-quotes/": {
-    "lastmod": "2026-11-28",
-    "sig": "d9fd01461c8e34aac4f42bfc8fc4cbf7c914a3c6ceb6c6be6cd8b5f39a7fa194"
+    "lastmod": "2026-12-15",
+    "sig": "a854360f8d1f53e146946f933138e53a25be3bb3c1b7ebac3121836850f257ad"
   },
   "/ko/blog/daily-affirmations/": {
     "lastmod": "2026-12-11",
@@ -2294,6 +2518,10 @@
   "/ko/blog/how-to-motivate-yourself/": {
     "lastmod": "2026-12-11",
     "sig": "81028e62818728f82d73b6c1031deaf8b8a13af6a158692ec7907a1a46593c35"
+  },
+  "/ko/blog/how-to-write-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "b59add95fd562e846448a7901a04ee9904169f50d3cf64444e2480110b70e619"
   },
   "/ko/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-11-28",
@@ -2318,6 +2546,22 @@
   "/ko/blog/new-years-resolutions/": {
     "lastmod": "2026-12-11",
     "sig": "6cbb9a590adfa986828b6e377d53c621599ee039b5ffeeb55d99b54ce84901b8"
+  },
+  "/ko/blog/open-when-letters-for-best-friend/": {
+    "lastmod": "2026-12-15",
+    "sig": "231102a236a5cb809792e4d234d2b9b1f140adc495319c57219781ece4df5b43"
+  },
+  "/ko/blog/open-when-letters-for-him/": {
+    "lastmod": "2026-12-15",
+    "sig": "939bfce955ea3eb3b046f5cf5768666ae32b21a9f51553c84e1791f4d1bae1cf"
+  },
+  "/ko/blog/open-when-letters-for-mom/": {
+    "lastmod": "2026-12-15",
+    "sig": "8666640de61f8e03a598dc3406663206323407cdb22860f3a18b5f3ae002f2f6"
+  },
+  "/ko/blog/open-when-letters-valentines-day/": {
+    "lastmod": "2026-12-15",
+    "sig": "5047422c8b406a04438abd1fc999ca8077011edf1ec8cfe7c2f14ab17c3bfdac"
   },
   "/ko/blog/quotes-about-starting-over/": {
     "lastmod": "2026-12-11",
@@ -2360,8 +2604,8 @@
     "sig": "d43b98d6beb481ee61aa44bcb38c80b65ac187cbf467897e46d3c7fbfc737fb1"
   },
   "/ko/compare/": {
-    "lastmod": "2026-12-14",
-    "sig": "84e664530484554d14b77865ca5c0b51c7118f7376dddb095cbfaf5006d8cf6b"
+    "lastmod": "2026-12-15",
+    "sig": "13e53914237f907bc4610b2bdd098bcd012c7115c698adffb7da61ebb2171fda"
   },
   "/ko/compare/best-daily-motivational-quote-apps/": {
     "lastmod": "2026-12-14",
@@ -2375,9 +2619,17 @@
     "lastmod": "2026-12-14",
     "sig": "47bee6c19487a15d624e7f718df3f7850cb1dbcc6ab6bea0dc9b9507742aa326"
   },
+  "/ko/compare/best-open-when-letter-websites/": {
+    "lastmod": "2026-12-15",
+    "sig": "072acd1b899b096edd2611880842566d91e5fc4c7d503ea745d3c0006447b39c"
+  },
   "/ko/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "c2332767625a03dfed178f8652fc8a6c5684ed03852d36ac5222d3f6cabb1dad"
+  },
+  "/ko/compare/digital-vs-paper-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "a6a8dfd0375963ab227c2800f835ad5f77f64aba18bff5905ce3cac62e4c1c64"
   },
   "/ko/compare/motivation-app-alternatives/": {
     "lastmod": "2026-12-14",
@@ -2516,12 +2768,12 @@
     "sig": "880134a093660c40e514a814e9ff48bf9e1d48dbb19e5deae47339845c2e88ca"
   },
   "/ko/love-quotes-for-your-partner/": {
-    "lastmod": "2026-11-26",
-    "sig": "a3049461a842199e297daa72c9c37aa36d848e481ea23c8a38d547fe4fbd0e49"
+    "lastmod": "2026-12-15",
+    "sig": "19687e1077d7f5168bf244a5859f63607717c5178975cf22a273e9e439bb3a27"
   },
   "/ko/motivational-quotes-for-a-friend/": {
-    "lastmod": "2026-11-26",
-    "sig": "1e1e7ba63794d7e52643597c2ccb14c00e755339986a58f131904475e71520fa"
+    "lastmod": "2026-12-15",
+    "sig": "2caf5f11f401eab77b9a0b2993775d83773c93b86b84f0c5ea227ef23e8b4ab8"
   },
   "/ko/motivational-wallpapers/": {
     "lastmod": "2026-11-26",
@@ -2532,28 +2784,28 @@
     "sig": "6de4446a4984dac56951368a7b7b6dceb583925f734fe3890ca15fdaeb3e773c"
   },
   "/ko/words-of-encouragement/": {
-    "lastmod": "2026-11-26",
-    "sig": "e10b71288e9e267a53cfb7f17a14144ae6356e57d80f0fd377fe15fea4027892"
+    "lastmod": "2026-12-15",
+    "sig": "bf91712d7d101d361fa19d5225122996887097c061315fd005fa13d5aa424872"
   },
   "/love-quotes-for-your-partner/": {
-    "lastmod": "2026-11-26",
-    "sig": "953f803b8d9974b22163ba0023f141ca57dfe974b5dfc84bdcc1a06654231c94"
+    "lastmod": "2026-12-15",
+    "sig": "c84fa853612b565597b5289cfe9b8c069d7964a95dc1185e19037c202a19004a"
   },
   "/motivational-quotes-for-a-friend/": {
-    "lastmod": "2026-11-26",
-    "sig": "8b198dd55668ad47e54fe9a1baa3f40b05722495e31b5080016eccc7415c6a5d"
+    "lastmod": "2026-12-15",
+    "sig": "3f61b3abd889279a9a2f6217a8a1f5aadc090b169848c87281b10cde1fb0e3ba"
   },
   "/motivational-wallpapers/": {
     "lastmod": "2026-11-26",
     "sig": "f1dd578c905c8e4b7a60ee200b149916634a4912c55e3a1690890a7e555d66bb"
   },
   "/nl/": {
-    "lastmod": "2026-12-14",
-    "sig": "632608dde7426134d6357fa1a1a66eb0cc59fcb4be32190fc9620215baf4d582"
+    "lastmod": "2026-12-15",
+    "sig": "02fd2833813cd35b9b2547ab4d30f861e2a4431375605944b53b28ef8538e58d"
   },
   "/nl/bemoedigende-woorden/": {
-    "lastmod": "2026-11-28",
-    "sig": "bf5164488c1e684adc6538c3a3a1b51eed37793eacd19a57dbd28d9b3f351d6f"
+    "lastmod": "2026-12-15",
+    "sig": "a70f77bd22cef96a8918f5017b356bbe5884579c3ba766982b14743797a71bc2"
   },
   "/nl/blog/": {
     "lastmod": "2026-12-14",
@@ -2576,8 +2828,8 @@
     "sig": "97af01d9fb3f6b1cf2dbe4c04a1c72ef98e3ee5ec68caf29ea3858b941563a8e"
   },
   "/nl/blog/kerstspreuken/": {
-    "lastmod": "2026-11-28",
-    "sig": "3ba5aa28545a60c17cd0392058e69390d56e2f116bd6310579097e8a80200940"
+    "lastmod": "2026-12-15",
+    "sig": "7c5c64e239a623b3c01995d8b990bee6ce1067c63f2d326d576c9ff6c71748cb"
   },
   "/nl/blog/korte-motiverende-quotes/": {
     "lastmod": "2026-11-28",
@@ -2602,6 +2854,26 @@
   "/nl/blog/motiverende-quotes-voor-werk/": {
     "lastmod": "2026-12-11",
     "sig": "9dc404ce32cc1337e430c828b70b786f21e1842c0abf170b3b850f8ce7944a79"
+  },
+  "/nl/blog/open-when-brieven-schrijven/": {
+    "lastmod": "2026-12-15",
+    "sig": "a49db751bbbcb01550a72adb7cc39dee3f8fd85ba47e9d6db00860f9f3b6bc46"
+  },
+  "/nl/blog/open-when-brieven-valentijnsdag/": {
+    "lastmod": "2026-12-15",
+    "sig": "a742b44b6d52520a590923b66af426e63cd02344cfae3ad1d74781b0b2936e15"
+  },
+  "/nl/blog/open-when-brieven-voor-beste-vriend-of-vriendin/": {
+    "lastmod": "2026-12-15",
+    "sig": "e7e7785551c65458ae4c4a7683b7c4f7304a912c4e316c669cb4d7f9402fb9a8"
+  },
+  "/nl/blog/open-when-brieven-voor-hem/": {
+    "lastmod": "2026-12-15",
+    "sig": "54a55f0cfc4e92742dca0cd4879ae793e6583ce2ca31db579b630ba22f320e57"
+  },
+  "/nl/blog/open-when-brieven-voor-mama/": {
+    "lastmod": "2026-12-15",
+    "sig": "c1a0cfaba1637e177bb9259b98951a4be346d02741a4c8900cccebae3ea321b8"
   },
   "/nl/blog/quotes-als-je-je-gevangen-voelt/": {
     "lastmod": "2026-11-28",
@@ -2776,16 +3048,16 @@
     "sig": "9174b760f81eb93eaaedbd54a032ec0194df4b2ca0e5958da6fe756ec274901e"
   },
   "/nl/liefdesquotes-voor-je-partner/": {
-    "lastmod": "2026-11-28",
-    "sig": "a79b6365cbe62ca6f471fe863df6f3bfdfedf6c2f0cc33543023a2fc250f9c3d"
+    "lastmod": "2026-12-15",
+    "sig": "f3b05189ed19f020d1a09d1b299ff4b635700841643cbc98e001caf7feeafdc9"
   },
   "/nl/motiverende-achtergronden/": {
     "lastmod": "2026-11-28",
     "sig": "ff1ede001afe75def85744167e517968b02f466a26f57e40959682d82a7f4d3d"
   },
   "/nl/motiverende-quotes-om-te-sturen/": {
-    "lastmod": "2026-11-28",
-    "sig": "e6163808cf0ae065fc20795686d13eb0c68070f80e12e7d8325782c7e91af8a6"
+    "lastmod": "2026-12-15",
+    "sig": "fdd5fa9cdddee4a1dea63a60a4f2254d6b7b90ce1e20f4b97180fd8b2be5a6f3"
   },
   "/nl/over-ons/": {
     "lastmod": "2026-11-28",
@@ -2796,8 +3068,8 @@
     "sig": "2ef7708ab6d654c86d6cb120a4da9c6d0ffed2635c9cad0d6aa3dc0aeac3e23a"
   },
   "/nl/vergelijken/": {
-    "lastmod": "2026-12-14",
-    "sig": "ed59cb38db161095b976cfe0f4e6ba5092c017f17d81cb98d0a947bb68eb1828"
+    "lastmod": "2026-12-15",
+    "sig": "9aa48329417cde64a1b38c397f008317686f1353be6d537280de0e42069247b7"
   },
   "/nl/vergelijken/alternatieven-voor-de-app-motivation/": {
     "lastmod": "2026-12-14",
@@ -2815,21 +3087,45 @@
     "lastmod": "2026-12-14",
     "sig": "b823f3246f83388060eb9b715bf14e39fb0a2abce07e49e34baa07b2dea29c6f"
   },
+  "/nl/vergelijken/beste-websites-open-when-brieven/": {
+    "lastmod": "2026-12-15",
+    "sig": "fc1f9478ea5cf37572904daa31182115703220c824a67b6f90f2457cfdf673ac"
+  },
   "/nl/vergelijken/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "a70a2a83f147385189930aa32a884f7c38fe7b487323acfeefeabbb62428a44d"
+  },
+  "/nl/vergelijken/digitale-of-papieren-open-when-brieven/": {
+    "lastmod": "2026-12-15",
+    "sig": "5896fa599072bd0fdea86442b6381c2d0084b92fdf7e76a359b9b46abc3f14cb"
   },
   "/nl/vergelijken/top-10-quote-widget-apps/": {
     "lastmod": "2026-12-11",
     "sig": "0cc9a57c42fab22b2d09a9968ff9ec04856ea0bb1a1848adff6a37cd70abd45a"
   },
   "/no/": {
-    "lastmod": "2026-12-14",
-    "sig": "f5f7807cdd124d4179570b8f89c0995661418313a94ac55ad66cdc1f116bd083"
+    "lastmod": "2026-12-15",
+    "sig": "31a16d7b102e1320bd7e117e3f5cc38a1002b9146d1308dab66be64380685850"
   },
   "/no/blog/": {
     "lastmod": "2026-12-14",
     "sig": "daf77c0bcd50b0e810d95247916f1174a0e1364bad419cf25a7b201f05568aea"
+  },
+  "/no/blog/apne-nar-brev-til-bestevennen/": {
+    "lastmod": "2026-12-15",
+    "sig": "5feb65027c4d5243dde97544c48806e5c98d825dcad38abf54c7aedbf96a035d"
+  },
+  "/no/blog/apne-nar-brev-til-ham/": {
+    "lastmod": "2026-12-15",
+    "sig": "ed27de807a8c10ba0e52782e22a2cbb84ab360603a428be53226eec50c706351"
+  },
+  "/no/blog/apne-nar-brev-til-mamma/": {
+    "lastmod": "2026-12-15",
+    "sig": "52cd8ef73aac7399d3d7723fc8b2fd2399f0f0feab4cec2f6dd45617843ce941"
+  },
+  "/no/blog/apne-nar-brev-til-valentinsdagen/": {
+    "lastmod": "2026-12-15",
+    "sig": "0ddb6d52592d0d10eaa4230bb235cb85587dc2735ee3e3f8a85fee55bf34974f"
   },
   "/no/blog/daglige-affirmasjoner/": {
     "lastmod": "2026-12-13",
@@ -2839,9 +3135,13 @@
     "lastmod": "2026-12-13",
     "sig": "20b7f3e9176de564d687d80ae2b9d5ddb8c72b80c508eb1c2ffc0e25c0d884ad"
   },
+  "/no/blog/hvordan-skrive-apne-nar-brev/": {
+    "lastmod": "2026-12-15",
+    "sig": "d849275dcfb902a9b8f0fdfeaabd4c1074d5cb280398346c3757d33a700d5d20"
+  },
   "/no/blog/julesitater/": {
-    "lastmod": "2026-12-13",
-    "sig": "5605248fc7934ac1644da1e089b1a639bbc97f90903431907d487ee8fb12d3ad"
+    "lastmod": "2026-12-15",
+    "sig": "6675afdee3cdc8516f1347a76f95b5c0a3314419f440c8ba632da8eb13268ebd"
   },
   "/no/blog/korte-motiverende-sitater/": {
     "lastmod": "2026-12-13",
@@ -3048,36 +3348,40 @@
     "sig": "6f05ff4b9160107f284898f894a39ab3f511882a496501f8bccd0a7ae0e3e2a7"
   },
   "/no/kjaerlighetssitater-til-kjaeresten/": {
-    "lastmod": "2026-12-13",
-    "sig": "b466584f68e97332350299cb1389a374ffd95438a3e97cd394132eb6790ed398"
+    "lastmod": "2026-12-15",
+    "sig": "50fb6ef5f13987f439221e76fa97b801c866398df9fd2cb816694833872b7134"
   },
   "/no/motiverende-bakgrunnsbilder/": {
     "lastmod": "2026-12-13",
     "sig": "0cf9b4abd2ee571bcb01bf2fe6a672081c1c01a3bb53859aaad350b5e0a5347e"
   },
   "/no/motiverende-sitater-a-sende/": {
-    "lastmod": "2026-12-13",
-    "sig": "e4bab3617e556135027850139139e18a8dfee7d53502832b08e9c63d37e171ef"
+    "lastmod": "2026-12-15",
+    "sig": "4203062edbf15ab23a0dce8b193e94223630df8725913c153f87d8c5b37460be"
   },
   "/no/om-oss/": {
     "lastmod": "2026-12-13",
     "sig": "fb3def5d000c56e4feb94cf2851b3c512e502b6f2204c156ae42a94062ffd11c"
   },
   "/no/oppmuntrende-ord/": {
-    "lastmod": "2026-12-13",
-    "sig": "efbc9a0edd9695449b70776ccd1ab8f977c7f5f421926c6dacf800086edfc062"
+    "lastmod": "2026-12-15",
+    "sig": "533a3b635e3d57bf571931a22cb46b7b180675e319a24c2ed657789a0579e25e"
   },
   "/no/positive-sitater-laseskjerm/": {
     "lastmod": "2026-12-13",
     "sig": "7402099112980adba5f81c47754ccb4bdbc02a3699df96d5faf029f51468df71"
   },
   "/no/sammenlign/": {
-    "lastmod": "2026-12-14",
-    "sig": "563b9194e527106b071ff78ae2b22f137aa0aa8e8dcb2af05b64ad2fe99f2d5b"
+    "lastmod": "2026-12-15",
+    "sig": "a18bb7255ab9330a1617ffc6e81e3395d4547f2dd64e6038c2a2b0283270ebd6"
   },
   "/no/sammenlign/alternativer-til-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "041249b44eb541c49bc05d00cb46ab1fdc0ed6edb9bc7f2e0a15cdf2e4e9ad23"
+  },
+  "/no/sammenlign/apne-nar-brev-digitalt-eller-pa-papir/": {
+    "lastmod": "2026-12-15",
+    "sig": "0e56ecbc71d269c148f4abe21d6f72889e1cdaaef9133aee1e12186cd00562c8"
   },
   "/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/": {
     "lastmod": "2026-12-14",
@@ -3091,6 +3395,10 @@
     "lastmod": "2026-12-14",
     "sig": "6deb95fede6a6a686b333b8d38bfa4c3c4645fb64b3b0fc95b19f60465d67e74"
   },
+  "/no/sammenlign/beste-nettsider-for-apne-nar-brev/": {
+    "lastmod": "2026-12-15",
+    "sig": "72b5aac7cdd78775a8c966a20da999fa873f6560f36ac45f1afb04058579db9d"
+  },
   "/no/sammenlign/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "7a4288fdc8dfb38f6a3750dc4b7ab18374df6a40a943125aa1e333fa68635bf7"
@@ -3100,8 +3408,8 @@
     "sig": "7fc98480ef28ce22d80132a854e3f685b50cd021eec8c491bad311a87928781e"
   },
   "/pl/": {
-    "lastmod": "2026-12-14",
-    "sig": "206f8e640db73fe17b36955f220324827c43138edfc74c1fa525ef9a1df418c2"
+    "lastmod": "2026-12-15",
+    "sig": "19a449cdf7841f36c5e821d84bdfebbc036289128d1f70622f79a9a03870b26d"
   },
   "/pl/blog/": {
     "lastmod": "2026-12-14",
@@ -3152,12 +3460,16 @@
     "sig": "ca684112490407a07cdfca9def1b572ce8eab6b5ce20eceef0918c1d686368e8"
   },
   "/pl/blog/cytaty-swiateczne/": {
-    "lastmod": "2026-12-14",
-    "sig": "bf8472d32e55c5053cde346190065e572cd1fdc668b7c73da7cecf3626b0715d"
+    "lastmod": "2026-12-15",
+    "sig": "30ba1b66803990631a61cdef10bbb64b0fba2b43cd610c890f25c94f6d3739c3"
   },
   "/pl/blog/goethe-cytaty/": {
     "lastmod": "2026-12-14",
     "sig": "ad4c8768563a87fadba4c834714b4add81b5de49bdf8d94187deb46ff8a64e8d"
+  },
+  "/pl/blog/jak-pisac-listy-otworz-gdy/": {
+    "lastmod": "2026-12-15",
+    "sig": "d2d02700663196a49b84f7e7bb72e5eebc03db845878ea13d72f655076f26c96"
   },
   "/pl/blog/jak-sie-zmotywowac/": {
     "lastmod": "2026-12-14",
@@ -3166,6 +3478,22 @@
   "/pl/blog/krotkie-cytaty-motywacyjne/": {
     "lastmod": "2026-12-14",
     "sig": "26578113b34490483c3ea13229e3340d158f0e9d8154acd1eb6068f47918168d"
+  },
+  "/pl/blog/listy-otworz-gdy-dla-mamy/": {
+    "lastmod": "2026-12-15",
+    "sig": "33055e48eafab07788744204e682bc9dbc60089b444077e7d1f792720c467e7e"
+  },
+  "/pl/blog/listy-otworz-gdy-dla-niego/": {
+    "lastmod": "2026-12-15",
+    "sig": "31f97dee9b661391e64c4661bef516dba7076cc66685261c093e3fba47d418db"
+  },
+  "/pl/blog/listy-otworz-gdy-dla-przyjaciolki/": {
+    "lastmod": "2026-12-15",
+    "sig": "cd658dbc3578a86fd2be937caf3b67b0a0ff34e821059701370b065ddfff4510"
+  },
+  "/pl/blog/listy-otworz-gdy-na-walentynki/": {
+    "lastmod": "2026-12-15",
+    "sig": "e37c8f936c6a9310aa261a289454e14f9453d561e3d9a9e6ee38265c446afd0b"
   },
   "/pl/blog/marek-aureliusz-cytaty/": {
     "lastmod": "2026-12-14",
@@ -3196,16 +3524,16 @@
     "sig": "db262096d8cdeb49a7bce7706bfdf8df7eada9cb7774c3178174b003b328ea54"
   },
   "/pl/cytaty-motywacyjne-do-wyslania/": {
-    "lastmod": "2026-12-14",
-    "sig": "c4e0d05e8b34d5a3deafc42fc0c49d8c1d0bce209fcfab390f163ab5d0d743f5"
+    "lastmod": "2026-12-15",
+    "sig": "a3f20410585e4d3a5542ca94da94d944fc2907a01be44125ae2578f7498cb542"
   },
   "/pl/cytaty-na-dzien-dobry/": {
     "lastmod": "2026-12-14",
     "sig": "fab7810d50f4ed811959dbd846ce812220152ebe447222446923429c5f0ff575"
   },
   "/pl/cytaty-o-milosci-dla-ukochanej-osoby/": {
-    "lastmod": "2026-12-14",
-    "sig": "9685e3b040e2480d4f253d10278f959e1e9d60da93b84be360e75ba80d6e2a35"
+    "lastmod": "2026-12-15",
+    "sig": "b4f3e3d4fa2257019fb08b06eb2af26722cfab90ddeb5a65a14e2eb053ae7711"
   },
   "/pl/inspirujace-cytaty-ekran-blokady/": {
     "lastmod": "2026-12-14",
@@ -3336,8 +3664,8 @@
     "sig": "95e86ca836234bb051892770a6a7dedb902234a1a693dd9ee15f02db075b832b"
   },
   "/pl/porownania/": {
-    "lastmod": "2026-12-14",
-    "sig": "eacb8a173b4aec5bf96fcd15b09884b1915058cde3cb2b0b0f52890dd7b5da25"
+    "lastmod": "2026-12-15",
+    "sig": "5a14494b8b147f32f1171dbd0138fb298f0aada39c3ae61e7537816448487b22"
   },
   "/pl/porownania/alternatywy-dla-aplikacji-motivation/": {
     "lastmod": "2026-12-14",
@@ -3346,6 +3674,10 @@
   "/pl/porownania/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "6a9a38522e225fa2a64677675af5ac981ea8494db26a0ab216f34a2e891d8d73"
+  },
+  "/pl/porownania/listy-otworz-gdy-cyfrowe-czy-papierowe/": {
+    "lastmod": "2026-12-15",
+    "sig": "6662cc0a9262906489876860bfe22e5e3892d08d30dbd8f0d7933b20a28cc6a9"
   },
   "/pl/porownania/najlepsze-aplikacje-motywacyjne/": {
     "lastmod": "2026-12-14",
@@ -3359,6 +3691,10 @@
     "lastmod": "2026-12-14",
     "sig": "0f2a92dc764f1be8d6f382d73c08392fb9b8444d7ca0f3a831690f07d1f09aca"
   },
+  "/pl/porownania/najlepsze-strony-z-listami-otworz-gdy/": {
+    "lastmod": "2026-12-15",
+    "sig": "0e7f183e07f541608187772a0f2bc439517065a49ef20b6f7a8838c16e471add"
+  },
   "/pl/porownania/top-10-aplikacji-z-widzetem-cytatow/": {
     "lastmod": "2026-12-14",
     "sig": "7d68a530228967e6ca864f81915fc7f29d5b8b7a6459d610aab31b3cbd411cb3"
@@ -3368,8 +3704,8 @@
     "sig": "40b985838961b67fae202e12df44efd311d3ddbd24e4011e27603fa96d5de7dc"
   },
   "/pl/slowa-otuchy/": {
-    "lastmod": "2026-12-14",
-    "sig": "60caddf627076c33c63041930ae81146ed9fa92630dd8ae778333e8d815340aa"
+    "lastmod": "2026-12-15",
+    "sig": "dd6576ea6701354057b9e2770d8b2323830379e28451c672f568b3694176303c"
   },
   "/pl/tapety-motywacyjne/": {
     "lastmod": "2026-12-14",
@@ -3388,8 +3724,8 @@
     "sig": "b10329f341ee04b778f43e493edc0f9697d2aa4df2e95923b840070d011ecaa9"
   },
   "/pt/": {
-    "lastmod": "2026-12-14",
-    "sig": "cbc1b9870842e38f5ecc71ea8d241de28664e10d1d1677dc7af7db28297db4b7"
+    "lastmod": "2026-12-15",
+    "sig": "a3f5fa9ba9a9872600bec29b5afef81de3003b18bbf3cea5d1720c7a2dd8912c"
   },
   "/pt/ajuda/": {
     "lastmod": "2026-11-28",
@@ -3402,6 +3738,26 @@
   "/pt/blog/afirmacoes-diarias/": {
     "lastmod": "2026-12-11",
     "sig": "2cd3abae69a3b6821de7b3b2770d36e022ef5a5383989f67ac8b043cf18e4021"
+  },
+  "/pt/blog/cartas-abra-quando-para-ele/": {
+    "lastmod": "2026-12-15",
+    "sig": "5f7e7fc579459624aeb26d3ec5ffc6ce6029f0ac553426d131247b810460d67c"
+  },
+  "/pt/blog/cartas-abra-quando-para-mae/": {
+    "lastmod": "2026-12-15",
+    "sig": "85f16cda2dbf4985ac9601cc40826a28a470927402beb150701c2975dcea1551"
+  },
+  "/pt/blog/cartas-abra-quando-para-melhor-amiga-ou-amigo/": {
+    "lastmod": "2026-12-15",
+    "sig": "d98a054c7349292f06a2c4b4abc675fdc4b58bfed97f8d301a2f4d94ac9cf532"
+  },
+  "/pt/blog/cartas-abra-quando-valentines-day/": {
+    "lastmod": "2026-12-15",
+    "sig": "9440f3aacdd490bb4b1bca7bbbb105a92ee1d5644d0f7663da83bd0705942a61"
+  },
+  "/pt/blog/como-escrever-cartas-abra-quando/": {
+    "lastmod": "2026-12-15",
+    "sig": "52c28f3d70aa6dc26bcbabad8a2758d794a995cfac6cdee7bbbce2f77ff9f4ca"
   },
   "/pt/blog/como-se-motivar/": {
     "lastmod": "2026-12-11",
@@ -3432,8 +3788,8 @@
     "sig": "4b219d4079bf76c3c64a23ef130f30c3e4c0478638e2e83769eea783c3a31924"
   },
   "/pt/blog/frases-de-natal/": {
-    "lastmod": "2026-11-28",
-    "sig": "2873ad3d1c6680507ef5ab732dc272dc864a5e6271d15e94c0a1040123e5af6f"
+    "lastmod": "2026-12-15",
+    "sig": "faf93812c1bea8dceb3f4484adb4741a73973b5f75cfe48749e888177d3ecc93"
   },
   "/pt/blog/frases-de-rumi/": {
     "lastmod": "2026-11-28",
@@ -3492,12 +3848,16 @@
     "sig": "ecabe89795e3bef01503dbf1c9209843ce88a5fa1ac8c0560c5ac64921b418cc"
   },
   "/pt/comparar/": {
-    "lastmod": "2026-12-14",
-    "sig": "67c4367ea2b5b515212bba576e6e03c1a3dddc3071e0936bea47377ced3e552a"
+    "lastmod": "2026-12-15",
+    "sig": "7faac052cf2e894b82c1e268d25f8b0eb608b5530c5cc9027970d83d46c59a46"
   },
   "/pt/comparar/alternativas-ao-app-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "7c2e39041cbc209b99752583a558f1c617bb027eab3c2ad0ab4b04a04678aa97"
+  },
+  "/pt/comparar/cartas-abra-quando-digitais-ou-de-papel/": {
+    "lastmod": "2026-12-15",
+    "sig": "f3dda5ad016341eae4b4dc894d78f24f2fe99f2205e18cb2ac4d707ea1796adf"
   },
   "/pt/comparar/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
@@ -3523,13 +3883,17 @@
     "lastmod": "2026-12-14",
     "sig": "51f1ebd7927e800093628a78a54c669f9e46d1046c1661b10e44414bef955b19"
   },
+  "/pt/comparar/melhores-sites-de-cartas-abra-quando/": {
+    "lastmod": "2026-12-15",
+    "sig": "9a7c8d14989fd1b140f0cd68e625ca6d8ec04b7c7aa78ad8f540ca6088cea46c"
+  },
   "/pt/comparar/top-10-apps-de-widgets-de-frases/": {
     "lastmod": "2026-12-11",
     "sig": "ed90e45fe543c76adcb3fbc4f85411d798ca9da21d0309466251d6d36239dd27"
   },
   "/pt/frases-de-amor-para-enviar/": {
-    "lastmod": "2026-11-26",
-    "sig": "d8867481d1b1e8f9fa4b46f6e9b51102317315698a6caec7309f0a41e8e24feb"
+    "lastmod": "2026-12-15",
+    "sig": "8b0fe56aba4d8c2ecc6cc124a2c7eefa3cc9bb0d8accc79718bfc3ee597c13c1"
   },
   "/pt/frases-de-bom-dia/": {
     "lastmod": "2026-11-26",
@@ -3540,8 +3904,8 @@
     "sig": "23dde1bc806ab7df6973476998a0cb9df5ddaacddc0ddef2d7b28730af8fbee3"
   },
   "/pt/frases-motivacionais-para-enviar/": {
-    "lastmod": "2026-11-26",
-    "sig": "965f22bc695613c07266598e82fcb258cf4fb8d6281d51881a51d0be35d805cb"
+    "lastmod": "2026-12-15",
+    "sig": "b2edda4238f9681035d0045e24c49066ed2ef932f49cda5c0ff8fa234467ec66"
   },
   "/pt/frases-positivas-tela-bloqueada/": {
     "lastmod": "2026-11-26",
@@ -3664,8 +4028,8 @@
     "sig": "48a7a76fcff662064d97ab079524a376010787805d1474f7b3be12994e442017"
   },
   "/pt/palavras-de-incentivo/": {
-    "lastmod": "2026-11-26",
-    "sig": "d0c9c87afddcf8987c09c11ad6691d836094c74544767f26807bea39f73fe188"
+    "lastmod": "2026-12-15",
+    "sig": "340a8a2d1392fc1292e321d6ecec918826a6fe0dfd8a75436dd7f7ffaeccfaa7"
   },
   "/pt/papeis-de-parede-motivacionais/": {
     "lastmod": "2026-11-26",
@@ -3676,8 +4040,8 @@
     "sig": "1b41dc105013f8ff2fcdbb94e6df70096684eba04704ec1ae8c977272b0bf5d9"
   },
   "/sv/": {
-    "lastmod": "2026-12-14",
-    "sig": "39203c48247272f0da10e2d29a63b23ad39bef7f57c54739403fa89f2d9d18dd"
+    "lastmod": "2026-12-15",
+    "sig": "69dfe62655685fbb83f659d8fa037d56d942b705baffd117e14584ea200b9c26"
   },
   "/sv/blog/": {
     "lastmod": "2026-12-14",
@@ -3724,8 +4088,8 @@
     "sig": "d52530995092e79fe8000609e90de337940e5cf6d1dfc6fbe6a6ad2b4c359594"
   },
   "/sv/blog/julcitat/": {
-    "lastmod": "2026-11-28",
-    "sig": "c678995119cce4ea4eff0240a07beb4164240842a2044176320a74eb9407b463"
+    "lastmod": "2026-12-15",
+    "sig": "23cec614def978cef7ad39875982e83145934eb93f8cc474c3fe3fb18b6f449b"
   },
   "/sv/blog/korta-motiverande-citat/": {
     "lastmod": "2026-11-28",
@@ -3759,9 +4123,29 @@
     "lastmod": "2026-12-11",
     "sig": "946f0b748fd5215e83bece928c4d23186fd8f09ae580f445b7bdd8c662b9bc80"
   },
+  "/sv/blog/oppna-nar-brev-alla-hjartans-dag/": {
+    "lastmod": "2026-12-15",
+    "sig": "72977ffeeda7b7f05ea4209f7f83cc7f1048d56fe8bd6487c10a6b8b9e5d9c24"
+  },
+  "/sv/blog/oppna-nar-brev-till-basta-vannen/": {
+    "lastmod": "2026-12-15",
+    "sig": "79a527618033a0b182a3b38ead1528bb24a497988a6d26ba607eb4eee706bd03"
+  },
+  "/sv/blog/oppna-nar-brev-till-honom/": {
+    "lastmod": "2026-12-15",
+    "sig": "8139ab58384be3427fd1cf4649c11279cf502655439e0a074b52487b811eee60"
+  },
+  "/sv/blog/oppna-nar-brev-till-mamma/": {
+    "lastmod": "2026-12-15",
+    "sig": "f453cf9ee95f65ccaafcdd9c8f96608b06427e97bfcd166a673db76ca9d3107c"
+  },
   "/sv/blog/rumi-citat/": {
     "lastmod": "2026-11-28",
     "sig": "28cbf788fc1cd75d55851cd691988ff1d20227c6b87ab94f011b21ddc39eece7"
+  },
+  "/sv/blog/sa-skriver-du-oppna-nar-brev/": {
+    "lastmod": "2026-12-15",
+    "sig": "ec05c8e5c23055d6e2bb8a221accf8a2062f4683753930ebf94ae7e27d4a4a35"
   },
   "/sv/blog/seneca-citat/": {
     "lastmod": "2026-11-28",
@@ -3900,8 +4284,8 @@
     "sig": "b85966a6854098580057b3406d5af0dec45443be73902acdd2c213b301c76340"
   },
   "/sv/jamfor/": {
-    "lastmod": "2026-12-14",
-    "sig": "c82114bacc29ec0801280f558210cfae8d8f48d7b63e8f00653f15560f64277a"
+    "lastmod": "2026-12-15",
+    "sig": "305b998030ba5f6bc820fbcbc712df29c42d1cebd9d61b62791a6db1f84b67df"
   },
   "/sv/jamfor/alternativ-till-appen-motivation/": {
     "lastmod": "2026-12-14",
@@ -3919,25 +4303,33 @@
     "lastmod": "2026-12-14",
     "sig": "c54137df79de8ac1c1725483f312b358d6cf82d8c9b87c267641d9e1d9235828"
   },
+  "/sv/jamfor/basta-sajterna-for-oppna-nar-brev/": {
+    "lastmod": "2026-12-15",
+    "sig": "dbf11bb1a736d799ef469db08ecf742f5be61fe3d07442f1a27649145d536902"
+  },
   "/sv/jamfor/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "da2f588c77fce3f10dd9fd1ca36c3736df9c880e009b125a2f1172614a304a67"
+  },
+  "/sv/jamfor/oppna-nar-brev-digitalt-eller-pa-papper/": {
+    "lastmod": "2026-12-15",
+    "sig": "95119820efc18ffdcc8adb8b6a2a8158a4182c91184617aeacc081de081a4786"
   },
   "/sv/jamfor/topp-10-citatwidget-appar/": {
     "lastmod": "2026-12-11",
     "sig": "ec6ca9cbc93059acc48e858e27a1ff03469c5e0876c3f7da2eb71a5739042702"
   },
   "/sv/karlekscitat-till-din-partner/": {
-    "lastmod": "2026-11-28",
-    "sig": "ab559e1144d0287f32c67a49657aecac808da5562e1959a22b9636d115f42b50"
+    "lastmod": "2026-12-15",
+    "sig": "eba5c87d164fcc8531bcf8fedb653f414f6f48ff160f583251077b2c6fd67c54"
   },
   "/sv/motiverande-bakgrundsbilder/": {
     "lastmod": "2026-11-28",
     "sig": "bfc482644a8118ece0fcdfc981225ddc39d921b737652cebc73422fe77de94ca"
   },
   "/sv/motiverande-citat-att-skicka/": {
-    "lastmod": "2026-11-28",
-    "sig": "820da6d3671f209934bf504f9b9b39a77a0977e247bb2dac81516b9e3d316ea9"
+    "lastmod": "2026-12-15",
+    "sig": "ad8814d0272427518096c55f004812f229cd59eb86c97289c562780016937521"
   },
   "/sv/om-oss/": {
     "lastmod": "2026-11-28",
@@ -3948,20 +4340,20 @@
     "sig": "e6a86d8cd3860b10ed7b095bfc02fecf05ffbf04a6d2afeb1526fcb226e9dfe6"
   },
   "/sv/uppmuntrande-ord/": {
-    "lastmod": "2026-11-28",
-    "sig": "d078e0577a4c32ad71b875d8c2a524e71e574e37be57de41a2d5d4aec0112a2a"
+    "lastmod": "2026-12-15",
+    "sig": "7010a36541cfdb780fff89d345afb67eb731552044e05e69202a70cd66cc439b"
   },
   "/terms/": {
     "lastmod": "2026-11-12",
     "sig": "ec7f6ef8b7993bbc859a0edc4c495e9eb1b214e714903d8837033ab1657524fb"
   },
   "/words-of-encouragement/": {
-    "lastmod": "2026-11-26",
-    "sig": "0d39d8b366eb1ef0b173ac8f10d23e83c881f9d75044f12bc02425c4fe0e6612"
+    "lastmod": "2026-12-15",
+    "sig": "8f3861011ef1bae6a2affafe2a682199448aa1756520c06f613069d483f922eb"
   },
   "/zh-hant/": {
-    "lastmod": "2026-12-14",
-    "sig": "9a06b312df896444f5cc34dd70a34dd82d3eca6f456b26476b8a0fdfdf5bdbe2"
+    "lastmod": "2026-12-15",
+    "sig": "9a89c57a728ef4ad97869cc7f41701e83049ad14752500ea908b56d2400090bb"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-11-26",
@@ -3972,8 +4364,8 @@
     "sig": "10b13461d855516815bc844ee2fb087e45bdea3c595d3a05049057498742206d"
   },
   "/zh-hant/blog/christmas-quotes/": {
-    "lastmod": "2026-11-28",
-    "sig": "1c39224d1b958388a3f203fc3f9dbfdb158e39440ef003b06a1d91556cc6ec4f"
+    "lastmod": "2026-12-15",
+    "sig": "6891606d7ff8f35e4b471ea7d53196d7a534e9ead7098f9bf77314a3d917a51b"
   },
   "/zh-hant/blog/daily-affirmations/": {
     "lastmod": "2026-12-11",
@@ -3994,6 +4386,10 @@
   "/zh-hant/blog/how-to-motivate-yourself/": {
     "lastmod": "2026-12-11",
     "sig": "2c5036e4ea023007f2ae1b3b2896d255d95edd93f2c9a47e2818a352c7a186c1"
+  },
+  "/zh-hant/blog/how-to-write-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "602b8ae79cb5f07d7cf50148074def5ddcca939fa5eb450943536f5269707b39"
   },
   "/zh-hant/blog/marcus-aurelius-quotes/": {
     "lastmod": "2026-11-28",
@@ -4018,6 +4414,22 @@
   "/zh-hant/blog/new-years-resolutions/": {
     "lastmod": "2026-12-11",
     "sig": "2fe6dda34628fb3c6b19ca77e73cb4d75d94c1c4c8f757f55733d545320cadf6"
+  },
+  "/zh-hant/blog/open-when-letters-for-best-friend/": {
+    "lastmod": "2026-12-15",
+    "sig": "dfaa1b4b657cb267378e08515b203503a0bdec39db1f5e0377b43add5c6e9fa9"
+  },
+  "/zh-hant/blog/open-when-letters-for-him/": {
+    "lastmod": "2026-12-15",
+    "sig": "587caa73c6352e88b5107ef169d1c35636ee01abf284c336351bdd217ec48463"
+  },
+  "/zh-hant/blog/open-when-letters-for-mom/": {
+    "lastmod": "2026-12-15",
+    "sig": "1aab0372c13e70ce5a1f1c0e1ddba337a5e1fe9870ebcb6bc98a8876517b6df8"
+  },
+  "/zh-hant/blog/open-when-letters-valentines-day/": {
+    "lastmod": "2026-12-15",
+    "sig": "f971e9afb73a2bdd6ffe648fd225d5a2794f4fb0f5bfb1524c1acd649def7608"
   },
   "/zh-hant/blog/quotes-about-starting-over/": {
     "lastmod": "2026-12-11",
@@ -4060,8 +4472,8 @@
     "sig": "0c7b85cac2dfa81f0fefd57c622c6bc109a1b1a09969744b48c8e0e02507934e"
   },
   "/zh-hant/compare/": {
-    "lastmod": "2026-12-14",
-    "sig": "7e6118f0da9a32e4a691d0b6e0f6e4ed3ce31e16dc152142b59d6f458b8c436d"
+    "lastmod": "2026-12-15",
+    "sig": "085e824474d90654e78be08ef4b27f874733cbdc565c9f6c1899fb66378fe6d4"
   },
   "/zh-hant/compare/best-affirmation-apps/": {
     "lastmod": "2026-12-14",
@@ -4079,9 +4491,17 @@
     "lastmod": "2026-12-14",
     "sig": "d3ace738c450923b6efb5c1f4915b9e3b1f392dfc3a7f7b4983dcd54f17c947a"
   },
+  "/zh-hant/compare/best-open-when-letter-websites/": {
+    "lastmod": "2026-12-15",
+    "sig": "1c4cfa2eda9e88a1f8e2afb0057300af314e20b21a53ccfcae79ba21240bd567"
+  },
   "/zh-hant/compare/dailies-vs-motivation/": {
     "lastmod": "2026-12-14",
     "sig": "4a5bf56284bdc6fa36c7a2343b577954eb1b0df90c4ade2c2a1b5a3d0fd66a87"
+  },
+  "/zh-hant/compare/digital-vs-paper-open-when-letters/": {
+    "lastmod": "2026-12-15",
+    "sig": "c9df93ab4eecd3187f888da82cf6ccee1adf3e271692e1e1c1baf69b8ea93e68"
   },
   "/zh-hant/compare/motivation-app-alternatives/": {
     "lastmod": "2026-12-14",
@@ -4220,12 +4640,12 @@
     "sig": "107032bb14621e2e9e802b002e2da2472b684d3e52e9b6c2c18f8864ba0d03e7"
   },
   "/zh-hant/love-quotes-for-your-partner/": {
-    "lastmod": "2026-11-26",
-    "sig": "aec1249363a4b92f78f0c8e019e37e7a3d2a47d78aefb9a54aac17925678fcff"
+    "lastmod": "2026-12-15",
+    "sig": "f2b60bec13135a5a4da434193908921a191cb52d69e8cf36130c2abe65f4efc4"
   },
   "/zh-hant/motivational-quotes-for-a-friend/": {
-    "lastmod": "2026-11-26",
-    "sig": "f0770a04e850882fc5dde3373ee41317c735ea614a208c93bc457d693cec0b6f"
+    "lastmod": "2026-12-15",
+    "sig": "18bee941b334dc03840d47e9f8752abfc24570d0de26df32cb55ebe691ead9fd"
   },
   "/zh-hant/motivational-wallpapers/": {
     "lastmod": "2026-11-26",
@@ -4236,7 +4656,7 @@
     "sig": "e07945cf482db955631082d57d3c63c77d1648b181ab15d793aca9183c6977e0"
   },
   "/zh-hant/words-of-encouragement/": {
-    "lastmod": "2026-11-26",
-    "sig": "00e1f12f2638fefce46d461ce869921fa03ac9f70396ce8db5b7aa0d025a0205"
+    "lastmod": "2026-12-15",
+    "sig": "5f6137530c841382112f9c732a0c0ace4ee0ca6d32ea8b85616b4ca2a138bd1e"
   }
 }
