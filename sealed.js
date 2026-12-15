@@ -540,15 +540,19 @@
     return -1;
   }
 
-  /* [key, x, y] to a placed sticker, or null: x 0-100 and y 0-200, both
-     whole percentages of the letter's width, as the app's PlacedSticker. */
+  /* [key, x, y] or [key, x, y, size] to a placed sticker, or null: x 0-100
+     and y 0-200, both whole percentages of the letter's width, and size
+     50-250, the hundredths of the usual size the app's sender pinched it
+     to, as the app's PlacedSticker. */
   function placedSticker(raw) {
-    if (!Array.isArray(raw) || raw.length !== 3) return null;
-    var k = raw[0], x = raw[1], y = raw[2];
+    if (!Array.isArray(raw) || (raw.length !== 3 && raw.length !== 4)) return null;
+    var k = raw[0], x = raw[1], y = raw[2], z = raw[3];
     if (typeof k !== 'string' || stickerIndex(k) === -1) return null;
     if (typeof x !== 'number' || typeof y !== 'number' || !Number.isInteger(x) || !Number.isInteger(y)) return null;
     if (x < 0 || x > 100 || y < 0 || y > 200) return null;
-    return [k, x, y];
+    if (raw.length === 3) return [k, x, y];
+    if (typeof z !== 'number' || !Number.isInteger(z) || z < 50 || z > 250) return null;
+    return z === 100 ? [k, x, y] : [k, x, y, z];
   }
 
   /* An Open When letter rather than an older envelope: anything a
@@ -1287,11 +1291,17 @@
     if (Array.isArray(ENV.s)) {
       ENV.s.forEach(function (p) {
         var st = el('span', 'ow-st', sheet);
-        st.style.left = (p[1] - 9.5) + 'cqw';
-        st.style.top = (p[2] - 9.5) + 'cqw';
+        // Its size as pinched in the app, 1 when it was not.
+        var k = (p[3] || 100) / 100;
+        st.style.left = (p[1] - 9.5 * k) + 'cqw';
+        st.style.top = (p[2] - 9.5 * k) + 'cqw';
+        if (k !== 1) {
+          st.style.width = st.style.height = (19 * k).toFixed(2) + 'cqw';
+          st.style.fontSize = (12.54 * k).toFixed(2) + 'cqw';
+        }
         st.style.transform = 'rotate(' + stickerAngle(p[0]).toFixed(3) + 'rad)';
         el('span', '', st).textContent = stickerGlyph(p[0]);
-        need = Math.max(need, p[2] + 12);
+        need = Math.max(need, p[2] + 9.5 * k + 2.5);
       });
     } else if (typeof ENV.s === 'string') {
       // One sticker from an earlier build, in the top corner.
