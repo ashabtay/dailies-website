@@ -1682,6 +1682,12 @@
       //    upright, then it drops behind the letter.
       anim(flapIn, [{ opacity: 0 }, { opacity: 0, offset: 0.5 }, { opacity: 1, offset: 0.5 }, { opacity: 1 }],
         { duration: 420, fill: 'forwards' });
+      // "From Amit" and the postmark are written on the flap but sit above
+      // it, so they would stay floating over the open envelope: they go as
+      // the flap starts to lift.
+      $all('.env-from, .postmark', env).forEach(function (m) {
+        anim(m, [{ opacity: 1 }, { opacity: 0 }], { duration: 160, easing: 'ease-in', fill: 'forwards' });
+      });
       return anim(flap, [
         { transform: 'perspective(900px) rotateX(0deg)' },
         { transform: 'perspective(900px) rotateX(180deg)' }
