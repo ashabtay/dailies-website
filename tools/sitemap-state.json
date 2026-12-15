@@ -1,15 +1,15 @@
 {
   "/": {
     "lastmod": "2026-12-15",
-    "sig": "3700296a08253e04866210400f0307daae03d025c51ac8b6b71e606ed6d76380"
+    "sig": "945c919e03722349ec5f3b4208434023bfb445b20ab7a993cf5e741d52d09784"
   },
   "/about/": {
     "lastmod": "2026-11-26",
     "sig": "e42d2a7aa5db3187eb1071b78a19ab33a73f7dd37d5e953144054cd3b780b232"
   },
   "/ar/": {
-    "lastmod": "2026-12-14",
-    "sig": "4e5c4878abfd5fe4ac4ff9deda8b062d31f9bf01374374d41e2d496cd5e996ef"
+    "lastmod": "2026-12-15",
+    "sig": "c6e904d97cf296275d4ec3ed9e5855d5c889e5925d6ebfe9511c932f6adff4ae"
   },
   "/ar/about/": {
     "lastmod": "2026-11-28",
@@ -432,8 +432,8 @@
     "sig": "f7d76eecdf14c56d4c214239bf40b2aa162952caf3cd8f589969e9999b93138f"
   },
   "/de/": {
-    "lastmod": "2026-12-14",
-    "sig": "5be13775514ec9a63555b60d7bfc5b60293791ce4527bd23682d5add5fd46dd3"
+    "lastmod": "2026-12-15",
+    "sig": "739ccdc6fe8c482a8a6322549c84e40829137a7fe105b22b861171b8ef76a234"
   },
   "/de/anleitungen/": {
     "lastmod": "2026-12-03",
@@ -716,8 +716,8 @@
     "sig": "ebf6893890c59585cf34d721aa28a00eda21f39de52ea1f2120da8f05acbd6bb"
   },
   "/es-es/": {
-    "lastmod": "2026-12-14",
-    "sig": "6e1fd1deb4337269185f3df1b217e68ae5d9299ce0fa77d73dca70632331dc8b"
+    "lastmod": "2026-12-15",
+    "sig": "2463d5cc2866c31227aef3f43b123d399ac19715054608fb21d7251d1b68c2f7"
   },
   "/es-es/acerca-de/": {
     "lastmod": "2026-12-05",
@@ -1004,8 +1004,8 @@
     "sig": "457248f2518734207a22e07f532a06bde992e2614a21a7b1ed11bc32efa4aa93"
   },
   "/es/": {
-    "lastmod": "2026-12-14",
-    "sig": "75163830df21a9cd9089123943d1b4f53c2ce7bf497359d9587e975fde5a40ea"
+    "lastmod": "2026-12-15",
+    "sig": "13890be8e7a023d770fb30a2b3d1b85d791ca71fa98a96bb1570905951b1d7be"
   },
   "/es/acerca-de/": {
     "lastmod": "2026-11-26",
@@ -1292,8 +1292,8 @@
     "sig": "1476569f0c3536bec9a89c8877bc89312f5863e3c6235b22e951ee36478078fa"
   },
   "/fr/": {
-    "lastmod": "2026-12-14",
-    "sig": "7f7f166eb0a983b83c1c7daf8c4d121721f41e9c1495ff0eff2f69407ce2c472"
+    "lastmod": "2026-12-15",
+    "sig": "b1fd6bf705d541ca4167085d527a3debb4c741fc99de550bff1c87177a48116c"
   },
   "/fr/a-propos/": {
     "lastmod": "2026-11-26",
@@ -1696,8 +1696,8 @@
     "sig": "3f242f0a4bbad72b02b8b964cd11c7e4df5663c92d0622cd27456d69f86d7086"
   },
   "/it/": {
-    "lastmod": "2026-12-14",
-    "sig": "65c89d74a8424069b8599319533d889bc3821e6840ebc0369fdf7e61bb50a60a"
+    "lastmod": "2026-12-15",
+    "sig": "3ecf837bf4f168fd536e371f62037f8ab3de06651203f4dfa5bc5645055f00c9"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-03",
@@ -1980,8 +1980,8 @@
     "sig": "406de25fd9901a85c67e17394179ab2f341bad8d43e866fa50281379be65fdf1"
   },
   "/ja/": {
-    "lastmod": "2026-12-14",
-    "sig": "140281cc38543bb6286dbf144f0ef1830430ec9c49ff4296cd9bb291b5af8da4"
+    "lastmod": "2026-12-15",
+    "sig": "fd16ba6ade8ffcc88d5f973b2a8949626298c9ce0f671d0823666d309df05b52"
   },
   "/ja/about/": {
     "lastmod": "2026-12-03",
@@ -2260,8 +2260,8 @@
     "sig": "47ba9f040c81102825e0114e2f255ed0d236c6a6f89c1523c8394327cf88ab35"
   },
   "/ko/": {
-    "lastmod": "2026-12-14",
-    "sig": "729360ab6747a2ee9721cd1c21f5492e25d213a2c00c37c61227ccee41477c27"
+    "lastmod": "2026-12-15",
+    "sig": "a047014444cbfd5207ea8684459f4a6e9ff23ba9a225100b5d2a41a043e79213"
   },
   "/ko/about/": {
     "lastmod": "2026-11-26",
@@ -2548,8 +2548,8 @@
     "sig": "bb920a642ebbf2dd1e879fc193efe94af728b6cde2f6171aefe4d98f1b057a0d"
   },
   "/nl/": {
-    "lastmod": "2026-12-14",
-    "sig": "632608dde7426134d6357fa1a1a66eb0cc59fcb4be32190fc9620215baf4d582"
+    "lastmod": "2026-12-15",
+    "sig": "978632919be571e69363e419aaad21df1102613d394b0f586b44098da56c39f3"
   },
   "/nl/bemoedigende-woorden/": {
     "lastmod": "2026-11-28",
@@ -2824,8 +2824,8 @@
     "sig": "0cc9a57c42fab22b2d09a9968ff9ec04856ea0bb1a1848adff6a37cd70abd45a"
   },
   "/no/": {
-    "lastmod": "2026-12-14",
-    "sig": "f5f7807cdd124d4179570b8f89c0995661418313a94ac55ad66cdc1f116bd083"
+    "lastmod": "2026-12-15",
+    "sig": "037ef55618ea2435b0eb235978d94e7aee2f2fc42e9b00e4a9e32060c2413187"
   },
   "/no/blog/": {
     "lastmod": "2026-12-14",
@@ -3100,8 +3100,8 @@
     "sig": "7fc98480ef28ce22d80132a854e3f685b50cd021eec8c491bad311a87928781e"
   },
   "/pl/": {
-    "lastmod": "2026-12-14",
-    "sig": "206f8e640db73fe17b36955f220324827c43138edfc74c1fa525ef9a1df418c2"
+    "lastmod": "2026-12-15",
+    "sig": "3e1f564c9cd0fe8d1ee5b205a559c7a11f926bf65e831c8c2601fc8f03621c0b"
   },
   "/pl/blog/": {
     "lastmod": "2026-12-14",
@@ -3388,8 +3388,8 @@
     "sig": "b10329f341ee04b778f43e493edc0f9697d2aa4df2e95923b840070d011ecaa9"
   },
   "/pt/": {
-    "lastmod": "2026-12-14",
-    "sig": "cbc1b9870842e38f5ecc71ea8d241de28664e10d1d1677dc7af7db28297db4b7"
+    "lastmod": "2026-12-15",
+    "sig": "e1f3651d6b47b3b24dfa1f5e858bef61872f26375e0bd28be1637cee66b33144"
   },
   "/pt/ajuda/": {
     "lastmod": "2026-11-28",
@@ -3676,8 +3676,8 @@
     "sig": "1b41dc105013f8ff2fcdbb94e6df70096684eba04704ec1ae8c977272b0bf5d9"
   },
   "/sv/": {
-    "lastmod": "2026-12-14",
-    "sig": "39203c48247272f0da10e2d29a63b23ad39bef7f57c54739403fa89f2d9d18dd"
+    "lastmod": "2026-12-15",
+    "sig": "bb882619ef7f1817dba80f3e5903dc9d7d98914e29a716eb44123acfd8ac669e"
   },
   "/sv/blog/": {
     "lastmod": "2026-12-14",
@@ -3960,8 +3960,8 @@
     "sig": "ad7e62523d54d247c59af27dbb09e7a5bfec128f290d7e0137a5e54acf00ec22"
   },
   "/zh-hant/": {
-    "lastmod": "2026-12-14",
-    "sig": "9a06b312df896444f5cc34dd70a34dd82d3eca6f456b26476b8a0fdfdf5bdbe2"
+    "lastmod": "2026-12-15",
+    "sig": "a23c78b59d32d97a1706e9f4cf20eb9f52470fdc11b93dcef02e82cbc3231bc8"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-11-26",
