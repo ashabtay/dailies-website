@@ -338,6 +338,9 @@ html.owc-open,html.owc-open body{overflow:hidden}
 .owc-dest-title{text-align:center; font-family:var(--owc-display); font-size:20px; letter-spacing:-.01em}
 .owc-grid{display:flex; gap:8px; margin-top:16px}
 .owc-grid > *{flex:1 1 0; min-width:0}
+.owc-grid.is-waiting .owc-db{opacity:.4; pointer-events:none; cursor:default}
+.owc-sealfail{display:block; margin:12px auto 0; text-align:center; text-wrap:balance; color:#F7F2EA}
+.owc-sealfail[hidden]{display:none}
 .owc-db{display:flex; flex-direction:column; align-items:center; gap:8px; padding:14px 4px 12px; margin:0; white-space:nowrap; border-radius:16px; cursor:pointer;
   background:rgba(240,230,210,.05); border:1px solid rgba(240,230,210,.07); color:#F7F2EA; text-decoration:none; font:500 13.5px/1.3 var(--owc-body);
   transition:border-color .2s, background .2s, transform .15s; -webkit-tap-highlight-color:transparent}

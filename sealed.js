@@ -10,8 +10,8 @@
    ---------------------------------------------------------------------------
    The link
    ---------------------------------------------------------------------------
-   Two shapes, both entirely in the fragment, which a browser never sends to
-   a server:
+   Three shapes, all entirely in the fragment, which a browser never sends
+   to a server:
 
      long   https://mydailies.app/sealed/#<base64url(JSON)>, padding stripped:
             the whole envelope in the link.
@@ -20,8 +20,25 @@
             key on the sender's device, is stored by id at STORE
             (server/envelope-links in the app repo). This page fetches it and
             opens it with the key, so the store holds envelopes it cannot
-            read. A dot never appears in base64url, so the two cannot be
-            confused.
+            read. Older app builds only; it still opens.
+     letter https://mydailies.app/sealed/#<id>.<key>: a 10-character id and
+            a 22-character key, the Open When letter as the app (1.19 on)
+            and this site's composer seal it. The letter is encrypted on the
+            sender's device with that key in two boxes: the outside (what
+            is written on the envelope: v, to, from, and n, w, l, m, y when
+            present) and the inside (everything else: t, a, q, o, p, b, c,
+            x, g, tx, s, r, i), both stored at LETTERS (/v3/letters, the same
+            Worker) with the moment it may be opened. The key never leaves
+            the link. The store hands the outside out at any time, and the
+            inside only once its own clock has passed that moment (423 with
+            {outside, unlock, now} before). So a locked letter cannot be read
+            early by decoding the link (it holds none of the letter) or by
+            changing the reader's clock: the countdown runs on the server's
+            time, and the words are not on this page until the inside comes.
+            A letter never carries `u`. Its photo (`i`) is locked with the
+            letter's key.
+     The id's length tells a letter from a short link, and a dot never
+     appears in base64url, so a long link is never mistaken for either.
 
    The JSON's fields:
 
@@ -43,10 +60,10 @@
      b     optional: the sender's background, by the app's id
            (mtn_peak_dawn), when it is one of the bundled photographs
      c     optional: the sender's background when it is a flat color, #rrggbb
-     i     optional, short links only: the id of the sender's own photo (their
-           background), stored next to the envelope and locked with the same
-           key. Fetched and opened here; if it cannot be, the house
-           photograph stands in.
+     i     optional, short and letter links only: the id of the sender's
+           own photo (their background), stored next to the envelope and
+           locked with the same key. Fetched and opened here; if it cannot
+           be, the house photograph stands in.
 
    Open When letters add these, all optional and all decoration:
    a bad one is dropped, never the envelope (the app's EnvelopePayload does
@@ -60,8 +77,9 @@
      tx    the paper's texture: cotton, linen, laid, handmade
      s     stickers: up to 4 of [key, x, y], the center as a percentage of
            the letter's width (x 0-100, y 0-200), or one legacy key
-     u     not to be opened before this moment, in seconds since the epoch
-           (2020 to 2100); a client-side lock for now
+     u     long and short links only: not to be opened before this moment,
+           in seconds since the epoch (2020 to 2100), checked on the reader's
+           clock. A letter link's lock is on the server instead.
 
    A malformed b or c is dropped, not fatal: the envelope still opens on the
    house photograph. The background shows on the letter and the opened card
@@ -230,6 +248,7 @@
       opensIn: 'Opens in {t}',
       readyNow: 'It’s time. Open it.',
       units: { d: ['day', 'days'], h: ['hour', 'hours'], m: ['minute', 'minutes'], s: ['second', 'seconds'] },
+      letterOffline: 'This letter can’t be opened right now. Check your internet connection or try again later.',
       postmark: 'No. {n}',
       picked: '{from} picked this one for you.',
       thread: 'Your {ord} letter with {from}',
@@ -268,6 +287,7 @@
       messages: 'Messages',
       copy: 'Copy',
       copied: 'Copied',
+      sealFailed: 'Couldn’t seal your letter. Check your internet connection or try again later.',
       edit: 'Change something',
       sent: 'Sent',
       nudge: 'Dailies can put a line like this on your Lock Screen every day, some with your name in them.',
@@ -315,6 +335,7 @@
       units: {"d": ["día", "días"], "h": ["hora", "horas"], "m": ["minuto", "minutos"], "s": ["segundo", "segundos"]},
       whenAll: {"push": "Ábrela cuando necesites un empujoncito", "smile": "Ábrela cuando necesites una sonrisa", "courage": "Ábrela cuando necesites valor", "corner": "Ábrela cuando necesites a alguien de tu lado", "hug": "Ábrela cuando necesites un abrazo", "miss": "Ábrela cuando me extrañes", "big": "Ábrela antes de algo grande", "fresh": "Ábrela cuando empieces algo nuevo", "friend": "Ábrela cuando necesites compañía", "hard": "Ábrela cuando tengas un día difícil", "doubt": "Ábrela cuando dudes de ti", "night": "Ábrela cuando no puedas dormir", "win": "Ábrela cuando algo salga bien", "big_day": "Ábrela cuando llegue el gran día", "done": "Ábrela cuando lo hayas logrado"},
       // end Open When letters
+      letterOffline: 'Esta carta no se puede abrir en este momento. Revisa tu conexión a internet o inténtalo más tarde.',
       title: 'Una carta para ti',
       forName: 'Para {to}',
       forYou: 'Para ti',
@@ -388,6 +409,7 @@
     units: {"d": ["día", "días"], "h": ["hora", "horas"], "m": ["minuto", "minutos"], "s": ["segundo", "segundos"]},
     whenAll: {"push": "Ábrela cuando necesites un empujoncito", "smile": "Ábrela cuando necesites una sonrisa", "courage": "Ábrela cuando necesites valor", "corner": "Ábrela cuando necesites a alguien de tu lado", "hug": "Ábrela cuando necesites un abrazo", "miss": "Ábrela cuando me eches de menos", "big": "Ábrela antes de algo grande", "fresh": "Ábrela cuando empieces algo nuevo", "friend": "Ábrela cuando necesites compañía", "hard": "Ábrela cuando tengas un día difícil", "doubt": "Ábrela cuando dudes de ti", "night": "Ábrela cuando no puedas dormir", "win": "Ábrela cuando algo salga bien", "big_day": "Ábrela cuando llegue el gran día", "done": "Ábrela cuando lo hayas logrado"},
     // end Open When letters (Spain)
+    letterOffline: 'Esta carta no se puede abrir en este momento. Comprueba tu conexión a internet o vuelve a intentarlo más tarde.',
     sealAria: 'Mantén pulsado el sello para romperlo',
     picked: '{from} ha elegido esta frase para ti.',
     badTitle: 'Esta carta no ha llegado completa.',
@@ -639,10 +661,26 @@
 
   /* ------------------------------------------------------- short links */
 
-  var STORE = 'https://envelope-links.hi-569.workers.dev/v1/envelopes';
-  var PHOTOS = 'https://envelope-links.hi-569.workers.dev/v1/photos';
+  /* The Worker. On this machine only (localhost), ?keys=http://localhost:8787
+     points the page at a local copy for testing; mydailies.app never reads it. */
+  var WORKER = (function () {
+    var live = 'https://envelope-links.hi-569.workers.dev';
+    try {
+      if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return live;
+      var k = new URLSearchParams(location.search).get('keys');
+      return k && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(k) ? k : live;
+    } catch (e) { return live; }
+  })();
+  var STORE = WORKER + '/v1/envelopes';
+  var PHOTOS = WORKER + '/v1/photos';
+  var LETTERS = WORKER + '/v3/letters';
   var PHOTO_ID = /^[A-Za-z0-9_-]{8}$/;
   var SHORT_RE = /^[A-Za-z0-9_-]{8}\.[A-Za-z0-9_-]{22}$/;
+  // A letter's link: a 10-character id, so it never reads as an envelope's.
+  var LETTER_RE = /^[A-Za-z0-9_-]{10}\.[A-Za-z0-9_-]{22}$/;
+  var BOX_RE = /^[A-Za-z0-9_-]{40,}$/;
+  // A letter's outside: what is written on the envelope.
+  var OUTSIDE = ['v', 'to', 'from', 'n', 'w', 'l', 'm', 'y'];
 
   function b64urlBytes(s) {
     var b64 = s.replace(/-/g, '+').replace(/_/g, '/');
@@ -682,9 +720,8 @@
     }).catch(function () { return null; });
   }
 
-  /* Locks a JSON string with a new key: {box, key}, as the app does. */
-  function sealBox(json) {
-    var key = crypto.getRandomValues(new Uint8Array(16));
+  /* Locks a JSON string with key (16 bytes): the box, base64url. */
+  function lockJson(json, key) {
     var iv = crypto.getRandomValues(new Uint8Array(12));
     return crypto.subtle.importKey('raw', key, 'AES-GCM', false, ['encrypt'])
       .then(function (k) { return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, k, new TextEncoder().encode(json)); })
@@ -692,7 +729,119 @@
         var all = new Uint8Array(12 + ct.byteLength);
         all.set(iv, 0);
         all.set(new Uint8Array(ct), 12);
-        return { box: bytesB64url(all), key: bytesB64url(key) };
+        return bytesB64url(all);
+      });
+  }
+
+  /* Locks a JSON string with a new key: {box, key}, as the app does. */
+  function sealBox(json) {
+    var key = crypto.getRandomValues(new Uint8Array(16));
+    return lockJson(json, key).then(function (box) { return { box: box, key: bytesB64url(key) }; });
+  }
+
+  /* A letter's JSON object to {outside, inside}: what is written on the
+     envelope, and everything else. `u` goes in neither: a letter's
+     lock is the server's. */
+  function splitLetter(obj) {
+    var out = {}, ins = {};
+    Object.keys(obj).forEach(function (k) {
+      if (k === 'u') return;
+      (OUTSIDE.indexOf(k) !== -1 ? out : ins)[k] = obj[k];
+    });
+    return { outside: out, inside: ins };
+  }
+  /* The two halves back to one object: outside keys only from the outside,
+     the rest only from the inside. */
+  function mergeLetter(out, ins) {
+    var o = {};
+    OUTSIDE.forEach(function (k) { if (out && Object.prototype.hasOwnProperty.call(out, k)) o[k] = out[k]; });
+    Object.keys(ins || {}).forEach(function (k) { if (OUTSIDE.indexOf(k) === -1 && k !== 'u') o[k] = ins[k]; });
+    return o;
+  }
+  /* What can be shown of a letter before its inside comes: the
+     envelope's outside, validated, with no line and no words. */
+  function outsideEnv(out) {
+    if (!out || typeof out !== 'object' || Array.isArray(out)) return { error: 'field' };
+    var env = validate(mergeLetter(out, { t: '.' }));
+    if (env.error) return env;
+    env.t = '';
+    return env;
+  }
+
+  /* A letter's two boxes from the store: {outside, inside}, or {outside,
+     locked: {unlock, now}} while it holds the inside back. Rejects with
+     missing (no such id) or fetch (no answer, or not one it would give). */
+  function fetchLetter(id) {
+    return withTimeout(fetch(LETTERS + '/' + id, { cache: 'no-store' }), 10000).then(function (r) {
+      if (r.status === 404) throw 'missing';
+      if (r.status !== 200 && r.status !== 423) throw 'fetch';
+      return r.json().then(function (j) {
+        if (!j || typeof j.outside !== 'string' || !BOX_RE.test(j.outside)) throw 'fetch';
+        if (r.status === 423) {
+          if (!Number.isInteger(j.unlock) || !Number.isInteger(j.now)) throw 'fetch';
+          return { outside: j.outside, locked: { unlock: j.unlock, now: j.now } };
+        }
+        if (typeof j.inside !== 'string' || !BOX_RE.test(j.inside)) throw 'fetch';
+        return { outside: j.outside, inside: j.inside };
+      });
+    }).catch(function (e) { throw typeof e === 'string' ? e : 'fetch'; });
+  }
+
+  /* A letter's link (#<id>.<key>) to {raw, env, photo}, as fetchShort.
+     Rejects with {reason, outside, lock}: reason locked (lock is the
+     server's {unlock, now}, outside the envelope's outside, shown sealed),
+     fetch, missing, decode, decrypt or a validate() reason. */
+  function fetchLetterLink(fragment) {
+    var dot = fragment.indexOf('.');
+    var id = fragment.slice(0, dot), key = fragment.slice(dot + 1);
+    if (!window.crypto || !crypto.subtle) return Promise.reject({ reason: 'decrypt' });
+    function parse(json) {
+      var obj;
+      try { obj = JSON.parse(json); } catch (e) { throw { reason: 'decode' }; }
+      if (!obj || typeof obj !== 'object' || Array.isArray(obj)) throw { reason: 'decode' };
+      return obj;
+    }
+    return fetchLetter(id).then(function (got) {
+      return openBox(got.outside, key).then(parse, function () { throw { reason: 'decrypt' }; }).then(function (outside) {
+        var out = outsideEnv(outside);
+        if (out.error) throw { reason: out.error };
+        if (got.locked) throw { reason: 'locked', lock: got.locked, outside: out };
+        return openBox(got.inside, key).then(parse, function () { throw { reason: 'decrypt' }; }).then(function (inside) {
+          var merged = mergeLetter(outside, inside);
+          var env = validate(merged);
+          if (env.error) throw { reason: env.error };
+          var done = { raw: b64urlEncode(JSON.stringify(merged)), env: env, photo: null };
+          if (!env.i) return done;
+          return fetchPhoto(env.i, key).then(function (url) { done.photo = url; return done; });
+        });
+      });
+    }, function (reason) { throw { reason: reason }; });
+  }
+
+  /* Seals an Open When letter (letterJson's object, `u` and all) to its
+     link: a new key locks the outside and the inside, both go to the store
+     with the unlock (seconds since the epoch, 0 for at once), and the key
+     goes only into the link. Rejects when it cannot be stored. There is no
+     long link to fall back on: a lock in a long link could be read past or
+     edited away. */
+  function sealLetter(obj, origin) {
+    var parts = splitLetter(obj);
+    var unlock = typeof obj.u === 'number' && obj.u > 0 ? Math.floor(obj.u) : 0;
+    var key = crypto.getRandomValues(new Uint8Array(16));
+    return Promise.all([lockJson(JSON.stringify(parts.outside), key), lockJson(JSON.stringify(parts.inside), key)])
+      .then(function (boxes) {
+        return withTimeout(fetch(LETTERS, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ outside: boxes[0], inside: boxes[1], unlock: unlock })
+        }), 8000);
+      }).then(function (r) {
+        if (r.status !== 201) throw new Error('http_' + r.status);
+        return r.json();
+      }).then(function (j) {
+        var frag = (j && j.id) + '.' + bytesB64url(key);
+        if (!LETTER_RE.test(frag)) throw new Error('bad_reply');
+        return origin + '/sealed/#' + frag;
       });
   }
 
@@ -724,24 +873,6 @@
       var done = { raw: b64urlEncode(json), env: env, photo: null };
       if (!env.i) return done;
       return fetchPhoto(env.i, key).then(function (url) { done.photo = url; return done; });
-    });
-  }
-
-  /* Stores a JSON envelope and gives its short link, or rejects. */
-  function shorten(json, origin) {
-    return sealBox(json).then(function (s) {
-      return withTimeout(fetch(STORE, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ box: s.box })
-      }), 6000).then(function (r) {
-        if (r.status !== 201) throw new Error('http_' + r.status);
-        return r.json();
-      }).then(function (j) {
-        var frag = j.id + '.' + s.key;
-        if (!SHORT_RE.test(frag)) throw new Error('bad_reply');
-        return origin + '/sealed/#' + frag;
-      });
     });
   }
 
@@ -948,7 +1079,7 @@
     letterJson: letterJson,
     FAN_MOMENTS: FAN_MOMENTS,
     STICKER_SHEET: STICKER_SHEET,
-    shorten: shorten,
+    sealLetter: sealLetter,
     validName: validName,
     cleanNote: cleanNote,
     PAPERS: PAPERS,
@@ -976,7 +1107,15 @@
     openBox: openBox,
     openBytes: openBytes,
     sealBox: sealBox,
+    lockJson: lockJson,
+    splitLetter: splitLetter,
+    mergeLetter: mergeLetter,
+    outsideEnv: outsideEnv,
+    fetchLetter: fetchLetter,
+    fetchLetterLink: fetchLetterLink,
     SHORT_RE: SHORT_RE,
+    LETTER_RE: LETTER_RE,
+    OUTSIDE: OUTSIDE,
     BACKGROUNDS: BACKGROUNDS,
     LINES: LINES,
     STRINGS: STRINGS
@@ -987,19 +1126,38 @@
   var root = document.getElementById('envelope-page');
   if (!root) return; // loaded by the test page: pure functions only
 
-  // A short link is fetched and opened first; a long one decodes at once.
+  // A letter or a short link is fetched and opened first; a long link
+  // decodes at once.
   var HASH = location.hash.replace(/^#/, '');
-  if (SHORT_RE.test(HASH)) {
-    fetchShort(HASH).then(function (r) { boot(HASH, r.raw, r.env, true, r.photo); },
-      function (reason) { boot(HASH, '', { error: typeof reason === 'string' ? reason : 'fetch' }, true, null); });
+  if (LETTER_RE.test(HASH)) {
+    var letterId = HASH.split('.')[0];
+    fetchLetterLink(HASH).then(function (r) { boot(HASH, r.raw, r.env, true, r.photo, { id: letterId }); },
+      function (e) {
+        e = e || {};
+        // Locked: the envelope shows sealed from its outside, with no line
+        // and no words in it (the server has not sent them).
+        if (e.reason === 'locked' && e.outside) {
+          boot(HASH, '', e.outside, true, null, { id: letterId, lock: e.lock });
+        } else if (e.reason === 'fetch') {
+          // No answer: a sealed envelope with nothing written on it yet.
+          boot(HASH, '', { v: 1, to: '', from: '', t: '', a: null, q: null, o: false }, true, null,
+            { id: letterId, offline: true, blank: true });
+        } else boot(HASH, '', { error: e.reason || 'fetch' }, true, null, { id: letterId });
+      });
+  } else if (SHORT_RE.test(HASH)) {
+    fetchShort(HASH).then(function (r) { boot(HASH, r.raw, r.env, true, r.photo, null); },
+      function (reason) { boot(HASH, '', { error: typeof reason === 'string' ? reason : 'fetch' }, true, null, null); });
   } else {
-    boot(HASH, HASH, decode(HASH), false, null);
+    boot(HASH, HASH, decode(HASH), false, null, null);
   }
 
   /* The page itself, once the envelope is known. RAW is the envelope as a
-     long payload (for the app's dailies:// link). Not re-indented, to keep
+     long payload (for the app's dailies:// link). KEYED is null for a long
+     or short link, and for an Open When letter {id}, with lock (the
+     server's {unlock, now}) while it holds the inside back, or offline (no
+     answer; blank when not even the outside came). Not re-indented, to keep
      its history readable. */
-  function boot(HASH, RAW, ENV, SHORT, PHOTO) {
+  function boot(HASH, RAW, ENV, SHORT, PHOTO, KEYED) {
 
   var params = new URLSearchParams(location.search);
   var AUTO = params.get('auto'); // debug: 1 opens, compose opens the composer
@@ -1010,7 +1168,8 @@
   var shownAt = Date.now();
 
   document.documentElement.lang = LANG === 'es-es' ? 'es-ES' : LANG;
-  var LETTER = isLetter(ENV);
+  // Only the letter composers make letter links.
+  var LETTER = !!KEYED || isLetter(ENV);
   document.title = LETTER && S.titleWhen ? S.titleWhen : S.title;
 
   function $(sel, ctx) { return (ctx || document).querySelector(sel); }
@@ -1052,6 +1211,7 @@
       thread_n: ENV.n || null,
       open_when: ENV.w || null,
       short: SHORT,
+      keyed: !!KEYED,
       // The sender's own photo: shown, or named but not fetched or opened.
       photo: ENV.i ? (PHOTO ? 'shown' : 'failed') : null,
       // The wax: the sender's initial, or the quote mark.
@@ -1060,7 +1220,7 @@
   }
 
   function cta(action, extra) {
-    var p = { action: action, platform_guess: PLATFORM, short: SHORT };
+    var p = { action: action, platform_guess: PLATFORM, short: SHORT, keyed: !!KEYED };
     if (extra) for (var k in extra) p[k] = extra[k];
     track('cta', p);
   }
@@ -1103,7 +1263,7 @@
   if (ENV.error) {
     $('#invalid').hidden = false;
     root.setAttribute('data-state', 'invalid');
-    track('invalid', { reason: ENV.error, short: SHORT });
+    track('invalid', { reason: ENV.error, short: SHORT, keyed: !!KEYED });
     setTimeout(releaseConsent, 1400);
     return;
   }
@@ -1313,10 +1473,13 @@
 
   var LOOK = PHOTO ? { src: PHOTO, color: null } : lookFor(ENV);
 
-  fill($('#sealedA11y'), S.sealedA11y, { to: ENV.y ? S.youWord : ENV.to, from: ENV.from });
+  var BLANK = !!(KEYED && KEYED.blank);
+  if (BLANK) text($('#sealedA11y'), said('letterOffline'));
+  else fill($('#sealedA11y'), S.sealedA11y, { to: ENV.y ? S.youWord : ENV.to, from: ENV.from });
   $('#seal').setAttribute('aria-label', S.sealAria);
 
-  paintName($('.env-for', env), ENV.to, ENV.y);
+  if (BLANK) text($('.env-for', env), '');
+  else paintName($('.env-for', env), ENV.to, ENV.y);
   paintFrom($('.env-from', env), ENV.from);
   // The sender's own line, or, on an older link, its "open when".
   // An Open When letter's moment comes first, then the sender's
@@ -1364,7 +1527,11 @@
   /* ------------------------------------------------------------ the lock */
   /* An Open When letter can be locked until a moment: until then
      the wax holds and the envelope says when it opens, in the reader's own
-     time, with the time left counting down. Client-side only for now. */
+     time, with the time left counting down. A letter link's lock is the
+     server's: the moment and the clock are the ones it answered with, and
+     the letter is not on this page until it hands the inside over, so moving
+     this device's clock changes nothing. A long or short link's `u` is
+     only checked here. */
 
   function said(key) { return S[key] || STRINGS.en[key]; }
   var lockLocale = (function () {
@@ -1373,9 +1540,54 @@
     return nav.toLowerCase().indexOf(want) === 0 ? nav : (want === 'en' ? 'en-US' : 'es');
   })();
   var lockTimer = 0;
-  function isLocked() { return !!ENV.u && Date.now() < ENV.u * 1000; }
+  // Waiting for the server: locked (it said when), or offline (no answer).
+  var waiting = !!(KEYED && (KEYED.lock || KEYED.offline));
+  var offline = !!(KEYED && KEYED.offline);
+  // The server's clock less this device's, as of its last answer.
+  var clockOffset = 0;
+  function serverSaid(lock) {
+    ENV.u = lock.unlock;
+    clockOffset = lock.now * 1000 - Date.now();
+  }
+  if (KEYED && KEYED.lock) serverSaid(KEYED.lock);
+  function nowMs() { return Date.now() + clockOffset; }
+  function isLocked() { return waiting || (!!ENV.u && nowMs() < ENV.u * 1000); }
+
+  /* Asks the server for the letter again. Once it hands the inside over,
+     the page starts over with the letter (a reload: the letter was never
+     here to show), and the same when only now the outside came; still
+     locked, the moment and the clock are its new answer. */
+  var asking = false;
+  function askForKey() {
+    if (!KEYED || asking) return;
+    asking = true;
+    fetchLetter(KEYED.id).then(function (k) {
+      asking = false;
+      if (k.inside || KEYED.blank) { clearInterval(lockTimer); location.reload(); return; }
+      serverSaid(k.locked);
+      if (offline) { offline = false; paintLock(); }
+    }, function (reason) {
+      asking = false;
+      if (reason === 'missing') { clearInterval(lockTimer); location.reload(); return; }
+      if (!offline) { offline = true; paintOffline(); }
+    });
+  }
+
+  /* No answer from the server: the envelope stays sealed and says so; a
+     tap on the wax asks again. */
+  function paintOffline() {
+    clearInterval(lockTimer);
+    var box = $('#lock');
+    text($('#lockText'), said('letterOffline'));
+    text($('#lockCount'), '');
+    $('#seal').setAttribute('aria-label', said('letterOffline'));
+    box.hidden = false;
+    $('#openBtn').hidden = true;
+    env.classList.add('is-locked');
+  }
 
   function paintLock() {
+    clearInterval(lockTimer);
     var box = $('#lock');
     var vars = { moment: lockMoment(ENV.u, lockLocale), zone: lockZone(ENV.u, lockLocale) };
     // The day and the zone each kept whole when the line wraps.
@@ -1398,8 +1610,12 @@
     lockTimer = setInterval(tickLock, 1000);
   }
   function tickLock() {
-    var left = ENV.u * 1000 - Date.now();
-    if (left <= 0) { unlock(); return; }
+    var left = ENV.u * 1000 - nowMs();
+    if (left <= 0) {
+      if (waiting) { text($('#lockCount'), said('readyNow')); askForKey(); return; }
+      unlock();
+      return;
+    }
     text($('#lockCount'), said('opensIn').replace('{t}', countdown(left, said('units'))));
   }
   /* The moment has come: the lock goes and the envelope opens as any
@@ -1629,7 +1845,11 @@
 
   function openEnvelope(how) {
     if (isOpen) return;
-    if (isLocked()) { nudgeLock(); return; }
+    if (isLocked()) {
+      nudgeLock();
+      if (waiting && (offline || ENV.u * 1000 <= nowMs())) askForKey();
+      return;
+    }
     isOpen = true;
     var ms = Date.now() - shownAt;
     var p = baseProps();
@@ -1755,7 +1975,8 @@
   env.addEventListener('click', function () { openEnvelope('tap'); });
   $('#openBtn').addEventListener('click', function () { openEnvelope('button'); });
   holdable($('#seal'), function () { openEnvelope('hold'); }, function () { openEnvelope('tap'); }, { locked: isLocked });
-  if (isLocked()) paintLock();
+  if (offline) paintOffline();
+  else if (isLocked()) paintLock();
 
   /* ------------------------------------------------------ send one back */
 
