@@ -14,7 +14,7 @@
 
    An opened envelope's "Send one back" arrives here as #to=<name>&from=<name>
    (the names swapped round), fills them in, and clears them from the address.
-   "Send it in an envelope" under a quote on a blog post arrives as
+   "Send an Open When letter" under a quote on a blog post arrives as
    #q=b-<id> (see play.js) and opens the composer on that quote.
    ========================================================================= */
 (function () {
