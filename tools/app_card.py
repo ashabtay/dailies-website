@@ -125,7 +125,6 @@ PAGES = {
         ("ja/guides/iphone-focus-notifications", "apps", "notification"),
         ("ja/guides/iphone-standby", "on", "lock"),
         ("ja/guides/motivational-quotes-at-random-times", "why", "notification"),
-        ("ja/guides/funny-daily-quotes-iphone", "like", "notification"),
         ("ja/guides/new-iphone-setup", "steps", "lock"),
         ("ja/guides/quotes-on-your-iphone-lock-screen", "ways", "lock"),
         ("ja/guides/affirmations-on-iphone-lock-screen", "ways", "lock"),
