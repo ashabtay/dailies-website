@@ -948,10 +948,20 @@
         },
         getApp: { href: ANDROID ? playUrl('web-envelope') : storeUrl('web-envelope') },
         track: function (action, p) {
+          p = p || {};
+          if (action === 'composer_opened') ev('envelope_composer_opened', { mode: mode });
+          // A step done: line, letter or moment (with the moment picked).
+          if (action === 'next') ev('envelope_step', { step: p.step, mode: mode, open_when: p.open_when || null });
           // Both names are in before anything seals.
-          if (action === 'web_sealed') ev('envelope_sealed', { mode: mode, has_to: true, has_from: true });
+          if (action === 'web_sealed') {
+            ev('envelope_sealed', { mode: mode, has_to: true, has_from: true, open_when: p.open_when || null, locked: !!p.locked });
+          }
           if (action === 'web_sent') {
             ev('envelope_shared', { method: p.destination === 'messages' ? 'message' : p.destination, mode: mode });
+          }
+          if (action === 'composer_closed') {
+            var at = /^step_(\d)$/.exec(p.step || '');
+            ev('envelope_composer_closed', { step: at ? (['line', 'letter', 'moment', 'seal'][+at[1]] || 'seal') : p.step, mode: mode });
           }
         },
         onClose: o.onClose

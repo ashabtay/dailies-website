@@ -269,10 +269,18 @@
                          `from` is occasion (a chip), own (Write your own),
                          list (Send this one) or blog (Send it in an envelope
                          under a quote on a blog post or author page)
+       envelope_composer_opened  the site's Open When composer opened; `mode`
+                         as envelope_sealed, or back (a reply from /e/)
+       envelope_step     a composer step done; `step` line, letter or moment,
+                         `open_when` the moment picked (own: their own words)
        envelope_sealed   somebody sealed a line; `mode` is page (a line
                          from the encouragement page), blog (a quote from a
-                         blog post or author page) or own (their own words)
+                         blog post or author page) or own (their own words);
+                         from the composer also `open_when`, and `locked`
+                         when it was given a time it opens
        envelope_shared   ...and sent it; `method` is share, message, whatsapp or email
+       envelope_composer_closed  the composer closed; `step` line, letter,
+                         moment or seal (left there), sealed or sent
        envelope_viewed   /e/ showed a sealed envelope
        envelope_opened   ...and it was opened; `ms_to_open` is how long they looked first
        envelope_cta      a button on an opened envelope: `action` is send_back,
@@ -302,10 +310,11 @@
   var PLAY_EVENTS = {
     envelope_picked: 1, envelope_sealed: 1, envelope_shared: 1, envelope_viewed: 1,
     envelope_opened: 1, envelope_cta: 1, envelope_invalid: 1,
+    envelope_composer_opened: 1, envelope_step: 1, envelope_composer_closed: 1,
     wallpaper_changed: 1, wallpaper_picked: 1, wallpaper_saved: 1
   };
   var PLAY_KEYS = ['mode', 'method', 'action', 'reason', 'from', 'change', 'mood', 'ms_to_open',
-    'has_to', 'has_from'];
+    'has_to', 'has_from', 'step', 'open_when', 'locked'];
   var SAFE_STRING = /^[a-z0-9_-]{1,40}$/i;
   var held = [];
 
@@ -329,7 +338,12 @@
      words-of-encouragement page's own funnel on /e/: the two envelopes start
      in different places and are read as two numbers.
 
-       app_envelope_viewed   the sealed envelope was shown
+       app_envelope_viewed   the sealed envelope was shown; `locked` when it
+                             could not be opened yet, with `hours_left`,
+                             and `offline` when the letter store did not answer
+       app_envelope_locked   a first try at a locked letter, once a page view;
+                             `hours_left` (0: the time has come and the store
+                             is being asked), `offline`
        app_envelope_opened   ...and opened; `ms_to_open` is how long they looked first
        app_envelope_cta      something done with it; `action` is one of
                                send_back        Send one back tapped
@@ -342,13 +356,17 @@
                                                 to /get/)
                                composer_opened  the page's composer, `mode`
                                                 back (a reply) or new
+                               next             a composer step done; `step`
+                                                line, letter or moment,
+                                                `open_when` the moment
                                change_line      the next house line
                                write_own        own words on the letter
                                use_line         back to the house lines
                                hold_released    the wax let go early;
                                                 `progress` 0 to 1
                                web_sealed       sealed; `mode` own or line,
-                                                `how` hold or key
+                                                `how` hold or key, `open_when`,
+                                                `locked` (given a time it opens)
                                edit             Change something, after sealing
                                web_sent         sent; `destination` share,
                                                 whatsapp, messages or copy,
@@ -381,10 +399,11 @@
     viewed: 'app_envelope_viewed',
     opened: 'app_envelope_opened',
     cta: 'app_envelope_cta',
+    locked: 'app_envelope_locked',
     invalid: 'app_envelope_invalid'
   };
   var APP_ENVELOPE_KEYS = ['own', 'has_author', 'text_length', 'quote_id', 'thread_n', 'open_when',
-    'ms_to_open', 'action', 'platform_guess', 'destination', 'store', 'reason', 'mode', 'how', 'step', 'progress', 'short', 'sent_short', 'photo', 'seal', 'keyed'];
+    'ms_to_open', 'action', 'platform_guess', 'destination', 'store', 'reason', 'mode', 'how', 'step', 'progress', 'short', 'sent_short', 'photo', 'seal', 'keyed', 'locked', 'hours_left', 'offline'];
 
   function envelope(kind, props) {
     var event = APP_ENVELOPE_EVENTS[kind];
