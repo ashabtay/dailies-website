@@ -654,9 +654,16 @@
      never again. */
 
   var FAN = null;
+  // Their own moment is the third envelope, as in the app, so the tour shows
+  // it; the blank one is last.
+  var OWN_AT = 2;
   function fanOptions() {
-    return E.FAN_MOMENTS.map(function (k) { return { moment: k }; }).concat([{ none: true }, { own: true }]);
+    var o = E.FAN_MOMENTS.map(function (k) { return { moment: k }; }).concat([{ none: true }]);
+    o.splice(OWN_AT, 0, { own: true });
+    return o;
   }
+  // Where a moment of ours sits in the fan, past their own envelope.
+  function fanIndexOf(i) { return i >= OWN_AT ? i + 1 : i; }
   function whenLine(key) { return (S.when && S.when[key]) || EN.when[key]; }
   function fanLabel(o) {
     if (o.own) {
@@ -1557,8 +1564,8 @@
       line: null,
       look: { src: look.src || E.HOUSE, b: look.src && O.b ? O.b : null },
       hue: null, texture: null, stickers: [], fresh: -1, tray: null, step: 1,
-      // Their own moment: the last envelope, the one they write on.
-      fan: O.own ? E.FAN_MOMENTS.length + 1 : start === -1 ? 0 : start, lockAt: null, sealed: false, built: null, sent: false, closed: false
+      // Their own moment: the envelope they write on.
+      fan: O.own ? OWN_AT : start === -1 ? 0 : fanIndexOf(start), lockAt: null, sealed: false, built: null, sent: false, closed: false
     };
 
     // Words.
