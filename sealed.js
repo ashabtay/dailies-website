@@ -1522,7 +1522,18 @@
   }
   fill($('#sendBackLabel'), S.sendBack, { from: ENV.from });
 
-  track('viewed', baseProps());
+  (function () {
+    var p = baseProps();
+    // Still locked when shown: the server said so, or a long link's `u`
+    // is ahead. How long it still has to wait, in whole hours.
+    var until = KEYED && KEYED.lock ? (KEYED.lock.unlock - KEYED.lock.now) * 1000
+      : ENV.u ? ENV.u * 1000 - Date.now() : 0;
+    p.locked = until > 0;
+    if (until > 0) p.hours_left = Math.ceil(until / 3600000);
+    // The letter store did not answer, so nobody knows yet.
+    if (KEYED && KEYED.offline) p.offline = true;
+    track('viewed', p);
+  })();
 
   /* ------------------------------------------------------------ the lock */
   /* An Open When letter can be locked until a moment: until then
@@ -1634,6 +1645,7 @@
   }
   /* A try at the wax while it is locked: it holds, with a little shake,
      and the day it opens shows itself. */
+  var lockTried = false;
   function nudgeLock() {
     anim($('.seal-body', $('#seal')), [
       { transform: 'rotate(0)' }, { transform: 'rotate(-7deg)' }, { transform: 'rotate(6deg)' },
@@ -1847,6 +1859,15 @@
     if (isOpen) return;
     if (isLocked()) {
       nudgeLock();
+      if (!lockTried) {
+        // The first try at a locked letter, once a page view.
+        lockTried = true;
+        var lp = baseProps();
+        var left = ENV.u ? ENV.u * 1000 - nowMs() : 0;
+        lp.hours_left = left > 0 ? Math.ceil(left / 3600000) : 0;
+        lp.offline = offline;
+        track('locked', lp);
+      }
       if (waiting && (offline || ENV.u * 1000 <= nowMs())) askForKey();
       return;
     }
@@ -2058,7 +2079,7 @@
      than the one that just arrived; a reply keeps the thread's count while
      it goes back to the sender. */
 
-  var CTA_ACTIONS = ['composer_opened', 'hold_released', 'web_sealed', 'edit', 'web_sent', 'composer_closed'];
+  var CTA_ACTIONS = ['composer_opened', 'next', 'hold_released', 'web_sealed', 'edit', 'web_sent', 'composer_closed'];
 
   function openComposer(mode) {
     if (!window.OpenWhenComposer) return;

@@ -1271,7 +1271,7 @@
     root.setAttribute('data-sealed', '');
     paintHead();
     track('web_sealed', { how: how === 'hold' ? 'hold' : 'key', open_when: built.obj.w || (built.obj.m ? 'own' : null),
-      thread_n: built.obj.n || 1 });
+      thread_n: built.obj.n || 1, locked: !!C.lockAt });
 
     // The send buttons wait for the stored letter's link.
     storeIt(built);
