@@ -5,7 +5,7 @@
 Key facts:
 
 - What it does: quotes arrive as notifications at varied times inside the hours you set, and a widget on the Lock Screen and Home Screen always shows a fresh one. There is also a feed to swipe through when you want more.
-- Topics: you follow the topics you care about (calm, confidence, humor, work, health, faith, creativity and more) and Dailies picks from those. Change them, how often quotes arrive and the hours you can be reached at any time.
+- Topics: you follow the topics you care about (calm, confidence, work, health, faith, creativity and more) and Dailies picks from those. Change them, how often quotes arrive and the hours you can be reached at any time.
 - Your own quotes: heart quotes to keep them under Liked quotes, and write your own lines under My quotes. Both are backed up to your iCloud account.
 - Styling: backgrounds, typefaces and effects behind each quote, including quiet moving effects on the widget, and your own photos and colors with Premium.
 - Price: free to download, with a free set of topics, backgrounds and typefaces. Dailies Premium is an optional subscription that opens every topic, background, typeface and effect.
@@ -47,7 +47,6 @@ Dated, sourced side-by-side comparisons of Dailies and other quote and affirmati
 - [How to put quotes on your iPhone Lock Screen](https://mydailies.app/guides/quotes-on-your-iphone-lock-screen/)
 - [How to get motivational quotes at random times of day](https://mydailies.app/guides/motivational-quotes-at-random-times/)
 - [How to make an aesthetic quote widget for your Home Screen](https://mydailies.app/guides/aesthetic-quote-widget-iphone/)
-- [How to get a funny quote every day](https://mydailies.app/guides/funny-daily-quotes-iphone/)
 - [How to put affirmations on your iPhone Lock Screen](https://mydailies.app/guides/affirmations-on-iphone-lock-screen/)
 - [How to put a Bible verse on your iPhone Lock Screen](https://mydailies.app/guides/bible-verse-on-iphone-lock-screen/)
 - [How to add a widget to your Home Screen](https://mydailies.app/guides/add-a-widget-to-your-home-screen/)

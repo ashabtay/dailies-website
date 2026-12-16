@@ -11,6 +11,21 @@
   try { t = t || m[decodeURI(p)]; } catch (e) {}
   if (t) l.replace(t + l.search + l.hash);
 })({
+  "/guides/funny-daily-quotes-iphone/": "/guides/quotes-on-your-iphone-lock-screen/",
+  "/es/guias/frases-graciosas-cada-dia-iphone/": "/es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/",
+  "/pt/guias/frases-engracadas-todo-dia-iphone/": "/pt/guias/frases-na-tela-bloqueada-do-iphone/",
+  "/fr/guides/citations-droles-chaque-jour-iphone/": "/fr/guides/citations-sur-l-ecran-verrouille-de-l-iphone/",
+  "/de/anleitungen/lustige-sprueche-jeden-tag-iphone/": "/de/anleitungen/zitate-auf-dem-iphone-sperrbildschirm/",
+  "/ja/guides/funny-daily-quotes-iphone/": "/ja/guides/quotes-on-your-iphone-lock-screen/",
+  "/it/guide/frasi-divertenti-ogni-giorno-iphone/": "/it/guide/frasi-sulla-schermata-di-blocco-dell-iphone/",
+  "/ko/guides/funny-daily-quotes-iphone/": "/ko/guides/quotes-on-your-iphone-lock-screen/",
+  "/zh-hant/guides/funny-daily-quotes-iphone/": "/zh-hant/guides/quotes-on-your-iphone-lock-screen/",
+  "/nl/handleidingen/grappige-quotes-elke-dag-iphone/": "/nl/handleidingen/quotes-op-je-iphone-vergrendelscherm/",
+  "/sv/guider/roliga-citat-varje-dag-iphone/": "/sv/guider/citat-pa-iphone-laskarmen/",
+  "/ar/guides/funny-daily-quotes-iphone/": "/ar/guides/quotes-on-your-iphone-lock-screen/",
+  "/es-es/guias/frases-graciosas-cada-dia-iphone/": "/es-es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/",
+  "/no/guider/morsomme-sitater-hver-dag-iphone/": "/no/guider/sitater-pa-iphone-laseskjermen/",
+  "/pl/poradniki/zabawne-cytaty-na-kazdy-dzien-iphone/": "/pl/poradniki/cytaty-na-ekranie-blokady-iphone/",
   "/open-when-letters/": "/blog/how-to-write-open-when-letters/",
   "/blog/how-to-stop-procrastinating/": "/blog/discipline-and-consistency-quotes/",
   "/es/blog/como-dejar-de-procrastinar/": "/es/blog/frases-de-disciplina-y-constancia/",
