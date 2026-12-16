@@ -197,13 +197,13 @@
 
   var STRINGS = {
     en: {
-      title: 'An envelope for you',
+      title: 'A letter for you',
       titleWhen: 'An Open When letter for you',
       forName: 'For {to}',
       forYou: 'For you',
       youWord: 'you',
       from: 'From {from}',
-      sealedA11y: 'An envelope for {to}, sealed by {from}',
+      sealedA11y: 'A letter for {to}, sealed by {from}',
       openIt: 'Open it',
       sealAria: 'Press and hold the seal to break it',
       when: {
@@ -232,17 +232,17 @@
       units: { d: ['day', 'days'], h: ['hour', 'hours'], m: ['minute', 'minutes'], s: ['second', 'seconds'] },
       postmark: 'No. {n}',
       picked: '{from} picked this one for you.',
-      thread: 'Your {ord} envelope with {from}',
-      threadNo: 'Envelope No. {n} with {from}',
+      thread: 'Your {ord} letter with {from}',
+      threadNo: 'Letter No. {n} with {from}',
       ordinals: ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'],
       sendBack: 'Send one back',
       getApp: 'Get Dailies',
-      getNote: 'Once Dailies is installed, come back to this envelope and tap Send one back.',
+      getNote: 'Once Dailies is installed, come back to this letter and tap Send one back.',
       privacy: 'Privacy',
       cookies: 'Cookie settings',
-      badTitle: 'This envelope didn’t survive the trip.',
+      badTitle: 'This letter didn’t make it.',
       badBody: 'Ask whoever sent it to send it again, or get the app and seal one yourself.',
-      noscript: 'This envelope needs JavaScript to open.',
+      noscript: 'This letter needs JavaScript to open.',
       // composer
       backTitle: 'Send one back',
       close: 'Close',
@@ -315,13 +315,13 @@
       units: {"d": ["día", "días"], "h": ["hora", "horas"], "m": ["minuto", "minutos"], "s": ["segundo", "segundos"]},
       whenAll: {"push": "Ábrela cuando necesites un empujoncito", "smile": "Ábrela cuando necesites una sonrisa", "courage": "Ábrela cuando necesites valor", "corner": "Ábrela cuando necesites a alguien de tu lado", "hug": "Ábrela cuando necesites un abrazo", "miss": "Ábrela cuando me extrañes", "big": "Ábrela antes de algo grande", "fresh": "Ábrela cuando empieces algo nuevo", "friend": "Ábrela cuando necesites compañía", "hard": "Ábrela cuando tengas un día difícil", "doubt": "Ábrela cuando dudes de ti", "night": "Ábrela cuando no puedas dormir", "win": "Ábrela cuando algo salga bien", "big_day": "Ábrela cuando llegue el gran día", "done": "Ábrela cuando lo hayas logrado"},
       // end Open When letters
-      title: 'Un sobre para ti',
+      title: 'Una carta para ti',
       forName: 'Para {to}',
       forYou: 'Para ti',
       youWord: 'ti',
       from: 'De {from}',
-      sealedA11y: 'Un sobre para {to}, sellado por {from}',
-      openIt: 'Ábrelo',
+      sealedA11y: 'Una carta para {to}, sellada por {from}',
+      openIt: 'Ábrela',
       sealAria: 'Mantén presionado el sello para romperlo',
       when: {
         hard: 'Ábrelo en un día difícil',
@@ -332,18 +332,18 @@
       },
       postmark: 'N.º {n}',
       picked: '{from} eligió esta frase para ti.',
-      thread: 'Tu {ord} sobre con {from}',
-      threadNo: 'Sobre n.º {n} con {from}',
-      ordinals: ['primer', 'segundo', 'tercer', 'cuarto', 'quinto', 'sexto', 'séptimo', 'octavo', 'noveno', 'décimo'],
-      sendBack: 'Mándale uno',
+      thread: 'Tu {ord} carta con {from}',
+      threadNo: 'Carta n.º {n} con {from}',
+      ordinals: ['primera', 'segunda', 'tercera', 'cuarta', 'quinta', 'sexta', 'séptima', 'octava', 'novena', 'décima'],
+      sendBack: 'Mándale una',
       getApp: 'Descarga Dailies',
-      getNote: 'Cuando tengas Dailies, vuelve a este sobre y toca Mándale uno.',
+      getNote: 'Cuando tengas Dailies, vuelve a esta carta y toca Mándale una.',
       privacy: 'Privacidad',
       cookies: 'Cookies',
-      badTitle: 'Este sobre no sobrevivió el viaje.',
-      badBody: 'Pídele a quien te lo mandó que lo envíe de nuevo, o descarga la app y sella uno tú.',
-      noscript: 'Este sobre necesita JavaScript para abrirse.',
-      backTitle: 'Mándale uno',
+      badTitle: 'Esta carta no llegó completa.',
+      badBody: 'Pídele a quien te la mandó que la envíe de nuevo, o descarga la app y sella una tú.',
+      noscript: 'Esta carta necesita JavaScript para abrirse.',
+      backTitle: 'Mándale una',
       close: 'Cerrar',
       toLabel: 'Para',
       theirName: 'Su nombre',
@@ -356,8 +356,8 @@
       useLine: 'Usar una frase',
       ownHint: 'Escribe tus propias palabras',
       holdToSeal: 'Mantén presionado para sellar',
-      sealHint: 'Mantén presionada la cera para sellarlo.',
-      needNames: 'Escribe los dos nombres y mantén presionada la cera para sellarlo.',
+      sealHint: 'Mantén presionada la cera para sellarla.',
+      needNames: 'Escribe los dos nombres y mantén presionada la cera para sellarla.',
       sealedTitle: 'Listo, está sellado. Ahora envíalo.',
       share: 'Compartir',
       whatsapp: 'WhatsApp',
@@ -371,7 +371,7 @@
       message: '{to}, pensé en ti cuando leí esto.',
       // The app's own words for the seal step. The rest of the Open When
       // composer is English for now (said() falls back).
-      needName: 'Escribe su nombre y mantén presionada la cera para sellarlo.'
+      needName: 'Escribe su nombre y mantén presionada la cera para sellarla.'
     }
   };
   /* Spain: the Mexican words with Spain's (Mantén pulsado, the present
@@ -390,12 +390,12 @@
     // end Open When letters (Spain)
     sealAria: 'Mantén pulsado el sello para romperlo',
     picked: '{from} ha elegido esta frase para ti.',
-    badTitle: 'Este sobre no ha sobrevivido al viaje.',
-    badBody: 'Pídele a quien te lo ha mandado que lo envíe de nuevo, o descarga la app y sella uno tú.',
+    badTitle: 'Esta carta no ha llegado completa.',
+    badBody: 'Pídele a quien te la ha mandado que la envíe de nuevo, o descarga la app y sella una tú.',
     holdToSeal: 'Mantén pulsado para sellar',
-    sealHint: 'Mantén pulsada la cera para sellarlo.',
-    needNames: 'Escribe los dos nombres y mantén pulsada la cera para sellarlo.',
-    needName: 'Escribe su nombre y mantén pulsada la cera para sellarlo.',
+    sealHint: 'Mantén pulsada la cera para sellarla.',
+    needNames: 'Escribe los dos nombres y mantén pulsada la cera para sellarla.',
+    needName: 'Escribe su nombre y mantén pulsada la cera para sellarla.',
     message: '{to}, he pensado en ti al leer esto.'
   });
   // The moments the letters added, in each language's words; an older
