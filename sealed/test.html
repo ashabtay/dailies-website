@@ -354,6 +354,100 @@
     ]).then(summary, function (e) { show(false, 'short: crypto threw', String(e)); summary(); });
   }
 
+  // ---- letters (v3): the letter stored locked, held back until it opens; the key only in the link
+  var KLETTER = E.letterJson({ to: 'Dana', from: 'Amit', line: HOUSE_LINE, n: 2, l: 'en', words: 'Proud of you', paper: '#CFDFF2',
+    texture: 'linen', stickers: [['muscle', 0.86, 0.1]], moment: 'courage', lockAt: Date.UTC(2027, 0, 1) });
+  var halves = E.splitLetter(KLETTER);
+  eq('letter: the outside is only what the envelope says', Object.keys(halves.outside).sort().join(','), 'from,l,n,to,v,w');
+  eq('letter: the words are inside', [halves.inside.t === KLETTER.t, halves.inside.x].join('|'), 'true|Proud of you');
+  eq('letter: no u inside or outside', ['u' in halves.inside, 'u' in halves.outside].join('|'), 'false|false');
+  eq('letter: merge gives the letter back, less its lock', JSON.stringify(E.validate(E.mergeLetter(halves.outside, halves.inside))),
+    JSON.stringify((function () { var v = E.validate(KLETTER); delete v.u; return v; })()));
+  eq('letter: outside keys come only from the outside', E.mergeLetter({ v: 1, to: 'A', from: 'B' }, { to: 'Mallory', t: 'x', u: 1900000000 }).to +
+    '|' + ('u' in E.mergeLetter({ v: 1 }, { u: 1900000000 })), 'A|false');
+  eq('letter: the outside shows without a line', [E.outsideEnv(halves.outside).to, E.outsideEnv(halves.outside).t, E.outsideEnv(halves.outside).w].join('|'),
+    'Dana||courage');
+  eq('letter: a bad outside is refused', E.outsideEnv({ v: 1, to: '', from: 'Amit' }).error, 'field');
+  var LFRAG = 'x7Kp2m9aQz.AAECAwQFBgcICQoLDA0ODw';
+  eq('letter: id.key with a 10-character id matches', E.LETTER_RE.test(LFRAG), true);
+  eq('letter: an envelope short link never matches a letter', E.LETTER_RE.test('x7Kp2m9a.AAECAwQFBgcICQoLDA0ODw'), false);
+  eq('letter: a letter link never matches an envelope short link', E.SHORT_RE.test(LFRAG), false);
+  eq('letter: a long payload never matches a letter', E.LETTER_RE.test(E.encode(KLETTER)), false);
+  eq('letter: the old three-part form never matches', E.LETTER_RE.test(LFRAG + '.' + new Array(60).join('A')), false);
+  eq('letter: no long-link helper left for the composer', [typeof E.letterLinks, typeof E.keyLetter, typeof E.shorten].join('|'), 'undefined|undefined|undefined');
+  if (window.crypto && crypto.subtle && window.fetch) {
+    // A stand-in letter store, for /v3/letters only; anything else goes out as usual.
+    var realFetch = window.fetch, posted = null, answer = null, stored = null;
+    window.fetch = function (url, init) {
+      if (!/\/v3\/letters/.test(String(url))) return realFetch.apply(window, arguments);
+      if (init && init.method === 'POST') {
+        posted = { url: url, body: JSON.parse(init.body) };
+        stored = posted.body;
+        return Promise.resolve(new Response(JSON.stringify({ id: 'x7Kp2m9aQz' }), { status: 201 }));
+      }
+      return Promise.resolve(answer());
+    };
+    var sealedLink = E.sealLetter(KLETTER, 'https://mydailies.app');
+    sealedLink.then(function (link) {
+      var frag = link.split('#')[1], key = frag.split('.')[1];
+      eq('letter: the link is #<10>.<22>', E.LETTER_RE.test(frag) && link.indexOf('https://mydailies.app/sealed/#x7Kp2m9aQz.') === 0, true);
+      eq('letter: the store gets two boxes and the unlock, never the key',
+        [Object.keys(posted.body).sort().join(','), posted.body.unlock, JSON.stringify(posted.body).indexOf(key), /\/v3\/letters$/.test(posted.url)].join('|'),
+        ['inside,outside,unlock', Date.UTC(2027, 0, 1) / 1000, -1, true].join('|'));
+      eq('letter: the link holds none of the letter', link.indexOf('Proud') === -1 && link.indexOf('Dana') === -1 && frag.length === 33, true);
+      eq('letter: the boxes are not readable', JSON.stringify(posted.body).indexOf('Proud') === -1 && JSON.stringify(posted.body).indexOf('Dana') === -1, true);
+      return Promise.all([E.openBox(posted.body.outside, key), E.openBox(posted.body.inside, key)]).then(function (two) {
+        var out = JSON.parse(two[0]), ins = JSON.parse(two[1]);
+        eq('letter: the outside box opens with the link key', JSON.stringify(out), JSON.stringify(halves.outside));
+        eq('letter: the inside box opens with the link key', [ins.x, 'u' in ins, 'to' in ins].join('|'), 'Proud of you|false|false');
+        return key;
+      });
+    }).then(function (key) {
+      // Opening, against the stand-in store: locked, then open.
+      var frag = 'x7Kp2m9aQz.' + key;
+      answer = function () { return new Response(JSON.stringify({ outside: stored.outside, unlock: 1900000000, now: 1800000000 }), { status: 423 }); };
+      return E.fetchLetterLink(frag).then(function () { return 'opened'; }, function (e) {
+        return [e.reason, e.lock && e.lock.unlock, e.outside && e.outside.to, e.outside && e.outside.t, !!(e.outside && e.outside.x)].join('|');
+      }).then(function (r) {
+        eq('letter: locked, the page gets only the outside and the server time', r, 'locked|1900000000|Dana||false');
+        answer = function () { return new Response(JSON.stringify({ outside: stored.outside, inside: stored.inside }), { status: 200 }); };
+        return E.fetchLetterLink(frag);
+      }).then(function (r) {
+        eq('letter: open, it reads in full', [r.env.to, r.env.x, r.env.tx, r.env.u].join('|'), 'Dana|Proud of you|linen|');
+        eq('letter: RAW is the whole letter, for the app', JSON.parse(decodeURIComponent(escape(atob(r.raw.replace(/-/g, '+').replace(/_/g, '/'))))).x, 'Proud of you');
+        answer = function () { return new Response('{}', { status: 404 }); };
+        return E.fetchLetterLink(frag).then(function () { return 'opened'; }, function (e) { return e.reason; });
+      }).then(function (r) {
+        eq('letter: an unknown id is missing', r, 'missing');
+        answer = function () { return new Response('oops', { status: 503 }); };
+        return E.fetchLetterLink(frag).then(function () { return 'opened'; }, function (e) { return e.reason; });
+      }).then(function (r) {
+        eq('letter: no answer is fetch', r, 'fetch');
+        answer = function () { return new Response(JSON.stringify({ outside: stored.outside, inside: stored.inside }), { status: 200 }); };
+        return E.fetchLetterLink('x7Kp2m9aQz.AQECAwQFBgcICQoLDA0ODw').then(function () { return 'opened'; }, function (e) { return e.reason; });
+      }).then(function (r) {
+        eq('letter: a wrong key does not open it', r, 'decrypt');
+        answer = function () { return new Response(JSON.stringify({ outside: stored.outside, unlock: 1900000000 }), { status: 423 }); };
+        return E.fetchLetterLink(frag).then(function () { return 'opened'; }, function (e) { return e.reason; });
+      }).then(function (r) {
+        eq('letter: a 423 without the server time is no answer', r, 'fetch');
+        // An unlocked letter goes with unlock 0, and still never as a long link.
+        return E.sealLetter(E.letterJson({ to: 'Noa', from: 'Sam', line: HOUSE_LINE }), 'https://mydailies.app');
+      }).then(function (link) {
+        eq('letter: unlocked, still a stored link with unlock 0', [E.LETTER_RE.test(link.split('#')[1]), posted.body.unlock].join('|'), 'true|0');
+        answer = null;
+        window.fetch = function (url, init) {
+          if (/\/v3\/letters/.test(String(url))) return Promise.reject(new TypeError('offline'));
+          return realFetch.apply(window, arguments);
+        };
+        return E.sealLetter(KLETTER, 'https://mydailies.app').then(function () { return 'link'; }, function () { return 'refused'; });
+      }).then(function (r) {
+        eq('letter: offline, sealing gives no link at all', r, 'refused');
+      });
+    }).then(function () { window.fetch = realFetch; summary(); },
+      function (e) { window.fetch = realFetch; show(false, 'letter: threw', String(e && e.stack || e)); summary(); });
+  }
+
   // ---- every listed background is really on the site (over http only)
   if (location.protocol.indexOf('http') === 0 && window.fetch) {
     Promise.all(E.BACKGROUNDS.concat(['house']).map(function (b) {
