@@ -17,7 +17,7 @@ it, the script writes three things into each page, so that none of them is
 ever hand-maintained in thirty places:
 
   1. <html lang="...">: en, es-MX, pt-BR, fr-FR, de-DE, ja, it, ko, zh-Hant-TW, nl,
-     sv, ar (with dir="rtl"), es-ES, nb or pl.
+     sv, ar (with dir="rtl"), es-ES, no or pl.
   2. The hreflang block in <head>, right after the canonical link: one
      <link rel="alternate"> per language the page exists in, plus x-default
      (the English, or the page's first language when it has no English). Only real translations get one. A Spanish page that merely
@@ -63,8 +63,9 @@ Chinese (/zh-hant/) keep them for the same reason; Italian has its own. The
 Chinese is the app's zh-Hant, written the Taiwan way: <html lang> says
 zh-Hant-TW, the hreflang says zh-Hant, and the redirect sends a browser that
 asks for Hant, TW, HK or MO there and skips Simplified, which the site does not
-have. Norwegian is the Bokmål the app ships (its nb): <html lang> says nb and
-the hreflang says no, the one Norwegian a searcher in Norway gets, Nynorsk
+have. Norwegian is the Bokmål the app ships (its nb): <html lang> and the
+hreflang both say no (Ahrefs flags nb against no as a mismatch), the one
+Norwegian a searcher in Norway gets, Nynorsk
 readers included, and the folder is /no/. Polish is plain pl in <html lang>,
 the hreflang and the folder (/pl/), and its slugs are Polish written in ASCII
 (ą a, ć c, ę e, ł l, ń n, ó o, ś s, ź ż z), never agreeing with the reader's
@@ -100,6 +101,10 @@ LANGS = [
     ("no", "nb", "Norsk", "/no/"),
     ("pl", "pl", "Polski", "/pl/"),
 ]
+
+# <html lang> where it is not the tag above: Norwegian says no, to match its
+# hreflang. The menu and the JSON-LD keep nb, the Bokmål the text is in.
+PAGE_LANG = {"no": "no"}
 
 # Written right to left: <html> gets dir="rtl" as well as its lang.
 RTL = {"ar"}
@@ -1288,7 +1293,7 @@ def menu(code, row, indent):
 
 
 def render(s, code, row, hreflang=True):
-    html_lang = dict((l[0], l[1]) for l in LANGS)[code]
+    html_lang = PAGE_LANG.get(code) or dict((l[0], l[1]) for l in LANGS)[code]
     direction = ' dir="rtl"' if code in RTL else ""
     s = LANG_ATTR_RE.sub('<html lang="%s"%s>' % (html_lang, direction), s, count=1)
 

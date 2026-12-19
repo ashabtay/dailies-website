@@ -322,7 +322,7 @@
   /* The banner speaks the page's language, read off <html lang>: es-MX on
      /es/, pt-BR on /pt/, fr-FR on /fr/, de-DE on /de/, ja on /ja/, it on /it/,
      ko on /ko/, zh-Hant-TW on /zh-hant/, nl on /nl/, sv on /sv/, ar on /ar/,
-     es-ES on /es-es/, nb on /no/, pl on /pl/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
+     es-ES on /es-es/, no on /no/ (nb on /get/ and the 404), pl on /pl/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
      and the translated banners say so where they link to it. Same meaning in
      all fifteen; change one, change the others. */
 
@@ -560,7 +560,7 @@
       mktBody: 'Pixlar från Google, Meta och TikTok. De mäter vilken annons som ledde till en nedladdning och låter de plattformarna visa annonser för dig.',
       save: 'Spara val'
     },
-    /* Norwegian Bokmål: <html lang="nb"> on /no/. */
+    /* Norwegian Bokmål. WORDS.no, below, is the same words. */
     nb: {
       askTitle: 'Kort om informasjonskapsler',
       askBody: 'Dette nettstedet vil gjerne måle hvordan det brukes, og hvilken annonse som fikk deg hit. ' +
@@ -635,6 +635,7 @@
       'No se guarda nada a menos que digas que sí, y la app es un tema aparte. Ambas cosas se ' +
       'explican en la <a href="/cookies/" hreflang="en">Política de cookies</a> (en inglés).'
   });
+  WORDS.no = WORDS.nb;
   var HTML_LANG = (document.documentElement.lang || 'en').toLowerCase();
   var T = WORDS[HTML_LANG] || WORDS[HTML_LANG.slice(0, 2)] || WORDS.en;
 
