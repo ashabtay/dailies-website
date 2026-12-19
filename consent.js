@@ -69,23 +69,32 @@
        the envelope is open, so the first thing a friend sees is the envelope,
        not a cookie dialog.
 
-     data-analytics="private" - the page keeps personal words in its URL
-       fragment (an envelope link carries two names and a line). PostHog is
-       started without autocapture, heatmaps or performance capture, and with
-       the fragment cut off every URL it sends. The ad pixels, which report
+     data-analytics="private" - the page is made of somebody's own words (an
+       envelope link carries two names and a line). PostHog is started without
+       autocapture, heatmaps or performance capture. The ad pixels, which report
        the full page URL themselves, are not loaded on such a page at all. */
   var BODY = document.body;
   var DEFERRED = !!(BODY && BODY.getAttribute('data-consent') === 'deferred');
   var PRIVATE = !!(BODY && BODY.getAttribute('data-analytics') === 'private');
 
-  function stripFragments(obj) {
-    if (!obj || typeof obj !== 'object') return;
-    for (var k in obj) {
-      if (typeof obj[k] === 'string' && obj[k].indexOf('#') !== -1 && /^https?:/i.test(obj[k])) {
-        obj[k] = obj[k].replace(/#.*$/, '');
+  /* No page's #fragment is ever sent, private or not: the part after the #
+     stays in the browser. Cuts it off every URL in [obj], however deep, and
+     off URLs used as keys (heatmaps file their points under the page's). */
+  function stripFragments(obj, depth) {
+    if (!obj || typeof obj !== 'object' || depth > 6) return;
+    Object.keys(obj).forEach(function (k) {
+      var v = obj[k];
+      if (typeof v === 'string') {
+        if (isUrlWithFragment(v)) obj[k] = v.replace(/#[^]*$/, '');
+      } else stripFragments(v, (depth || 0) + 1);
+      if (isUrlWithFragment(k)) {
+        v = obj[k];
+        delete obj[k];
+        obj[k.replace(/#[^]*$/, '')] = v;
       }
-    }
+    });
   }
+  function isUrlWithFragment(s) { return s.indexOf('#') !== -1 && /^https?:/i.test(s); }
 
   /* ---------------------------------------------------------------- state */
 
@@ -155,26 +164,26 @@
       // property exists to make possible. Nothing is given up: this is a
       // static multi-page site, so one pageview per load is all the automatic
       // capture would have sent anyway.
-      capture_pageview: false
-    };
-    if (PRIVATE) {
+      capture_pageview: false,
       // PostHog's own switch: drops the #fragment from every URL it records,
       // including the first-visit URL it keeps in its cookie. before_send
-      // below is a second net for anything that option does not reach.
-      options.disable_capture_url_hashes = true;
-      options.autocapture = false;          // would record button text, and the names are in it
-      options.rageclick = false;
-      options.capture_dead_clicks = false;
-      options.enable_heatmaps = false;      // keyed by the full URL
-      options.capture_performance = false;  // resource timings name the page URL
-      options.before_send = function (ev) {
+      // is a second net for anything that option does not reach.
+      disable_capture_url_hashes: true,
+      before_send: function (ev) {
         if (ev) {
           stripFragments(ev.properties);
           stripFragments(ev.$set);
           stripFragments(ev.$set_once);
         }
         return ev;
-      };
+      }
+    };
+    if (PRIVATE) {
+      options.autocapture = false;          // would record button text, and the names are in it
+      options.rageclick = false;
+      options.capture_dead_clicks = false;
+      options.enable_heatmaps = false;      // keyed by the full URL
+      options.capture_performance = false;  // resource timings name the page URL
     }
     window.posthog.init(CONFIG.posthogKey, options);
 
