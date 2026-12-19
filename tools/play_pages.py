@@ -47,6 +47,7 @@ import unicodedata
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, features
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import languages  # noqa: E402
 import play_copy as C  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -519,7 +520,7 @@ def badge(lang, ct, where):
 
 def head(lang, title, desc, url, og_title, og_desc, og_img, og_alt, extra_fonts="", extra_css=""):
     return f"""<!DOCTYPE html>
-<html lang="{HTML_LANG[lang]}"{' dir="rtl"' if lang in RTL else ''}>
+<html lang="{languages.PAGE_LANG.get(lang, HTML_LANG[lang])}"{' dir="rtl"' if lang in RTL else ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

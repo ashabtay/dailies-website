@@ -338,7 +338,7 @@
       goHome: 'Till mydailies.app',
       badgeAlt: 'Hämta i App Store', privacy: 'Integritet', cookies: 'Cookieinställningar'
     },
-    /* Norwegian Bokmål (/no/, <html lang="nb">). */
+    /* Norwegian Bokmål (/no/, <html lang="no">). */
     no: {
       tapToWrite: "Trykk for å skrive", tapHint: "Trykk på voksen for å skrive brevet ditt.",
       getApp: 'Last ned Dailies',
@@ -436,8 +436,8 @@
      Traditional only when the tag says so (Hant, or Taiwan, Hong Kong or
      Macau): the site has no Simplified pages, so Simplified falls to English.
      Spanish is Spain's only when the tag says Spain (es-ES), and Mexico's
-     for every other Spanish, as the app does. Norwegian is nb on its pages,
-     and no or nn may come from elsewhere: all three are the site's no. */
+     for every other Spanish, as the app does. Norwegian is no on its pages,
+     and nb or nn may come from elsewhere: all three are the site's no. */
   function pickLang(tag) {
     var t = String(tag || '').toLowerCase(), c = t.slice(0, 2);
     if (c === 'zh') return /hant|-tw|-hk|-mo/.test(t) ? 'zh-hant' : 'en';
