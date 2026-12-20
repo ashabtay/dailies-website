@@ -480,7 +480,7 @@ _page(c, dict(
             <tr><td><strong>Bible Widgets</strong> (Monkey Taps)</td><td>Versetti, preghiere e frasi cristiane, per categoria</td><td>Sì</td><td>iPhone, iPad, Apple Watch, Android</td><td>4,9 su 134 mila valutazioni</td></tr>
             <tr><td><strong>Bible Widget</strong> (Kawaii)</td><td>Un versetto su un’illustrazione, nuovo una o più volte al giorno</td><td>Sì</td><td>iPhone, Android</td><td>4,8 su 28 mila valutazioni</td></tr>
             <tr><td><strong>Widgetsmith</strong></td><td>Qualsiasi testo tu scriva, nello stile che vuoi</td><td>Sì</td><td>iPhone, iPad, Apple Vision</td><td>4,6 su 784 mila valutazioni</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Versetti brevi dell’Antico Testamento, da soli o tra altre frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppe poche valutazioni per dire molto</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Versetti brevi dell’Antico Testamento, da soli o tra altre frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppo poche valutazioni per dire molto</td></tr>
           </table>
         </div>
         <p>YouVersion è gratuita e la sua scheda non mostra acquisti in-app. Le altre quattro si scaricano gratis e hanno un livello a pagamento in più; Bible Widgets mostra pubblicità finché non paghi, e Dailies non ne ha a nessun livello. In questa categoria i prezzi vengono testati molto, quindi controlla ogni scheda prima di abbonarti.</p>

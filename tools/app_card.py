@@ -11,8 +11,9 @@ other spot on the site uses (play_pages.badge: the page language's artwork,
 its storefront, a phone sees only its own store's). It is on only for the
 languages in PAGES below; the Japanese guides are the first.
 
-The comparison pages about quote apps carry the same card in every language,
-right after "The short answer" (COMPARE below). tools/roundup_pages.py writes
+The comparison pages about quote apps carry a card too, in every language,
+right after "The short answer" (COMPARE below): a quote from the app on one
+of its photographs, the same line and the same badges. tools/roundup_pages.py writes
 its pages without one, so run this script after it.
 
 Run it from the root of the repo after changing a line, a picture or the list
@@ -20,7 +21,7 @@ of pages:
 
     python3 tools/app_card.py           # write the card into every page in PAGES
     python3 tools/app_card.py --check   # say which pages are out of step, change nothing
-    python3 tools/app_card.py --images  # remake the Android pictures from the app repo
+    python3 tools/app_card.py --images  # remake the Android pictures and the cards' photographs
 
 The card sits between the comments <!-- app-card --> and <!-- /app-card -->,
 right after the </section> of the section named in PAGES. Running the script
@@ -43,7 +44,7 @@ comparison pages) (analytics.js), and the page's URL is on the event as always.
 
 Pictures
 --------
-Every picture is a capture of the real app, never a drawing of one. The iOS
+Every picture on a guide is a capture of the real app, never a drawing of one. The iOS
 ones are the guides' own zoomed captures (img/guides/<lang>/zoom-*.jpg). The
 Android ones are cut from the Play Store raw captures in the app repo
 (playstore/screenshots/raw-captures/phone-<locale>/), which --images reads
@@ -114,15 +115,8 @@ VARIANTS = {
 ANDROID_SHOTS = [
     ("/img/guides/ja/zoom-android-notification.jpg",
      "playstore/screenshots/raw-captures/phone-ja/lockscreen_raw.png", (0, 505, 1080, 805)),
-] + [
-    ("/img/guides/%szoom-android-widget.jpg" % ("" if lang == "en" else lang + "/"),
-     "playstore/screenshots/raw-captures/%s/widget.png" % folder, (0, top, 1080, top + 648))
-    for lang, folder, top in (
-        ("en", "phone", 510), ("es", "phone-es-MX", 395), ("pt", "phone-pt-BR", 395),
-        ("fr", "phone-fr-FR", 395), ("de", "phone-de-DE", 395), ("ja", "phone-ja", 395),
-        ("it", "phone-it", 442), ("ko", "phone-ko", 506), ("zh-hant", "phone-zh-Hant", 442),
-        ("nl", "phone-nl-NL", 395), ("sv", "phone-sv", 510), ("ar", "phone-ar-SA", 510),
-        ("no", "phone-no", 442), ("pl", "phone-pl", 510))
+    ("/img/guides/ja/zoom-android-widget.jpg",
+     "playstore/screenshots/raw-captures/phone-ja/widget.png", (0, 395, 1080, 1043)),
 ]
 
 # Where the card goes, by language: (page, the section it follows, kind).
@@ -170,7 +164,7 @@ def phrases(line):
     return "".join('<span>%s</span>' % P.esc(p) for p in parts)
 
 
-def card(lang, variant, ct, location):
+def card(lang, variant):
     src, w, h, alt, line = variant
     return (
         f'{START}\n'
@@ -178,27 +172,28 @@ def card(lang, variant, ct, location):
         f'{INDENT}  <figure class="app-card-shot"><img src="{src}" width="{w}" height="{h}" loading="lazy" alt="{P.esc(alt)}"></figure>\n'
         f'{INDENT}  <div class="app-card-body">\n'
         f'{INDENT}    <p class="app-card-line">{phrases(line)}</p>\n'
-        f'{INDENT}    {P.badge(lang, ct, location)}\n'
+        f'{INDENT}    {P.badge(lang, CT, LOCATION)}\n'
         f'{INDENT}  </div>\n'
         f'{INDENT}</aside>\n'
         f'{INDENT}{END}'
     )
 
 
-# The comparison pages. WORDS: the card's line for a quote and for a verse
-# (only where the Bible page exists). ALTS: the pictures' alt text.
+# The comparison pages: a quote from the app on one of its photographs, as
+# text, so it is sharp and readable at every size. WORDS: the card's line for
+# a quote and for a verse (only where the Bible page exists).
 COMPARE_CT = "web-comparecard"
 COMPARE_LOCATION = "compare_card"
 COMPARE = {  # English address: kind of card
-    "/compare/best-motivational-quote-apps/": "widget",
-    "/compare/best-daily-motivational-quote-apps/": "widget",
-    "/compare/best-free-motivational-quote-apps/": "widget",
-    "/compare/best-motivational-apps/": "widget",
-    "/compare/best-affirmation-apps/": "widget",
-    "/compare/motivation-app-alternatives/": "widget",
-    "/compare/dailies-vs-motivation/": "widget",
-    "/compare/top-10-quote-widget-apps/": "widget",
-    "/compare/best-quote-widget-apps-android/": "android-widget",
+    "/compare/best-motivational-quote-apps/": "quote",
+    "/compare/best-daily-motivational-quote-apps/": "quote",
+    "/compare/best-free-motivational-quote-apps/": "quote",
+    "/compare/best-motivational-apps/": "quote",
+    "/compare/best-affirmation-apps/": "quote",
+    "/compare/motivation-app-alternatives/": "quote",
+    "/compare/dailies-vs-motivation/": "quote",
+    "/compare/top-10-quote-widget-apps/": "quote",
+    "/compare/best-quote-widget-apps-android/": "android",
     "/compare/best-bible-verse-widget-apps/": "bible",
 }
 
@@ -232,102 +227,72 @@ WORDS = {
     "pl": {"quote": "Takie cytaty, codziennie na ekranie głównym."},
 }
 
-ALTS = {
-    "en": {
-        "widget": 'A Dailies widget at the top of an iPhone Home Screen showing What can be done, you must do for yourself, Samuel Johnson',
-        "android": 'The Dailies widget on an Android Home screen: “After the rain comes the sun. No storm lasts forever.”',
-        "bible": 'An iPhone Home Screen with a Dailies widget showing They are new every morning. Great is your faithfulness, Lamentations 3:23',
-    },
-    "es": {
-        "widget": 'Un widget de Dailies arriba de la pantalla de inicio de un iPhone con la frase Lo que se puede hacer, tienes que hacerlo tú, de Samuel Johnson',
-        "android": 'El widget de Dailies en la pantalla de inicio de Android: “Después de la lluvia sale el sol. Ninguna tormenta dura para siempre.”',
-        "bible": 'La pantalla de inicio de un iPhone con un widget de Dailies que muestra Nuevas son cada mañana; grande es tu fidelidad, Lamentaciones 3:23',
-    },
-    "pt": {
-        "widget": 'Um widget do Dailies no alto da Tela de Início de um iPhone mostrando O que pode ser feito, você precisa fazer por conta própria, de Samuel Johnson',
-        "android": 'O widget do Dailies na tela inicial do Android: “Depois da chuva vem o sol. Nenhuma tempestade dura para sempre.”',
-        "bible": 'Uma Tela de Início de iPhone com um widget do Dailies mostrando Novas são cada manhã; grande é a tua fidelidade, Lamentações 3:23',
-    },
-    "fr": {
-        "widget": 'Un widget Dailies en haut de l’écran d’accueil d’un iPhone avec la citation Ce qui peut être fait, tu dois le faire toi-même, de Samuel Johnson',
-        "android": 'Le widget Dailies sur l’écran d’accueil d’Android\xa0: «\xa0Après la pluie, le beau temps. Aucune tempête ne dure éternellement.\xa0»',
-    },
-    "de": {
-        "widget": 'Ein Dailies-Widget oben auf dem Home-Bildschirm eines iPhone mit dem Zitat „Was getan werden kann, musst du selbst tun.“ von Samuel Johnson',
-        "android": 'Das Dailies-Widget auf einem Android-Startbildschirm: „Auf Regen folgt Sonnenschein. Kein Sturm dauert ewig.“',
-        "bible": 'Der Home-Bildschirm eines iPhone mit einem Dailies-Widget, das „Sie ist alle Morgen neu, und deine Treue ist groß.“ zeigt, Klagelieder 3,23',
-    },
-    "ja": {
-        "widget": 'iPhone のホーム画面の上部にある Dailies のウィジェット。サミュエル・ジョンソンの「自分でできることは、自分でやるしかない。」',
-        "android": 'Android のホーム画面にある Dailies のウィジェット。「雨のあとには晴れが来る。永遠に続く嵐はない。」',
-    },
-    "it": {
-        "widget": 'Un widget di Dailies in cima alla schermata Home di un iPhone con una frase di Samuel Johnson',
-        "android": 'Il widget di Dailies sulla schermata Home di Android: «Dopo la pioggia torna il sole. Nessuna tempesta dura per sempre.»',
-        "bible": 'La schermata Home di un iPhone con un widget di Dailies che mostra Si rinnovano ogni mattina. Grande è la tua fedeltà!, Lamentazioni 3:23',
-    },
-    "ko": {
-        "widget": 'iPhone 홈 화면 맨 위의 Dailies 위젯. 새뮤얼 존슨의 글귀(What can be done, you must do for yourself)',
-        "android": 'Android 홈 화면의 Dailies 위젯. “비가 그치면 해가 뜬다. 영원히 계속되는 폭풍은 없다.”',
-    },
-    "zh-hant": {
-        "widget": 'iPhone 主畫面頂端的 Dailies 小工具，顯示山繆·約翰生的句子「能做的事，你必須自己去做。」',
-        "android": 'Android 主畫面上的 Dailies 小工具：「雨過總會天晴。沒有永遠不停的風暴。」',
-    },
-    "nl": {
-        "widget": 'Een widget van Dailies bovenaan het beginscherm van een iPhone met een quote van Samuel Johnson',
-        "android": 'De widget van Dailies op een Android-startscherm: “Na regen komt zonneschijn. Geen storm duurt eeuwig.”',
-    },
-    "sv": {
-        "widget": 'En widget från Dailies högst upp på hemskärmen på en iPhone, med ett citat av Samuel Johnson',
-        "android": 'Widgeten från Dailies på startskärmen i Android: ”Efter regn kommer solsken. Ingen storm varar för evigt.”',
-    },
-    "ar": {
-        "widget": 'أداة من Dailies في أعلى الشاشة الرئيسية في iPhone تعرض الاقتباس «ما يمكن فعله، فعلى المرء أن يفعله بنفسه»، صامويل جونسون',
-        "android": 'أداة Dailies على الشاشة الرئيسية في Android: «بعد المطر تشرق الشمس، ولا عاصفة تدوم إلى الأبد.»',
-    },
-    "es-es": {
-        "widget": 'Un widget de Dailies en la parte superior de la pantalla de inicio de un iPhone con la frase Lo que se puede hacer, tienes que hacerlo tú, de Samuel Johnson',
-        "android": 'El widget de Dailies en la pantalla de inicio de Android: “Después de la lluvia sale el sol. Ninguna tormenta dura para siempre.”',
-        "bible": 'La pantalla de inicio de un iPhone con un widget de Dailies que muestra Nuevas son cada mañana; grande es tu fidelidad, Lamentaciones 3:23',
-    },
-    "no": {
-        "widget": 'En Dailies-widget øverst på Hjem-skjermen på en iPhone med et sitat av Samuel Johnson',
-        "android": 'Dailies-widgeten på startskjermen i Android: «Etter regn kommer solskinn. Ingen storm varer evig.»',
-    },
-    "pl": {
-        "widget": 'Widżet Dailies na górze ekranu głównego iPhone’a z cytatem Samuela Johnsona',
-        "android": 'Widżet Dailies na ekranie głównym Androida: „Po deszczu wychodzi słońce. Żadna burza nie trwa wiecznie.”',
-    },
+# The quote and the verse, as the app has them. A | is a line break point.
+QUOTES = {
+    "en": "You are good at more things than you remember.",
+    "es": "Tienes talento para más cosas de las que recuerdas.",
+    "es-es": "Tienes talento para más cosas de las que recuerdas.",
+    "pt": "Você faz bem muito mais coisas do que se lembra.",
+    "fr": "Tu as plus de talents que tu ne t’en souviens.",
+    "de": "Du kannst mehr, als dir gerade einfällt.",
+    "ja": "あなたが得意なことは、|自分で覚えている|よりも多い。",
+    "it": "Sai fare bene più cose di quante ne ricordi.",
+    "ko": "기억하는 것보다 잘하는 일이 더 많다.",
+    "zh-hant": "你擅長的事，|比你記得的要多。",
+    "nl": "Je bent goed in meer dingen dan je je herinnert.",
+    "sv": "Du är bra på fler saker än du minns.",
+    "ar": "مواهبك أكثر مما تحفظه ذاكرتك.",
+    "no": "Du er god til flere ting enn du husker.",
+    "pl": "Dobrze ci wychodzi więcej rzeczy, niż pamiętasz.",
+}
+VERSES = {
+    "en": ("The LORD is my shepherd; I shall lack nothing.", "Psalm 23:1"),
+    "es": ("Jehová es mi pastor; nada me faltará.", "Salmos 23:1"),
+    "es-es": ("Jehová es mi pastor; nada me faltará.", "Salmos 23:1"),
+    "pt": ("O Senhor é o meu pastor, nada me faltará.", "Salmos 23:1"),
+    "de": ("Der HERR ist mein Hirte; mir wird nichts mangeln.", "Psalm 23,1"),
+    "it": ("L’Eterno è il mio pastore, nulla mi mancherà.", "Salmi 23:1"),
+}
+
+# The photographs: (picture, the app background it is cut from, crop box).
+PHOTOS = {
+    "quote": ("/img/cards/blue-ridges.jpg", "mtn-blue-ridges", (0, 560, 1080, 1180)),
+    "verse": ("/img/cards/first-light.jpg", "field-first-light", (0, 470, 1080, 1090)),
 }
 
 
-def compare_variant(lang, kind):
-    d = "" if lang == "en" else lang + "/"
-    words, alts = WORDS[lang], ALTS[lang]
-    if kind == "android-widget":
-        # The Spain pages show the Latin American capture: same app, same words.
-        d = "es/" if lang == "es-es" else d
-        return ("/img/guides/%szoom-android-widget.jpg" % d, 1080, 648,
-                alts["android"], words.get("android", words["quote"]))
-    if kind == "bible":
-        return ("/img/guides/%szoom-bible-home.jpg" % d, 1100, 600, alts["bible"], words["bible"])
-    return ("/img/guides/%szoom-home-widget.jpg" % d, 1100, 600, alts["widget"], words["quote"])
+def quote_card(lang, kind):
+    verse = kind == "bible"
+    text, ref = VERSES[lang] if verse else (QUOTES[lang], "")
+    src, _, (x0, y0, x1, y1) = PHOTOS["verse" if verse else "quote"]
+    words = WORDS[lang]
+    line = words.get(kind, words["quote"])
+    cite = "<cite>%s</cite>" % P.esc(ref) if ref else ""
+    return (
+        f'{START}\n'
+        f'{INDENT}<aside class="app-card">\n'
+        f'{INDENT}  <div class="app-card-quote"><img src="{src}" width="{x1 - x0}" height="{y1 - y0}" loading="lazy" alt=""><p>{phrases(text)}{cite}</p></div>\n'
+        f'{INDENT}  <div class="app-card-body">\n'
+        f'{INDENT}    <p class="app-card-line">{phrases(line)}</p>\n'
+        f'{INDENT}    {P.badge(lang, COMPARE_CT, COMPARE_LOCATION)}\n'
+        f'{INDENT}  </div>\n'
+        f'{INDENT}</aside>\n'
+        f'{INDENT}{END}'
+    )
 
 
 def placements():
     """Every card on the site: (page, section it follows, the card)."""
     for lang, pages in PAGES.items():
         for rel, after, kind in pages:
-            yield rel, after, card(lang, VARIANTS[lang][kind], CT, LOCATION)
+            yield rel, after, card(lang, VARIANTS[lang][kind])
     for row in L.PAGES:
         kind = COMPARE.get(row[0])
         if not kind:
             continue
         for (lang, *_), path in zip(L.LANGS, row):
             if path:
-                yield path.strip("/"), "short", card(
-                    lang, compare_variant(lang, kind), COMPARE_CT, COMPARE_LOCATION)
+                yield path.strip("/"), "short", quote_card(lang, kind)
 
 
 OLD = re.compile(r"\n\n[ \t]*" + re.escape(START) + r".*?" + re.escape(END), re.S)
@@ -350,6 +315,11 @@ def make_images():
         if not os.path.exists(path):
             raise SystemExit("missing %s" % path)
         Image.open(path).convert("RGB").crop(box).save(ROOT + out, "JPEG", quality=84, optimize=True)
+        print("wrote", out)
+    os.makedirs(ROOT + "/img/cards", exist_ok=True)
+    for out, bg, box in PHOTOS.values():
+        Image.open("%s/img/wallpapers/bg/%s.jpg" % (ROOT, bg)).convert("RGB").crop(box).save(
+            ROOT + out, "JPEG", quality=82, optimize=True)
         print("wrote", out)
 
 
