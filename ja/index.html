@@ -110,6 +110,7 @@ h2{font-size:clamp(29px,3.3vw,42px); line-height:1.12}
 h3{font-family:var(--f-body); font-weight:600; font-size:18px; line-height:1.35; letter-spacing:-.01em}
 p{margin:0}
 .lede{color:var(--text-dim); font-size:clamp(16.5px,1.3vw,18.5px); max-width:56ch}
+.field-copy .facts{margin:0; font-size:14.5px; line-height:1.5; color:#fff; text-shadow:0 1px 12px rgba(0,0,0,.6)}
 
 .eyebrow{
   font-family:var(--f-mono); font-size:12px; letter-spacing:.14em;
@@ -473,6 +474,7 @@ html:lang(ja) .fc span{line-height:1.45}
 {"@type":"Question","name":"Dailies はほかの名言アプリと何が違いますか？","acceptedAnswer":{"@type":"Answer","text":"言葉は毎日同じ時刻に一度ではなく、選んだ時間帯の中のさまざまな瞬間に届くので、見慣れてしまいません。自分で選んだトピックをフォローでき、どの言葉にも誰の言葉かが添えられています。写真や書体、言葉の後ろのさりげないエフェクトで、ウィジェットを自分好みにできます。ホーム画面のウィジェットでは、そのエフェクトが動きます。どのプランにも広告はなく、アカウントを作る必要もありません。追いつかなければならないものはありません。届いたら読む、それだけです。"}},
 {"@type":"Question","name":"Motivation アプリの代わりになるアプリはありますか？","acceptedAnswer":{"@type":"Answer","text":"Motivation が好きでも、自分で選んだトピックや、ウィジェットのデザインの幅、決まった時刻ではなく選んだ時間帯の中で Dailies が選ぶ瞬間に届く言葉がほしいなら、Dailies を試してみてください。詳しい比較はDailies vs Motivationをどうぞ。ほかのアプリの比較は、iPhone のおすすめ名言アプリと名言ウィジェットアプリ トップ10をどうぞ。"}},
 {"@type":"Question","name":"言葉を保存したり、自分で書いたりできますか？","acceptedAnswer":{"@type":"Answer","text":"どちらもできます。心に響いた言葉にハートをつけると「いいねした言葉」に残り、自分の言葉は「自分の言葉」に書けます。Dailies Premium なら、どちらもほかの言葉と一緒に届きます。自分で書いた言葉といいねした言葉は iCloud アカウントにバックアップされるので、iPhone を買い替えたり初期化したりしても消えません。"}},
+{"@type":"Question","name":"Dailies は日本語で使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。アプリも言葉もウィジェットも日本語です。Dailies はデバイスの言語に合わせて表示されます。"}},
 {"@type":"Question","name":"Dailies は無料ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。いくつかのテーマと背景から選べる無料版があります。Dailies Premium は任意の年額サブスクリプションで、ライブラリのすべてが使えるようになります。すべてのテーマ、「いいねした言葉」と「自分の言葉」それぞれのフィード、すべての背景とエフェクト、言葉の背景に使える自分の写真や好きな色、そしてロゴの入らないシェア画像です。"}},
 {"@type":"Question","name":"Dailies はどのデバイスで使えますか？","acceptedAnswer":{"@type":"Answer","text":"iPhone、iPad、Android で、縦向きでも横向きでも使えます。App Store か Google Play で Dailies を検索してください。"}}
 ]}
@@ -516,6 +518,7 @@ html:lang(ja) .fc span{line-height:1.45}
       <h1>毎日のやる気を、<br><em>ロック画面に。</em></h1>
       <p class="lede">前向きになれる短い名言を、ロック画面とホーム画面のウィジェットに、毎日ちがうタイミングで。テーマと時間帯を選んだら、あとはいつもどおりの一日を。</p>
       <span class="store-badges"><a class="store-badge apple-badge" href="https://apps.apple.com/jp/app/dailies-motivational-quotes/id6804210416?pt=129347926&amp;ct=web-home-ja&amp;mt=8" data-download="hero"><img src="/img/app-store-badge-ja.svg" width="142" height="52" alt="App Store からダウンロード"></a><a class="store-badge play-badge" href="https://play.google.com/store/apps/details?id=com.ashabtay.dailies&amp;hl=ja&amp;referrer=utm_source%3Dmydailies.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-home-ja" data-download="hero"><img src="/img/google-play-badge-ja.png" width="175" height="52" alt="Google Play で手に入れよう"></a></span>
+      <p class="facts">無料版あり。日本語で、iPhone、iPad、Android に対応。</p>
     </div>
 <script>/* The field's cards: short lines (under 34 characters) from the 30 quotes the app's curated start dealt a new reader (kCuratedRandom30 in lib/data/curated_start_sets.dart, the dailies repo), shuffled on every visit. The markup carries the first twelve, for anyone without scripts. While the field is on screen the nav and the browser bar take its color. On a desktop the cards drift a little with the mouse, the near ones more. */
 (function(){
@@ -690,6 +693,8 @@ html:lang(ja) .fc span{line-height:1.45}
           <p>Motivation が好きでも、自分で選んだトピックや、ウィジェットのデザインの幅、決まった時刻ではなく選んだ時間帯の中で Dailies が選ぶ瞬間に届く言葉がほしいなら、Dailies を試してみてください。詳しい比較は<a href="/ja/compare/dailies-vs-motivation/">Dailies vs Motivation</a>をどうぞ。ほかのアプリの比較は、<a href="/ja/compare/best-motivational-quote-apps/">iPhone のおすすめ名言アプリ</a>と<a href="/ja/compare/top-10-quote-widget-apps/">名言ウィジェットアプリ トップ10</a>をどうぞ。</p></details>
         <details><summary>言葉を保存したり、自分で書いたりできますか？</summary>
           <p>どちらもできます。心に響いた言葉にハートをつけると「いいねした言葉」に残り、自分の言葉は「自分の言葉」に書けます。Dailies Premium なら、どちらもほかの言葉と一緒に届きます。自分で書いた言葉といいねした言葉は iCloud アカウントにバックアップされるので、iPhone を買い替えたり初期化したりしても消えません。</p></details>
+        <details><summary>Dailies は日本語で使えますか？</summary>
+          <p>はい。アプリも言葉もウィジェットも日本語です。Dailies はデバイスの言語に合わせて表示されます。</p></details>
         <details><summary>Dailies は無料ですか？</summary>
           <p>はい。いくつかのテーマと背景から選べる無料版があります。Dailies Premium は任意の年額サブスクリプションで、ライブラリのすべてが使えるようになります。すべてのテーマ、「いいねした言葉」と「自分の言葉」それぞれのフィード、すべての背景とエフェクト、言葉の背景に使える自分の写真や好きな色、そしてロゴの入らないシェア画像です。</p></details>
         <details><summary>Dailies はどのデバイスで使えますか？</summary>
