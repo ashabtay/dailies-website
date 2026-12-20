@@ -109,6 +109,7 @@ h2{font-size:clamp(29px,3.3vw,42px); line-height:1.12}
 h3{font-family:var(--f-body); font-weight:600; font-size:18px; line-height:1.35; letter-spacing:-.01em}
 p{margin:0}
 .lede{color:var(--text-dim); font-size:clamp(16.5px,1.3vw,18.5px); max-width:56ch}
+.field-copy .facts{margin:0; font-size:14.5px; line-height:1.5; color:#fff; text-shadow:0 1px 12px rgba(0,0,0,.6)}
 
 .eyebrow{
   font-family:var(--f-mono); font-size:12px; letter-spacing:.14em;
@@ -470,6 +471,7 @@ html:lang(ko) .fc span{line-height:1.45}
 {"@type":"Question","name":"Dailies는 다른 명언 앱과 무엇이 다른가요?","acceptedAnswer":{"@type":"Answer","text":"글귀가 매일 같은 시각에 한 번 오는 대신 내가 정한 시간대 안의 여러 순간에 도착해서, 계속 눈길을 끌어요. 내가 고른 주제를 팔로우하고, 모든 글귀에는 지은이의 이름이 붙어 있어요. 사진과 글귀 뒤의 은은한 효과로 위젯을 내 것으로 꾸밀 수도 있고, 그 효과는 홈 화면 위젯에서 움직여요. 어느 요금제에도 광고가 없고, 만들어야 할 계정도 없어요. 따라잡아야 할 것도 없어요. 도착하면 하나 읽고, 그걸로 끝이에요."}},
 {"@type":"Question","name":"Motivation 앱 대신 쓸 만한 앱이 있나요?","acceptedAnswer":{"@type":"Answer","text":"Motivation이 마음에 들지만 내가 고른 주제, 위젯을 꾸미는 더 많은 방법, 정해진 일정이 아니라 내가 정한 시간대 안에서 Dailies가 고른 순간에 도착하는 글귀를 원한다면 Dailies를 써 보세요. 자세한 비교는 Dailies vs Motivation에서 볼 수 있어요. 다른 앱 비교는 iPhone에서 쓰기 좋은 동기 부여 글귀 앱과 명언 위젯 앱 TOP 10에서 볼 수 있어요."}},
 {"@type":"Question","name":"글귀를 저장하거나 직접 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"둘 다 돼요. 마음에 와닿은 글귀에 하트를 누르면 ‘좋아요한 글귀’에 모이고, ‘내 글귀’에서는 직접 글을 쓸 수 있어요. 프리미엄에서는 Dailies가 두 가지 모두를 다른 글귀와 함께 다시 보여 줘요. 직접 쓴 글과 하트를 누른 글귀는 iCloud 계정에 백업되므로, 휴대전화를 바꾸거나 초기화해도 사라지지 않아요."}},
+{"@type":"Question","name":"Dailies는 한국어로 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 앱과 글귀, 위젯 모두 한국어로 나와요. Dailies는 기기 언어를 따라가요."}},
 {"@type":"Question","name":"Dailies는 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 몇 가지 주제와 배경 중에서 고를 수 있는 무료 버전이 있어요. Dailies Premium은 선택 사항인 연간 구독으로, 라이브러리 전체를 열어 줘요. 모든 주제, 각각 하나의 피드가 되는 ‘좋아요한 글귀’와 ‘내 글귀’, 모든 배경과 효과, 글귀 뒤에 놓는 내 사진과 색, 그리고 로고 없이 공유되는 이미지까지요."}},
 {"@type":"Question","name":"Dailies는 어떤 기기에서 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"iPhone, iPad, Android에서 세로로도 가로로도 쓸 수 있어요. App Store나 Google Play에서 Dailies를 검색하세요."}}
 ]}
@@ -513,6 +515,7 @@ html:lang(ko) .fc span{line-height:1.45}
       <h1>매일의 동기부여,<br><em>잠금 화면으로 바로.</em></h1>
       <p class="lede">짧은 동기부여 글귀를 잠금 화면과 홈 화면에, 매일 다른 순간에. 주제와 시간대를 고르고 나면, 평소처럼 하루를 보내면 돼요.</p>
       <span class="store-badges"><a class="store-badge apple-badge" href="https://apps.apple.com/us/app/dailies-motivational-quotes/id6804210416?pt=129347926&amp;ct=web-home-ko&amp;mt=8" data-download="hero"><img src="/img/app-store-badge-ko.svg" width="169" height="52" alt="App Store에서 다운로드하기"></a><a class="store-badge play-badge" href="https://play.google.com/store/apps/details?id=com.ashabtay.dailies&amp;hl=ko&amp;referrer=utm_source%3Dmydailies.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-home-ko" data-download="hero"><img src="/img/google-play-badge-ko.png" width="175" height="52" alt="Google Play에서 다운로드"></a></span>
+      <p class="facts">무료 버전 있음. 한국어로, iPhone과 Android에서.</p>
     </div>
 <script>/* The field's cards: short lines (under 36 characters) from the 30 quotes the app's curated start dealt a new reader (kCuratedRandom30 in lib/data/curated_start_sets.dart, the dailies repo), shuffled on every visit. The markup carries the first twelve, for anyone without scripts. While the field is on screen the nav and the browser bar take its color. On a desktop the cards drift a little with the mouse, the near ones more. */
 (function(){
@@ -687,6 +690,8 @@ html:lang(ko) .fc span{line-height:1.45}
           <p>Motivation이 마음에 들지만 내가 고른 주제, 위젯을 꾸미는 더 많은 방법, 정해진 일정이 아니라 내가 정한 시간대 안에서 Dailies가 고른 순간에 도착하는 글귀를 원한다면 Dailies를 써 보세요. 자세한 비교는 <a href="/ko/compare/dailies-vs-motivation/">Dailies vs Motivation</a>에서 볼 수 있어요. 다른 앱 비교는 <a href="/ko/compare/best-motivational-quote-apps/">iPhone에서 쓰기 좋은 동기 부여 글귀 앱</a>과 <a href="/ko/compare/top-10-quote-widget-apps/">명언 위젯 앱 TOP 10</a>에서 볼 수 있어요.</p></details>
         <details><summary>글귀를 저장하거나 직접 쓸 수 있나요?</summary>
           <p>둘 다 돼요. 마음에 와닿은 글귀에 하트를 누르면 ‘좋아요한 글귀’에 모이고, ‘내 글귀’에서는 직접 글을 쓸 수 있어요. 프리미엄에서는 Dailies가 두 가지 모두를 다른 글귀와 함께 다시 보여 줘요. 직접 쓴 글과 하트를 누른 글귀는 iCloud 계정에 백업되므로, 휴대전화를 바꾸거나 초기화해도 사라지지 않아요.</p></details>
+        <details><summary>Dailies는 한국어로 쓸 수 있나요?</summary>
+          <p>네. 앱과 글귀, 위젯 모두 한국어로 나와요. Dailies는 기기 언어를 따라가요.</p></details>
         <details><summary>Dailies는 무료인가요?</summary>
           <p>네. 몇 가지 주제와 배경 중에서 고를 수 있는 무료 버전이 있어요. Dailies Premium은 선택 사항인 연간 구독으로, 라이브러리 전체를 열어 줘요. 모든 주제, 각각 하나의 피드가 되는 ‘좋아요한 글귀’와 ‘내 글귀’, 모든 배경과 효과, 글귀 뒤에 놓는 내 사진과 색, 그리고 로고 없이 공유되는 이미지까지요.</p></details>
         <details><summary>Dailies는 어떤 기기에서 쓸 수 있나요?</summary>

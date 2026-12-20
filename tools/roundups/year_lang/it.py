@@ -40,7 +40,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Cosa ti manda ogni giorno</th><th>Widget</th><th>Punti di forza</th><th>Valutazione, 9 dic 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frasi dai temi che segui, in un momento diverso ogni giorno</td><td>Schermata Home e schermata di blocco</td><td>Una busta da mandare a qualcuno e un widget animato per la schermata Home</td><td>Nuova, ancora troppe poche valutazioni</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frasi dai temi che segui, in un momento diverso ogni giorno</td><td>Schermata Home e schermata di blocco</td><td>Una busta da mandare a qualcuno e un widget animato per la schermata Home</td><td>Nuova, ancora troppo poche valutazioni</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Frasi per categoria, come promemoria durante la giornata</td><td>Schermata Home e schermata di blocco</td><td>App per Apple Watch e Apple TV, e serie di giorni consecutivi</td><td>4,8 su 1,1 milioni di valutazioni</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Una frase del giorno, con un promemoria per leggerla</td><td>Non descritti nella scheda</td><td>Siri legge le frasi ad alta voce</td><td>4,8 su 66 mila valutazioni</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Promemoria con una frase secondo un programma che imposti tu, più discorsi e suoni</td><td>Widget con le frasi</td><td>Discorsi, suoni per dormire, meditazioni e un tracker delle abitudini</td><td>4,9 su 38 mila valutazioni</td></tr>

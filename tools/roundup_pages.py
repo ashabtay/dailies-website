@@ -4,9 +4,11 @@ Writes the "best ... apps" roundups that are not the original one: the Bible
 verse widget apps, the affirmation apps and the by-year list, in every
 language they exist in.
 
-Run it from the root of this repo, then languages.py and sitemap.py:
+Run it from the root of this repo, then app_card.py (the download card),
+languages.py and sitemap.py:
 
     python3 tools/roundup_pages.py
+    python3 tools/app_card.py
     python3 tools/languages.py
     python3 tools/sitemap.py
 
@@ -32,9 +34,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://mydailies.app"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import languages  # noqa: E402
-from roundups import affirmations, alternatives, bible, motivation_apps, widgets, year  # noqa: E402
+from roundups import (  # noqa: E402
+    affirmations, alternatives, android_widgets, bible, motivation_apps, widgets, year)
 
-TOPICS = [bible, affirmations, year, widgets, motivation_apps, alternatives]
+TOPICS = [bible, affirmations, year, widgets, motivation_apps, alternatives, android_widgets]
 TEMPLATE_ROW = "/compare/best-motivational-quote-apps/"
 CODES = [c for c, *_ in languages.LANGS]
 

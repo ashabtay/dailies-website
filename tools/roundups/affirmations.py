@@ -467,7 +467,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Affermazioni da leggere, scrivere e registrare, e sessioni guidate</td><td>Non descritto nella scheda</td><td>iPhone, iPad, Apple Watch</td><td>4,8 su 35 mila valutazioni</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affermazioni che registri e ascolti, con la musica</td><td>Nessuno indicato</td><td>iPhone, Apple Watch, Android</td><td>4,7 su 7.500 valutazioni</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Playlist di affermazioni da ascoltare, con voci e basi</td><td>Nessuno indicato</td><td>iPhone, Android</td><td>4,8 su 12 mila valutazioni</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frasi da temi che scegli tu, e le tue frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppe poche valutazioni per dire molto</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frasi da temi che scegli tu, e le tue frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppo poche valutazioni per dire molto</td></tr>
           </table>
         </div>
         <p>Tutte e cinque si scaricano gratis e hanno un livello a pagamento in più. In questa categoria i prezzi vengono testati molto, quindi sono nella pagina di confronto di ogni app, con la data, e non qui.</p>

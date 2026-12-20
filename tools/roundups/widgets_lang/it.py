@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Dove appare la frase</th><th>Personalizzazione</th><th>Punti di forza</th><th>Valutazione, 11 dic 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Schermata Home e schermata di blocco</td><td>Foto, font ed effetti che si muovono</td><td>Una busta da mandare a qualcuno e un widget animato per la schermata Home</td><td>Nuova, ancora troppe poche valutazioni</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Schermata Home e schermata di blocco</td><td>Foto, font ed effetti che si muovono</td><td>Una busta da mandare a qualcuno e un widget animato per la schermata Home</td><td>Nuova, ancora troppo poche valutazioni</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Schermata Home</td><td>Font, colori, temi, una tua foto con premium</td><td>La raccolta più grande, e Apple Watch</td><td>4,8 su 1,1 milioni di valutazioni</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Un widget con le frasi del giorno</td><td>Sfondi e font</td><td>Migliaia di frasi celebri, come sfondi a tutto schermo</td><td>4,8 su 14,7 mila valutazioni</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Schermata Home e schermata di blocco</td><td>Oltre 40 design, font, colori, una tua foto</td><td>Anche widget per ora, data e batteria; 33 lingue</td><td>4,5 su 322 valutazioni</td></tr>
@@ -54,7 +54,7 @@ PAGE = dict(
             <tr><td><strong>Tendr</strong></td><td>Schermata Home (piccolo, medio) e schermata di blocco</td><td>Colori, autore ed emoji visibili o nascosti</td><td>Versetti della Bibbia, frasi d’amore e motivazione</td><td>4,8 su 77 valutazioni</td></tr>
             <tr><td><strong>Quote Widget (Paul Rosset)</strong></td><td>Schermata Home e schermata di blocco</td><td>Font, temi, layout</td><td>Affermazioni scritte dall’IA per i tuoi obiettivi</td><td>4,0 su 31 valutazioni</td></tr>
             <tr><td><strong>Quotes Widget (Osawa Shunsuke)</strong></td><td>Schermata Home (tre dimensioni), schermata di blocco e StandBy</td><td>Ogni widget con frasi, design e aggiornamento propri</td><td>Pro con acquisto una tantum, senza abbonamento</td><td>4,7 su 26 valutazioni</td></tr>
-            <tr><td><strong>Flint</strong></td><td>Schermata Home (tre dimensioni) e schermata di blocco</td><td>Chiaro o scuro, ogni quanto si aggiorna</td><td>Frasi con la fonte, dalle persone che segui</td><td>Nuova, ancora troppe poche valutazioni</td></tr>
+            <tr><td><strong>Flint</strong></td><td>Schermata Home (tre dimensioni) e schermata di blocco</td><td>Chiaro o scuro, ogni quanto si aggiorna</td><td>Frasi con la fonte, dalle persone che segui</td><td>Nuova, ancora troppo poche valutazioni</td></tr>
           </table>
         </div>
         <p>Tutte e dieci si scaricano gratis. Quasi tutte hanno un piano a pagamento, e in questa categoria i prezzi vengono testati molto, quindi controlla ogni scheda prima di acquistare.</p>

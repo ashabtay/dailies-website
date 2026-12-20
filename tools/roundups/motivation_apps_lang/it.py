@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Tipo di motivazione</th><th>Come ti raggiunge</th><th>Punti di forza</th><th>Valutazione, 14 dic 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frasi</td><td>Notifiche in un momento diverso ogni giorno, widget per la schermata Home e la schermata di blocco</td><td>Una busta sigillata da mandare a una persona cara e un widget animato per la schermata Home</td><td>Nuova, ancora troppe poche valutazioni</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frasi</td><td>Notifiche in un momento diverso ogni giorno, widget per la schermata Home e la schermata di blocco</td><td>Una busta sigillata da mandare a una persona cara e un widget animato per la schermata Home</td><td>Nuova, ancora troppo poche valutazioni</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Frasi</td><td>Promemoria durante la giornata, widget per la schermata Home</td><td>La raccolta di frasi più grande, e Apple Watch</td><td>4,8 su 1,1 milioni di valutazioni</td></tr>
             <tr><td><strong>I am</strong></td><td>Affermazioni</td><td>Promemoria durante la giornata, widget</td><td>La raccolta di affermazioni più grande</td><td>4,8 su 743 mila valutazioni</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affermazioni</td><td>Una sessione quotidiana da ascoltare</td><td>Affermazioni con la tua voce, sopra la musica</td><td>4,7 su 7,5 mila valutazioni</td></tr>

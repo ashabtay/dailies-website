@@ -97,6 +97,7 @@ h2{font-size:clamp(29px,3.3vw,42px); line-height:1.12}
 h3{font-family:var(--f-body); font-weight:600; font-size:18px; line-height:1.35; letter-spacing:-.01em}
 p{margin:0}
 .lede{color:var(--text-dim); font-size:clamp(16.5px,1.3vw,18.5px); max-width:56ch}
+.field-copy .facts{margin:0; font-size:14.5px; line-height:1.5; color:#fff; text-shadow:0 1px 12px rgba(0,0,0,.6)}
 
 .eyebrow{
   font-family:var(--f-mono); font-size:12px; letter-spacing:.14em;
@@ -499,6 +500,7 @@ html:lang(ar) *{letter-spacing:0 !important; font-style:normal}
 {"@type":"Question","name":"ما الذي يميز Dailies عن تطبيقات الاقتباسات الأخرى؟","acceptedAnswer":{"@type":"Answer","text":"تصل الاقتباسات في لحظات مختلفة ضمن الساعات المختارة، لا مرة واحدة في الوقت نفسه كل يوم، فتبقى لافتة للنظر. والمواضيع المتابَعة من اختيارك، وكل اقتباس يحمل اسم كاتبه. ويمكن جعل الأداة على ذوقك، بصور فوتوغرافية وتأثيرات هادئة خلف الكلمات، تتحرك في أداة الشاشة الرئيسية. لا إعلانات في أي مستوى، ولا حساب يلزم إنشاؤه. ولا شيء يلزم اللحاق به: قراءة الاقتباس حين يصل، وهذا كل شيء."}},
 {"@type":"Question","name":"ما البديل الجيد لتطبيق Motivation؟","acceptedAnswer":{"@type":"Answer","text":"إن كان Motivation يعجبك، مع رغبة في مواضيع من اختيارك، وطرق أكثر لتنسيق الأداة، أو اقتباسات تصل في لحظات يختارها Dailies ضمن ساعاتك بدل جدول ثابت، فإن Dailies يستحق التجربة. المقارنة الكاملة: Dailies مقابل Motivation. مزيد من التطبيقات جنبًا إلى جنب: أفضل تطبيقات الاقتباسات التحفيزية لـiPhone وأفضل 10 تطبيقات لأدوات الاقتباسات."}},
 {"@type":"Question","name":"هل يمكن حفظ الاقتباسات، أو كتابة اقتباسات خاصة؟","acceptedAnswer":{"@type":"Answer","text":"الأمران معًا. الضغط على القلب يحفظ ما يلامسك في «اقتباسات أعجبتني»، ويمكن كتابة سطورك الخاصة في «اقتباساتي». ومع Premium، يعيد Dailies تقديم الاثنين مع البقية. وما كتبته وما ميزته بقلب محفوظ احتياطيًا في حساب iCloud، فلا يضيع عند تغيير الهاتف أو مسحه."}},
+{"@type":"Question","name":"هل Dailies متوفر بالعربية؟","acceptedAnswer":{"@type":"Answer","text":"نعم. التطبيق والاقتباسات والأداة كلها بالعربية. ويتبع Dailies لغة الجهاز."}},
 {"@type":"Question","name":"هل Dailies مجاني؟","acceptedAnswer":{"@type":"Answer","text":"نعم، هناك نسخة مجانية فيها مجموعة من المواضيع والخلفيات للاختيار منها. وDailies Premium اشتراك سنوي اختياري يفتح المكتبة كلها: كل المواضيع، و«اقتباسات أعجبتني» و«اقتباساتي» كموجزين مستقلين، وكل الخلفيات، وكل التأثيرات، وصورك وألوانك الخاصة خلف الاقتباسات، ودون شعار Dailies على الصور المُشارَكة."}},
 {"@type":"Question","name":"على أي الأجهزة يعمل Dailies؟","acceptedAnswer":{"@type":"Answer","text":"iPhone وiPad وAndroid، في الوضع العمودي أو الأفقي. يكفي البحث عن Dailies في App Store أو Google Play."}}
 ]}
@@ -542,6 +544,7 @@ html:lang(ar) *{letter-spacing:0 !important; font-style:normal}
       <h1>تحفيز يومي، مباشرة على <em>شاشة القفل.</em></h1>
       <p class="lede">اقتباسات تحفيزية قصيرة على شاشة القفل والشاشة الرئيسية، في لحظة مختلفة كل يوم. يكفي اختيار المواضيع والساعات، ثم المضي في اليوم.</p>
       <span class="store-badges"><a class="store-badge apple-badge" href="https://apps.apple.com/us/app/dailies-motivational-quotes/id6804210416?pt=129347926&amp;ct=web-home-ar&amp;mt=8" data-download="hero"><img src="/img/app-store-badge-ar.svg" width="156" height="52" alt="تنزيل من App Store"></a><a class="store-badge play-badge" href="https://play.google.com/store/apps/details?id=com.ashabtay.dailies&amp;hl=ar&amp;referrer=utm_source%3Dmydailies.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-home-ar" data-download="hero"><img src="/img/google-play-badge-ar.png" width="175" height="52" alt="احصل عليه من Google Play"></a></span>
+      <p class="facts">نسخة مجانية، بالعربية، لأجهزة iPhone وAndroid.</p>
     </div>
 <script>/* The field's cards: short lines (under 70 characters) from the 30 quotes the app's curated start dealt a new reader (kCuratedRandom30 in lib/data/curated_start_sets.dart, the dailies repo), shuffled on every visit. The markup carries the first twelve, for anyone without scripts. While the field is on screen the nav and the browser bar take its color. On a desktop the cards drift a little with the mouse, the near ones more. */
 (function(){
@@ -716,6 +719,8 @@ html:lang(ar) *{letter-spacing:0 !important; font-style:normal}
           <p>إن كان Motivation يعجبك، مع رغبة في مواضيع من اختيارك، وطرق أكثر لتنسيق الأداة، أو اقتباسات تصل في لحظات يختارها Dailies ضمن ساعاتك بدل جدول ثابت، فإن Dailies يستحق التجربة. المقارنة الكاملة: <a href="/ar/compare/dailies-vs-motivation/">Dailies مقابل Motivation</a>. مزيد من التطبيقات جنبًا إلى جنب: <a href="/ar/compare/best-motivational-quote-apps/">أفضل تطبيقات الاقتباسات التحفيزية لـiPhone</a> و<a href="/ar/compare/top-10-quote-widget-apps/">أفضل 10 تطبيقات لأدوات الاقتباسات</a>.</p></details>
         <details><summary>هل يمكن حفظ الاقتباسات، أو كتابة اقتباسات خاصة؟</summary>
           <p>الأمران معًا. الضغط على القلب يحفظ ما يلامسك في «اقتباسات أعجبتني»، ويمكن كتابة سطورك الخاصة في «اقتباساتي». ومع Premium، يعيد Dailies تقديم الاثنين مع البقية. وما كتبته وما ميزته بقلب محفوظ احتياطيًا في حساب iCloud، فلا يضيع عند تغيير الهاتف أو مسحه.</p></details>
+        <details><summary>هل Dailies متوفر بالعربية؟</summary>
+          <p>نعم. التطبيق والاقتباسات والأداة كلها بالعربية. ويتبع Dailies لغة الجهاز.</p></details>
         <details><summary>هل Dailies مجاني؟</summary>
           <p>نعم، هناك نسخة مجانية فيها مجموعة من المواضيع والخلفيات للاختيار منها. وDailies Premium اشتراك سنوي اختياري يفتح المكتبة كلها: كل المواضيع، و«اقتباسات أعجبتني» و«اقتباساتي» كموجزين مستقلين، وكل الخلفيات، وكل التأثيرات، وصورك وألوانك الخاصة خلف الاقتباسات، ودون شعار Dailies على الصور المُشارَكة.</p></details>
         <details><summary>على أي الأجهزة يعمل Dailies؟</summary>

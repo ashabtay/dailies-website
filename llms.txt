@@ -11,7 +11,7 @@ Key facts:
 - Price: free to download, with a free set of topics, backgrounds and typefaces. Dailies Premium is an optional subscription that opens every topic, background, typeface and effect.
 - No account needed to start.
 - Open When letters: on the website, anyone can write a free Open When letter (a line from the app or their own words, for a moment such as "open when you need a little push"), seal it with wax and send it as a link. It opens in any browser, no app needed.
-- Languages: English, Spanish, Brazilian Portuguese, French, German, Italian, Dutch, Swedish, Japanese, Korean, Arabic, and Simplified and Traditional Chinese.
+- Languages: English, Spanish, Brazilian Portuguese, French, German, Italian, Dutch, Swedish, Norwegian, Polish, Japanese, Korean, Arabic, and Simplified and Traditional Chinese.
 - Devices: iPhone, iPad and Android, in portrait or landscape.
 - Made by Amit Shabtay with his son Itamar, with editorial rules for which quotes get in (see About).
 - Download: [Dailies - motivational quotes on the App Store](https://apps.apple.com/us/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=web-llms&mt=8) (iPhone and iPad), [Dailies on Google Play](https://play.google.com/store/apps/details?id=com.ashabtay.dailies&referrer=utm_source%3Dmydailies.app%26utm_medium%3Dweb%26utm_campaign%3Dweb-llms) (Android)
@@ -37,6 +37,7 @@ Dated, sourced side-by-side comparisons of Dailies and other quote and affirmati
 
 - [The best motivational quote apps for iPhone, compared](https://mydailies.app/compare/best-motivational-quote-apps/): Motivation, I am, Dailies, ThinkUp and Motivate side by side
 - [Dailies vs Motivation](https://mydailies.app/compare/dailies-vs-motivation/)
+- [The best quote widget apps for Android](https://mydailies.app/compare/best-quote-widget-apps-android/): seven Android widgets, how to style them, ads and Google Play ratings
 - [The best motivational apps in 2026](https://mydailies.app/compare/best-motivational-apps/): quotes, affirmations, habits, self-care, focus and learning apps side by side
 - [The best Motivation app alternatives in 2026](https://mydailies.app/compare/motivation-app-alternatives/): seven apps people try next to or instead of Motivation
 - [The best Open When letter websites and apps](https://mydailies.app/compare/best-open-when-letter-websites/): Dailies, OpenWhen, Sealed, openwhenletters.app, openwhenletters.net, Attached and GiftFeels: quotes, price, date lock, accounts and apps

@@ -11,12 +11,17 @@ other spot on the site uses (play_pages.badge: the page language's artwork,
 its storefront, a phone sees only its own store's). It is on only for the
 languages in PAGES below; the Japanese guides are the first.
 
+The comparison pages about quote apps carry a card too, in every language,
+right after "The short answer" (COMPARE below): a quote from the app on one
+of its photographs, the same line and the same badges. tools/roundup_pages.py writes
+its pages without one, so run this script after it.
+
 Run it from the root of the repo after changing a line, a picture or the list
 of pages:
 
     python3 tools/app_card.py           # write the card into every page in PAGES
     python3 tools/app_card.py --check   # say which pages are out of step, change nothing
-    python3 tools/app_card.py --images  # remake the Android pictures from the app repo
+    python3 tools/app_card.py --images  # remake the Android pictures and the cards' photographs
 
 The card sits between the comments <!-- app-card --> and <!-- /app-card -->,
 right after the </section> of the section named in PAGES. Running the script
@@ -31,13 +36,15 @@ the `web-guides-<lang>` badges at the bottom of the same guides. Google Play
 gets the same token as utm_campaign in the install referrer. Every token is
 listed in the ct table in docs/website-playbook.md (dailies repo).
 
+On the comparison pages the token is `web-comparecard-<lang>`.
+
 PostHog (website project): the badges say data-download="guide_card", so a
-tap is `download_clicked` with `location: guide_card` (analytics.js), and the
-page's URL is on the event as always.
+tap is `download_clicked` with `location: guide_card` (`compare_card` on the
+comparison pages) (analytics.js), and the page's URL is on the event as always.
 
 Pictures
 --------
-Every picture is a capture of the real app, never a drawing of one. The iOS
+Every picture on a guide is a capture of the real app, never a drawing of one. The iOS
 ones are the guides' own zoomed captures (img/guides/<lang>/zoom-*.jpg). The
 Android ones are cut from the Play Store raw captures in the app repo
 (playstore/screenshots/raw-captures/phone-<locale>/), which --images reads
@@ -51,6 +58,7 @@ import sys
 from PIL import Image
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import languages as L  # noqa: E402  (the table of pages)
 import play_pages as P  # noqa: E402  (badge(): the site's one way to write the badges)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -156,8 +164,8 @@ def phrases(line):
     return "".join('<span>%s</span>' % P.esc(p) for p in parts)
 
 
-def card(lang, kind):
-    src, w, h, alt, line = VARIANTS[lang][kind]
+def card(lang, variant):
+    src, w, h, alt, line = variant
     return (
         f'{START}\n'
         f'{INDENT}<aside class="app-card">\n'
@@ -169,6 +177,122 @@ def card(lang, kind):
         f'{INDENT}</aside>\n'
         f'{INDENT}{END}'
     )
+
+
+# The comparison pages: a quote from the app on one of its photographs, as
+# text, so it is sharp and readable at every size. WORDS: the card's line for
+# a quote and for a verse (only where the Bible page exists).
+COMPARE_CT = "web-comparecard"
+COMPARE_LOCATION = "compare_card"
+COMPARE = {  # English address: kind of card
+    "/compare/best-motivational-quote-apps/": "quote",
+    "/compare/best-daily-motivational-quote-apps/": "quote",
+    "/compare/best-motivational-apps/": "quote",
+    "/compare/best-affirmation-apps/": "quote",
+    "/compare/motivation-app-alternatives/": "quote",
+    "/compare/dailies-vs-motivation/": "quote",
+    "/compare/top-10-quote-widget-apps/": "quote",
+    "/compare/best-quote-widget-apps-android/": "android",
+    "/compare/best-bible-verse-widget-apps/": "bible",
+}
+
+WORDS = {
+    "en": {"quote": "Quotes like this, on your Home Screen every day.",
+           "android": "Quotes like this, on your Home screen every day.",
+           "bible": "Verses like this, on your Home Screen every day."},
+    "es": {"quote": "Frases como esta, cada día en tu pantalla de inicio.",
+           "bible": "Versículos como este, cada día en tu pantalla de inicio."},
+    "es-es": {"quote": "Frases como esta, cada día en tu pantalla de inicio.",
+              "bible": "Versículos como este, cada día en tu pantalla de inicio."},
+    "pt": {"quote": "Frases como esta, todos os dias na sua Tela de Início.",
+           "android": "Frases como esta, todos os dias na sua tela inicial.",
+           "bible": "Versículos como este, todos os dias na sua Tela de Início."},
+    "fr": {"quote": "Des citations comme celle-ci, chaque jour sur ton écran d’accueil."},
+    "de": {"quote": "Zitate wie dieses, jeden Tag auf deinem Home-Bildschirm.",
+           "android": "Zitate wie dieses, jeden Tag auf deinem Startbildschirm.",
+           "bible": "Bibelverse wie dieser, jeden Tag auf deinem Home-Bildschirm."},
+    "ja": {"quote": "こんな言葉が、|毎日ホーム画面に表示されます。"},
+    "it": {"quote": "Frasi come questa, ogni giorno sulla schermata Home.",
+           "bible": "Versetti come questo, ogni giorno sulla schermata Home."},
+    "ko": {"quote": "이런 글귀가 매일 홈 화면에 나와요."},
+    "zh-hant": {"quote": "這樣的句子，|每天出現在你的主畫面上。"},
+    "nl": {"quote": "Quotes zoals deze, elke dag op je beginscherm.",
+           "android": "Quotes zoals deze, elke dag op je startscherm."},
+    "sv": {"quote": "Citat som det här, varje dag på hemskärmen.",
+           "android": "Citat som det här, varje dag på startskärmen."},
+    "ar": {"quote": "اقتباسات كهذه، كل يوم على الشاشة الرئيسية."},
+    "no": {"quote": "Sitater som dette, hver dag på Hjem-skjermen.",
+           "android": "Sitater som dette, hver dag på startskjermen."},
+    "pl": {"quote": "Takie cytaty, codziennie na ekranie głównym."},
+}
+
+# The quote and the verse, as the app has them. A | is a line break point.
+# The app has no German or Portuguese for this quote; those two are written here.
+QUOTES = {
+    "en": "Each morning, you get to decide who shows up.",
+    "es": "Cada mañana puedes decidir qué versión de ti se presenta.",
+    "es-es": "Cada mañana puedes decidir qué versión de ti se presenta.",
+    "pt": "Toda manhã, você decide quem vai ser naquele dia.",
+    "fr": "Chaque matin, c’est toi qui décides qui se présente.",
+    "de": "Jeden Morgen entscheidest du, wer du heute sein willst.",
+    "ja": "毎朝、どんな自分で|一日を始めるかは、|自分で決められる。",
+    "it": "Ogni mattina decidi tu quale versione di te si presenta.",
+    "ko": "아침마다 어떤 모습으로 하루를 맞을지 스스로 정할 수 있다.",
+    "zh-hant": "每天早上，|出場的是哪個你，|由你決定。",
+    "nl": "Elke ochtend mag je zelf beslissen wie er opstaat.",
+    "sv": "Varje morgon får du bestämma vem du ska vara.",
+    "ar": "كل صباح، القرار لك: أي نسخة منك ستحضر.",
+    "no": "Hver morgen får du bestemme hvem som møter opp.",
+    "pl": "Każdego ranka to ty decydujesz, kim dziś będziesz.",
+}
+VERSES = {
+    "en": ("The LORD is my shepherd; I shall lack nothing.", "Psalm 23:1"),
+    "es": ("Jehová es mi pastor; nada me faltará.", "Salmos 23:1"),
+    "es-es": ("Jehová es mi pastor; nada me faltará.", "Salmos 23:1"),
+    "pt": ("O Senhor é o meu pastor, nada me faltará.", "Salmos 23:1"),
+    "de": ("Der HERR ist mein Hirte; mir wird nichts mangeln.", "Psalm 23,1"),
+    "it": ("L’Eterno è il mio pastore, nulla mi mancherà.", "Salmi 23:1"),
+}
+
+# The photographs: (picture, the app background it is cut from, crop box).
+PHOTOS = {
+    "quote": ("/img/cards/blue-ridges.jpg", "mtn-blue-ridges", (0, 560, 1080, 1180)),
+    "verse": ("/img/cards/first-light.jpg", "field-first-light", (0, 470, 1080, 1090)),
+}
+
+
+def quote_card(lang, kind):
+    verse = kind == "bible"
+    text, ref = VERSES[lang] if verse else (QUOTES[lang], "")
+    src, _, (x0, y0, x1, y1) = PHOTOS["verse" if verse else "quote"]
+    words = WORDS[lang]
+    line = words.get(kind, words["quote"])
+    cite = "<cite>%s</cite>" % P.esc(ref) if ref else ""
+    return (
+        f'{START}\n'
+        f'{INDENT}<aside class="app-card">\n'
+        f'{INDENT}  <div class="app-card-quote"><img src="{src}" width="{x1 - x0}" height="{y1 - y0}" loading="lazy" alt=""><p>{phrases(text)}{cite}</p></div>\n'
+        f'{INDENT}  <div class="app-card-body">\n'
+        f'{INDENT}    <p class="app-card-line">{phrases(line)}</p>\n'
+        f'{INDENT}    {P.badge(lang, COMPARE_CT, COMPARE_LOCATION)}\n'
+        f'{INDENT}  </div>\n'
+        f'{INDENT}</aside>\n'
+        f'{INDENT}{END}'
+    )
+
+
+def placements():
+    """Every card on the site: (page, section it follows, the card)."""
+    for lang, pages in PAGES.items():
+        for rel, after, kind in pages:
+            yield rel, after, card(lang, VARIANTS[lang][kind])
+    for row in L.PAGES:
+        kind = COMPARE.get(row[0])
+        if not kind:
+            continue
+        for (lang, *_), path in zip(L.LANGS, row):
+            if path:
+                yield path.strip("/"), "short", quote_card(lang, kind)
 
 
 OLD = re.compile(r"\n\n[ \t]*" + re.escape(START) + r".*?" + re.escape(END), re.S)
@@ -192,6 +316,11 @@ def make_images():
             raise SystemExit("missing %s" % path)
         Image.open(path).convert("RGB").crop(box).save(ROOT + out, "JPEG", quality=84, optimize=True)
         print("wrote", out)
+    os.makedirs(ROOT + "/img/cards", exist_ok=True)
+    for out, bg, box in PHOTOS.values():
+        Image.open("%s/img/wallpapers/bg/%s.jpg" % (ROOT, bg)).convert("RGB").crop(box).save(
+            ROOT + out, "JPEG", quality=82, optimize=True)
+        print("wrote", out)
 
 
 def main():
@@ -200,15 +329,14 @@ def main():
         return
     check = "--check" in sys.argv
     stale = []
-    for lang, pages in PAGES.items():
-        for rel, after, kind in pages:
-            path = os.path.join(ROOT, rel, "index.html")
-            src = open(path, encoding="utf-8").read()
-            out = place(src, after, card(lang, kind))
-            if out != src:
-                stale.append(rel)
-                if not check:
-                    open(path, "w", encoding="utf-8").write(out)
+    for rel, after, html in placements():
+        path = os.path.join(ROOT, rel, "index.html")
+        src = open(path, encoding="utf-8").read()
+        out = place(src, after, html)
+        if out != src:
+            stale.append(rel)
+            if not check:
+                open(path, "w", encoding="utf-8").write(out)
     verb = "out of step" if check else "rewrote"
     print("%s %d page(s)" % (verb, len(stale)) + "".join("\n  /%s/" % s for s in stale))
     if check and stale:

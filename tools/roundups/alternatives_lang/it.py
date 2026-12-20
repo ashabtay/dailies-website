@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>In cosa si distingue da Motivation</th><th>Widget</th><th>Valutazione, 14 dic 2026</th></tr>
             <tr><td><strong>Motivation</strong></td><td>Il termine di paragone: la raccolta più grande, promemoria durante la giornata, Apple Watch</td><td>Schermata Home</td><td>4,8 su 1,1 milioni di valutazioni</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Temi che scegli tu, un momento diverso ogni giorno e una busta sigillata da mandare a una persona cara</td><td>Schermata Home e schermata di blocco</td><td>Nuova, ancora troppe poche valutazioni</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Temi che scegli tu, un momento diverso ogni giorno e una busta sigillata da mandare a una persona cara</td><td>Schermata Home e schermata di blocco</td><td>Nuova, ancora troppo poche valutazioni</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Una frase del giorno, e Siri legge le frasi ad alta voce</td><td>Non descritti nella scheda</td><td>4,8 su 66 mila valutazioni</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Frasi con discorsi, suoni per dormire, meditazioni e un tracker delle abitudini</td><td>Widget con le frasi</td><td>4,9 su 38 mila valutazioni</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Frasi celebri come sfondi a tutto schermo</td><td>Un widget con le frasi del giorno</td><td>4,8 su 14,7 mila valutazioni</td></tr>
