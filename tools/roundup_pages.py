@@ -35,9 +35,9 @@ BASE = "https://mydailies.app"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import languages  # noqa: E402
 from roundups import (  # noqa: E402
-    affirmations, alternatives, android_widgets, bible, free_apps, motivation_apps, widgets, year)
+    affirmations, alternatives, android_widgets, bible, motivation_apps, widgets, year)
 
-TOPICS = [bible, affirmations, year, widgets, motivation_apps, alternatives, android_widgets, free_apps]
+TOPICS = [bible, affirmations, year, widgets, motivation_apps, alternatives, android_widgets]
 TEMPLATE_ROW = "/compare/best-motivational-quote-apps/"
 CODES = [c for c, *_ in languages.LANGS]
 

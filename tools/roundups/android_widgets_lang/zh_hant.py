@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>怎麼在 Android 上加入句子小工具</h2>
         <p>按住主畫面上的空白處，點一下<strong>「小工具」</strong>，找到那個 App，再把它的小工具拖到你想放的位置。各家手機的名稱可能略有不同。我們的<a href="/zh-hant/guides/add-a-widget-on-android/">在 Android 上加入小工具</a>教學有附圖片的步驟，<a href="/zh-hant/guides/quotes-on-your-android-home-screen/">在 Android 主畫面顯示句子</a>則連通知和桌布也一起說明。</p>
-        <p>iPhone 和 iPad 請看<a href="/zh-hant/compare/top-10-quote-widget-apps/">十大句子小工具 App</a>。想比較不付費能用到什麼，請看<a href="/zh-hant/compare/best-free-motivational-quote-apps/">最好的免費每日金句 App</a>。</p>
+        <p>iPhone 和 iPad 請看<a href="/zh-hant/compare/top-10-quote-widget-apps/">十大句子小工具 App</a>。</p>
       </section>
 """,
     faq_h2='常見問題',

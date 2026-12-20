@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Android で名言ウィジェットを追加する方法</h2>
         <p>ホーム画面の何もない場所を長押しし、<strong>「ウィジェット」</strong>をタップします。アプリを探して、そのウィジェットを置きたい場所までドラッグします。呼び方は機種によって少し違うことがあります。<a href="/ja/guides/add-a-widget-on-android/">Android でウィジェットを追加する方法</a>では、手順を画像つきで説明しています。<a href="/ja/guides/quotes-on-your-android-home-screen/">Android のホーム画面に名言を表示する方法</a>では、通知と壁紙も紹介しています。</p>
-        <p>iPhone と iPad については、<a href="/ja/compare/top-10-quote-widget-apps/">名言ウィジェットアプリ トップ10</a>をご覧ください。お金を払わずに何が使えるかを比べるなら、<a href="/ja/compare/best-free-motivational-quote-apps/">無料で使えるおすすめの名言アプリ</a>をどうぞ。</p>
+        <p>iPhone と iPad については、<a href="/ja/compare/top-10-quote-widget-apps/">名言ウィジェットアプリ トップ10</a>をご覧ください。</p>
       </section>
 """,
     faq_h2='よくある質問',

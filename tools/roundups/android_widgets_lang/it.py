@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Come aggiungere un widget di frasi su Android</h2>
         <p>Tocca e tieni premuto uno spazio vuoto della schermata Home, tocca <strong>Widget</strong>, trova l’app e trascina il suo widget dove lo vuoi. I nomi possono cambiare un po’ da un telefono all’altro. La nostra guida per <a href="/it/guide/aggiungere-un-widget-su-android/">aggiungere un widget su Android</a> ha i passaggi con le immagini, e <a href="/it/guide/frasi-sulla-schermata-home-di-android/">frasi sulla schermata Home di Android</a> parla anche di notifiche e sfondi.</p>
-        <p>Per iPhone e iPad, guarda <a href="/it/confronto/top-10-app-widget-di-frasi/">la top 10 delle app con widget di frasi</a>. Per confrontare cosa hai senza pagare, guarda <a href="/it/confronto/migliori-app-gratis-di-frasi-motivazionali/">le migliori app gratis di frasi motivazionali</a>.</p>
+        <p>Per iPhone e iPad, guarda <a href="/it/confronto/top-10-app-widget-di-frasi/">la top 10 delle app con widget di frasi</a>.</p>
       </section>
 """,
     faq_h2='Domande',

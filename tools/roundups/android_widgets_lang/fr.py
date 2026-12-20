@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Comment ajouter un widget de citations sur Android</h2>
         <p>Maintiens le doigt sur un espace vide de ton écran d’accueil, touche <strong>Widgets</strong>, trouve l’app et fais glisser son widget à l’endroit voulu. Les noms peuvent changer un peu d’un téléphone à l’autre. Notre guide pour <a href="/fr/guides/ajouter-un-widget-sur-android/">ajouter un widget sur Android</a> montre les étapes en images, et <a href="/fr/guides/citations-sur-l-ecran-d-accueil-android/">des citations sur l’écran d’accueil Android</a> parle aussi des notifications et des fonds d’écran.</p>
-        <p>Pour iPhone et iPad, va voir <a href="/fr/comparer/top-10-applis-widget-de-citations/">le top 10 des applis de widgets de citations</a>. Pour comparer ce que tu as sans payer, va voir <a href="/fr/comparer/meilleures-applis-gratuites-de-citations-motivantes/">les meilleures applis gratuites de citations motivantes</a>.</p>
+        <p>Pour iPhone et iPad, va voir <a href="/fr/comparer/top-10-applis-widget-de-citations/">le top 10 des applis de widgets de citations</a>.</p>
       </section>
 """,
     faq_h2='Questions',

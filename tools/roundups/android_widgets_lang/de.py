@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>So fügst du auf Android ein Zitate-Widget hinzu</h2>
         <p>Halte eine leere Stelle auf deinem Startbildschirm gedrückt, tippe auf <strong>„Widgets“</strong>, such die App und zieh ihr Widget dorthin, wo du es haben willst. Die Namen können von Handy zu Handy etwas abweichen. Unsere Anleitung <a href="/de/anleitungen/widget-hinzufuegen-android/">Ein Widget auf Android hinzufügen</a> zeigt die Schritte mit Bildern, und bei <a href="/de/anleitungen/zitate-auf-dem-android-startbildschirm/">Zitate auf dem Android-Startbildschirm</a> geht es auch um Benachrichtigungen und Hintergrundbilder.</p>
-        <p>Für iPhone und iPad gibt es die <a href="/de/vergleich/top-10-zitate-widget-apps/">Top 10 Zitate-Widget-Apps</a>. Was du bekommst, ohne zu bezahlen, vergleichen wir in <a href="/de/vergleich/beste-kostenlose-apps-fuer-motivationszitate/">Die besten kostenlosen Apps für Motivationszitate</a>.</p>
+        <p>Für iPhone und iPad gibt es die <a href="/de/vergleich/top-10-zitate-widget-apps/">Top 10 Zitate-Widget-Apps</a>.</p>
       </section>
 """,
     faq_h2='Fragen',

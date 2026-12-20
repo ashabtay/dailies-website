@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Android에서 명언 위젯을 추가하는 방법</h2>
         <p>홈 화면의 빈 곳을 길게 누르고, <strong>위젯</strong>을 누른 다음, 앱을 찾아 위젯을 원하는 자리로 끌어다 놓으세요. 이름은 휴대폰마다 조금씩 다를 수 있어요. <a href="/ko/guides/add-a-widget-on-android/">Android에서 위젯을 추가하는 방법</a>에서 그림과 함께 단계별로 안내하고, <a href="/ko/guides/quotes-on-your-android-home-screen/">Android 홈 화면에 명언을 띄우는 방법</a>에서는 알림과 배경화면도 다뤄요.</p>
-        <p>iPhone과 iPad를 쓴다면 <a href="/ko/compare/top-10-quote-widget-apps/">명언 위젯 앱 TOP 10</a>을 보세요. 돈을 내지 않고 무엇을 쓸 수 있는지 비교하려면 <a href="/ko/compare/best-free-motivational-quote-apps/">최고의 무료 명언 앱</a>을 보세요.</p>
+        <p>iPhone과 iPad를 쓴다면 <a href="/ko/compare/top-10-quote-widget-apps/">명언 위젯 앱 TOP 10</a>을 보세요.</p>
       </section>
 """,
     faq_h2='자주 묻는 질문',

@@ -126,7 +126,7 @@ PAGES = {
       <section id="add">
         <h2>How to add a quote widget on Android</h2>
         <p>Touch and hold an empty part of your Home screen, tap <strong>Widgets</strong>, find the app and drag its widget to where you want it. The names can differ a little from one phone to another. Our guide to <a href="/guides/add-a-widget-on-android/">adding a widget on Android</a> has the steps with pictures, and <a href="/guides/quotes-on-your-android-home-screen/">quotes on your Android Home screen</a> covers notifications and wallpapers too.</p>
-        <p>For iPhone and iPad, see <a href="/compare/top-10-quote-widget-apps/">the top 10 quote widget apps</a>. To compare what you get without paying, see <a href="/compare/best-free-motivational-quote-apps/">the best free motivational quote apps</a>.</p>
+        <p>For iPhone and iPad, see <a href="/compare/top-10-quote-widget-apps/">the top 10 quote widget apps</a>.</p>
       </section>
 """ % {"short": READ_SHORT},
         "faq_h2": "Questions",

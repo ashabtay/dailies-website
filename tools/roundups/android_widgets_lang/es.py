@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Cómo agregar un widget de frases en Android</h2>
         <p>Mantén presionado un espacio vacío de tu pantalla de inicio, toca <strong>Widgets</strong>, busca la app y arrastra su widget hasta donde lo quieras. Los nombres pueden cambiar un poco de un teléfono a otro. Nuestra guía para <a href="/es/guias/agregar-un-widget-en-android/">agregar un widget en Android</a> tiene los pasos con imágenes, y la de <a href="/es/guias/frases-en-la-pantalla-de-inicio-de-android/">frases en la pantalla de inicio de Android</a> también explica las notificaciones y los fondos de pantalla.</p>
-        <p>Para iPhone y iPad, mira <a href="/es/comparar/top-10-apps-de-widgets-de-frases/">el top 10 de apps de widgets de frases</a>. Para comparar lo que obtienes sin pagar, mira <a href="/es/comparar/mejores-apps-de-frases-motivadoras-gratis/">las mejores apps de frases motivadoras gratis</a>.</p>
+        <p>Para iPhone y iPad, mira <a href="/es/comparar/top-10-apps-de-widgets-de-frases/">el top 10 de apps de widgets de frases</a>.</p>
       </section>
 """,
     faq_h2='Preguntas',

@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Så lägger du till en citatwidget på Android</h2>
         <p>Håll fingret på en tom yta på startskärmen, tryck på <strong>Widgetar</strong>, hitta appen och dra dess widget dit du vill ha den. Namnen kan skilja sig lite från en telefon till en annan. Vår guide till att <a href="/sv/guider/lagga-till-widget-android/">lägga till en widget på Android</a> visar stegen med bilder, och <a href="/sv/guider/citat-pa-android-startskarmen/">citat på startskärmen på Android</a> tar även upp aviseringar och bakgrundsbilder.</p>
-        <p>För iPhone och iPad, se <a href="/sv/jamfor/topp-10-citatwidget-appar/">topp 10 appar med citatwidgetar</a>. Vill du jämföra vad du får utan att betala, se <a href="/sv/jamfor/basta-gratisapparna-for-motiverande-citat/">de bästa gratisapparna för motiverande citat</a>.</p>
+        <p>För iPhone och iPad, se <a href="/sv/jamfor/topp-10-citatwidget-appar/">topp 10 appar med citatwidgetar</a>.</p>
       </section>
 """,
     faq_h2='Frågor',

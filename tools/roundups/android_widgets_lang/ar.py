@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>طريقة إضافة أداة اقتباسات على Android</h2>
         <p>تبدأ الخطوات بلمس مساحة فارغة من الشاشة الرئيسية مطولًا، ثم الضغط على <strong>«الأدوات»</strong>، ثم العثور على التطبيق وسحب أداته إلى المكان المناسب. وقد تختلف الأسماء قليلًا من هاتف إلى آخر. وفي دليلنا عن <a href="/ar/guides/add-a-widget-on-android/">طريقة إضافة أداة على Android</a> الخطوات بالصور، ويتناول دليل <a href="/ar/guides/quotes-on-your-android-home-screen/">وضع اقتباسات على الشاشة الرئيسية في Android</a> الإشعارات والخلفيات أيضًا.</p>
-        <p>ولأجهزة iPhone وiPad، هناك صفحة <a href="/ar/compare/top-10-quote-widget-apps/">أفضل 10 تطبيقات لأدوات الاقتباسات</a>. وللمقارنة بين ما يُتاح دون دفع، هناك صفحة <a href="/ar/compare/best-free-motivational-quote-apps/">أفضل تطبيقات الاقتباسات التحفيزية المجانية</a>.</p>
+        <p>ولأجهزة iPhone وiPad، هناك صفحة <a href="/ar/compare/top-10-quote-widget-apps/">أفضل 10 تطبيقات لأدوات الاقتباسات</a>.</p>
       </section>
 """,
     faq_h2='أسئلة',

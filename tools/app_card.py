@@ -187,7 +187,6 @@ COMPARE_LOCATION = "compare_card"
 COMPARE = {  # English address: kind of card
     "/compare/best-motivational-quote-apps/": "quote",
     "/compare/best-daily-motivational-quote-apps/": "quote",
-    "/compare/best-free-motivational-quote-apps/": "quote",
     "/compare/best-motivational-apps/": "quote",
     "/compare/best-affirmation-apps/": "quote",
     "/compare/motivation-app-alternatives/": "quote",
@@ -228,22 +227,23 @@ WORDS = {
 }
 
 # The quote and the verse, as the app has them. A | is a line break point.
+# The app has no German or Portuguese for this quote; those two are written here.
 QUOTES = {
-    "en": "You are good at more things than you remember.",
-    "es": "Tienes talento para más cosas de las que recuerdas.",
-    "es-es": "Tienes talento para más cosas de las que recuerdas.",
-    "pt": "Você faz bem muito mais coisas do que se lembra.",
-    "fr": "Tu as plus de talents que tu ne t’en souviens.",
-    "de": "Du kannst mehr, als dir gerade einfällt.",
-    "ja": "あなたが得意なことは、|自分で覚えている|よりも多い。",
-    "it": "Sai fare bene più cose di quante ne ricordi.",
-    "ko": "기억하는 것보다 잘하는 일이 더 많다.",
-    "zh-hant": "你擅長的事，|比你記得的要多。",
-    "nl": "Je bent goed in meer dingen dan je je herinnert.",
-    "sv": "Du är bra på fler saker än du minns.",
-    "ar": "مواهبك أكثر مما تحفظه ذاكرتك.",
-    "no": "Du er god til flere ting enn du husker.",
-    "pl": "Dobrze ci wychodzi więcej rzeczy, niż pamiętasz.",
+    "en": "Each morning, you get to decide who shows up.",
+    "es": "Cada mañana puedes decidir qué versión de ti se presenta.",
+    "es-es": "Cada mañana puedes decidir qué versión de ti se presenta.",
+    "pt": "Toda manhã, você decide quem vai ser naquele dia.",
+    "fr": "Chaque matin, c’est toi qui décides qui se présente.",
+    "de": "Jeden Morgen entscheidest du, wer du heute sein willst.",
+    "ja": "毎朝、どんな自分で|一日を始めるかは、|自分で決められる。",
+    "it": "Ogni mattina decidi tu quale versione di te si presenta.",
+    "ko": "아침마다 어떤 모습으로 하루를 맞을지 스스로 정할 수 있다.",
+    "zh-hant": "每天早上，|出場的是哪個你，|由你決定。",
+    "nl": "Elke ochtend mag je zelf beslissen wie er opstaat.",
+    "sv": "Varje morgon får du bestämma vem du ska vara.",
+    "ar": "كل صباح، القرار لك: أي نسخة منك ستحضر.",
+    "no": "Hver morgen får du bestemme hvem som møter opp.",
+    "pl": "Każdego ranka to ty decydujesz, kim dziś będziesz.",
 }
 VERSES = {
     "en": ("The LORD is my shepherd; I shall lack nothing.", "Psalm 23:1"),

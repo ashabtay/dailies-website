@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Slik legger du til en sitatwidget på Android</h2>
         <p>Trykk og hold på et tomt område på startskjermen, trykk på <strong>Moduler</strong>, finn appen og dra widgeten dit du vil ha den. Navnene kan variere litt fra én telefon til en annen. Guiden vår om å <a href="/no/guider/legge-til-widget-android/">legge til en widget på Android</a> viser trinnene med bilder, og <a href="/no/guider/sitater-pa-android-startskjermen/">sitater på startskjermen på Android</a> tar også for seg varsler og bakgrunnsbilder.</p>
-        <p>For iPhone og iPad, se <a href="/no/sammenlign/topp-10-sitatwidget-apper/">topp 10 apper med sitatwidgeter</a>. Vil du sammenligne hva du får uten å betale, se <a href="/no/sammenlign/beste-gratisapper-for-motiverende-sitater/">de beste gratisappene for motiverende sitater</a>.</p>
+        <p>For iPhone og iPad, se <a href="/no/sammenlign/topp-10-sitatwidget-apper/">topp 10 apper med sitatwidgeter</a>.</p>
       </section>
 """,
     faq_h2='Spørsmål',

@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Zo voeg je een quotewidget toe op Android</h2>
         <p>Houd je vinger op een lege plek op je startscherm, tik op <strong>Widgets</strong>, zoek de app en sleep de widget naar de plek waar je hem wilt hebben. De namen kunnen per telefoon een beetje verschillen. Onze handleiding <a href="/nl/handleidingen/widget-toevoegen-android/">een widget toevoegen op Android</a> laat de stappen met afbeeldingen zien, en <a href="/nl/handleidingen/quotes-op-je-android-startscherm/">quotes op je Android-startscherm</a> gaat ook over meldingen en achtergronden.</p>
-        <p>Voor iPhone en iPad is er <a href="/nl/vergelijken/top-10-quote-widget-apps/">de top 10 apps met quotewidgets</a>. Wil je vergelijken wat je krijgt zonder te betalen, lees dan <a href="/nl/vergelijken/beste-gratis-apps-met-motiverende-quotes/">de beste gratis apps met motiverende quotes</a>.</p>
+        <p>Voor iPhone en iPad is er <a href="/nl/vergelijken/top-10-quote-widget-apps/">de top 10 apps met quotewidgets</a>.</p>
       </section>
 """,
     faq_h2='Vragen',

@@ -97,7 +97,7 @@ PAGE = dict(
       <section id="add">
         <h2>Jak dodać widżet z cytatem na Androidzie</h2>
         <p>Naciśnij i przytrzymaj puste miejsce na ekranie głównym, kliknij <strong>Widżety</strong>, znajdź aplikację i przeciągnij jej widżet tam, gdzie chcesz go mieć. Nazwy mogą się trochę różnić w zależności od telefonu. Kroki z obrazkami są w poradniku <a href="/pl/poradniki/jak-dodac-widzet-na-androidzie/">jak dodać widżet na Androidzie</a>, a poradnik <a href="/pl/poradniki/cytaty-na-ekranie-glownym-androida/">cytaty na ekranie głównym Androida</a> opisuje też powiadomienia i tapety.</p>
-        <p>Jeśli masz iPhone’a lub iPada, zobacz <a href="/pl/porownania/top-10-aplikacji-z-widzetem-cytatow/">top 10 aplikacji z widżetem cytatów</a>. Co dostajesz bez płacenia, porównuje strona <a href="/pl/porownania/najlepsze-darmowe-aplikacje-z-cytatami/">najlepsze darmowe aplikacje z cytatami motywacyjnymi</a>.</p>
+        <p>Jeśli masz iPhone’a lub iPada, zobacz <a href="/pl/porownania/top-10-aplikacji-z-widzetem-cytatow/">top 10 aplikacji z widżetem cytatów</a>.</p>
       </section>
 """,
     faq_h2='Pytania',
