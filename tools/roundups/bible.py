@@ -25,7 +25,7 @@ PAGES["en"] = dict(
     og_description="YouVersion, Bible Widgets, Bible Widget, Widgetsmith and Dailies: what each gives you, who it suits, and dated figures from the App Store.",
     h1="The best Bible verse widget apps for iPhone",
     lede="Ask for a Bible verse on your Home Screen and the same five apps keep coming up. One is a whole Bible with a verse of the day, two are built around the widget itself, one is a blank widget you fill with any verse you like, and one is a quote app with scripture among its topics. Here is what each one does, who it suits, and the figures from each App Store listing, dated.",
-    meta2="Ratings read from the US App Store on 3 December 2026 &middot; Dailies described from the shipping build, without figures",
+    meta2="Ratings read from the US App Store on 3 December 2026 &middot; Dailies described from the shipping build",
     toc=[("short", "The short answer"), ("glance", "At a glance"), ("youversion", "YouVersion"),
          ("bible-widgets", "Bible Widgets"), ("bible-widget", "Bible Widget"), ("widgetsmith", "Widgetsmith"),
          ("dailies", "Dailies"), ("choose", "How to choose"), ("faq", "Questions")],
@@ -53,7 +53,7 @@ PAGES["en"] = dict(
             <tr><td><strong>Bible Widgets</strong> (Monkey Taps)</td><td>Verses, prayers and Christian quotes, by category</td><td>Yes</td><td>iPhone, iPad, Apple Watch, Android</td><td>4.9 from 134K ratings</td></tr>
             <tr><td><strong>Bible Widget</strong> (Kawaii)</td><td>A verse on artwork, new once or several times a day</td><td>Yes</td><td>iPhone, Android</td><td>4.8 from 28K ratings</td></tr>
             <tr><td><strong>Widgetsmith</strong></td><td>Any text you type, styled your way</td><td>Yes</td><td>iPhone, iPad, Apple Vision</td><td>4.6 from 784K ratings</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Short Old Testament verses, alone or among other quotes</td><td>Yes</td><td>iPhone, iPad, Android</td><td>New, too few ratings to mean much yet</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Short Old Testament verses, alone or among other quotes</td><td>Yes</td><td>iPhone, iPad, Android</td><td>4.8</td></tr>
           </table>
         </div>
         <p>YouVersion is free, with no in-app purchases on its listing. The other four are free to download with a paid tier on top; Bible Widgets shows ads until you pay, and Dailies has none at any tier. Prices in this category are tested heavily, so check each listing before you subscribe.</p>
@@ -109,7 +109,7 @@ PAGES["en"] = dict(
     ],
     sources="""      <section id="sources">
         <h2>Sources</h2>
-        <p>Ratings, rating counts, devices, languages and in-app purchases were read from each app&rsquo;s US App Store listing on 3 December 2026: %s, %s, %s and %s. YouVersion&rsquo;s widgets are described from %s, and Bible Widget&rsquo;s translations and chat from %s, both read the same day, as was each app&rsquo;s presence on Google Play. Dailies is described from the shipping build, in words rather than figures. The best motivational quote apps have <a href="/compare/best-motivational-quote-apps/">a roundup of their own</a>, and more comparisons are on the <a href="/compare/">comparisons page</a>.</p>
+        <p>Ratings, rating counts, devices, languages and in-app purchases were read from each app&rsquo;s US App Store listing on 3 December 2026: %s, %s, %s and %s. YouVersion&rsquo;s widgets are described from %s, and Bible Widget&rsquo;s translations and chat from %s, both read the same day, as was each app&rsquo;s presence on Google Play. Dailies is described from the shipping build. Its rating is the App Store average across all countries. The best motivational quote apps have <a href="/compare/best-motivational-quote-apps/">a roundup of their own</a>, and more comparisons are on the <a href="/compare/">comparisons page</a>.</p>
         <p class="doc-meta">App Store prices in this category change often and are frequently tested. Check the listing before you buy.</p>
       </section>""" % (src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"),
                        src(WS, "Widgetsmith"), src(YV_HELP, "its help page on widgets"), src(BW_SITE, "its own site")),
@@ -157,7 +157,7 @@ _page(c, dict(
     og_description="YouVersion, Bible Widgets, Bible Widget, Widgetsmith y Dailies: qué te da cada una, a quién le sirve y cifras del App Store con fecha.",
     h1="Las mejores apps de versículos bíblicos para iPhone",
     lede="Si buscas un versículo en tu pantalla de inicio, siempre salen las mismas cinco apps. Una es una Biblia completa con un versículo del día, dos están hechas alrededor del widget, una es un widget en blanco que llenas con el versículo que quieras y una es una app de frases con la Escritura entre sus temas. Aquí está qué hace cada una, a quién le sirve y las cifras de su ficha en el App Store, con fecha.",
-    meta2="Calificaciones leídas en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026 &middot; Dailies descrita a partir de la versión publicada, sin cifras",
+    meta2="Calificaciones leídas en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026 &middot; Dailies descrita a partir de la versión publicada",
     toc=_toc("La respuesta corta", "De un vistazo", "Cómo elegir", "Preguntas"),
     body="""
       <section id="disclosure">
@@ -183,7 +183,7 @@ _page(c, dict(
             <tr><td><strong>Bible Widgets</strong> (Monkey Taps)</td><td>Versículos, oraciones y frases cristianas, por categoría</td><td>Sí</td><td>iPhone, iPad, Apple Watch, Android</td><td>4.9 con 134 mil calificaciones</td></tr>
             <tr><td><strong>Bible Widget</strong> (Kawaii)</td><td>Un versículo sobre una ilustración, nuevo una o varias veces al día</td><td>Sí</td><td>iPhone, Android</td><td>4.8 con 28 mil calificaciones</td></tr>
             <tr><td><strong>Widgetsmith</strong></td><td>Cualquier texto que escribas, con tu estilo</td><td>Sí</td><td>iPhone, iPad, Apple Vision</td><td>4.6 con 784 mil calificaciones</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Versículos cortos del Antiguo Testamento, solos o entre otras frases</td><td>Sí</td><td>iPhone, iPad, Android</td><td>Nueva, con muy pocas calificaciones para que digan algo</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Versículos cortos del Antiguo Testamento, solos o entre otras frases</td><td>Sí</td><td>iPhone, iPad, Android</td><td>4.8</td></tr>
           </table>
         </div>
         <p>YouVersion es gratis y su ficha no muestra compras dentro de la app. Las otras cuatro se descargan gratis y tienen un nivel de pago encima; Bible Widgets muestra anuncios hasta que pagas, y Dailies no tiene anuncios en ningún nivel. Los precios en esta categoría se prueban mucho, así que revisa cada ficha antes de suscribirte.</p>
@@ -238,7 +238,7 @@ _page(c, dict(
          "YouVersion, Bible Widgets, Bible Widget y Dailies están en Google Play. Widgetsmith es solo para iPhone y iPad."),
     ],
     sources=_sources("Fuentes",
-        "Las calificaciones, el número de calificaciones, los dispositivos, los idiomas y las compras dentro de la app se leyeron en la ficha de cada app en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026: %s, %s, %s y %s. Los widgets de YouVersion se describen a partir de %s, y las traducciones y el chat de Bible Widget a partir de %s, leídos el mismo día, igual que la presencia de cada app en Google Play. Dailies se describe a partir de la versión publicada, con palabras y no con cifras. Las mejores apps de frases motivadoras tienen <a href=\"%s\">su propia comparativa</a>, y hay más comparaciones en la <a href=\"%s\">página de comparativas</a>." % (
+        "Las calificaciones, el número de calificaciones, los dispositivos, los idiomas y las compras dentro de la app se leyeron en la ficha de cada app en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026: %s, %s, %s y %s. Los widgets de YouVersion se describen a partir de %s, y las traducciones y el chat de Bible Widget a partir de %s, leídos el mismo día, igual que la presencia de cada app en Google Play. Dailies se describe a partir de la versión publicada. Su calificación es el promedio del App Store en todos los países. Las mejores apps de frases motivadoras tienen <a href=\"%s\">su propia comparativa</a>, y hay más comparaciones en la <a href=\"%s\">página de comparativas</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "su página de ayuda sobre widgets"), src(BW_SITE, "su propio sitio"),
             u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
@@ -256,7 +256,7 @@ _page(c, dict(
     og_description="YouVersion, Bible Widgets, Bible Widget, Widgetsmith e Dailies: o que cada um oferece, para quem serve e números da App Store com data.",
     h1="Os melhores apps de versículos bíblicos para iPhone",
     lede="Quando alguém procura um versículo na Tela de Início, sempre aparecem os mesmos cinco apps. Um é uma Bíblia completa com um versículo do dia, dois são feitos em torno do widget, um é um widget em branco que você preenche com o versículo que quiser, e um é um app de frases com a Palavra entre os seus temas. Aqui está o que cada um faz, para quem serve e os números da página de cada um na App Store, com data.",
-    meta2="Notas lidas na App Store dos Estados Unidos em 3 de dezembro de 2026 &middot; Dailies descrito a partir da versão publicada, sem números",
+    meta2="Notas lidas na App Store dos Estados Unidos em 3 de dezembro de 2026 &middot; Dailies descrito a partir da versão publicada",
     toc=_toc("A resposta curta", "Lado a lado", "Como escolher", "Perguntas"),
     body="""
       <section id="disclosure">
@@ -282,7 +282,7 @@ _page(c, dict(
             <tr><td><strong>Bible Widgets</strong> (Monkey Taps)</td><td>Versículos, orações e frases cristãs, por categoria</td><td>Sim</td><td>iPhone, iPad, Apple Watch, Android</td><td>4,9 com 134 mil avaliações</td></tr>
             <tr><td><strong>Bible Widget</strong> (Kawaii)</td><td>Um versículo sobre uma ilustração, novo uma ou várias vezes por dia</td><td>Sim</td><td>iPhone, Android</td><td>4,8 com 28 mil avaliações</td></tr>
             <tr><td><strong>Widgetsmith</strong></td><td>Qualquer texto que você digitar, do seu jeito</td><td>Sim</td><td>iPhone, iPad, Apple Vision</td><td>4,6 com 784 mil avaliações</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Versículos curtos do Antigo Testamento, sozinhos ou no meio de outras frases</td><td>Sim</td><td>iPhone, iPad, Android</td><td>Novo, ainda com poucas avaliações para dizer muita coisa</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Versículos curtos do Antigo Testamento, sozinhos ou no meio de outras frases</td><td>Sim</td><td>iPhone, iPad, Android</td><td>4,8</td></tr>
           </table>
         </div>
         <p>O YouVersion é gratuito, e a página dele não mostra compras dentro do app. Os outros quatro são gratuitos para baixar, com um plano pago por cima; o Bible Widgets mostra anúncios até você pagar, e o Dailies não tem anúncios em nenhum plano. Os preços nesta categoria passam por muitos testes, então confira cada página antes de assinar.</p>
@@ -337,7 +337,7 @@ _page(c, dict(
          "YouVersion, Bible Widgets, Bible Widget e Dailies estão no Google Play. O Widgetsmith é só para iPhone e iPad."),
     ],
     sources=_sources("Fontes",
-        "Notas, número de avaliações, aparelhos, idiomas e compras dentro do app foram lidos na página de cada app na App Store dos Estados Unidos em 3 de dezembro de 2026: %s, %s, %s e %s. Os widgets do YouVersion são descritos a partir da %s, e as traduções e o chat do Bible Widget a partir do %s, lidos no mesmo dia, assim como a presença de cada app no Google Play. O Dailies é descrito a partir da versão publicada, com palavras e não com números. Os melhores apps de frases motivacionais têm <a href=\"%s\">uma comparação só deles</a>, e há mais comparações na <a href=\"%s\">página de comparações</a>." % (
+        "Notas, número de avaliações, aparelhos, idiomas e compras dentro do app foram lidos na página de cada app na App Store dos Estados Unidos em 3 de dezembro de 2026: %s, %s, %s e %s. Os widgets do YouVersion são descritos a partir da %s, e as traduções e o chat do Bible Widget a partir do %s, lidos no mesmo dia, assim como a presença de cada app no Google Play. O Dailies é descrito a partir da versão publicada. A nota dele é a média da App Store em todos os países. Os melhores apps de frases motivacionais têm <a href=\"%s\">uma comparação só deles</a>, e há mais comparações na <a href=\"%s\">página de comparações</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "página de ajuda sobre widgets"), src(BW_SITE, "próprio site"),
             u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
@@ -355,7 +355,7 @@ _page(c, dict(
     og_description="YouVersion, Bible Widgets, Bible Widget, Widgetsmith und Dailies: was jede bietet, für wen sie passt, und datierte Zahlen aus dem App Store.",
     h1="Die besten Bibelvers-Widget-Apps fürs iPhone",
     lede="Wer einen Bibelvers auf dem Home-Bildschirm haben will, stößt immer wieder auf dieselben fünf Apps. Eine ist eine ganze Bibel mit einem Vers des Tages, zwei sind um das Widget herum gebaut, eine ist ein leeres Widget, in das du jeden Vers schreiben kannst, und eine ist eine Zitate-App mit der Schrift unter ihren Themen. Hier steht, was jede tut, für wen sie passt, und die Zahlen aus ihrem Eintrag im App Store, mit Datum.",
-    meta2="Bewertungen aus dem US-App-Store vom 3. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben, ohne Zahlen",
+    meta2="Bewertungen aus dem US-App-Store vom 3. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben",
     toc=_toc("Die kurze Antwort", "Auf einen Blick", "Wie du wählst", "Fragen"),
     body="""
       <section id="disclosure">
@@ -381,7 +381,7 @@ _page(c, dict(
             <tr><td><strong>Bible Widgets</strong> (Monkey Taps)</td><td>Verse, Gebete und christliche Zitate, nach Kategorie</td><td>Ja</td><td>iPhone, iPad, Apple Watch, Android</td><td>4,9 bei 134.000 Bewertungen</td></tr>
             <tr><td><strong>Bible Widget</strong> (Kawaii)</td><td>Ein Vers auf einem Bild, neu einmal oder mehrmals am Tag</td><td>Ja</td><td>iPhone, Android</td><td>4,8 bei 28.000 Bewertungen</td></tr>
             <tr><td><strong>Widgetsmith</strong></td><td>Jeder Text, den du eintippst, nach deinem Geschmack gestaltet</td><td>Ja</td><td>iPhone, iPad, Apple Vision</td><td>4,6 bei 784.000 Bewertungen</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Kurze Verse aus dem Alten Testament, für sich oder zwischen anderen Zitaten</td><td>Ja</td><td>iPhone, iPad, Android</td><td>Neu, noch zu wenige Bewertungen, um viel zu sagen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Kurze Verse aus dem Alten Testament, für sich oder zwischen anderen Zitaten</td><td>Ja</td><td>iPhone, iPad, Android</td><td>4,8</td></tr>
           </table>
         </div>
         <p>YouVersion ist kostenlos, und sein Eintrag zeigt keine In-App-Käufe. Die anderen vier lassen sich kostenlos laden und haben eine Bezahlstufe obendrauf; Bible Widgets zeigt Werbung, bis du bezahlst, und Dailies hat in keiner Stufe Werbung. Die Preise in dieser Kategorie werden stark getestet, also prüf jeden Eintrag, bevor du ein Abo abschließt.</p>
@@ -436,7 +436,7 @@ _page(c, dict(
          "YouVersion, Bible Widgets, Bible Widget und Dailies sind bei Google Play. Widgetsmith gibt es nur für iPhone und iPad."),
     ],
     sources=_sources("Quellen",
-        "Bewertungen, Zahl der Bewertungen, Geräte, Sprachen und In-App-Käufe stammen aus dem Eintrag jeder App im US-App-Store vom 3. Dezember 2026: %s, %s, %s und %s. Die Widgets von YouVersion sind nach %s beschrieben, die Übersetzungen und der Chat von Bible Widget nach %s, beides am selben Tag gelesen, ebenso wie die Präsenz jeder App bei Google Play. Dailies wird anhand der aktuellen Version beschrieben, in Worten statt in Zahlen. Die besten Apps für Motivationszitate haben <a href=\"%s\">einen eigenen Vergleich</a>, und weitere Vergleiche stehen auf der <a href=\"%s\">Vergleichsseite</a>." % (
+        "Bewertungen, Zahl der Bewertungen, Geräte, Sprachen und In-App-Käufe stammen aus dem Eintrag jeder App im US-App-Store vom 3. Dezember 2026: %s, %s, %s und %s. Die Widgets von YouVersion sind nach %s beschrieben, die Übersetzungen und der Chat von Bible Widget nach %s, beides am selben Tag gelesen, ebenso wie die Präsenz jeder App bei Google Play. Dailies wird anhand der aktuellen Version beschrieben. Die Bewertung von Dailies ist der Durchschnitt im App Store über alle Länder. Die besten Apps für Motivationszitate haben <a href=\"%s\">einen eigenen Vergleich</a>, und weitere Vergleiche stehen auf der <a href=\"%s\">Vergleichsseite</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "ihrer Hilfeseite zu Widgets"), src(BW_SITE, "ihrer eigenen Website"),
             u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
@@ -454,7 +454,7 @@ _page(c, dict(
     og_description="YouVersion, Bible Widgets, Bible Widget, Widgetsmith e Dailies: cosa offre ognuna, per chi è adatta e dati dell’App Store datati.",
     h1="Le migliori app di versetti biblici per iPhone",
     lede="Quando si cerca un versetto per la schermata Home, saltano fuori sempre le stesse cinque app. Una è una Bibbia intera con un versetto del giorno, due sono costruite attorno al widget, una è un widget vuoto da riempire con il versetto che vuoi e una è un’app di frasi che ha la Scrittura tra i suoi temi. Ecco cosa fa ognuna, per chi è adatta e i dati della sua scheda sull’App Store, con la data.",
-    meta2="Valutazioni lette dall’App Store statunitense il 3 dicembre 2026 &middot; Dailies descritta dalla versione attuale, senza cifre",
+    meta2="Valutazioni lette dall’App Store statunitense il 3 dicembre 2026 &middot; Dailies descritta dalla versione attuale",
     toc=_toc("In breve", "A colpo d’occhio", "Come scegliere", "Domande"),
     body="""
       <section id="disclosure">
@@ -480,7 +480,7 @@ _page(c, dict(
             <tr><td><strong>Bible Widgets</strong> (Monkey Taps)</td><td>Versetti, preghiere e frasi cristiane, per categoria</td><td>Sì</td><td>iPhone, iPad, Apple Watch, Android</td><td>4,9 su 134 mila valutazioni</td></tr>
             <tr><td><strong>Bible Widget</strong> (Kawaii)</td><td>Un versetto su un’illustrazione, nuovo una o più volte al giorno</td><td>Sì</td><td>iPhone, Android</td><td>4,8 su 28 mila valutazioni</td></tr>
             <tr><td><strong>Widgetsmith</strong></td><td>Qualsiasi testo tu scriva, nello stile che vuoi</td><td>Sì</td><td>iPhone, iPad, Apple Vision</td><td>4,6 su 784 mila valutazioni</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Versetti brevi dell’Antico Testamento, da soli o tra altre frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppo poche valutazioni per dire molto</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Versetti brevi dell’Antico Testamento, da soli o tra altre frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>4,8</td></tr>
           </table>
         </div>
         <p>YouVersion è gratuita e la sua scheda non mostra acquisti in-app. Le altre quattro si scaricano gratis e hanno un livello a pagamento in più; Bible Widgets mostra pubblicità finché non paghi, e Dailies non ne ha a nessun livello. In questa categoria i prezzi vengono testati molto, quindi controlla ogni scheda prima di abbonarti.</p>
@@ -535,7 +535,7 @@ _page(c, dict(
          "YouVersion, Bible Widgets, Bible Widget e Dailies sono su Google Play. Widgetsmith è solo per iPhone e iPad."),
     ],
     sources=_sources("Fonti",
-        "Valutazioni, numero di valutazioni, dispositivi, lingue e acquisti in-app sono stati letti dalla scheda di ogni app sull’App Store statunitense il 3 dicembre 2026: %s, %s, %s e %s. I widget di YouVersion sono descritti dalla %s, le traduzioni e la chat di Bible Widget dal %s, entrambi letti lo stesso giorno, come la presenza di ogni app su Google Play. Dailies è descritta dalla versione attuale, a parole e non con le cifre. Le migliori app di frasi motivazionali hanno <a href=\"%s\">un confronto tutto loro</a>, e altri confronti sono nella <a href=\"%s\">pagina dei confronti</a>." % (
+        "Valutazioni, numero di valutazioni, dispositivi, lingue e acquisti in-app sono stati letti dalla scheda di ogni app sull’App Store statunitense il 3 dicembre 2026: %s, %s, %s e %s. I widget di YouVersion sono descritti dalla %s, le traduzioni e la chat di Bible Widget dal %s, entrambi letti lo stesso giorno, come la presenza di ogni app su Google Play. Dailies è descritta dalla versione attuale. La sua valutazione è la media dell’App Store in tutti i paesi. Le migliori app di frasi motivazionali hanno <a href=\"%s\">un confronto tutto loro</a>, e altri confronti sono nella <a href=\"%s\">pagina dei confronti</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "sua pagina di aiuto sui widget"), src(BW_SITE, "suo sito"),
             u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
@@ -551,6 +551,7 @@ SPAIN = [
     ("videos", "vídeos"), ("video", "vídeo"), ("celular", "móvil"), ("calificada", "valorada"),
     ("van a hacerse unos minutos", "van a sacar unos minutos"), ("armar colecciones", "crear colecciones"),
     ("Arma listas", "Crea listas"), ("de preferencia con", "preferiblemente con"),
+    ("es el promedio del App Store", "es la media del App Store"),
 ]
 
 
@@ -559,7 +560,7 @@ def spain(d):
         for a, b in SPAIN:
             s = s.replace(a, b)
         # Spain writes decimals with a comma: 4,9 con 134 mil.
-        return __import__("re").sub(r"(\d)\.(\d) con", r"\1,\2 con", s)
+        return __import__("re").sub(r"(\d)\.(\d)( con|</td>)", r"\1,\2\3", s)
     out = {}
     for k, v in d.items():
         if isinstance(v, str):

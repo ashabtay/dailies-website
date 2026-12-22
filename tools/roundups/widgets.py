@@ -37,7 +37,7 @@ PAGES = {
         "og_description": "Ten quote widget apps compared: what each widget shows, how you style it, and dated App Store ratings.",
         "h1": "Top 10 quote widget apps",
         "lede": "A quote widget puts a line on your Home Screen or Lock Screen, so you read it every time you pick up your phone, without opening anything. Ten apps come up again and again when people ask for one. Here is where each one puts its quote, how you make it your own, what else it does, and the rating on its App Store listing, dated.",
-        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build, without figures" % READ_LONG,
+        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build" % READ_LONG,
         "toc": [
             ("short", "The short answer"),
             ("glance", "At a glance"),
@@ -76,7 +76,7 @@ PAGES = {
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Where the quote shows</th><th>Make it yours</th><th>Highlights</th><th>Rating, %(short)s</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Home Screen and Lock Screen</td><td>Photographs, typefaces and effects that move</td><td>An envelope you send to someone, and an animated Home Screen widget</td><td>New, too few ratings</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Home Screen and Lock Screen</td><td>Photographs, typefaces and effects that move</td><td>An envelope you send to someone, and an animated Home Screen widget</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Home Screen</td><td>Fonts, colors, themes, your own photo with premium</td><td>The biggest library, and Apple Watch</td><td>4.8 from 1.1M ratings</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>A daily quotes widget</td><td>Backgrounds and fonts</td><td>Thousands of famous quotes, as full screen wallpapers</td><td>4.8 from 14.7K ratings</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Home Screen and Lock Screen</td><td>40+ designs, fonts, colors, your own photo</td><td>Time, date and battery widgets too; 33 languages</td><td>4.5 from 322 ratings</td></tr>
@@ -156,6 +156,7 @@ PAGES = {
         <p>Start with where you want the quote. Every app here does the Home Screen; for the Lock Screen, Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint and both Quote Widget apps describe one on their listings. Then ask what should change on it: one quote a day, a new one every time you look, or a few through the day. Last, decide whose words you want: a famous library, people you follow, topics you pick, or lines written for you.</p>
         <p>All ten are free to try. Add two widgets side by side for a week and keep the one you still read.</p>
         <p>For apps that send you a quote every day, see <a href="/compare/best-daily-motivational-quote-apps/">the best daily motivational quote apps</a>. For a Bible verse, <a href="/compare/best-bible-verse-widget-apps/">the best Bible verse widget apps</a> covers the apps made for that.</p>
+        <p>For habit trackers, self-care and focus apps next to the quote apps, see <a href="/compare/best-motivational-apps/">the best motivational apps</a>.</p>
       </section>
 """ % {"short": READ_SHORT},
         "faq_h2": "Questions",
@@ -173,7 +174,7 @@ PAGES = {
         ],
         "sources": """      <section id="sources">
         <h2>Sources</h2>
-        <p>Ratings, rating counts and features were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(skol)s, %(apptoro)s, %(general)s, %(qwplus)s, %(tendr)s, %(rosset)s, %(osawa)s and %(flint)s. A feature appears here only when the app&rsquo;s own listing describes it. Dailies is described from the shipping build, in words rather than figures. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>.</p>
+        <p>Ratings, rating counts and features were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(skol)s, %(apptoro)s, %(general)s, %(qwplus)s, %(tendr)s, %(rosset)s, %(osawa)s and %(flint)s. A feature appears here only when the app&rsquo;s own listing describes it. Dailies is described from the shipping build. Its rating is the App Store average across all countries. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>.</p>
         <p class="doc-meta">App Store prices in this category change often and are frequently tested. Check the listing before you buy.</p>
       </section>""" % {
             "long": READ_LONG,

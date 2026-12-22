@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='十個句子小工具 App 比較：每個小工具顯示什麼、怎麼設計外觀，以及附日期的 App Store 評分。',
     h1='十大句子小工具 App',
     lede='句子小工具會把一句話放在你的主畫面或鎖定畫面上，所以每次拿起手機，不用打開任何東西就會讀到它。每當有人想找一個句子小工具，總會反覆提到這十個 App。以下是每一個把句子放在哪裡、你可以怎麼把它變成自己的樣子、它還能做什麼，以及它 App Store 頁面上的評分，都附上日期。',
-    meta2='評分讀自美國 App Store，2026年12月11日 &middot; Dailies 依目前發行的版本描述，不列數字',
+    meta2='評分讀自美國 App Store，2026年12月11日 &middot; Dailies 依目前發行的版本描述',
     toc=[
         ('short', '簡短的答案'),
         ('glance', '一覽'),
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>句子顯示在哪裡</th><th>打造自己的樣子</th><th>特色</th><th>評分，2026年12月11日</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>主畫面和鎖定畫面</td><td>照片和會動的效果</td><td>一個可以寄給別人的信封，以及會動的主畫面小工具</td><td>新上架，評分還太少</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>主畫面和鎖定畫面</td><td>照片和會動的效果</td><td>一個可以寄給別人的信封，以及會動的主畫面小工具</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>主畫面</td><td>字型、顏色、主題樣式，付費版可用你自己的照片</td><td>規模最大的句子庫，以及 Apple Watch</td><td>4.8（110萬則評分）</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>每日句子小工具</td><td>背景和字型</td><td>數千句名言，可做成全螢幕背景圖片</td><td>4.8（14,700則評分）</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>主畫面和鎖定畫面</td><td>40多種設計、字型、顏色、你自己的照片</td><td>也有時間、日期和電池小工具；33種語言</td><td>4.5（322則評分）</td></tr>
@@ -125,6 +125,7 @@ PAGE = dict(
         <p>先想想你想把句子放在哪裡。這裡的每個 App 都支援主畫面；至於鎖定畫面，Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Flint 和兩個 Quote Widget App 都在頁面上描述了鎖定畫面小工具。接著想想上面應該怎麼變換：一天一句、每次看都是新的一句，還是一天當中出現幾句。最後決定你想要誰的話：一個名言庫、你追蹤的人、你挑的主題，或為你寫的句子。</p>
         <p>十個都可以免費試用。把兩個小工具並排放一個星期，留下你還在讀的那一個。</p>
         <p>想找每天送你一句話的 App，請看<a href="/zh-hant/compare/best-daily-motivational-quote-apps/">最好的每日激勵句子 App</a>。如果你想要聖經經文，這份清單上的 Tendr 和 Quote widget+ 都有。</p>
+        <p>想把習慣、自我照顧和專注的 App 跟句子 App 放在一起比較，請看<a href="/zh-hant/compare/best-motivational-apps/">最好的激勵 App</a>。</p>
       </section>
 """,
     faq_h2='常見問題',
@@ -142,7 +143,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>資料來源</h2>
-        <p>評分、評分數和功能，於2026年12月11日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>、<a href="https://apps.apple.com/us/app/affirmations-quote-widget/id1513892101" rel="nofollow">Affirmations &amp; Quote Widget</a>、<a href="https://apps.apple.com/us/app/motivation-widget-and-quotes/id1668567814" rel="nofollow">Motivation Widget and Quotes</a>、<a href="https://apps.apple.com/us/app/quote-widget/id1159644585" rel="nofollow">Quote widget+</a>、<a href="https://apps.apple.com/us/app/tendr-widgets-quotes/id6757603618" rel="nofollow">Tendr</a>、<a href="https://apps.apple.com/us/app/quote-widget-daily-motivation/id6443703993" rel="nofollow">Quote Widget: Daily Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-widget-daily-motivation/id1540493973" rel="nofollow">Quotes Widget: Daily Motivation</a> 和 <a href="https://apps.apple.com/us/app/quotes-widget-flint/id6777640612" rel="nofollow">Quotes Widget: Flint</a>。只有當 App 自己的頁面描述了某項功能，這裡才會列出。Dailies 依目前發行的版本描述，用文字而不用數字。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。</p>
+        <p>評分、評分數和功能，於2026年12月11日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>、<a href="https://apps.apple.com/us/app/affirmations-quote-widget/id1513892101" rel="nofollow">Affirmations &amp; Quote Widget</a>、<a href="https://apps.apple.com/us/app/motivation-widget-and-quotes/id1668567814" rel="nofollow">Motivation Widget and Quotes</a>、<a href="https://apps.apple.com/us/app/quote-widget/id1159644585" rel="nofollow">Quote widget+</a>、<a href="https://apps.apple.com/us/app/tendr-widgets-quotes/id6757603618" rel="nofollow">Tendr</a>、<a href="https://apps.apple.com/us/app/quote-widget-daily-motivation/id6443703993" rel="nofollow">Quote Widget: Daily Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-widget-daily-motivation/id1540493973" rel="nofollow">Quotes Widget: Daily Motivation</a> 和 <a href="https://apps.apple.com/us/app/quotes-widget-flint/id6777640612" rel="nofollow">Quotes Widget: Flint</a>。只有當 App 自己的頁面描述了某項功能，這裡才會列出。Dailies 依目前發行的版本描述。Dailies 的評分是所有國家/地區 App Store 的平均。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。</p>
         <p class="doc-meta">這個類別的 App Store 價格經常變動，也常在測試。購買前請先查看頁面。</p>
       </section>""",
 )

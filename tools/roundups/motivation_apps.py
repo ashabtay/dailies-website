@@ -38,7 +38,7 @@ PAGES = {
         "og_description": "Ten motivational apps compared: quotes, affirmations, habits, self-care, focus and learning, with dated App Store ratings.",
         "h1": "The best motivational apps in %s" % YEAR,
         "lede": "Motivation comes in different shapes. For some people it is a good line at the right moment, for others a habit that keeps going, a timer that keeps them off their phone, or a few minutes of a good book. Ten apps come up again and again when people ask for the best motivational app in %s, and they do quite different things. Here is what each one does, who it suits, and the rating on its App Store listing, dated." % YEAR,
-        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build, without figures" % READ_LONG,
+        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build" % READ_LONG,
         "toc": [
             ("short", "The short answer"),
             ("glance", "At a glance"),
@@ -77,7 +77,7 @@ PAGES = {
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Kind of motivation</th><th>How it reaches you</th><th>Highlights</th><th>Rating, %(short)s</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Quotes</td><td>Notifications at a different moment each day, Home Screen and Lock Screen widgets</td><td>Send a sealed quote to a friend, and an animated Home Screen widget</td><td>New, too few ratings</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Quotes</td><td>Notifications at a different moment each day, Home Screen and Lock Screen widgets</td><td>Send a sealed quote to a friend, and an animated Home Screen widget</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Quotes</td><td>Reminders through the day, Home Screen widgets</td><td>The biggest quote library, and Apple Watch</td><td>4.8 from 1.1M ratings</td></tr>
             <tr><td><strong>I am</strong></td><td>Affirmations</td><td>Reminders through the day, widgets</td><td>The biggest affirmation library</td><td>4.8 from 743K ratings</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmations</td><td>A daily session you listen to</td><td>Affirmations in your own voice, over music</td><td>4.7 from 7.5K ratings</td></tr>
@@ -176,7 +176,7 @@ PAGES = {
         ],
         "sources": """      <section id="sources">
         <h2>Sources</h2>
-        <p>Ratings, rating counts and features were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(iam)s, %(thinkup)s, %(fabulous)s, %(streaks)s, %(habitica)s, %(finch)s, %(forest)s and %(headway)s. A feature appears here only when the app&rsquo;s own listing describes it. Dailies is described from the shipping build, in words rather than figures. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>.</p>
+        <p>Ratings, rating counts and features were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(iam)s, %(thinkup)s, %(fabulous)s, %(streaks)s, %(habitica)s, %(finch)s, %(forest)s and %(headway)s. A feature appears here only when the app&rsquo;s own listing describes it. Dailies is described from the shipping build. Its rating is the App Store average across all countries. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>.</p>
         <p class="doc-meta">App Store prices in this category change often and are frequently tested. Check the listing before you buy.</p>
       </section>""" % {
             "long": READ_LONG,

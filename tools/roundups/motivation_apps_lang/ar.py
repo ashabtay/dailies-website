@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='مقارنة بين عشرة تطبيقات تحفيزية: اقتباسات، وتوكيدات، وعادات، وعناية بالنفس، وتركيز، وتعلّم، مع تقييمات مؤرخة من App Store.',
     h1='أفضل التطبيقات التحفيزية في 2026',
     lede='للتحفيز أشكال كثيرة. فهو عند البعض سطر جيد في اللحظة المناسبة، وعند غيرهم عادة تستمر، أو مؤقت يُبعد الهاتف، أو بضع دقائق مع كتاب جيد. وعشرة تطبيقات تتكرر أسماؤها كلما طُلب أفضل تطبيق تحفيزي في 2026، وهي تفعل أشياء مختلفة تمامًا. وهنا ما يفعله كل منها، ولمن يناسب، وتقييمه في صفحته على App Store، مؤرخًا.',
-    meta2='التقييمات مأخوذة من App Store الأمريكي في 14 ديسمبر 2026 &middot; وصف Dailies مأخوذ من النسخة المنشورة، بلا أرقام',
+    meta2='التقييمات مأخوذة من App Store الأمريكي في 14 ديسمبر 2026 &middot; وصف Dailies مأخوذ من النسخة المنشورة',
     toc=[
         ('short', 'الجواب المختصر'),
         ('glance', 'نظرة سريعة'),
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>التطبيق</th><th>نوع التحفيز</th><th>كيف يصلك</th><th>أبرز ما فيه</th><th>التقييم، 14 ديسمبر 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>اقتباسات</td><td>إشعارات في لحظة مختلفة كل يوم، وأدوات للشاشة الرئيسية وشاشة القفل</td><td>اقتباس في ظرف مغلق يُرسَل إلى صديق، وأداة متحركة للشاشة الرئيسية</td><td>جديد، والتقييمات قليلة جدًا</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>اقتباسات</td><td>إشعارات في لحظة مختلفة كل يوم، وأدوات للشاشة الرئيسية وشاشة القفل</td><td>اقتباس في ظرف مغلق يُرسَل إلى صديق، وأداة متحركة للشاشة الرئيسية</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>اقتباسات</td><td>تذكيرات على مدار اليوم، وأدوات للشاشة الرئيسية</td><td>أكبر مكتبة اقتباسات، وApple Watch</td><td>4.8 من 1.1&nbsp;مليون تقييم</td></tr>
             <tr><td><strong>I am</strong></td><td>توكيدات</td><td>تذكيرات على مدار اليوم، وأدوات</td><td>أكبر مكتبة توكيدات</td><td>4.8 من 743 ألف تقييم</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>توكيدات</td><td>جلسة يومية للاستماع</td><td>توكيدات بصوتك، مع الموسيقى</td><td>4.7 من 7.5 ألف تقييم</td></tr>
@@ -144,7 +144,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>المصادر</h2>
-        <p>قُرئت التقييمات وأعدادها والميزات من صفحة كل تطبيق على App Store الأمريكي في 14 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a> و<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> و<a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a> و<a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a> و<a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a> و<a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a> و<a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> و<a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. ولا تُذكر هنا ميزة إلا إذا وصفتها صفحة التطبيق نفسه. أما Dailies فموصوف من النسخة المنشورة، بالكلمات لا بالأرقام. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>.</p>
+        <p>قُرئت التقييمات وأعدادها والميزات من صفحة كل تطبيق على App Store الأمريكي في 14 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a> و<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> و<a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a> و<a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a> و<a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a> و<a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a> و<a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> و<a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. ولا تُذكر هنا ميزة إلا إذا وصفتها صفحة التطبيق نفسه. أما Dailies فموصوف من النسخة المنشورة. وتقييم Dailies هو متوسط App Store في جميع البلدان. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>.</p>
         <p class="doc-meta">أسعار App Store في هذه الفئة تتغير كثيرًا وتخضع للاختبار باستمرار. يُستحسن التحقق من صفحة التطبيق قبل الشراء.</p>
       </section>""",
 )

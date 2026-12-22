@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Sete alternativas ao app Motivation comparadas: no que cada uma é diferente e as notas da App Store, com data.',
     h1='As melhores alternativas ao app Motivation em 2026',
     lede='O Motivation, da Monkey Taps, é o maior app de frases que existe, com mais de um milhão de avaliações, e para muita gente ele é exatamente o que serve. Outras pessoas querem algo um pouco diferente: temas que você escolhe, outro visual, uma frase por dia e nada mais, afirmações em vez de frases, ou uma voz em vez de texto. Estes sete apps são onde as pessoas procuram em seguida. Veja no que cada um é diferente do Motivation e a nota na página de cada um na App Store, com data.',
-    meta2='Notas lidas na App Store dos Estados Unidos em 14 de dezembro de 2026 &middot; Dailies descrito a partir da versão publicada, sem números',
+    meta2='Notas lidas na App Store dos Estados Unidos em 14 de dezembro de 2026 &middot; Dailies descrito a partir da versão publicada',
     toc=[
         ('short', 'A resposta curta'),
         ('glance', 'Lado a lado'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>No que é diferente do Motivation</th><th>Widgets</th><th>Nota em 14 de dezembro de 2026</th></tr>
             <tr><td><strong>Motivation</strong></td><td>A referência para comparar: a maior biblioteca, lembretes ao longo do dia, Apple Watch</td><td>Tela de Início</td><td>4,8 com 1,1&#8239;milhão de avaliações</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Temas que você escolhe, um momento diferente a cada dia e um envelope selado que você pode mandar para uma pessoa amiga</td><td>Tela de Início e Tela Bloqueada</td><td>Novo, ainda com poucas avaliações</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Temas que você escolhe, um momento diferente a cada dia e um envelope selado que você pode mandar para uma pessoa amiga</td><td>Tela de Início e Tela Bloqueada</td><td>4,8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Uma frase do dia, e a Siri lê frases em voz alta</td><td>Não descritos na página dele</td><td>4,8 com 66 mil avaliações</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Frases com discursos, sons para dormir, meditações e um registro de hábitos</td><td>Widgets de frases</td><td>4,9 com 38 mil avaliações</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Frases famosas como papéis de parede de tela cheia</td><td>Um widget de frases do dia</td><td>4,8 com 14.700 avaliações</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>Pergunte a si o que você mudaria no Motivation. Se são os temas, o horário ou o visual, experimente o Dailies. Se é que você quer menos, o Daily Quote. Se é que você quer mais coisas num lugar só, o Motivational Quotes Daily. Se são as frases em si, e você prefere dizer algo sobre você, o I am ou o ThinkUp. Se você prefere ouvir a ler, o Motivate.</p>
         <p>Dá para experimentar todos de graça. Instalar um ao lado do Motivation por uma semana e ficar com o que você ainda lê é um bom jeito de decidir.</p>
         <p>Para ver mais apps lado a lado, veja <a href="/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/">os melhores apps de frases motivacionais diárias</a> e <a href="/pt/comparar/top-10-apps-de-widgets-de-frases/">os top 10 apps de widgets de frases</a>.</p>
+        <p>Para ver apps de hábitos, autocuidado e foco ao lado dos apps de frases, veja <a href="/pt/comparar/melhores-apps-motivacionais/">os melhores apps motivacionais</a>.</p>
       </section>
 """,
     faq_h2='Perguntas',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Fontes</h2>
-        <p>Notas, número de avaliações e recursos foram lidos na página de cada app na App Store dos Estados Unidos em 14 de dezembro de 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> e <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Quais apps estão no Google Play foi lido em 9 de dezembro de 2026 para <a href="/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/">os melhores apps de frases motivacionais diárias</a>. Um recurso só aparece aqui quando a própria página do app o descreve. O Dailies é descrito a partir da versão publicada, com palavras em vez de números. Outros apps têm uma comparação própria na <a href="/pt/comparar/">página de comparações</a>.</p>
+        <p>Notas, número de avaliações e recursos foram lidos na página de cada app na App Store dos Estados Unidos em 14 de dezembro de 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> e <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Quais apps estão no Google Play foi lido em 9 de dezembro de 2026 para <a href="/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/">os melhores apps de frases motivacionais diárias</a>. Um recurso só aparece aqui quando a própria página do app o descreve. O Dailies é descrito a partir da versão publicada. A nota dele é a média da App Store em todos os países. Outros apps têm uma comparação própria na <a href="/pt/comparar/">página de comparações</a>.</p>
         <p class="doc-meta">Os preços da App Store nesta categoria mudam com frequência e passam por muitos testes. Confira a página do app antes de comprar.</p>
       </section>""",
 )

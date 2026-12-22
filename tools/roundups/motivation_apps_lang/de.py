@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Zehn Motivations-Apps im Vergleich: Zitate, Affirmationen, Gewohnheiten, Selbstfürsorge, Fokus und Lernen, mit datierten Bewertungen aus dem App Store.',
     h1='Die besten Motivations-Apps 2026',
     lede='Motivation hat viele Formen. Für manche ist es ein guter Satz im richtigen Moment, für andere eine Gewohnheit, die weiterläuft, ein Timer, der sie vom Handy fernhält, oder ein paar Minuten mit einem guten Buch. Wenn jemand 2026 nach der besten Motivations-App fragt, fallen immer wieder zehn Apps, und sie machen ziemlich unterschiedliche Dinge. Hier steht, was jede macht, zu wem sie passt und die Bewertung aus ihrem Eintrag im App Store, mit Datum.',
-    meta2='Bewertungen aus dem US-App-Store vom 14. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben, ohne Zahlen',
+    meta2='Bewertungen aus dem US-App-Store vom 14. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben',
     toc=[
         ('short', 'Die kurze Antwort'),
         ('glance', 'Auf einen Blick'),
@@ -27,7 +27,7 @@ PAGE = dict(
       <section id="short">
         <h2>Die kurze Antwort</h2>
         <ul>
-          <li><strong>Dailies</strong>, wenn du Motivationszitate willst, die dich jeden Tag zu einem anderen Moment erreichen, aus Themen, die du wählst, auf einem Widget, das du selbst gestaltest, und wenn du jemandem aus deinem Freundeskreis ein Zitat in einem versiegelten Umschlag schicken möchtest.</li>
+          <li><strong>Dailies</strong>, wenn du Motivationssprüche und Zitate willst, die dich jeden Tag zu einem anderen Moment erreichen, aus Themen, die du wählst, auf einem Widget, das du selbst gestaltest, und wenn du jemandem aus deinem Freundeskreis ein Zitat in einem versiegelten Umschlag schicken möchtest.</li>
           <li><strong>Motivation</strong>, wenn du die größte, bekannteste Zitate-App willst, auch auf der Apple Watch.</li>
           <li><strong>I am</strong>, wenn du Affirmationen willst, Sätze über dich selbst zum Wiederholen, statt Zitaten.</li>
           <li><strong>ThinkUp</strong>, wenn du dich jeden Tag hinsetzt, um Affirmationen zu hören, die du mit deiner eigenen Stimme aufgenommen hast.</li>
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Art der Motivation</th><th>Wie sie dich erreicht</th><th>Besonderheiten</th><th>Bewertung, 14. Dez. 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Zitate</td><td>Mitteilungen jeden Tag zu einem anderen Moment, Widgets für Home-Bildschirm und Sperrbildschirm</td><td>Ein Umschlag, den du jemandem schickst, und ein animiertes Widget für den Home-Bildschirm</td><td>Neu, noch zu wenige Bewertungen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Zitate</td><td>Mitteilungen jeden Tag zu einem anderen Moment, Widgets für Home-Bildschirm und Sperrbildschirm</td><td>Ein Umschlag, den du jemandem schickst, und ein animiertes Widget für den Home-Bildschirm</td><td>4,8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Zitate</td><td>Erinnerungen über den Tag verteilt, Widgets für den Home-Bildschirm</td><td>Die größte Zitatsammlung, und Apple Watch</td><td>4,8 bei 1,1 Mio. Bewertungen</td></tr>
             <tr><td><strong>I am</strong></td><td>Affirmationen</td><td>Erinnerungen über den Tag verteilt, Widgets</td><td>Die größte Sammlung an Affirmationen</td><td>4,8 bei 743.000 Bewertungen</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmationen</td><td>Eine tägliche Sitzung zum Anhören</td><td>Affirmationen mit deiner eigenen Stimme, über Musik</td><td>4,7 bei 7.500 Bewertungen</td></tr>
@@ -131,7 +131,7 @@ PAGE = dict(
     faq=[
         ('Welche ist die beste Motivations-App 2026?',
          'Das hängt davon ab, was dich motiviert. Für Motivationszitate Dailies, wenn du sie jeden Tag zu einem anderen Moment willst, aus Themen, die du wählst, auf einem Widget, das du selbst gestaltest, ohne Werbung; Motivation ist die größte. Für Affirmationen I am. Für Gewohnheiten Fabulous oder Streaks. Für Selbstfürsorge Finch. Für Fokus Forest. Fürs Lernen Headway.'),
-        ('Welche ist die beste App für tägliche Motivationszitate?',
+        ('Welche ist die beste App für tägliche Motivationssprüche?',
          'Dailies schickt Motivationszitate jeden Tag zu einem anderen Moment innerhalb der Stunden, die du festlegst, aus den Themen, denen du folgst, und hält das aktuelle auf deinem Home-Bildschirm und Sperrbildschirm bereit. Motivation ist die größte Zitate-App, mit Erinnerungen über den Tag verteilt. Unser <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/">Vergleich der besten Apps für tägliche Motivationszitate</a> stellt sieben davon nebeneinander.'),
         ('Kann ich ein Motivationszitat an jemanden aus meinem Freundeskreis schicken?',
          'Ja. Mit Dailies kannst du ein Zitat versiegelt in einem Umschlag schicken. Die Person öffnet ihn und findet deinen Satz, ganz ohne App.'),
@@ -144,7 +144,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Quellen</h2>
-        <p>Bewertungen, Zahl der Bewertungen und Funktionen stammen aus dem Eintrag jeder App im US-App-Store vom 14. Dezember 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>, <a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>, <a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>, <a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>, <a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> und <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. Eine Funktion steht hier nur, wenn der Eintrag der App sie selbst beschreibt. Dailies wird anhand der aktuellen Version beschrieben, in Worten statt in Zahlen. Weitere Apps haben einen eigenen Vergleich auf der <a href="/de/vergleich/">Vergleichsseite</a>.</p>
+        <p>Bewertungen, Zahl der Bewertungen und Funktionen stammen aus dem Eintrag jeder App im US-App-Store vom 14. Dezember 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>, <a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>, <a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>, <a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>, <a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> und <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. Eine Funktion steht hier nur, wenn der Eintrag der App sie selbst beschreibt. Dailies wird anhand der aktuellen Version beschrieben. Die Bewertung von Dailies ist der Durchschnitt im App Store über alle Länder. Weitere Apps haben einen eigenen Vergleich auf der <a href="/de/vergleich/">Vergleichsseite</a>.</p>
         <p class="doc-meta">Die Preise im App Store ändern sich in dieser Kategorie oft und werden häufig getestet. Prüf den Eintrag, bevor du kaufst.</p>
       </section>""",
 )

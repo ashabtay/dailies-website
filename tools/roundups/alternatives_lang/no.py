@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Sju alternativer til Motivation-appen sammenlignet: hvordan hver av dem skiller seg ut, og daterte vurderinger fra App Store.',
     h1='De beste alternativene til Motivation-appen i 2026',
     lede='Motivation, fra Monkey Taps, er den største sitatappen som finnes, med over en million vurderinger, og for mange er den akkurat riktig. Andre vil ha noe litt annet: emner du velger, et annet utseende, ett sitat om dagen og ingenting mer, affirmasjoner i stedet for sitater, eller en stemme i stedet for tekst. Disse sju appene er der folk ser videre. Her ser du hvordan hver av dem skiller seg fra Motivation, med vurderingen på siden i App Store, datert.',
-    meta2='Vurderingene er lest fra amerikanske App Store 14. desember 2026 &middot; Dailies er beskrevet ut fra den gjeldende versjonen, uten tall',
+    meta2='Vurderingene er lest fra amerikanske App Store 14. desember 2026 &middot; Dailies er beskrevet ut fra den gjeldende versjonen',
     toc=[
         ('short', 'Det korte svaret'),
         ('glance', 'Kort oppsummert'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Hvordan den skiller seg fra Motivation</th><th>Widgeter</th><th>Vurdering, 14. des. 2026</th></tr>
             <tr><td><strong>Motivation</strong></td><td>Den du sammenligner med: det største biblioteket, påminnelser gjennom dagen, Apple Watch</td><td>Hjem-skjermen</td><td>4,8 av 1,1 millioner vurderinger</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Emner du velger, et nytt tidspunkt hver dag, og et forseglet sitat du kan sende til en venn</td><td>Hjem-skjermen og låst skjerm</td><td>Ny, for få vurderinger ennå</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Emner du velger, et nytt tidspunkt hver dag, og et forseglet sitat du kan sende til en venn</td><td>Hjem-skjermen og låst skjerm</td><td>4,8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Ett dagens sitat, og Siri leser sitater høyt</td><td>Ikke beskrevet på siden</td><td>4,8 av 66&nbsp;000 vurderinger</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Sitater med taler, søvnlyder, meditasjoner og en vanesporer</td><td>Sitatwidgeter</td><td>4,9 av 38&nbsp;000 vurderinger</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Kjente sitater som bakgrunnsbilder i fullskjerm</td><td>En widget med daglige sitater</td><td>4,8 av 14&nbsp;700 vurderinger</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>Spør deg hva du ville endret på Motivation. Hvis det er emnene, tidspunktene eller utseendet, prøv Dailies. Hvis det er at du vil ha mindre, Daily Quote. Hvis det er at du vil ha mer på ett sted, Motivational Quotes Daily. Hvis det er sitatene i seg selv, og du heller vil si noe om deg selv, I am eller ThinkUp. Hvis du heller vil lytte enn lese, Motivate.</p>
         <p>Alle er gratis å prøve. Å installere én ved siden av Motivation i en uke og beholde den du fortsatt leser, er en god måte å bestemme seg på.</p>
         <p>For flere side om side, se <a href="/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/">de beste appene for daglige motiverende sitater</a> og <a href="/no/sammenlign/topp-10-sitatwidget-apper/">topp 10 apper med sitatwidgeter</a>.</p>
+        <p>Vil du se apper for vaner, egenomsorg og fokus ved siden av sitatappene, se <a href="/no/sammenlign/beste-motivasjonsapper/">de beste motivasjonsappene</a>.</p>
       </section>
 """,
     faq_h2='Spørsmål',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Kilder</h2>
-        <p>Vurderinger, antall vurderinger og funksjoner ble lest fra hver apps side i amerikanske App Store 14. desember 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> og <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Hvilke apper som finnes på Google Play, ble lest 9. desember 2026 for <a href="/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/">de beste appene for daglige motiverende sitater</a>. En funksjon nevnes her bare når appens egen side beskriver den. Dailies er beskrevet ut fra den gjeldende versjonen, med ord og ikke med tall. Flere apper har en egen sammenligning på <a href="/no/sammenlign/">siden med sammenligninger</a>.</p>
+        <p>Vurderinger, antall vurderinger og funksjoner ble lest fra hver apps side i amerikanske App Store 14. desember 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> og <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Hvilke apper som finnes på Google Play, ble lest 9. desember 2026 for <a href="/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/">de beste appene for daglige motiverende sitater</a>. En funksjon nevnes her bare når appens egen side beskriver den. Dailies er beskrevet ut fra den gjeldende versjonen. Vurderingen av Dailies er gjennomsnittet i App Store på tvers av alle land. Flere apper har en egen sammenligning på <a href="/no/sammenlign/">siden med sammenligninger</a>.</p>
         <p class="doc-meta">Prisene i App Store endres ofte i denne kategorien og testes mye. Sjekk siden til appen før du kjøper.</p>
       </section>""",
 )

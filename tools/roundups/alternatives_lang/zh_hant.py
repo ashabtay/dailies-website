@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='七個 Motivation App 的替代選擇比較：每一個有什麼不同，以及附日期的 App Store 評分。',
     h1='2026年最好的 Motivation App 替代選擇',
     lede='Monkey Taps 的 Motivation 是規模最大的句子 App，有超過一百萬則評分，對很多人來說正好合適。也有人想要一點不一樣的東西：你自己挑的主題、不同的外觀、一天只要一句就好、用肯定語代替句子，或是用聲音代替文字。大家接下來會去看的，就是這七個 App。以下是每一個和 Motivation 有什麼不同，以及它 App Store 頁面上的評分，都附上日期。',
-    meta2='評分讀自美國 App Store，2026年12月14日 &middot; Dailies 依目前發行的版本描述，不列數字',
+    meta2='評分讀自美國 App Store，2026年12月14日 &middot; Dailies 依目前發行的版本描述',
     toc=[
         ('short', '簡短的答案'),
         ('glance', '一覽'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>和 Motivation 有什麼不同</th><th>小工具</th><th>評分，2026年12月14日</th></tr>
             <tr><td><strong>Motivation</strong></td><td>比較的基準：規模最大的句子庫、一天當中的提醒、Apple Watch</td><td>主畫面</td><td>4.8（110萬則評分）</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>你自己挑的主題、每天不同的時刻，以及可以封進信封寄給朋友的句子</td><td>主畫面和鎖定畫面</td><td>新上架，評分還太少</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>你自己挑的主題、每天不同的時刻，以及可以封進信封寄給朋友的句子</td><td>主畫面和鎖定畫面</td><td>4.8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>每日一句，而且 Siri 會朗讀句子</td><td>頁面上未描述</td><td>4.8（66,000則評分）</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>句子，加上演講、助眠音效、冥想和習慣追蹤</td><td>句子小工具</td><td>4.9（38,000則評分）</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>把名言做成全螢幕背景圖片</td><td>每日句子小工具</td><td>4.8（14,700則評分）</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>問問自己，你會想改變 Motivation 的哪一點。如果是主題、時機或外觀，試試 Dailies。如果是想要少一點，選 Daily Quote。如果是想把更多東西放在同一個地方，選 Motivational Quotes Daily。如果是根本不想要句子，寧可說一句關於自己的話，選 I am 或 ThinkUp。如果你寧可聽而不是讀，選 Motivate。</p>
         <p>全部都可以免費試用。在 Motivation 旁邊裝一個，用上一個星期，留下你還在讀的那一個，就是很好的決定方式。</p>
         <p>想看更多並列比較，請看<a href="/zh-hant/compare/best-daily-motivational-quote-apps/">最好的每日激勵句子 App</a>和<a href="/zh-hant/compare/top-10-quote-widget-apps/">十大句子小工具 App</a>。</p>
+        <p>想把習慣、自我照顧和專注的 App 跟句子 App 放在一起比較，請看<a href="/zh-hant/compare/best-motivational-apps/">最好的激勵 App</a>。</p>
       </section>
 """,
     faq_h2='常見問題',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>資料來源</h2>
-        <p>評分、評分數和功能，於2026年12月14日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>、<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>、<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>、<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>、<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> 和 <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>。哪些 App 上架 Google Play，是在2026年12月9日為<a href="/zh-hant/compare/best-daily-motivational-quote-apps/">最好的每日激勵句子 App</a>讀取的。只有當 App 自己的頁面描述了某項功能，這裡才會列出。Dailies 依目前發行的版本描述，用文字而不用數字。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。</p>
+        <p>評分、評分數和功能，於2026年12月14日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>、<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>、<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>、<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>、<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> 和 <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>。哪些 App 上架 Google Play，是在2026年12月9日為<a href="/zh-hant/compare/best-daily-motivational-quote-apps/">最好的每日激勵句子 App</a>讀取的。只有當 App 自己的頁面描述了某項功能，這裡才會列出。Dailies 依目前發行的版本描述。Dailies 的評分是所有國家/地區 App Store 的平均。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。</p>
         <p class="doc-meta">這個類別的 App Store 價格經常變動，也常在測試。購買前請先查看頁面。</p>
       </section>""",
 )

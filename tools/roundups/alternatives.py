@@ -36,7 +36,7 @@ PAGES = {
         "og_description": "Seven alternatives to the Motivation app compared: how each one differs, and dated App Store ratings.",
         "h1": "The best Motivation app alternatives in %s" % YEAR,
         "lede": "Motivation, by Monkey Taps, is the biggest quote app there is, with over a million ratings, and for many people it is exactly right. Others want something a little different: topics you pick, a different look, one quote a day and nothing else, affirmations instead of quotes, or a voice instead of text. These seven apps are where people look next. Here is how each one differs from Motivation, with the rating on its App Store listing, dated.",
-        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build, without figures" % READ_LONG,
+        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build" % READ_LONG,
         "toc": [
             ("short", "The short answer"),
             ("glance", "At a glance"),
@@ -71,7 +71,7 @@ PAGES = {
           <table>
             <tr><th>App</th><th>How it differs from Motivation</th><th>Widgets</th><th>Rating, %(short)s</th></tr>
             <tr><td><strong>Motivation</strong></td><td>The one to compare against: the biggest library, reminders through the day, Apple Watch</td><td>Home Screen</td><td>4.8 from 1.1M ratings</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Topics you pick, a different moment each day, and a sealed quote you can send to a friend</td><td>Home Screen and Lock Screen</td><td>New, too few ratings</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Topics you pick, a different moment each day, and a sealed quote you can send to a friend</td><td>Home Screen and Lock Screen</td><td>4.8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>One quote of the day, and Siri reads quotes aloud</td><td>Not described on the listing</td><td>4.8 from 66K ratings</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Quotes with speeches, sleep sounds, meditations and a habit tracker</td><td>Quote widgets</td><td>4.9 from 38K ratings</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Famous quotes as full screen wallpapers</td><td>A daily quotes widget</td><td>4.8 from 14.7K ratings</td></tr>
@@ -135,6 +135,7 @@ PAGES = {
         <p>Ask what you would change about Motivation. If it is the topics, the timing or the look, try Dailies. If it is that you want less, Daily Quote. If it is that you want more in one place, Motivational Quotes Daily. If it is quotes at all, and you would rather say something about yourself, I am or ThinkUp. If you would rather listen than read, Motivate.</p>
         <p>All of them are free to try. Installing one next to Motivation for a week and keeping the one you still read is a good way to decide.</p>
         <p>For more side by side, see <a href="/compare/best-daily-motivational-quote-apps/">the best daily motivational quote apps</a> and <a href="/compare/top-10-quote-widget-apps/">the top 10 quote widget apps</a>.</p>
+        <p>For habit trackers, self-care and focus apps next to the quote apps, see <a href="/compare/best-motivational-apps/">the best motivational apps</a>.</p>
       </section>
 """ % {"short": READ_SHORT},
         "faq_h2": "Questions",
@@ -154,7 +155,7 @@ PAGES = {
         ],
         "sources": """      <section id="sources">
         <h2>Sources</h2>
-        <p>Ratings, rating counts and features were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(dq)s, %(mqd)s, %(skol)s, %(iam)s, %(thinkup)s and %(motivate)s. Which apps are on Google Play was read on 9 December 2026 for <a href="/compare/best-daily-motivational-quote-apps/">the best daily motivational quote apps</a>. A feature appears here only when the app&rsquo;s own listing describes it. Dailies is described from the shipping build, in words rather than figures. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>.</p>
+        <p>Ratings, rating counts and features were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(dq)s, %(mqd)s, %(skol)s, %(iam)s, %(thinkup)s and %(motivate)s. Which apps are on Google Play was read on 9 December 2026 for <a href="/compare/best-daily-motivational-quote-apps/">the best daily motivational quote apps</a>. A feature appears here only when the app&rsquo;s own listing describes it. Dailies is described from the shipping build. Its rating is the App Store average across all countries. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>.</p>
         <p class="doc-meta">App Store prices in this category change often and are frequently tested. Check the listing before you buy.</p>
       </section>""" % {
             "long": READ_LONG,

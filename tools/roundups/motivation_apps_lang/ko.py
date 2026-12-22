@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='동기 부여 앱 열 개 비교: 글귀, 확언, 습관, 셀프 케어, 집중, 배움, 그리고 날짜를 밝힌 App Store 평점.',
     h1='2026년 최고의 동기 부여 앱',
     lede='동기 부여는 저마다 다른 모습으로 와요. 어떤 사람에게는 알맞은 순간에 만난 좋은 한 줄이고, 어떤 사람에게는 계속 이어지는 습관, 휴대폰을 내려놓게 해 주는 타이머, 또는 좋은 책과 보내는 몇 분이에요. 2026년 최고의 동기 부여 앱을 찾다 보면 열 개의 앱이 계속 거론되는데, 하는 일은 서로 꽤 달라요. 각 앱이 무엇을 하는지, 누구에게 맞는지, 그리고 App Store 페이지의 평점을 날짜와 함께 정리했어요.',
-    meta2='평점은 2026년 12월 14일 미국 App Store에서 확인 &middot; Dailies는 현재 배포 버전을 기준으로 수치 없이 설명',
+    meta2='평점은 2026년 12월 14일 미국 App Store에서 확인 &middot; Dailies는 현재 배포 버전을 기준으로 설명',
     toc=[
         ('short', '짧은 답'),
         ('glance', '한눈에 보기'),
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>앱</th><th>동기 부여의 종류</th><th>나에게 오는 방식</th><th>돋보이는 점</th><th>평점, 2026년 12월 14일</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>글귀</td><td>매일 다른 순간에 오는 알림, 홈 화면과 잠금 화면 위젯</td><td>친구에게 보내는 봉투 속 글귀, 그리고 움직이는 홈 화면 위젯</td><td>새로 나온 앱이라 아직 평가가 적음</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>글귀</td><td>매일 다른 순간에 오는 알림, 홈 화면과 잠금 화면 위젯</td><td>친구에게 보내는 봉투 속 글귀, 그리고 움직이는 홈 화면 위젯</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>글귀</td><td>하루 동안 오는 알림, 홈 화면 위젯</td><td>가장 큰 글귀 라이브러리, 그리고 Apple Watch</td><td>평가 110만 개, 평점 4.8</td></tr>
             <tr><td><strong>I am</strong></td><td>확언</td><td>하루 동안 오는 알림, 위젯</td><td>가장 큰 확언 라이브러리</td><td>평가 74.3만 개, 평점 4.8</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>확언</td><td>매일 듣는 세션</td><td>내 목소리로, 음악 위에 녹음한 확언</td><td>평가 7.5천 개, 평점 4.7</td></tr>
@@ -144,7 +144,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>출처</h2>
-        <p>평점, 평가 수, 기능은 2026년 12월 14일 각 앱의 미국 App Store 페이지에서 확인했어요: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>, <a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>, <a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>, <a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>, <a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a>, <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. 기능은 그 앱의 페이지에 직접 나와 있을 때만 여기에 적었어요. Dailies는 현재 배포 버전을 기준으로 수치 대신 말로 설명해요. 다른 앱도 <a href="/ko/compare/">비교 페이지</a>에 각각의 비교가 있어요.</p>
+        <p>평점, 평가 수, 기능은 2026년 12월 14일 각 앱의 미국 App Store 페이지에서 확인했어요: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>, <a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>, <a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>, <a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>, <a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a>, <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. 기능은 그 앱의 페이지에 직접 나와 있을 때만 여기에 적었어요. Dailies는 현재 배포 버전을 기준으로 설명해요. Dailies의 평점은 모든 국가 App Store의 평균이에요. 다른 앱도 <a href="/ko/compare/">비교 페이지</a>에 각각의 비교가 있어요.</p>
         <p class="doc-meta">이 분야의 App Store 가격은 자주 바뀌고 테스트도 많이 해요. 구입하기 전에 앱 페이지를 확인하세요.</p>
       </section>""",
 )

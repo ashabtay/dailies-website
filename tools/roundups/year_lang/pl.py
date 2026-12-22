@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Porównanie siedmiu aplikacji: co każda wysyła ci codziennie, czym się wyróżnia i datowane oceny z App Store.',
     h1='Najlepsze aplikacje z codziennymi cytatami motywacyjnymi w 2026',
     lede='Jeśli szukasz aplikacji, która codziennie wyśle ci cytat motywacyjny, w 2026 roku wciąż powraca siedem nazw. Różnią się bardziej, niż sugerują ich opisy w sklepie: cztery wysyłają cytaty, dwie afirmacje, a jedna odtwarza przemówienie. Oto co każda wysyła, jak do ciebie dociera, czym się wyróżnia i jaką ma ocenę w App Store, z datą.',
-    meta2='Oceny odczytane z amerykańskiego App Store 9 grudnia 2026 &middot; Dailies opisane na podstawie bieżącej wersji, bez liczb',
+    meta2='Oceny odczytane z amerykańskiego App Store 9 grudnia 2026 &middot; Dailies opisane na podstawie bieżącej wersji',
     toc=[
         ('short', 'Krótka odpowiedź'),
         ('glance', 'W skrócie'),
@@ -40,7 +40,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>Aplikacja</th><th>Co wysyła każdego dnia</th><th>Widżety</th><th>Wyróżnia się</th><th>Ocena, 9 gru 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Cytaty z obserwowanych tematów, każdego dnia o innej porze</td><td>Ekran główny i ekran blokady</td><td>Koperta, którą wysyłasz komuś, i animowany widżet na ekranie głównym</td><td>Nowa, za mało ocen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Cytaty z obserwowanych tematów, każdego dnia o innej porze</td><td>Ekran główny i ekran blokady</td><td>Koperta, którą wysyłasz komuś, i animowany widżet na ekranie głównym</td><td>4,8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Cytaty według kategorii, jako przypomnienia w ciągu dnia</td><td>Ekran główny i ekran blokady</td><td>Aplikacje na Apple Watch i Apple TV oraz serie dni</td><td>4,8 z 1,1 mln ocen</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Jeden cytat dnia, z przypomnieniem, by go przeczytać</td><td>Brak opisu w sklepie</td><td>Siri czyta cytaty na głos</td><td>4,8 z 66&nbsp;tys. ocen</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Przypomnienia z cytatami według ustawionego harmonogramu, do tego przemówienia i dźwięki</td><td>Widżety z cytatami</td><td>Przemówienia, dźwięki do snu, medytacje i tracker nawyków</td><td>4,9 z 38&nbsp;tys. ocen</td></tr>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Aplikacja z cytatami zbudowana wokół dwóch wyborów: które cytaty do ciebie docierają i jak wyglądają. Obserwujesz tematy, które wybierasz, takie jak <em>Kiedy niepokój nie odpuszcza</em> czy <em>Wolno ci dopiero zaczynać</em>, a twój kanał składa się tylko z nich. Ustawiasz, ile cytatów dziennie chcesz i w jakich godzinach mogą przychodzić, a aplikacja każdego dnia wybiera inną porę, więc każdy cytat wciąż przyciąga wzrok. Między powiadomieniami bieżący cytat czeka na widżecie na ekranie głównym oraz, na iPhonie i iPadzie, na widżecie na ekranie blokady, na zdjęciu i w kroju pisma, który wybierasz, z opcjonalnymi subtelnymi efektami ruchu. Nie ma reklam w żadnym wariancie i nie ma konta.</p>
+        <p>Aplikacja z cytatami zbudowana wokół dwóch wyborów: które cytaty do ciebie docierają i jak wyglądają. Obserwujesz tematy, które wybierasz, takie jak <em>Kiedy niepokój nie odpuszcza</em> czy <em>Wolno ci dopiero zaczynać</em>, a twój kanał składa się tylko z nich. Ustawiasz, ile cytatów dziennie chcesz i w jakich godzinach mogą przychodzić, a aplikacja każdego dnia wybiera inną porę, więc każdy cytat wciąż przyciąga wzrok. Między powiadomieniami bieżący cytat czeka na widżecie na ekranie głównym oraz, na iPhonie i iPadzie, na widżecie na ekranie blokady, na zdjęciu i w kroju pisma, który wybierasz, z opcjonalnymi subtelnymi efektami ruchu. Nie ma reklam w żadnym wariancie i nie ma konta. Aplikacja działa na iPhonie, iPadzie i Androidzie.</p>
         <p><strong>Dla kogo:</strong> dla osób, które chcą spokojnej aplikacji, dającej odrobinę motywacji za każdym razem, gdy sięgają po telefon. A gdy cytat przypomni ci kogoś z przyjaciół albo ukochaną osobę, możesz wysłać go w <a href="/pl/slowa-otuchy/">kopercie</a>: ta osoba dostanie małą kopertę, która otwiera się na twoich słowach, bez żadnej aplikacji. Minusy: to nowa aplikacja i nie ma wersji na Apple Watch.</p>
       </section>
 
@@ -105,6 +105,7 @@ PAGE = dict(
         <h2>Jak wybrać</h2>
         <p>Zastanów się, co będziesz robić, gdy motywacja do ciebie dotrze. Jeśli odpowiedź brzmi: czekać w kolejce po kawę z jedną wolną ręką, potrzebujesz zdania, które przeczytasz w trzy sekundy: Dailies, Motivation, Daily Quote albo I am. Jeśli to jazda pociągiem ze słuchawkami, ThinkUp albo Motivate dadzą ci więcej. Potem zastanów się, czy chcesz cudzych słów, czy zdania o sobie, i czy wystarczy ci jeden cytat dziennie, czy wolisz kilka.</p>
         <p>Wszystkie siedem można wypróbować za darmo. Zainstalowanie dwóch na dwa tygodnie i zostawienie tej, którą wciąż czytasz, to całkiem dobry sposób na decyzję.</p>
+        <p>Aplikacje do nawyków, dbania o siebie i skupienia obok aplikacji z cytatami porównuje strona <a href="/pl/porownania/najlepsze-aplikacje-motywacyjne/">najlepsze aplikacje motywacyjne</a>.</p>
       </section>
 """,
     faq_h2='Pytania',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Źródła</h2>
-        <p>Oceny, liczby ocen, urządzenia i języki odczytano ze stron poszczególnych aplikacji w amerykańskim App Store 9 grudnia 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> i <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily na Androida odczytano tego samego dnia z <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">jej strony w Google Play</a>. Informacje o funkcjach pochodzą z tych samych stron i z sześciu stron porównań podlinkowanych wyżej, na których są też ceny każdej aplikacji z datą odczytu. Więcej aplikacji ma własne porównanie na <a href="/pl/porownania/">stronie porównań</a>. Dailies opisano na podstawie bieżącej wersji, słowami, a nie liczbami.</p>
+        <p>Oceny, liczby ocen, urządzenia i języki odczytano ze stron poszczególnych aplikacji w amerykańskim App Store 9 grudnia 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> i <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily na Androida odczytano tego samego dnia z <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">jej strony w Google Play</a>. Informacje o funkcjach pochodzą z tych samych stron i z sześciu stron porównań podlinkowanych wyżej, na których są też ceny każdej aplikacji z datą odczytu. Więcej aplikacji ma własne porównanie na <a href="/pl/porownania/">stronie porównań</a>. Dailies opisano na podstawie bieżącej wersji. Ocena Dailies to średnia z App Store ze wszystkich krajów.</p>
         <p class="doc-meta">Ceny w App Store w tej kategorii często się zmieniają i są często testowane. Przed zakupem sprawdź stronę aplikacji.</p>
       </section>""",
 )

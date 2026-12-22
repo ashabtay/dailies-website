@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Tio motivationsappar jämförda: citat, affirmationer, vanor, självomsorg, fokus och lärande, med daterade betyg från App Store.',
     h1='De bästa motivationsapparna 2026',
     lede='Motivation kommer i olika former. För en del är det en bra rad i rätt ögonblick, för andra en vana som håller i sig, en timer som håller dem borta från telefonen eller några minuter med en bra bok. Tio appar dyker upp om och om igen när folk frågar efter den bästa motivationsappen 2026, och de gör ganska olika saker. Här är vad var och en gör, vem den passar och betyget på dess sida i App Store, daterat.',
-    meta2='Betygen lästa från amerikanska App Store den 14 december 2026 &middot; Dailies beskrivs utifrån den aktuella versionen, utan siffror',
+    meta2='Betygen lästa från amerikanska App Store den 14 december 2026 &middot; Dailies beskrivs utifrån den aktuella versionen',
     toc=[
         ('short', 'Det korta svaret'),
         ('glance', 'I korthet'),
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Typ av motivation</th><th>Hur den når dig</th><th>Utmärker sig med</th><th>Betyg, 14 dec 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Citat</td><td>Notiser vid ett nytt tillfälle varje dag, widgetar på hemskärmen och låsskärmen</td><td>Ett kuvert du skickar till någon, och en animerad widget på hemskärmen</td><td>Ny, för få betyg än</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Citat</td><td>Notiser vid ett nytt tillfälle varje dag, widgetar på hemskärmen och låsskärmen</td><td>Ett kuvert du skickar till någon, och en animerad widget på hemskärmen</td><td>4,8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Citat</td><td>Påminnelser under dagen, widgetar på hemskärmen</td><td>Det största citatbiblioteket, och Apple Watch</td><td>4,8 av 1,1 miljoner betyg</td></tr>
             <tr><td><strong>I am</strong></td><td>Affirmationer</td><td>Påminnelser under dagen, widgetar</td><td>Det största biblioteket av affirmationer</td><td>4,8 av 743&nbsp;000 betyg</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmationer</td><td>Ett dagligt pass du lyssnar på</td><td>Affirmationer med din egen röst, till musik</td><td>4,7 av 7&nbsp;500 betyg</td></tr>
@@ -144,7 +144,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Källor</h2>
-        <p>Betyg, antal betyg och funktioner lästes från varje apps sida i amerikanska App Store den 14 december 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>, <a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>, <a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>, <a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>, <a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> och <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. En funktion nämns här bara när appens egen sida beskriver den. Dailies beskrivs utifrån den aktuella versionen, i ord och inte i siffror. Fler appar har en egen jämförelse på <a href="/sv/jamfor/">sidan med jämförelser</a>.</p>
+        <p>Betyg, antal betyg och funktioner lästes från varje apps sida i amerikanska App Store den 14 december 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>, <a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>, <a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>, <a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>, <a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> och <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>. En funktion nämns här bara när appens egen sida beskriver den. Dailies beskrivs utifrån den aktuella versionen. Betyget för Dailies är genomsnittet i App Store för alla länder. Fler appar har en egen jämförelse på <a href="/sv/jamfor/">sidan med jämförelser</a>.</p>
         <p class="doc-meta">Priserna i App Store ändras ofta i den här kategorin och testas flitigt. Kolla appens sida innan du köper.</p>
       </section>""",
 )
