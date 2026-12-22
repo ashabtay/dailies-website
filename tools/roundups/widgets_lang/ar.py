@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='مقارنة بين عشرة تطبيقات لأدوات الاقتباسات: ما تعرضه كل أداة، وكيف يُنسَّق مظهرها، وتقييمات مؤرخة من App Store.',
     h1='أفضل 10 تطبيقات لأدوات الاقتباسات',
     lede='أداة الاقتباسات تضع سطرًا على الشاشة الرئيسية أو شاشة القفل، فيكون أمامك كلما أمسكت هاتفك، دون فتح أي شيء. وعشرة تطبيقات تتكرر أسماؤها كلما طُلبت أداة كهذه. وهنا أين يضع كل منها اقتباسه، وكيف يصبح على ذوقك، وما يقدّمه غير ذلك، وتقييمه في صفحته على App Store، مؤرخًا.',
-    meta2='التقييمات مأخوذة من App Store الأمريكي في 11 ديسمبر 2026 &middot; وصف Dailies مأخوذ من النسخة المنشورة، بلا أرقام',
+    meta2='التقييمات مأخوذة من App Store الأمريكي في 11 ديسمبر 2026 &middot; وصف Dailies مأخوذ من النسخة المنشورة',
     toc=[
         ('short', 'الجواب المختصر'),
         ('glance', 'نظرة سريعة'),
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>التطبيق</th><th>أين يظهر الاقتباس</th><th>التخصيص</th><th>أبرز ما فيه</th><th>التقييم، 11 ديسمبر 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>الشاشة الرئيسية وشاشة القفل</td><td>صور وتأثيرات متحركة</td><td>ظرف يُرسَل إلى شخص ما، وأداة متحركة للشاشة الرئيسية</td><td>جديد، والتقييمات قليلة جدًا</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>الشاشة الرئيسية وشاشة القفل</td><td>صور وتأثيرات متحركة</td><td>ظرف يُرسَل إلى شخص ما، وأداة متحركة للشاشة الرئيسية</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>الشاشة الرئيسية</td><td>خطوط، وألوان، وسمات، وصورتك الخاصة مع النسخة المدفوعة</td><td>أكبر مكتبة، وApple Watch</td><td>4.8 من 1.1&nbsp;مليون تقييم</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>أداة للاقتباسات اليومية</td><td>خلفيات وخطوط</td><td>آلاف الاقتباسات الشهيرة، كخلفيات بملء الشاشة</td><td>4.8 من 14.7 ألف تقييم</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>الشاشة الرئيسية وشاشة القفل</td><td>أكثر من 40 تصميمًا، وخطوط، وألوان، وصورتك الخاصة</td><td>أدوات للوقت والتاريخ والبطارية أيضًا؛ 33 لغة</td><td>4.5 من 322 تقييمًا</td></tr>
@@ -125,6 +125,7 @@ PAGE = dict(
         <p>البداية من مكان الاقتباس المطلوب. كل التطبيقات هنا تدعم الشاشة الرئيسية؛ أما شاشة القفل فيصف أداةً لها في صفحته كلٌّ من Dailies وAffirmations &amp; Quote Widget وMotivation Widget and Quotes وQuote widget+ وTendr وFlint وتطبيقَي Quote Widget. ثم السؤال التالي: ما الذي يتغير على الأداة؟ اقتباس واحد في اليوم، أم اقتباس جديد عند كل نظرة، أم بضعة اقتباسات على مدار اليوم. وأخيرًا: كلمات من؟ مكتبة من الأقوال الشهيرة، أم أشخاص متابَعون، أم مواضيع مختارة، أم سطور مكتوبة خصيصًا لك.</p>
         <p>التطبيقات العشرة كلها مجانية للتجربة. وإضافة أداتين جنبًا إلى جنب لمدة أسبوع، ثم الإبقاء على التي ما زالت تُقرأ، طريقة جيدة للحسم.</p>
         <p>وللتطبيقات التي ترسل اقتباسًا كل يوم، هناك صفحة <a href="/ar/compare/best-daily-motivational-quote-apps/">أفضل تطبيقات الاقتباسات التحفيزية اليومية</a>.</p>
+        <p>ولمقارنة تطبيقات العادات والعناية بالنفس والتركيز إلى جانب تطبيقات الاقتباسات، هناك صفحة <a href="/ar/compare/best-motivational-apps/">أفضل التطبيقات التحفيزية</a>.</p>
       </section>
 """,
     faq_h2='أسئلة',
@@ -142,7 +143,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>المصادر</h2>
-        <p>قُرئت التقييمات وأعدادها والميزات من صفحة كل تطبيق على App Store الأمريكي في 11 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a> و<a href="https://apps.apple.com/us/app/affirmations-quote-widget/id1513892101" rel="nofollow">Affirmations &amp; Quote Widget</a> و<a href="https://apps.apple.com/us/app/motivation-widget-and-quotes/id1668567814" rel="nofollow">Motivation Widget and Quotes</a> و<a href="https://apps.apple.com/us/app/quote-widget/id1159644585" rel="nofollow">Quote widget+</a> و<a href="https://apps.apple.com/us/app/tendr-widgets-quotes/id6757603618" rel="nofollow">Tendr</a> و<a href="https://apps.apple.com/us/app/quote-widget-daily-motivation/id6443703993" rel="nofollow">Quote Widget: Daily Motivation</a> و<a href="https://apps.apple.com/us/app/quotes-widget-daily-motivation/id1540493973" rel="nofollow">Quotes Widget: Daily Motivation</a> و<a href="https://apps.apple.com/us/app/quotes-widget-flint/id6777640612" rel="nofollow">Quotes Widget: Flint</a>. ولا تُذكر هنا ميزة إلا إذا وصفتها صفحة التطبيق نفسه. أما Dailies فموصوف من النسخة المنشورة، بالكلمات لا بالأرقام. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>.</p>
+        <p>قُرئت التقييمات وأعدادها والميزات من صفحة كل تطبيق على App Store الأمريكي في 11 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a> و<a href="https://apps.apple.com/us/app/affirmations-quote-widget/id1513892101" rel="nofollow">Affirmations &amp; Quote Widget</a> و<a href="https://apps.apple.com/us/app/motivation-widget-and-quotes/id1668567814" rel="nofollow">Motivation Widget and Quotes</a> و<a href="https://apps.apple.com/us/app/quote-widget/id1159644585" rel="nofollow">Quote widget+</a> و<a href="https://apps.apple.com/us/app/tendr-widgets-quotes/id6757603618" rel="nofollow">Tendr</a> و<a href="https://apps.apple.com/us/app/quote-widget-daily-motivation/id6443703993" rel="nofollow">Quote Widget: Daily Motivation</a> و<a href="https://apps.apple.com/us/app/quotes-widget-daily-motivation/id1540493973" rel="nofollow">Quotes Widget: Daily Motivation</a> و<a href="https://apps.apple.com/us/app/quotes-widget-flint/id6777640612" rel="nofollow">Quotes Widget: Flint</a>. ولا تُذكر هنا ميزة إلا إذا وصفتها صفحة التطبيق نفسه. أما Dailies فموصوف من النسخة المنشورة. وتقييم Dailies هو متوسط App Store في جميع البلدان. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>.</p>
         <p class="doc-meta">أسعار App Store في هذه الفئة تتغير كثيرًا وتخضع للاختبار باستمرار. يُستحسن التحقق من صفحة التطبيق قبل الشراء.</p>
       </section>""",
 )

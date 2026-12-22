@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Zeven apps vergeleken: wat elke app je elke dag stuurt, wat opvalt, en beoordelingen uit de App Store, met datum.',
     h1='De beste apps met dagelijkse motiverende quotes in 2026',
     lede='Wil je een app die je elke dag een motiverende quote stuurt, dan komen in 2026 steeds dezelfde zeven namen terug. Ze lijken minder op elkaar dan hun App Store-pagina&rsquo;s doen vermoeden: vier sturen quotes, twee sturen affirmaties, en een laat je een speech horen. Hier lees je wat elke app stuurt, hoe die je bereikt, wat opvalt en welke beoordeling op de App Store-pagina staat, met datum.',
-    meta2='Beoordelingen gelezen in de Amerikaanse App Store op 9 december 2026 &middot; Dailies beschreven vanuit de huidige versie, zonder cijfers',
+    meta2='Beoordelingen gelezen in de Amerikaanse App Store op 9 december 2026 &middot; Dailies beschreven vanuit de huidige versie',
     toc=[
         ('short', 'Het korte antwoord'),
         ('glance', 'In één oogopslag'),
@@ -40,7 +40,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Wat je elke dag ontvangt</th><th>Widgets</th><th>Wat opvalt</th><th>Beoordeling, 9 dec. 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Quotes uit onderwerpen die je volgt, elke dag op een ander moment</td><td>Beginscherm en toegangsscherm</td><td>Een envelop die je naar iemand stuurt, en een bewegende widget op het beginscherm</td><td>Nieuw, nog te weinig beoordelingen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Quotes uit onderwerpen die je volgt, elke dag op een ander moment</td><td>Beginscherm en toegangsscherm</td><td>Een envelop die je naar iemand stuurt, en een bewegende widget op het beginscherm</td><td>4,8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Quotes per categorie, als herinneringen door de dag heen</td><td>Beginscherm en toegangsscherm</td><td>Apps voor Apple Watch en Apple TV, en reeksen</td><td>4,8 op basis van 1,1 mln. beoordelingen</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Eén quote van de dag, met een herinnering om hem te lezen</td><td>Niet beschreven op de App Store-pagina</td><td>Siri leest quotes voor</td><td>4,8 op basis van 66K beoordelingen</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Quoteherinneringen volgens een schema dat jij instelt, plus speeches en geluiden</td><td>Quotewidgets</td><td>Speeches, slaapgeluiden, meditaties en een gewoontetracker</td><td>4,9 op basis van 38K beoordelingen</td></tr>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>Een quote-app die draait om twee keuzes: welke quotes je bereiken, en hoe ze eruitzien. Je volgt onderwerpen die je zelf kiest, zoals <em>Als de zorg maar niet gaat liggen</em> of <em>Je mag nog aan het begin staan</em>, en je feed bestaat alleen daaruit. Je stelt in hoeveel quotes per dag je wilt en binnen welke uren ze mogen komen, en de app kiest elke dag een ander moment, zodat elke quote je blik nog steeds vangt. Tussen de meldingen door wacht de huidige quote op een widget op het beginscherm en, op iPhone en iPad, op een widget op het toegangsscherm, op een foto en in een lettertype dat jij koos, met rustige bewegende effecten die je kunt aanzetten. In geen enkele versie zitten advertenties, en er is geen account.</p>
+        <p>Een quote-app die draait om twee keuzes: welke quotes je bereiken, en hoe ze eruitzien. Je volgt onderwerpen die je zelf kiest, zoals <em>Als de zorg maar niet gaat liggen</em> of <em>Je mag nog aan het begin staan</em>, en je feed bestaat alleen daaruit. Je stelt in hoeveel quotes per dag je wilt en binnen welke uren ze mogen komen, en de app kiest elke dag een ander moment, zodat elke quote je blik nog steeds vangt. Tussen de meldingen door wacht de huidige quote op een widget op het beginscherm en, op iPhone en iPad, op een widget op het toegangsscherm, op een foto en in een lettertype dat jij koos, met rustige bewegende effecten die je kunt aanzetten. In geen enkele versie zitten advertenties, en er is geen account. De app werkt op iPhone, iPad en Android.</p>
         <p><strong>Het beste voor:</strong> wie een rustige app wil die een klein motiverend duwtje geeft, elke keer dat je je telefoon pakt. En als een quote je aan een vriend, vriendin of je partner doet denken, kun je hem in een <a href="/nl/bemoedigende-woorden/">envelop</a> sturen: de ander krijgt een kleine envelop die opengaat met jouw zin, zonder dat er een app nodig is. De keerzijde: de app is nieuw, en heeft geen app voor de Apple Watch.</p>
       </section>
 
@@ -105,6 +105,7 @@ PAGE = dict(
         <h2>Zo kies je</h2>
         <p>Vraag je af wat je aan het doen bent als de motivatie je bereikt. Sta je met één hand vrij in de rij voor koffie, dan wil je een zin die je in drie seconden leest: Dailies, Motivation, Daily Quote of I am. Zit je met een koptelefoon in de trein, dan kunnen ThinkUp of Motivate je meer geven. Vraag je daarna af of je de woorden van iemand anders wilt of een zin over jezelf, en of één quote per dag genoeg is of dat je er graag een paar wilt.</p>
         <p>Alle zeven kun je gratis proberen. Er twee installeren voor twee weken en de app houden die je dan nog leest, is een prima manier om te kiezen.</p>
+        <p>Voor apps voor gewoontes, zelfzorg en focus naast de quote-apps, lees <a href="/nl/vergelijken/beste-motivatie-apps/">de beste motivatie-apps</a>.</p>
       </section>
 """,
     faq_h2='Vragen',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Bronnen</h2>
-        <p>Beoordelingen, aantallen beoordelingen, apparaten en talen zijn op 9 december 2026 gelezen op de pagina van elke app in de Amerikaanse App Store: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> en <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily voor Android is dezelfde dag gelezen op de <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">pagina op Google Play</a>. Beweringen over functies komen van dezelfde pagina&rsquo;s en van de zes vergelijkingspagina&rsquo;s hierboven, waar ook de prijzen van elke app staan, met de datum waarop ze gelezen zijn. Meer apps hebben een eigen vergelijking op de <a href="/nl/vergelijken/">pagina met vergelijkingen</a>. Dailies is beschreven vanuit de huidige versie, in woorden in plaats van cijfers.</p>
+        <p>Beoordelingen, aantallen beoordelingen, apparaten en talen zijn op 9 december 2026 gelezen op de pagina van elke app in de Amerikaanse App Store: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> en <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily voor Android is dezelfde dag gelezen op de <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">pagina op Google Play</a>. Beweringen over functies komen van dezelfde pagina&rsquo;s en van de zes vergelijkingspagina&rsquo;s hierboven, waar ook de prijzen van elke app staan, met de datum waarop ze gelezen zijn. Meer apps hebben een eigen vergelijking op de <a href="/nl/vergelijken/">pagina met vergelijkingen</a>. Dailies is beschreven vanuit de huidige versie. De beoordeling van Dailies is het gemiddelde in de App Store over alle landen.</p>
         <p class="doc-meta">Prijzen in de App Store veranderen in deze categorie vaak en worden regelmatig getest. Bekijk de App Store-pagina voordat je iets koopt.</p>
       </section>""",
 )

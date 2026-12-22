@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='十個激勵 App 比較：句子、肯定語、習慣、自我照顧、專注和學習，附日期的 App Store 評分。',
     h1='2026年最好的激勵 App',
     lede='動力有很多種樣子。對有些人來說，它是對的時刻讀到的一句好話；對另一些人來說，它是一個持續下去的習慣、一個讓人放下手機的計時器，或是幾分鐘的好書。每當有人想找2026年最好的激勵 App，總會反覆提到這十個 App，而它們做的事情相當不同。以下是每一個做什麼、適合誰，以及它 App Store 頁面上的評分，都附上日期。',
-    meta2='評分讀自美國 App Store，2026年12月14日 &middot; Dailies 依目前發行的版本描述，不列數字',
+    meta2='評分讀自美國 App Store，2026年12月14日 &middot; Dailies 依目前發行的版本描述',
     toc=[
         ('short', '簡短的答案'),
         ('glance', '一覽'),
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>激勵的類型</th><th>怎麼送到你面前</th><th>特色</th><th>評分，2026年12月14日</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>句子</td><td>每天在不同時刻送達的通知，以及主畫面和鎖定畫面小工具</td><td>把一句話封進信封寄給朋友，以及會動的主畫面小工具</td><td>新上架，評分還太少</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>句子</td><td>每天在不同時刻送達的通知，以及主畫面和鎖定畫面小工具</td><td>把一句話封進信封寄給朋友，以及會動的主畫面小工具</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>句子</td><td>一天當中的提醒，以及主畫面小工具</td><td>規模最大的句子庫，以及 Apple Watch</td><td>4.8（110萬則評分）</td></tr>
             <tr><td><strong>I am</strong></td><td>肯定語</td><td>一天當中的提醒，以及小工具</td><td>規模最大的肯定語庫</td><td>4.8（74.3萬則評分）</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>肯定語</td><td>每天聆聽的一段練習</td><td>用你自己的聲音、配著音樂的肯定語</td><td>4.7（7,500則評分）</td></tr>
@@ -144,7 +144,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>資料來源</h2>
-        <p>評分、評分數和功能，於2026年12月14日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>、<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>、<a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>、<a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>、<a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>、<a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>、<a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> 和 <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>。只有當 App 自己的頁面描述了某項功能，這裡才會列出。Dailies 依目前發行的版本描述，用文字而不用數字。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。</p>
+        <p>評分、評分數和功能，於2026年12月14日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>、<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>、<a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a>、<a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a>、<a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a>、<a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a>、<a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a> 和 <a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a>。只有當 App 自己的頁面描述了某項功能，這裡才會列出。Dailies 依目前發行的版本描述。Dailies 的評分是所有國家/地區 App Store 的平均。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。</p>
         <p class="doc-meta">這個類別的 App Store 價格經常變動，也常在測試。購買前請先查看頁面。</p>
       </section>""",
 )

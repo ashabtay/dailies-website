@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Sju appar jämförda: vad var och en skickar dig varje dag, vad som utmärker den, och daterade betyg från App Store.',
     h1='De bästa apparna för dagliga motiverande citat 2026',
     lede='Om du vill ha en app som skickar dig ett motiverande citat varje dag dyker sju namn upp om och om igen 2026. De liknar varandra mindre än deras sidor får det att låta: fyra skickar citat, två skickar affirmationer och en spelar upp ett tal. Här är vad var och en skickar, hur den når dig, vad som utmärker den och betyget på dess sida i App Store, daterat.',
-    meta2='Betygen lästa från amerikanska App Store den 9 december 2026 &middot; Dailies beskrivs utifrån den aktuella versionen, utan siffror',
+    meta2='Betygen lästa från amerikanska App Store den 9 december 2026 &middot; Dailies beskrivs utifrån den aktuella versionen',
     toc=[
         ('short', 'Det korta svaret'),
         ('glance', 'I korthet'),
@@ -40,7 +40,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>Vad den skickar varje dag</th><th>Widgetar</th><th>Utmärker sig med</th><th>Betyg, 9 dec 2026</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Citat från ämnen du följer, vid ett nytt tillfälle varje dag</td><td>Hemskärmen och låsskärmen</td><td>Ett kuvert du skickar till någon, och en animerad widget på hemskärmen</td><td>Ny, för få betyg än</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Citat från ämnen du följer, vid ett nytt tillfälle varje dag</td><td>Hemskärmen och låsskärmen</td><td>Ett kuvert du skickar till någon, och en animerad widget på hemskärmen</td><td>4,8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Citat per kategori, som påminnelser under dagen</td><td>Hemskärmen och låsskärmen</td><td>Appar för Apple Watch och Apple TV, och streaks</td><td>4,8 av 1,1 miljoner betyg</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Ett dagens citat, med en påminnelse om att läsa det</td><td>Beskrivs inte på appens sida</td><td>Siri läser upp citat</td><td>4,8 av 66&nbsp;000 betyg</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Citatpåminnelser enligt ett schema du ställer in, plus tal och ljud</td><td>Citatwidgetar</td><td>Tal, sömnljud, meditationer och en vanespårare</td><td>4,9 av 38&nbsp;000 betyg</td></tr>
@@ -54,7 +54,7 @@ PAGE = dict(
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>En citatapp byggd kring två val: vilka citat som når dig, och hur de ser ut. Du följer ämnen du väljer, som <em>När oron inte vill lägga sig</em> eller <em>Du får vara nybörjare</em>, och ditt flöde består bara av dem. Du ställer in hur många citat om dagen och vilka timmar de får komma, och appen väljer ett nytt tillfälle varje dag, så att vart och ett fortfarande fångar din blick. Mellan notiserna väntar det aktuella citatet i en widget på hemskärmen och, på iPhone och iPad, i en widget på låsskärmen, på ett foto och i ett typsnitt du har valt, med lugna effekter som rör sig om du vill. Det finns ingen reklam i någon version och inget konto.</p>
+        <p>En citatapp byggd kring två val: vilka citat som når dig, och hur de ser ut. Du följer ämnen du väljer, som <em>När oron inte vill lägga sig</em> eller <em>Du får vara nybörjare</em>, och ditt flöde består bara av dem. Du ställer in hur många citat om dagen och vilka timmar de får komma, och appen väljer ett nytt tillfälle varje dag, så att vart och ett fortfarande fångar din blick. Mellan notiserna väntar det aktuella citatet i en widget på hemskärmen och, på iPhone och iPad, i en widget på låsskärmen, på ett foto och i ett typsnitt du har valt, med lugna effekter som rör sig om du vill. Det finns ingen reklam i någon version och inget konto. Appen finns för iPhone, iPad och Android.</p>
         <p><strong>Passar bäst för:</strong> dig som vill ha en lugn app som ger dig en liten dos motivation varje gång du tar upp telefonen. Och när ett citat får dig att tänka på en vän eller din partner kan du skicka det i ett <a href="/sv/uppmuntrande-ord/">kuvert</a>: mottagaren får ett litet kuvert som öppnas till din rad, utan att behöva någon app. Avvägningen: den är ny, och den har ingen app för Apple Watch.</p>
       </section>
 
@@ -105,6 +105,7 @@ PAGE = dict(
         <h2>Så väljer du</h2>
         <p>Fråga dig vad du kommer att göra när motivationen når dig. Om svaret är att stå i kö till kaffet med en hand ledig vill du ha en rad du kan läsa på tre sekunder: Dailies, Motivation, Daily Quote eller I am. Om det är att sitta på tåget med hörlurar kan ThinkUp eller Motivate ge dig mer. Fråga dig sedan om du vill ha någon annans ord eller en mening om dig själv, och om ett citat om dagen räcker eller om du vill ha några stycken.</p>
         <p>Alla sju är gratis att prova. Att installera två i ett par veckor och behålla den du fortfarande läser är ett alldeles utmärkt sätt att bestämma sig.</p>
+        <p>Vill du se appar för vanor, egenvård och fokus bredvid citatapparna, se <a href="/sv/jamfor/basta-motivationsapparna/">de bästa motivationsapparna</a>.</p>
       </section>
 """,
     faq_h2='Frågor',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Källor</h2>
-        <p>Betyg, antal betyg, enheter och språk lästes från varje apps sida i amerikanska App Store den 9 december 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> och <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily för Android lästes från dess <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">sida på Google Play</a> samma dag. Uppgifterna om funktioner kommer från samma sidor och från de sex jämförelsesidorna som länkas ovan, där även varje apps priser står med datumet de lästes. Fler appar har en egen jämförelse på <a href="/sv/jamfor/">sidan med jämförelser</a>. Dailies beskrivs utifrån den aktuella versionen, i ord och inte i siffror.</p>
+        <p>Betyg, antal betyg, enheter och språk lästes från varje apps sida i amerikanska App Store den 9 december 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> och <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily för Android lästes från dess <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">sida på Google Play</a> samma dag. Uppgifterna om funktioner kommer från samma sidor och från de sex jämförelsesidorna som länkas ovan, där även varje apps priser står med datumet de lästes. Fler appar har en egen jämförelse på <a href="/sv/jamfor/">sidan med jämförelser</a>. Dailies beskrivs utifrån den aktuella versionen. Betyget för Dailies är genomsnittet i App Store för alla länder.</p>
         <p class="doc-meta">Priserna i App Store ändras ofta i den här kategorin och testas flitigt. Kolla appens sida innan du köper.</p>
       </section>""",
 )

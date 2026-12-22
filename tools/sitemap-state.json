@@ -1,15 +1,15 @@
 {
   "/": {
-    "lastmod": "2026-12-20",
-    "sig": "bb821dbdd021678ddf6c22134018707fd92e482eb90a0931ad98a73ce827fc93"
+    "lastmod": "2026-12-22",
+    "sig": "fb4f89388f8e117f006b702d1c576c3982cfbed6fbaf2f15f814c8d7752a3790"
   },
   "/about/": {
     "lastmod": "2026-12-16",
     "sig": "503ea391323e4f34a1e5764a9930e7496fe0e1ca87cf2489cac9bed78e483ea7"
   },
   "/ar/": {
-    "lastmod": "2026-12-20",
-    "sig": "bc2e2316ca6b36d95096eb6c83bbc3a0782e882868f4f8dc7c38b75ce013103a"
+    "lastmod": "2026-12-22",
+    "sig": "2cd2b329f18e4ee47571607b0514344f0792ea4d7f57d3eda9d4a0a32683ed65"
   },
   "/ar/about/": {
     "lastmod": "2026-12-16",
@@ -132,16 +132,16 @@
     "sig": "95132e66b6590f747a7e308aa2b54681a46a9be98aa8ac683f56e4c36c57a7e2"
   },
   "/ar/compare/best-daily-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "a1da2370119112b5de588e629d2099170239c201c324d279fa9b8029c414bae7"
+    "lastmod": "2026-12-22",
+    "sig": "e77ec5087728ef096ac2ec2ac6102c052f8dab4f132e7254878bcbf991967910"
   },
   "/ar/compare/best-motivational-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "759a69d02a0290ddc91574423a7e34b7c696c432a9a73b9cb76fb74475a8310a"
+    "lastmod": "2026-12-22",
+    "sig": "14ea61535558416f527f0b35459824b1130854fe32b2b97a24047bf832d3b705"
   },
   "/ar/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "1888462ee48eb732d0241cf4964ab01057a05b55eed8440d467b22c0b94a5970"
+    "lastmod": "2026-12-22",
+    "sig": "ad41ae59a6a2457464cdd6c4d90a689d53e4a489f24560d2810074f6cffc3007"
   },
   "/ar/compare/best-open-when-letter-websites/": {
     "lastmod": "2026-12-15",
@@ -152,20 +152,20 @@
     "sig": "cf26fec505a0d5308fde9b56e97bd641ef57d9813d1871c7c5ce3cb35ea86ef7"
   },
   "/ar/compare/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "7b7c4c264671b742de962cd311ab6e03992b7a284ec0a756c4f239b35042e960"
+    "lastmod": "2026-12-22",
+    "sig": "5a889b1202a5aa90d15d2ce1f53cf4533b69178f3e6971990a9d51aba7db7144"
   },
   "/ar/compare/digital-vs-paper-open-when-letters/": {
     "lastmod": "2026-12-15",
     "sig": "f81b4a3dfe03742b31e25909fdc2782135929241e31c28d0e91277ad44357387"
   },
   "/ar/compare/motivation-app-alternatives/": {
-    "lastmod": "2026-12-20",
-    "sig": "cb47484b96a8373473eec420ab2f0ec053f561b82c52f4dd9053637cacc4785a"
+    "lastmod": "2026-12-22",
+    "sig": "9b4932296efaeea6730b0ec0e6bc58549dfad13b8b2c638d09ceaa2d1bfdac02"
   },
   "/ar/compare/top-10-quote-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "ce08909037c101c959f30f59e1770d04f0897810f8ac8fd7adfce96e1c6147f9"
+    "lastmod": "2026-12-22",
+    "sig": "a14b0fb6fce6a2e9cb96059c9d084024b5db572da8d21076457ad63f65dd35c8"
   },
   "/ar/good-morning-quotes/": {
     "lastmod": "2026-12-16",
@@ -224,32 +224,32 @@
     "sig": "9536bc30bf85d95ffeb29cb9fe0c8261d61c42266c453e6414ee5be64d92a092"
   },
   "/ar/guides/hide-notification-previews-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "8257057101d50e1db3c28d2df5156fb3b0db4438dff52863653ce3a4663f208d"
+    "lastmod": "2026-12-22",
+    "sig": "8a8f03bfc34717b433cf8a76f321e1a3527370a4875f2694a54f535c29f4b84b"
   },
   "/ar/guides/iphone-focus-notifications/": {
-    "lastmod": "2026-12-16",
-    "sig": "f88bb2df0f1f1b0ab0aad2d4e3967385a6551eea28257f620e84bd1453951651"
+    "lastmod": "2026-12-22",
+    "sig": "f9085e9b10f91f0a79ad79c40070f4ee94e069fa07880aab2a2ed521ab129a75"
   },
   "/ar/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-28",
     "sig": "7a15a76e9468201e0e4201d09f20bd8721b4f5c7a59189d83c05549e4ceb6da5"
   },
   "/ar/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-12-16",
-    "sig": "fe4446964adaa3aee89e2024ebdb7ab4cc05cb428e29ee207063c6008a0f78b4"
+    "lastmod": "2026-12-22",
+    "sig": "a34a5ae7f10f976d4d3ae8becb0dc6393ac9850ea88975f9375ecb416627c162"
   },
   "/ar/guides/iphone-notification-center/": {
-    "lastmod": "2026-12-16",
-    "sig": "6c0d782fc002010c316d10631b064658e0e65c516547a9e89a00857c6f3c70e2"
+    "lastmod": "2026-12-22",
+    "sig": "19cdb0bd08b3a70b63066cccec2cbd888e52cf3a562d5bfb681b5e9d93b069bf"
   },
   "/ar/guides/iphone-notification-summary/": {
-    "lastmod": "2026-12-16",
-    "sig": "4054a1ec0e466bfabd526b2584e69ca283ef79711ba93933af8ffc6d8a2888d0"
+    "lastmod": "2026-12-22",
+    "sig": "1c5cd2b55d429c8ebac5e0ac8636030573ebb01c9622fdacc52bd0f08c8eb478"
   },
   "/ar/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-12-16",
-    "sig": "36d68338ea8f2998944060a4569be312aa1b96f6b872c42b237525728a0c43df"
+    "lastmod": "2026-12-22",
+    "sig": "c00ef0d80179ddb78871320e86f4b07458e6839a7814e95208ff60d4e8c35af7"
   },
   "/ar/guides/iphone-standby/": {
     "lastmod": "2026-12-03",
@@ -280,8 +280,8 @@
     "sig": "ab8ee8d602e0147f0ac7c5761147b9417f5186a94686daceb1756eae8f74b8d2"
   },
   "/ar/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "bc7bf6740665a77366b8e96fe4340c652383196a7d16b5f50319e8b2e73f06b8"
+    "lastmod": "2026-12-22",
+    "sig": "a3a372d234cd1bfebf742b2125315ecaca6e30bac9a476399757b936db5a258b"
   },
   "/ar/help/": {
     "lastmod": "2026-11-28",
@@ -444,24 +444,24 @@
     "sig": "b8a71dceb2f9979184a80c13fe4de312a4d32f8105b0a0ee36a41cb7a83e32a9"
   },
   "/compare/best-affirmation-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "4a46fa2e377818c53f727f4d66a97b4166ddcb0ce381d30e3f790745723a5340"
+    "lastmod": "2026-12-22",
+    "sig": "27467034173a075cf8f1e0496d178b694eb5eaeca73195dbbde347aba6747f43"
   },
   "/compare/best-bible-verse-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "6d806a99d18f8be7ea2c5f48d186c04430756017c298ad448b941e09d1b27273"
+    "lastmod": "2026-12-22",
+    "sig": "df2ad809f3c1cad61093668ac743191474b5d2b5d867e36a06236d5a48433f04"
   },
   "/compare/best-daily-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "ac2b12c063200f53fcb48cf2be0e997d8e47296c165b35cddc12bacce3b14b28"
+    "lastmod": "2026-12-22",
+    "sig": "88c9e20962161cbe7ca4b8251e4532efe9a841d487f5a18968c19bff586a9159"
   },
   "/compare/best-motivational-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "666c65a1ac8194ab96f4857a8ba9fdd915f067556cb4005343815996bc1376c3"
+    "lastmod": "2026-12-22",
+    "sig": "2e8917795857a5a12cbc3d939509d8651e924ebcc58b19ccd53171d26d2911f2"
   },
   "/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "8b5de34648c2a536937a286633447555cd9ec6abfd4874a848f819ae05c4641d"
+    "lastmod": "2026-12-22",
+    "sig": "eac5ed29ab696f6ccc9f2585ebe1bdbd7c4eb0060f8016f6b5bfa17ea73b1fd1"
   },
   "/compare/best-open-when-letter-websites/": {
     "lastmod": "2026-12-15",
@@ -472,28 +472,28 @@
     "sig": "b1a6b499ab453a22ff51b4bf6046bb88c0af78a3076c7083e3a0e0460cba3686"
   },
   "/compare/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "763b62e27492705ab7aea7064c239255af1e76328a0c37dbf8da50c66928b1d6"
+    "lastmod": "2026-12-22",
+    "sig": "274647419eeb0c859bbbfcbfb29bf47d4f22db64370bf3377342d9b70c0430e9"
   },
   "/compare/digital-vs-paper-open-when-letters/": {
     "lastmod": "2026-12-15",
     "sig": "4e19a14a00eaac9e3abda9c7ffc3e5b350ba6deeddf5a30372997e50981a1576"
   },
   "/compare/motivation-app-alternatives/": {
-    "lastmod": "2026-12-20",
-    "sig": "9a94eee3991631f81da12fc234239f6ebe4ab63d0b7d7c70067766c726c3952b"
+    "lastmod": "2026-12-22",
+    "sig": "9a60c360b8c09f106311719b4aedaf86df7ddfbf01fba986ceb1251762b00ac0"
   },
   "/compare/top-10-quote-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "d445c178235499f2d7a6af82f274089a24bfda4476290a924a60a3d3192c6f17"
+    "lastmod": "2026-12-22",
+    "sig": "417f3efa45541f575746ad666f4c4e489add8b8b0b17757273e9f523367f2935"
   },
   "/cookies/": {
     "lastmod": "2026-11-12",
     "sig": "f7d76eecdf14c56d4c214239bf40b2aa162952caf3cd8f589969e9999b93138f"
   },
   "/de/": {
-    "lastmod": "2026-12-20",
-    "sig": "7e2e408bd3968076b9f42a4b713a52649a5b15cd5ae2a21635f518c564e475df"
+    "lastmod": "2026-12-22",
+    "sig": "120eb0ae706e58c24baa8375c44753a60b32438025ea21190cbbc98f6672477a"
   },
   "/de/anleitungen/": {
     "lastmod": "2026-12-16",
@@ -512,28 +512,28 @@
     "sig": "2d428a5443226f1405d331882bcc5159eb4158d9e29dd0e4d28d88347669b965"
   },
   "/de/anleitungen/bannerstil-mitteilungen-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "53b49640f874a52bdfdb8cc5135df28e740c064539b7ad24ee6a792a595f1ae0"
+    "lastmod": "2026-12-22",
+    "sig": "adcd5a22b15580560abac289efa62453996b739d052b15f54ea5c403f2cc43d1"
   },
   "/de/anleitungen/bibelvers-auf-dem-iphone-sperrbildschirm/": {
     "lastmod": "2026-12-03",
     "sig": "adf12df1755eb56fe7c99675d6d9a27cda6e7251e20e4929fee2aa8c12a570da"
   },
   "/de/anleitungen/fokus-mitteilungen-erlauben-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "ff86909771a7cbe3b36ec498148712951e12f03fcbd141f213288904b806dff9"
+    "lastmod": "2026-12-22",
+    "sig": "0e140b9ffa870c86ab72ec7e226fdb129462812ef7f6a1884ff4076c34054690"
   },
   "/de/anleitungen/fokus-sperrbildschirm-iphone/": {
     "lastmod": "2026-12-03",
     "sig": "e766a07282b76d1555883777467324c777abd464a32b51722527ae7c72e4f6d5"
   },
   "/de/anleitungen/geplante-uebersicht-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "1743125495262389f603274ce93236a4c06c9adc5d741378c47d54fd8c32e14f"
+    "lastmod": "2026-12-22",
+    "sig": "6ead1e74829553004d5643566592c6de514e2816d683b24fd953f8929237f4d3"
   },
   "/de/anleitungen/iphone-mitteilungen-kommen-nicht-an/": {
-    "lastmod": "2026-12-16",
-    "sig": "352729cb74e15c02fc2baa72692433c1bda06d530591fa278be0dc18eabe7a2d"
+    "lastmod": "2026-12-22",
+    "sig": "5eec1d5e3a9bafaf633ede49366152f555ef8e1cbe7a02d1d482947551d35393"
   },
   "/de/anleitungen/iphone-sperrbildschirm-aendern-oder-loeschen/": {
     "lastmod": "2026-11-26",
@@ -552,12 +552,12 @@
     "sig": "fcf87f6768cf560697bdcd54739dcc91284f3272bc410aab031eae46ff66e6f2"
   },
   "/de/anleitungen/mitteilungen-fuer-eine-app-aktivieren-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "be3f426aaaf301c7184a86f9e63b3a1ef6e8e51456b0f247ee320e5db8b932ca"
+    "lastmod": "2026-12-22",
+    "sig": "3a855a9831af8e12af5008c524a3982c835429ed77ee503da79a3403d8a210ab"
   },
   "/de/anleitungen/mitteilungszentrale-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "7c5e567d2e47f2460d3656facefd277a1a5c15bd98fe4c810e85949afd5659aa"
+    "lastmod": "2026-12-22",
+    "sig": "8118f46d4614a8efa2f7a2c11be8ef18c7ba4bfea335878405bcfe587ddb2496"
   },
   "/de/anleitungen/motivierende-sprueche-zu-zufaelligen-zeiten/": {
     "lastmod": "2026-11-26",
@@ -576,8 +576,8 @@
     "sig": "bf181f05223c39116a9d817f28dc48f60567c8350313d1d1de9bf8333dc5b894"
   },
   "/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "0b088a465d1af72338fe5e6eb2a87d298e3226bf455986ba810eed42198510b8"
+    "lastmod": "2026-12-22",
+    "sig": "0ad3cd26e8e3f09e7e8e7cd61e87865d333325a304e1b10fc4658b2325938551"
   },
   "/de/anleitungen/weihnachtliche-sperrbildschirm-ideen/": {
     "lastmod": "2026-11-26",
@@ -756,28 +756,28 @@
     "sig": "06b3af7780d4d5f08052b4da03cb46b10c81912a0da6297302e1dff817c49b7a"
   },
   "/de/vergleich/": {
-    "lastmod": "2026-12-20",
-    "sig": "f37533a511ea0aa9f3ffded197bce156a9c47cfcff20c38ab6017aa5b56f5bed"
+    "lastmod": "2026-12-22",
+    "sig": "f5bff1f113a0c165c847d7180023bfe8445b86f2e64ddcaa06b236667ea37d30"
   },
   "/de/vergleich/beste-affirmations-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "085b3a6aab53eb3c5ff217d9a31cf74a5376a8377de08bddd5361846381c12ef"
+    "lastmod": "2026-12-22",
+    "sig": "804de190b805a17e49c6d7da71e0362588caf4ec34db2e5ce062f7f6cd4fd06a"
   },
   "/de/vergleich/beste-apps-fuer-motivationszitate/": {
-    "lastmod": "2026-12-20",
-    "sig": "0e72fd680bf8673427474f11f851b9d04611115e9141bbedbcbe4b199efadca5"
+    "lastmod": "2026-12-22",
+    "sig": "03f2c1d60fbd75748fcd970b125c0742759c47e93ad23ccff55b5ee3e1091cfb"
   },
   "/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/": {
-    "lastmod": "2026-12-20",
-    "sig": "18cd1402233f68772468e167023f7fe23ef94869f68e70fe2d28680bf2469d43"
+    "lastmod": "2026-12-22",
+    "sig": "b4105e69fde46baae881559f64b9224388d34064ff8894c749a36a3dc5169bc2"
   },
   "/de/vergleich/beste-bibelvers-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "e5f492a44e23f696983ec9396aa4acc7182cae8d376dd7a886958ee45a37c000"
+    "lastmod": "2026-12-22",
+    "sig": "292f3b5ab607fe6f64b4e354c414cb6f1a65c30d3ba57f8dd54b253d07adfba5"
   },
   "/de/vergleich/beste-motivations-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "cbcde5fca525b83abbc065de26c3d364288405100c992f4763067f410bac9047"
+    "lastmod": "2026-12-22",
+    "sig": "45f7f1fce2abf466619b348f402df441afa0005fb2bc6ebd331729055be1d87a"
   },
   "/de/vergleich/beste-websites-fuer-oeffne-wenn-briefe/": {
     "lastmod": "2026-12-15",
@@ -788,24 +788,24 @@
     "sig": "c3ce6a396fd5323096acef8cd7cb1b8a64d2a67d04b98841fc36381f39edb3da"
   },
   "/de/vergleich/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "713b70417f979533e68f0e725be963eb65f05d616101d1129210c02373288b32"
+    "lastmod": "2026-12-22",
+    "sig": "768ed706ff8a22c6fbc6842a063acc08bec070df35e60e953ea4a79b07e8633f"
   },
   "/de/vergleich/motivation-app-alternativen/": {
-    "lastmod": "2026-12-20",
-    "sig": "9e18109eb39d79105b04808e3092da656dfdffc4b4059bbf97d526a5ece55436"
+    "lastmod": "2026-12-22",
+    "sig": "66189e5ba32a604eba130c758db94c7a99a409f8661e2a0093cd2c43f84ab21f"
   },
   "/de/vergleich/oeffne-wenn-briefe-digital-oder-papier/": {
     "lastmod": "2026-12-15",
     "sig": "3681c6b88b4a568c0b20c2195916f448e8e01f6473c96bc6835c5519a7ead223"
   },
   "/de/vergleich/top-10-zitate-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "da72c023ce2924f6432682ea1292943dd3dd14ca8dcead2721416f25f0f9efde"
+    "lastmod": "2026-12-22",
+    "sig": "03113208dafc781007bf1f2350c8f4e3e8e5ec22077e29a9016ee0fb3dc103b0"
   },
   "/es-es/": {
-    "lastmod": "2026-12-20",
-    "sig": "1bc3263d4b29b1e54132bb6b917cdad7d94570bebfd0e9e38c93e3ae75746ebc"
+    "lastmod": "2026-12-22",
+    "sig": "5c2c3daae307081807e06294d8f2f8150d07f8fde08e3d1457939aef47c212d3"
   },
   "/es-es/acerca-de/": {
     "lastmod": "2026-12-16",
@@ -936,36 +936,36 @@
     "sig": "8640a3f7ccb1e980f2404e440468873a14cc44ca740f5dbd18e5c4653f3da75f"
   },
   "/es-es/comparar/alternativas-a-la-app-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "5ed95bf16b2414376d33f87d1b2f1d684e6223c82e9a32b7bcb086d702e5dece"
+    "lastmod": "2026-12-22",
+    "sig": "90e19235dad7ce7b2c95880bb127afd608e10c8d3fba4a23efd5404686d9ce4e"
   },
   "/es-es/comparar/cartas-abrela-cuando-digitales-o-en-papel/": {
     "lastmod": "2026-12-15",
     "sig": "64808d5a9e285296ca561a2f2ef972f3bdcc14b3d5d249c1e200ec8971594ccf"
   },
   "/es-es/comparar/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "25c1d461f89344c85feadbec13569c4cef541cf8e6fa3ef37f9610819bded151"
+    "lastmod": "2026-12-22",
+    "sig": "310537d823e44e1c599def00aa37c53a1f07dc3f8db3b90488a286a683d071e5"
   },
   "/es-es/comparar/mejores-apps-de-afirmaciones/": {
-    "lastmod": "2026-12-20",
-    "sig": "bdc10dc956480523c6d575226619159f61e5c9de5a3bc0e26f8ebee8e937ec8f"
+    "lastmod": "2026-12-22",
+    "sig": "36424af1d2eec625b5558f80e389d8cc84d9b83710c3402fded9f941d0098568"
   },
   "/es-es/comparar/mejores-apps-de-frases-motivadoras-diarias/": {
-    "lastmod": "2026-12-20",
-    "sig": "be00450eb1c94bf554a3e9f5ac80f3cb5d2b6c9cffd219628fb3039911e771da"
+    "lastmod": "2026-12-22",
+    "sig": "c3c793e887fe164959851f06a731306b4242130ec1a8c4cfb58df31b707b75f3"
   },
   "/es-es/comparar/mejores-apps-de-frases-motivadoras/": {
-    "lastmod": "2026-12-20",
-    "sig": "c36296ef0d8bac5db934c0589edf00b1ddd1e1357b37a1847ee7c5312356fc99"
+    "lastmod": "2026-12-22",
+    "sig": "61a360698fdfffe957f266d32b2a04f19bf771531868bfd24ee503cfd6a50ec5"
   },
   "/es-es/comparar/mejores-apps-de-motivacion/": {
-    "lastmod": "2026-12-20",
-    "sig": "15342a03d3477aa0f435065e70e9ba9010cb55d2da295d3fad1e57c908f9bf9f"
+    "lastmod": "2026-12-22",
+    "sig": "355bb46b71111d23f317b3d2dcb68fb64df73f52d2c4964bc51db3a7b60ee1ad"
   },
   "/es-es/comparar/mejores-apps-de-versiculos-biblicos/": {
-    "lastmod": "2026-12-20",
-    "sig": "9aad95a55a7f5d9767198ada65d3cf49b3b52ec0abd39a8d3ea713e07a4a1154"
+    "lastmod": "2026-12-22",
+    "sig": "673e22367d82fc252e98b15bfee82f32a6a085472bf9c73f37d1c8b444ac4c3b"
   },
   "/es-es/comparar/mejores-apps-de-widgets-de-frases-para-android/": {
     "lastmod": "2026-12-20",
@@ -976,8 +976,8 @@
     "sig": "fcbb7d276bd50950da5d4e6bd17aef1b2636c41e879b843b5112d2acc953bdde"
   },
   "/es-es/comparar/top-10-apps-de-widgets-de-frases/": {
-    "lastmod": "2026-12-20",
-    "sig": "83600ddafc1d7ec1e8b708c3378ad9319b0a4b1bae9fe998c04124cfa9faa4f4"
+    "lastmod": "2026-12-22",
+    "sig": "12b8e0530e824d998d8ea844ab8bb1c467d2b17f5386d1789ab6d1d5276c30e1"
   },
   "/es-es/fondos-de-pantalla-motivadores/": {
     "lastmod": "2026-12-16",
@@ -1008,8 +1008,8 @@
     "sig": "d4cf136364ea4a3827c1d885d318c95be047f2991fb53cb6174ace3929729d8e"
   },
   "/es-es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "3a6242f8f3792717d03593a6eb1bdd79c8703e9b2b863b337452f8e1f98a1251"
+    "lastmod": "2026-12-22",
+    "sig": "ec0e0bbc4a36895b93afb0a8d62d74ec87616e1b503a8da1f9e7ceb01ac39f0a"
   },
   "/es-es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-11",
@@ -1032,8 +1032,8 @@
     "sig": "a1944cf5bab6ebf766ba525a1aecdfbe2e3ba4c25c983235df13d16bf7e97fec"
   },
   "/es-es/guias/centro-de-notificaciones-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "e2272d98a48a1cd93196f8bc3a034360474b8da13c3c704dcd8643ac0318b9c9"
+    "lastmod": "2026-12-22",
+    "sig": "4f61fac0acb00c6acd1b99018a021ec518d7d6680a2947f58bc2ac871491cbfe"
   },
   "/es-es/guias/concentracion-pantalla-de-bloqueo-iphone/": {
     "lastmod": "2026-12-03",
@@ -1044,8 +1044,8 @@
     "sig": "17b924cb0a9cbf2f3870420901697a87965b8e97fba452a11bac683545f075cd"
   },
   "/es-es/guias/estilo-de-tira-de-notificaciones-del-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "ad30ca6ea9bba67da8c03c1a3a39c8c6cb215676bc9c7197d4c670681af7d20d"
+    "lastmod": "2026-12-22",
+    "sig": "7d31ccb812c6c357d04e90722910cc9ce2db6b0937a067fb8d0be19a5cce4665"
   },
   "/es-es/guias/fondo-de-pantalla-con-frases-en-el-iphone/": {
     "lastmod": "2026-12-05",
@@ -1080,28 +1080,28 @@
     "sig": "7c99f9250ab9eca583b7558288826e514aebd348e74e7476e30729eedc484774"
   },
   "/es-es/guias/no-me-llegan-las-notificaciones-del-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "b494d11dccc736bd92a10020e447f23c41e266bb1d26ea8326dbc02f77da3432"
+    "lastmod": "2026-12-22",
+    "sig": "fcb8a87e573c5f2ca10bb223aebb7c27db354bdc674153d51ea13b29b4d3d131"
   },
   "/es-es/guias/notificaciones-de-android-llegan-tarde/": {
     "lastmod": "2026-12-05",
     "sig": "3a3b6d174a1d051d8816bcc19786e9d10b6f2e035e9a3411caa9f582ecf72a92"
   },
   "/es-es/guias/notificaciones-en-modo-concentracion-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "3c22ef7882668bb2cb0e58487550304dfac3cc3703c38c5418cf8c29c086c331"
+    "lastmod": "2026-12-22",
+    "sig": "88bec955624aa7499fe17f3e6de6b54af780318086bf12e6098a7b655883c485"
   },
   "/es-es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "34d6a4977a242f0565d87c382e80bff8f085cc2ee29f3a87c24933a5bd0da3fc"
+    "lastmod": "2026-12-22",
+    "sig": "c5fcee3493adcb522e457bdaec546758d4588e27d03ed47b2e582b1317561576"
   },
   "/es-es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-05",
     "sig": "b10ae5a7aed47bd2fd617e718d2bddce9e0cf63b5d793e127708d8f696c6a977"
   },
   "/es-es/guias/resumen-de-notificaciones-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "1cefe3c86ae31f0beade36b37ffbf7420e3af349d0fbbc056963dd0f95589d14"
+    "lastmod": "2026-12-22",
+    "sig": "dd2fec2ea11500f4f219cdd253a311d3cc0ebab4b2ab819b1e76b6ed17d846fe"
   },
   "/es-es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-05",
@@ -1120,8 +1120,8 @@
     "sig": "256676a3bc598e00a84943e8bc674b048ae5ca148e1a07aacbc1e89c69fdf77d"
   },
   "/es/": {
-    "lastmod": "2026-12-20",
-    "sig": "d4127b28f04b4eed5fe427591b012750e3cfcfcdf80e1661fc18fa73ac0c607a"
+    "lastmod": "2026-12-22",
+    "sig": "77894613e1aa2a09981a9f7e03a7458cf992e52c09e411f20fc0391fe3424609"
   },
   "/es/acerca-de/": {
     "lastmod": "2026-12-16",
@@ -1252,36 +1252,36 @@
     "sig": "88bddc95fce9fd5c151100d69e18912be97b441a9ac28b7c3fd0e01d18f2797c"
   },
   "/es/comparar/alternativas-a-la-app-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "2fe698b95288bb28ca17a8f0b76fe9e956b6fdcd10932f37cabe27d49fd1c476"
+    "lastmod": "2026-12-22",
+    "sig": "77ef8474ff03cf3cdcd34360598ebda7cad0f48767d2dc8673983875fb2b5159"
   },
   "/es/comparar/cartas-abrela-cuando-digitales-o-en-papel/": {
     "lastmod": "2026-12-15",
     "sig": "4d5505b0068d53fa9a7bd17e7615c135968549994fed38ee3ae1b88e635e91e0"
   },
   "/es/comparar/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "60e2854fad548221d9199d789e81b40307f749364bca73bd586e1b18c1b76fb7"
+    "lastmod": "2026-12-22",
+    "sig": "25a16073f6aef3661c4bcd3b2a98d5daa74a5addc3f3fc6fdf1a72cb0e70fd00"
   },
   "/es/comparar/mejores-apps-de-afirmaciones/": {
-    "lastmod": "2026-12-20",
-    "sig": "84d94f26eb1c75561a81bd59b3452c7b98888d036008472533fa119c63b76916"
+    "lastmod": "2026-12-22",
+    "sig": "85208dd1a25e1f9ca1302b4d5e87536eccd89b8e2633de18bceb5bbc782feab5"
   },
   "/es/comparar/mejores-apps-de-frases-motivadoras-diarias/": {
-    "lastmod": "2026-12-20",
-    "sig": "93982f0bc25517d76f66d51f27aa6e4a6fe7c60235c1b9e1f0a50046408d9362"
+    "lastmod": "2026-12-22",
+    "sig": "ac56b4fcdee4a00e43a4e702bdac837ce06a93826c112dfdbd895354c06ddc86"
   },
   "/es/comparar/mejores-apps-de-frases-motivadoras/": {
-    "lastmod": "2026-12-20",
-    "sig": "b6a836150a159fce51c506240174dad6d352fadb63aad82fbc34950f4bd78200"
+    "lastmod": "2026-12-22",
+    "sig": "a3a465d84ccff22b100be2cd5c18fe0199b52b4bf218a4b756cffb2d83ba9c92"
   },
   "/es/comparar/mejores-apps-de-motivacion/": {
-    "lastmod": "2026-12-20",
-    "sig": "ee7284a51fac0b15b37546df75ea0e3f1c42fcc4a068cd90786d46b0dac8cb77"
+    "lastmod": "2026-12-22",
+    "sig": "ad239f4171a5f59dcdced8cfc2a952f7f0d36cad667590f90aabc6194caf0ef9"
   },
   "/es/comparar/mejores-apps-de-versiculos-biblicos/": {
-    "lastmod": "2026-12-20",
-    "sig": "9aaba7074b710d81b674de5b9006d8d8c0876e8775a1efba9608c428fa63d3cf"
+    "lastmod": "2026-12-22",
+    "sig": "10ea2d7e9afc5495fc16cc883dbf97c44ce383fcd85780ea5d70774f06a3b050"
   },
   "/es/comparar/mejores-apps-de-widgets-de-frases-para-android/": {
     "lastmod": "2026-12-20",
@@ -1292,8 +1292,8 @@
     "sig": "30d91229ade7e6d64610576c14c45e9ba59f89f2f57f2787abe7af1b002668f5"
   },
   "/es/comparar/top-10-apps-de-widgets-de-frases/": {
-    "lastmod": "2026-12-20",
-    "sig": "716565517e81f566c7f8c06c767415b1a04853a4ea1ad5cbf9e7d369c103cbd5"
+    "lastmod": "2026-12-22",
+    "sig": "f72730a2b29d438d568384a215f4287661c05378ad18229167cfe21be4ee05c9"
   },
   "/es/fondos-de-pantalla-motivadores/": {
     "lastmod": "2026-12-16",
@@ -1324,8 +1324,8 @@
     "sig": "be01b822729a152805650c9d9a1b0da921f71322dc77afd583f06f5bc844f668"
   },
   "/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "4de537a2e7858c69a22be3989abb57753087d2cbd0ba6af60d8b8c3de56011ef"
+    "lastmod": "2026-12-22",
+    "sig": "19202334c736410bbd81c8ca4de9c264e98e77fd009bfe5a6fc3e05d60794b82"
   },
   "/es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-11",
@@ -1348,8 +1348,8 @@
     "sig": "5bb139c7be41dd708549de5fccba1a015a981c286c19674954f8fb6bd7f7c46c"
   },
   "/es/guias/centro-de-notificaciones-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "2a981e5ba0f4c5f6466a083be7d76e71678d0f0ea0fd7a986bb6f50ac44b70c9"
+    "lastmod": "2026-12-22",
+    "sig": "71c04908207a102ad46d6f727f302dea108b4bfe85045bcc929077146f12a562"
   },
   "/es/guias/concentracion-pantalla-de-bloqueo-iphone/": {
     "lastmod": "2026-12-03",
@@ -1360,8 +1360,8 @@
     "sig": "14bf9df87a0324caa23e19a064b6765e6a75fe30a4009493b8d8dc34a02eb434"
   },
   "/es/guias/estilo-de-tira-de-notificaciones-del-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "0334c23dbb33a2a67db6bc278c2bdac7f594efe944baa507a62de18826202602"
+    "lastmod": "2026-12-22",
+    "sig": "86ba2e577a332295ec07053149c3d8911574860b8c33c12febf979e0919452fe"
   },
   "/es/guias/fondo-de-pantalla-con-frases-en-el-iphone/": {
     "lastmod": "2026-11-26",
@@ -1396,28 +1396,28 @@
     "sig": "958612ba1d6f0b337fd408ba385920952ed62e49fea77e5042e419442fc417ee"
   },
   "/es/guias/no-me-llegan-las-notificaciones-del-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "94c8cb00b852967f7970ff4cd78be0de4bbd253c762f5ea416160429aaedc374"
+    "lastmod": "2026-12-22",
+    "sig": "3c3f82a53264ce00da8f747c08c791d82c75417815ad633379ee350905bebd80"
   },
   "/es/guias/notificaciones-de-android-llegan-tarde/": {
     "lastmod": "2026-11-26",
     "sig": "d7e6c61bbd35f600760f235785fd4810c6d8bb492087882e48ff88c793111d60"
   },
   "/es/guias/notificaciones-en-modo-enfoque-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "8a6c89b1f89d0d3dfe9955a7280e57f631d63555c981c5f4c7d273f720bb1207"
+    "lastmod": "2026-12-22",
+    "sig": "e46307df58c4815ee22b2e1e8605227cc4e8f83098942dd996b31ad5fe9686b2"
   },
   "/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "02717ff9fd46113843a1222bf1b4f8a53f0411b0d642fc0ec22c3eb1db6069f4"
+    "lastmod": "2026-12-22",
+    "sig": "ff87f16e9f78812e121695b6f99478a22ad7947e23ed1e55730320bb9c2cdb48"
   },
   "/es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "b0c75366344201f87e103cd345f08a4e7008f26d9044de536e6af4dd629c94c3"
   },
   "/es/guias/resumen-de-notificaciones-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "305721af4a81d0c20101f44a4bed27ec468aa4f380def860387c79bbc38c9df2"
+    "lastmod": "2026-12-22",
+    "sig": "3ee26c732ae80a27ef847c3ee08cea73fdba820944bb9152f7d557432e3ddf45"
   },
   "/es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/": {
     "lastmod": "2026-12-03",
@@ -1436,8 +1436,8 @@
     "sig": "cf0212fb484027379cca6148d2a2801186c7644a9ddfcdd75f70f7ac6635a17d"
   },
   "/fr/": {
-    "lastmod": "2026-12-20",
-    "sig": "f4195bdcf0addc3bd33f42b9198d994e36dd9a0a5f2e15302445432883e21915"
+    "lastmod": "2026-12-22",
+    "sig": "410cce0a8423f3f2ce0a2bb16b888664c75433e5cc87a18e76ae0fdf44f4a8ca"
   },
   "/fr/a-propos/": {
     "lastmod": "2026-12-16",
@@ -1580,28 +1580,28 @@
     "sig": "2b1221bd93b481bc9490ffb5ac230824ba6bd86ea48c0d16a08cefa4432ce99b"
   },
   "/fr/comparer/alternatives-a-l-app-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "c430319ddfa7ff210d45e814bb97b048b50cdff22db8fc25b10c4f26490265d0"
+    "lastmod": "2026-12-22",
+    "sig": "33ab9058c405e413dda82fe45844c161e4f4c601b204f89d3270d27fc0fe060a"
   },
   "/fr/comparer/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "1194cf67e45874ea261ed85fc6acab9ca93e0e63dcefc95d96de75ca8504095c"
+    "lastmod": "2026-12-22",
+    "sig": "2ca4749154d74255aaac47f3d0e40543a7d427120e9d460a5fb05f77f1f42b1a"
   },
   "/fr/comparer/lettres-a-ouvrir-quand-numeriques-ou-papier/": {
     "lastmod": "2026-12-15",
     "sig": "472261947ae50a3ce54f5e85c2737fbd91fd74e5bae5866e5a262cdbf2c456e2"
   },
   "/fr/comparer/meilleures-applis-de-citations-motivantes-quotidiennes/": {
-    "lastmod": "2026-12-20",
-    "sig": "c75e9e11e7e4a86243cd69c9368ad00e4cbe72519b8a4cdcfa50312f06a80bdc"
+    "lastmod": "2026-12-22",
+    "sig": "b237856896e06682878ce5edd3effd2bea93d1c4457c54e2ed3a29d2a5b285aa"
   },
   "/fr/comparer/meilleures-applis-de-citations-motivantes/": {
-    "lastmod": "2026-12-20",
-    "sig": "326acd13ac045cb235b29245935fa50fe8c99f39c5373a983159301aef05d612"
+    "lastmod": "2026-12-22",
+    "sig": "c6f660b8ab9f5e0100fc8f8847b14ae3aec522eabd1453803d21ec7c4ec0a3a7"
   },
   "/fr/comparer/meilleures-applis-de-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "12693db1f2ef5698915ae3356a6979b71a368541a5af96c62194beb589fb91ad"
+    "lastmod": "2026-12-22",
+    "sig": "624a6d9ec466f45102d8176c6a73c59287f593264e1cba5447384556cc54bb6d"
   },
   "/fr/comparer/meilleures-applis-widget-de-citations-android/": {
     "lastmod": "2026-12-20",
@@ -1612,8 +1612,8 @@
     "sig": "5d214c2d5beccfd89bffc3b6bc543f31eee259d3f9715b4983efa99930d86108"
   },
   "/fr/comparer/top-10-applis-widget-de-citations/": {
-    "lastmod": "2026-12-20",
-    "sig": "63cd4888b0dc478d39caffb3ff8dab468b620ab634aaf1643a68cf303e1a414f"
+    "lastmod": "2026-12-22",
+    "sig": "6ff48c013188ed7b3da868b095b6a9b98520f220f81f7c1ed1747e4ea8c993f8"
   },
   "/fr/fonds-d-ecran-motivants/": {
     "lastmod": "2026-12-16",
@@ -1624,8 +1624,8 @@
     "sig": "9038a6a6674fd27e1457fc7a29eb821f605545c5b2dbf1ddfb36391c277850c4"
   },
   "/fr/guides/activer-les-notifications-d-une-app-sur-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "39a348af8a450630a1bdec755489f64bb8145cd91dea3b6c282134712eeb3289"
+    "lastmod": "2026-12-22",
+    "sig": "a84255613b8f646f53629781f472ad0d8223bad27e8e66cab02a176c682d6069"
   },
   "/fr/guides/affirmations-sur-l-ecran-verrouille-de-l-iphone/": {
     "lastmod": "2026-12-11",
@@ -1644,8 +1644,8 @@
     "sig": "4a98d01d675adf31bb0f1f5bba66497cd76d8e80ac65d97d6801a4c068f7140c"
   },
   "/fr/guides/centre-de-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "c87eb10319a4ce14966d9bc8767149894f868270b9c08ad711f099c5e15b037f"
+    "lastmod": "2026-12-22",
+    "sig": "84913529b8ba35b74cbc675e6b6625d9b5e1a2d8c6e074b5407d0ccc0162e553"
   },
   "/fr/guides/changer-ou-supprimer-l-ecran-verrouille-iphone/": {
     "lastmod": "2026-11-26",
@@ -1688,8 +1688,8 @@
     "sig": "f12ee6815701f4b58132304f7c40dcd583a1cd46a14a187aef3c880aba2bd7ca"
   },
   "/fr/guides/masquer-l-apercu-des-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "924584fd6808a38884255b9a2b961c37797571d4a3bd1eb9424f66d5e600c1c5"
+    "lastmod": "2026-12-22",
+    "sig": "372f6d212e3fbf1eb92e50c51b16b948620705faa4416736cdc5f508bc6ab6d9"
   },
   "/fr/guides/mode-veille-iphone/": {
     "lastmod": "2026-12-05",
@@ -1700,24 +1700,24 @@
     "sig": "ca82150b01a37ad0de098f2029e4fa69e2924f5994d286924c07a411b0e96d5d"
   },
   "/fr/guides/notifications-en-mode-concentration-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "be58ccfd6a0f81300e8a30b1af515f0379b9d8b94db29c4f83bca9c2634d84dc"
+    "lastmod": "2026-12-22",
+    "sig": "4cc0fde5c3f7e8fed344802d15a461319918362a381f12e745955d42c02e6dce"
   },
   "/fr/guides/notifications-iphone-ne-fonctionnent-pas/": {
-    "lastmod": "2026-12-16",
-    "sig": "bc2b60a644d2c91c356738071b523b5ab47f7d2e083c46e13eb70802e63642f9"
+    "lastmod": "2026-12-22",
+    "sig": "16f276ec303c04fe01818e65acce3328878f4a187bd7077f3efa7a7504ac9b4a"
   },
   "/fr/guides/personnaliser-l-ecran-verrouille-de-l-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "09bd4d9eebb2cf49ad625f9522909a553b70c16f1cea0a71a3cdc67e0fa9e99e"
   },
   "/fr/guides/resume-programme-des-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "1b3595baf0407a590b8965e9864eed4ba02861a9970cd47afe6c7cdd77ffc010"
+    "lastmod": "2026-12-22",
+    "sig": "b400c31c6ef9e2cbd20e0cbd9415a93b194767e7f456f1776fccaa5a4b4517db"
   },
   "/fr/guides/style-des-bannieres-de-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "1cc70040b25fbd24d2fc03b57593991a627099156dc75e28ae665aec994fdc6b"
+    "lastmod": "2026-12-22",
+    "sig": "92dc08ba4dfb8b2822775837b0c29aabb37a60cb609e99766ccded04a5b9a5cc"
   },
   "/fr/guides/verset-biblique-sur-l-ecran-verrouille-de-l-iphone/": {
     "lastmod": "2026-11-26",
@@ -1796,32 +1796,32 @@
     "sig": "a8a4f81b34b718050665b52ce5811e91a19d7d04ee245e1440ce038ba038245b"
   },
   "/guides/hide-notification-previews-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "73177b50376c91dd9dd5e57903d9d99da749694adaa599610bd48a407d19afa9"
+    "lastmod": "2026-12-22",
+    "sig": "e898ba171fcc2c1273ea8e538353bd600320d5832fb6b17afac99e939920c3ed"
   },
   "/guides/iphone-focus-notifications/": {
-    "lastmod": "2026-12-16",
-    "sig": "679e157cbcb3886833e5be4f62b04152f62b248ea3f07dccd0205c3173c47857"
+    "lastmod": "2026-12-22",
+    "sig": "b4fd793476b5536a2c4fa382e43a3a8b62eb96030566650df986a020a5bfe5c0"
   },
   "/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-26",
     "sig": "44fd11d7ffe0afc52f2f6dd5c4ce9121fa815f799abb60e721dd9f5ce3ec988c"
   },
   "/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-12-16",
-    "sig": "36f6e2414bb6274d8c7e296527bfda8b23fd936ec731a75b426fc00237e25a82"
+    "lastmod": "2026-12-22",
+    "sig": "ec568caf5405bd1db914e5febc7ff348115b421769f4fd5ff50b80444f5b9919"
   },
   "/guides/iphone-notification-center/": {
-    "lastmod": "2026-12-16",
-    "sig": "4b00d352a540b251c8c8481ed8782b354b288c2c17ebfb23d81bb5ea17097bf6"
+    "lastmod": "2026-12-22",
+    "sig": "e60cf4a3005455d05d7d311e3f39abfef9c8314262f27ab6e7356591cb22fc32"
   },
   "/guides/iphone-notification-summary/": {
-    "lastmod": "2026-12-16",
-    "sig": "54d42a6bc2c719b7252bf71fad64aebe0d73672327f5ba57b8e8581cd76365e3"
+    "lastmod": "2026-12-22",
+    "sig": "3ddf8c697d7515e5675b5463acc640bc994a521718acd5242c72fc2142ab5869"
   },
   "/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-12-16",
-    "sig": "3ea68c62765692689b8a35e761ddd356232b81dd1d04a5a3769bf40c762f69c8"
+    "lastmod": "2026-12-22",
+    "sig": "0841310a31dead9ffb8aa9c6eb5bf6c8b4a67744122efb970def33e34bb20c8c"
   },
   "/guides/iphone-standby/": {
     "lastmod": "2026-12-03",
@@ -1852,8 +1852,8 @@
     "sig": "972592bd3f8e5376381c7eca8811f8dc7b2fe539dcdc8dd64997ca49216a9417"
   },
   "/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "78d7f5a3bf0abcbbb617686d508a8e3d21632641080855b07badcf4d08db98ca"
+    "lastmod": "2026-12-22",
+    "sig": "c0d21584ba857c40ecf030911d2b6475b778512f3852b4c2772e4c095ad7aaef"
   },
   "/help/": {
     "lastmod": "2026-11-28",
@@ -1864,8 +1864,8 @@
     "sig": "22c641013b78cb417af1dd905a31dbc1eb54d5d76a165293ac3aca5f1a9ab94b"
   },
   "/it/": {
-    "lastmod": "2026-12-20",
-    "sig": "5ef21a80e1e71ea7ad6b6c02768dfbbdaa99a9bdb6506618d63e714fd1112f5c"
+    "lastmod": "2026-12-22",
+    "sig": "f1379a30906b6ed7258b15b85cfcfe131fde5bcc66ea75c7f49643f60b134973"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-03",
@@ -1992,36 +1992,36 @@
     "sig": "cd73781268b3451f68ee831492c96048f6efcbe376d68951e6f4df882bd75af8"
   },
   "/it/confronto/alternative-app-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "e04d19410642fa58d2fc46d9a35c61a1a22a6fcd124ac38c869525c191bc51a8"
+    "lastmod": "2026-12-22",
+    "sig": "475277fce9abb31feaf89a7b9b8b06f896748ce4b2f9ced18635c378f62198fd"
   },
   "/it/confronto/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "5fa31a3438c2d83cd477c4afc0a3d2dfdc49ba93c77ed129798d4666224c1763"
+    "lastmod": "2026-12-22",
+    "sig": "d6817effeda7ec56a7f9c61b7d033d3c6f30b92e61fc493d5b28445601aaf314"
   },
   "/it/confronto/lettere-apri-quando-digitali-o-di-carta/": {
     "lastmod": "2026-12-15",
     "sig": "fb55000c5db6c7d065576dbd067ca87c891edad419f8c4e2469557bfa14e6ef0"
   },
   "/it/confronto/migliori-app-di-affermazioni/": {
-    "lastmod": "2026-12-20",
-    "sig": "6e77b5a9445aee9d96674405dc6b3c7a866696d207a75541ee23fcbfc8377148"
+    "lastmod": "2026-12-22",
+    "sig": "17482c4f437a803149e4cb1e367e6f788801fedcae8727e0655a382066d4baa2"
   },
   "/it/confronto/migliori-app-di-frasi-motivazionali-quotidiane/": {
-    "lastmod": "2026-12-20",
-    "sig": "af555370c9bd7294db1e760871954aac69d035a3d070f357f3f8ac55b83f855e"
+    "lastmod": "2026-12-22",
+    "sig": "9ba40ec09c2538dc54eb4ee94e81e633de994b1caaf0bb0bf91ba371d9596cb6"
   },
   "/it/confronto/migliori-app-di-frasi-motivazionali/": {
-    "lastmod": "2026-12-20",
-    "sig": "b813c0d3a129a83ba4c125752a3ba609226b946dd38f53e4cf8362b63a128353"
+    "lastmod": "2026-12-22",
+    "sig": "bfbed96c39feaf2dc1c23f0f9f7c7527d60a4fdd372de95fc673cdc1539a19e3"
   },
   "/it/confronto/migliori-app-di-versetti-biblici/": {
-    "lastmod": "2026-12-20",
-    "sig": "6ab7174f02a4f8ba47416342b20100795dceb3a7feaecc842b7f3f43fd719b13"
+    "lastmod": "2026-12-22",
+    "sig": "7e3bfd0f86e7b6fe48e6cac1ea346de8b2d3e73e5dd86b23b5b0d88c999236af"
   },
   "/it/confronto/migliori-app-motivazionali/": {
-    "lastmod": "2026-12-20",
-    "sig": "60a57b2f93aae68dd7844a615abc6a19830d625ff7dd623ce628c923430476aa"
+    "lastmod": "2026-12-22",
+    "sig": "0d3c8a6a8678c7527b7b65b3457cff75ae6ac2fe15796879e3d7e68a9706681f"
   },
   "/it/confronto/migliori-app-widget-di-frasi-per-android/": {
     "lastmod": "2026-12-20",
@@ -2032,8 +2032,8 @@
     "sig": "5de773801d81f1bf6691c00b82ae8d8cc379ace63519173c0025f3e683939462"
   },
   "/it/confronto/top-10-app-widget-di-frasi/": {
-    "lastmod": "2026-12-20",
-    "sig": "ee5fd1b17bd0ea3c0b9ae368f1ce9971fe8ebdf4c64e967ec44374d80e317067"
+    "lastmod": "2026-12-22",
+    "sig": "c05252d1e7928fb637f9db9aba0543598e42e97511429fc66fdf563eba6401c4"
   },
   "/it/frasi-d-amore-da-dedicare/": {
     "lastmod": "2026-12-16",
@@ -2076,16 +2076,16 @@
     "sig": "d58468526443b6e06f80a35c9d110b24ee3dc61ca00bf2353e08b23e4958a810"
   },
   "/it/guide/attivare-le-notifiche-di-un-app-su-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "9820f72dbeea56127f27bb7f3e5babcc91d66d93ce404064d52120f76dbdc220"
+    "lastmod": "2026-12-22",
+    "sig": "892c73a6174e3fc372a253a73c310fcb6d52142f247646daef97863c989e9937"
   },
   "/it/guide/cambiare-o-eliminare-la-schermata-di-blocco-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "fdf83786592eb28b240e4c046db9a0f968cd575b234b595b04969054609ea8c7"
   },
   "/it/guide/centro-notifiche-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "9c865e72f7794e994ae1022e24ea6a742a31c7c2eed48a7ee8f39b1cdeed24c2"
+    "lastmod": "2026-12-22",
+    "sig": "736a935f186a6450508ac6dc747f7b7f50a7287a5795ec952c1a76b8aefd1524"
   },
   "/it/guide/configurare-un-nuovo-iphone/": {
     "lastmod": "2026-12-03",
@@ -2120,36 +2120,36 @@
     "sig": "e0841bb0d6b81c9609b44b6e4d2b221d425becde56cd08f516bc954f873528e4"
   },
   "/it/guide/nascondere-anteprime-notifiche-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "f006140b59019724a386e82db1e96bc97df23d190197daf2165bb7d7e4af60f9"
+    "lastmod": "2026-12-22",
+    "sig": "225b0b77f515780687c0eec9620a89d06331ce8ff516e10f2fc45d7986e7e67b"
   },
   "/it/guide/notifiche-android-in-ritardo/": {
     "lastmod": "2026-11-26",
     "sig": "d3ebd5dbfecc6d5b75dc64c3446120239f9ee8fb62633d166ce1fd8319557224"
   },
   "/it/guide/notifiche-durante-full-immersion-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "c9e435c70b3325b626762ecd1ae310d50bfd3a0b227d987eb6fa76fc25e0efdf"
+    "lastmod": "2026-12-22",
+    "sig": "a2fea59ff9ca7def8d5200ac5848585b648602faafd3e3e781e2ee7570b21596"
   },
   "/it/guide/notifiche-iphone-non-arrivano/": {
-    "lastmod": "2026-12-16",
-    "sig": "65218d0e4a9ad9b26f6815f6a70dcafd928b8d90e0a6d91bb59ea84ae3ed02ef"
+    "lastmod": "2026-12-22",
+    "sig": "59353f89e14e9d39ff5176e26c7ad75b08ffca48f595cb6588f98942d810029e"
   },
   "/it/guide/personalizzare-la-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "0bd4a9e8e9d02b3e8fc52b3d2444012bdff1e613316d480a2444a6a9ccb47d52"
   },
   "/it/guide/riepilogo-notifiche-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "a8588040b140d737bedcb123e4ec893e64979137cd9ecf58e3596f58a99036ac"
+    "lastmod": "2026-12-22",
+    "sig": "98c7dc2df99ad6c6c3ba9ac6b3ac7c80a47ca648ddef00af6d8a925304df8003"
   },
   "/it/guide/sfondo-con-frasi-iphone/": {
     "lastmod": "2026-11-26",
     "sig": "fe811da19c4f24cba5de5475c7de3f9cac6a2f2ef57b5ff8e7477cb9ebc538db"
   },
   "/it/guide/stile-dei-banner-delle-notifiche-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "bb91c879dd2827cee68b817c927b8f2ef8b25c27462700896c69dd9332604bb8"
+    "lastmod": "2026-12-22",
+    "sig": "e52b5b8bb01372ad5d257f09e7c144a12bdf5c2bf1c2d4c2ac088f992b06dfdb"
   },
   "/it/guide/versetto-biblico-sulla-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-12-03",
@@ -2176,8 +2176,8 @@
     "sig": "42bf113bd8f103e20e51df00fe3440d679fad00a571c9b5d58a3db038f62e8e8"
   },
   "/ja/": {
-    "lastmod": "2026-12-20",
-    "sig": "27f7e7be730e9a9455908d93c99f6cab27f591b745f58a72909ab7bb079bbe7d"
+    "lastmod": "2026-12-22",
+    "sig": "c62e2de3d7e4874fd8126069b07d5fd3265b71e7fc3a9517a6c1e61e983f59e3"
   },
   "/ja/about/": {
     "lastmod": "2026-12-16",
@@ -2300,20 +2300,20 @@
     "sig": "c6e3d76c7ac5fb5e9b3b12557afc601af23e20522697ccb3bcefc0777110d83b"
   },
   "/ja/compare/best-affirmation-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "a915b8747bff27f558c8f03c91d2b6f4356f0e9cec3198d79405b9275d50ce0f"
+    "lastmod": "2026-12-22",
+    "sig": "daa26569f5ba4d8f482d541c8b97479c9bcaa328f456dd0b961180c6102d685c"
   },
   "/ja/compare/best-daily-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "23011d92ff262d65d6161ea2cc50effa27b610b470de552023cb4d5cb106a519"
+    "lastmod": "2026-12-22",
+    "sig": "dd0c704f784f732ed3f76d0206ab517fe585e7f0331a55053ffb71401e085eaf"
   },
   "/ja/compare/best-motivational-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "5511a2653fde078c98f1daa50d2c857d56c115b96eb792ed59aa5b294cc0b38c"
+    "lastmod": "2026-12-22",
+    "sig": "c083ac9782bdcfd9f4c8b94a6b950efde4f077a36d59e93994aeb6237fecc3f0"
   },
   "/ja/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "50c58a319bfbb73399c446cc37dd2fe914ace720fa8c8e3d26ed8e4863075273"
+    "lastmod": "2026-12-22",
+    "sig": "7b05a7d8d8e4a87c0dfb71d3da692e5f385dd55b366ceb7da347f9ac2b1770aa"
   },
   "/ja/compare/best-open-when-letter-websites/": {
     "lastmod": "2026-12-15",
@@ -2324,20 +2324,20 @@
     "sig": "57cc722c6717c662cc19d16100d9a909adf41dccd48c4d46a4bb9585a2f86d64"
   },
   "/ja/compare/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "c93c162785e4de55cad12c6ee03e05b64da0920f2f2a9994274d3fc84d66d1b5"
+    "lastmod": "2026-12-22",
+    "sig": "3d1165bd6f2326104d77ad435f361fb1a3e9a45b8bdc997c123f309b3d4bebc6"
   },
   "/ja/compare/digital-vs-paper-open-when-letters/": {
     "lastmod": "2026-12-15",
     "sig": "71e8527d2fede25f23832c3a502b0c00269e72538e3123c5f04d3c28d158620f"
   },
   "/ja/compare/motivation-app-alternatives/": {
-    "lastmod": "2026-12-20",
-    "sig": "49463368d76174b94cf093a1352fb8f3d128f125b7875a3ffe0b6f1cbb61b849"
+    "lastmod": "2026-12-22",
+    "sig": "4a70b3dd73661919c43da04e57dc14e4eb260a59174af3ae8bf33dee95761bf9"
   },
   "/ja/compare/top-10-quote-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "8244991300b0702a1e8e0a40afcdfb398ce2d8e5dab8d8ed388d2214c08d27de"
+    "lastmod": "2026-12-22",
+    "sig": "5d79818ae5ba3f242cfe5ef45641021098edeafb38e253267904fa3dbffed070"
   },
   "/ja/good-morning-quotes/": {
     "lastmod": "2026-12-16",
@@ -2396,32 +2396,32 @@
     "sig": "979534deaa46a07ea7b2f72712d35ac799114b5e4a1829118f9f079540f365ed"
   },
   "/ja/guides/hide-notification-previews-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "391dde1b5c974be8a6c326a8eac827ae09a5bb58246db5b4c5ad73bf6ea72c44"
+    "lastmod": "2026-12-22",
+    "sig": "903afa77757176ce589205e27cbfcdf5bc6bbc38392f6ead71f74a464f7e6248"
   },
   "/ja/guides/iphone-focus-notifications/": {
-    "lastmod": "2026-12-16",
-    "sig": "a700a2de9fc89189358b651d435464f165ac21cbd86dc351cd55271e2e8e2a64"
+    "lastmod": "2026-12-22",
+    "sig": "f28219ca42ca6265f5b277636dd206b1aab5dbdb6a0925a3918d755c203bce8c"
   },
   "/ja/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-12-03",
     "sig": "b3a46d54e70e66cbc66751a22ca43758608b16f4bd6dc1ba75d326a9bc5e09d5"
   },
   "/ja/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-12-16",
-    "sig": "d1cc6797bf4a21a5cc7f2620641534db8cb0b0c579d6f63a4a8c4b4ae71db33e"
+    "lastmod": "2026-12-22",
+    "sig": "9d0edd2766e7868dc840f74b19b3fc1cb1966d9d42752ab34f16eeb2ebfb0065"
   },
   "/ja/guides/iphone-notification-center/": {
-    "lastmod": "2026-12-16",
-    "sig": "75a1d2906b77d6dbb46279ebcefc7578995d4989f288b94c4a82cdca637e586a"
+    "lastmod": "2026-12-22",
+    "sig": "27132613ab24c701a79be3836a6a04cf8c3594427993d7835a7d965d11ba2ca1"
   },
   "/ja/guides/iphone-notification-summary/": {
-    "lastmod": "2026-12-16",
-    "sig": "c4d35269d00425160cfda29cfdde8fa70821d5cbd158cc1b63cf51264ced862f"
+    "lastmod": "2026-12-22",
+    "sig": "470f646cefe78a99cbbe71bb79ab2c97309ff9057c0af1e98d97e6883214787b"
   },
   "/ja/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-12-16",
-    "sig": "ca8c79e6d4ef276ee0b082c320c2a70bd18c3a8979d4984347b9c539a4ac6879"
+    "lastmod": "2026-12-22",
+    "sig": "399779e9dc36c968706fce15486c6a10cf7cace5518ca717cd552553f71443f8"
   },
   "/ja/guides/iphone-standby/": {
     "lastmod": "2026-12-05",
@@ -2452,8 +2452,8 @@
     "sig": "2cd47392282108718e9f98f31deae53e0011518ac53f072afc504f7c5314393f"
   },
   "/ja/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "574ab99fc57aa615e504b9e3ba9f833fbdc6cd1f7415eeb718acec8feffca936"
+    "lastmod": "2026-12-22",
+    "sig": "2f7d4d3312437ed0d91e990ee1832997174c8faaa9e7b2929a29f38c38d6751f"
   },
   "/ja/help/": {
     "lastmod": "2026-12-03",
@@ -2484,8 +2484,8 @@
     "sig": "94d134082cf6dfa2ebe29a925b295de09e38f33acea9c15cfa8d01542bbc541a"
   },
   "/ko/": {
-    "lastmod": "2026-12-20",
-    "sig": "631e522dd00f86fce4147c61eb9fa25ae1595dcbc3a6aebee229b6eabff5fa4a"
+    "lastmod": "2026-12-22",
+    "sig": "704cb0a7b71c68bb7384ddbb98b46ddfae5f029bbda23bb4ec38d1010421eb45"
   },
   "/ko/about/": {
     "lastmod": "2026-12-16",
@@ -2608,16 +2608,16 @@
     "sig": "02ee65a2690ee30da5e0f9379282fba7b1b2db83dc22f2f780618254cccfb558"
   },
   "/ko/compare/best-daily-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "978bd660ca8ff09b887c61ea6f54b463b2bafa48a1157b191ca624bcfa169d20"
+    "lastmod": "2026-12-22",
+    "sig": "0ee7af65433f85dc123cef9680d8023eaf3b5a381f6aa119e709ab8cb9f90c6b"
   },
   "/ko/compare/best-motivational-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "057b41d581388b245ba9b9dc32f3703c1dcc5333a48c099441c26566c73d1494"
+    "lastmod": "2026-12-22",
+    "sig": "415df199ddc72102beeae91272abeb48d891747a8020de3ba034fb9169746e34"
   },
   "/ko/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "ac9ce6ba559821f7306c97bd82586c8aa6ec96f23f47d22e3ec22780b1a63e29"
+    "lastmod": "2026-12-22",
+    "sig": "a2dda730f6675785b852193a58e2507a39565e2463c900e1b2e2fd44143d3449"
   },
   "/ko/compare/best-open-when-letter-websites/": {
     "lastmod": "2026-12-15",
@@ -2628,20 +2628,20 @@
     "sig": "9ee069e89b09f1b8c68944881b5541e921e9e82029ba9956133a54ed2afce5c9"
   },
   "/ko/compare/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "7ae815f02c562247c35604d39950aab5f42a4bb7d3355c2a2478ee5e867fb456"
+    "lastmod": "2026-12-22",
+    "sig": "e2d8a4c9f217294bf335909903b72f98c141f12a3160c5f08a0763fe1047fa4e"
   },
   "/ko/compare/digital-vs-paper-open-when-letters/": {
     "lastmod": "2026-12-15",
     "sig": "a6a8dfd0375963ab227c2800f835ad5f77f64aba18bff5905ce3cac62e4c1c64"
   },
   "/ko/compare/motivation-app-alternatives/": {
-    "lastmod": "2026-12-20",
-    "sig": "fdde75728dd32c46ebd5eb9765e4ffbba08fecca93162045998742dc2c920211"
+    "lastmod": "2026-12-22",
+    "sig": "a1e51b246ee98fabbbe1bbbcf9695b86a1b8cc3e771d0ec9b65520a44de0247c"
   },
   "/ko/compare/top-10-quote-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "2911682c8a2d39fdaed5391306ee1de0d2568ee5e35f1e6b4c6df764bf602d03"
+    "lastmod": "2026-12-22",
+    "sig": "742b6b8a2cc232a9fc9f59a8e7199b1499d10427f7d1c0bcef6f831ada57ec14"
   },
   "/ko/good-morning-quotes/": {
     "lastmod": "2026-12-16",
@@ -2700,32 +2700,32 @@
     "sig": "026d83eb8abea188fce33914cd5da571af1d2e94c2e0b55608ea68c560ffbe62"
   },
   "/ko/guides/hide-notification-previews-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "4e39361a1bf12717aedb07f7e81f576ffcde7801b0b50ff2688cca04b99cd02e"
+    "lastmod": "2026-12-22",
+    "sig": "23489f3d7f8b164e357c95e7b1e5a39817ac9efec1e87790295467826f74fee7"
   },
   "/ko/guides/iphone-focus-notifications/": {
-    "lastmod": "2026-12-16",
-    "sig": "dd82d60297262d5cbe3cd8b06e4ba9b3e5b8f788052e589684100478d11e1f28"
+    "lastmod": "2026-12-22",
+    "sig": "0a4d1aa06ba55355b80d899918896d76b2844a87ed227bf94c9d6adea2e5feec"
   },
   "/ko/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-26",
     "sig": "860e7c413fc6c0fb4b9a4cd2b07dd660d5c8b39c26212bb780efd1e42e956d9c"
   },
   "/ko/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-12-16",
-    "sig": "e97532c7075ebaf2a06f74994cc9e91a3c1c291a4969cdccf492485349e1cec7"
+    "lastmod": "2026-12-22",
+    "sig": "cba4fa478ecad9827cf706dcba5eddbd7fd565a310c4a2f3a8d0076180480dcd"
   },
   "/ko/guides/iphone-notification-center/": {
-    "lastmod": "2026-12-16",
-    "sig": "1018c844c222d3a5f688920c47b55f08c64b731811665da8768b4026ef04cbb4"
+    "lastmod": "2026-12-22",
+    "sig": "05ffd84c3b41a42bb3d11e8c8878085d44320f18856f75b71dc515a9276fd311"
   },
   "/ko/guides/iphone-notification-summary/": {
-    "lastmod": "2026-12-16",
-    "sig": "dc469ca6d9572b6991114b51b3e922be1c4cdf5d3b60bf98e50b4f8387175b6e"
+    "lastmod": "2026-12-22",
+    "sig": "309dd976b4288980f7fc806cf901b7d3a2c7bfe0ecb14b633f3b71722c7f275b"
   },
   "/ko/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-12-16",
-    "sig": "299e317c7f175b1bbc26a9bfef04860f09b5eaf3e3f5c9ad7547e14e93c4d9be"
+    "lastmod": "2026-12-22",
+    "sig": "7761902d87d965435a740d86f1b2deab4ef3acea0b681a017e17f2a91af22003"
   },
   "/ko/guides/iphone-standby/": {
     "lastmod": "2026-12-03",
@@ -2756,8 +2756,8 @@
     "sig": "1cc7807664e3b70c329774d8f965329e98b373a644734ab49cdd6509f44d4d3a"
   },
   "/ko/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "7f419a037488bb1d3864b15d09ea28dfcfc73b5751d23726a0e4f4b1bee8df4f"
+    "lastmod": "2026-12-22",
+    "sig": "15c066f6a020545f228191fa28229fe1dbc92861e37cfe954d6519e17f084931"
   },
   "/ko/help/": {
     "lastmod": "2026-11-28",
@@ -2800,8 +2800,8 @@
     "sig": "ad0c7c2ef56f060224b109e600496351aaea6b1d600e3d1947aae751e7969ba7"
   },
   "/nl/": {
-    "lastmod": "2026-12-20",
-    "sig": "8ce43db8914b6aad6331d89fd74a7d51916876423422d7426e5b2a80f9ce5516"
+    "lastmod": "2026-12-22",
+    "sig": "2115d997e3a509570f0feb0da2e3ac20000ca274c71b33cfac4743c44d4dd9df"
   },
   "/nl/bemoedigende-woorden/": {
     "lastmod": "2026-12-16",
@@ -2944,8 +2944,8 @@
     "sig": "6b1628bcbbd693d8ef55031197ba858b9113e1d1b60acefc8acffc9dba32c3fa"
   },
   "/nl/handleidingen/bannerstijl-meldingen-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "09bc095e2d2ce11de80f5fa1bda8a91f2b25298abf50838bd88831541beedff9"
+    "lastmod": "2026-12-22",
+    "sig": "68eecbd614efa85258ad6f01c5fa1daa82390a290a3afb0b8db52f30a4d0ce61"
   },
   "/nl/handleidingen/bijbeltekst-op-iphone-vergrendelscherm/": {
     "lastmod": "2026-11-28",
@@ -2960,12 +2960,12 @@
     "sig": "5a81be10bf2e5251c4e1bda934e18b82c5697471331ecafb3f78d2944c845f47"
   },
   "/nl/handleidingen/gepland-overzicht-meldingen-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "11a12986f587a3127aa3cc1441ef7d640e8fb4ade7e3aec14e145b39cafebcc0"
+    "lastmod": "2026-12-22",
+    "sig": "61247ec04385b6b8259c54dd3e52fcc0d938f7947345699a3d5b43e699676022"
   },
   "/nl/handleidingen/iphone-meldingen-komen-niet-binnen/": {
-    "lastmod": "2026-12-16",
-    "sig": "539abc3a0a7e0212451b087eebd65f54e4688dba08a918481124860e2551a9ed"
+    "lastmod": "2026-12-22",
+    "sig": "3408570813240fafdc8a760d2fd70f8dc5d202ea20f1cdecce9a21bd34cf2643"
   },
   "/nl/handleidingen/iphone-vergrendelscherm-aanpassen/": {
     "lastmod": "2026-11-28",
@@ -2988,20 +2988,20 @@
     "sig": "d0559a13a8dff9bd6a19884f083b9bd724121fc1969d6821782da1e909426efd"
   },
   "/nl/handleidingen/meldingen-aanzetten-voor-een-app-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "490435ead15b7eb4b7c7f99ea9493cfeed3bd5a48a24750ec809ab58aba5648d"
+    "lastmod": "2026-12-22",
+    "sig": "29d2dac5bdf58f295266747a918830d429375c5c2d1c8f777b5015e1e86514cc"
   },
   "/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "98b97bcb02d22fa654ac6644177b5699165ffca3dfcaba474f793ccbfa1a6064"
+    "lastmod": "2026-12-22",
+    "sig": "7678913324270e946e6ebf900b08e263e0d675521a45f15bb57206cae7e2ac6c"
   },
   "/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "4ed9cb3feb8d5ed522669d1f275138777972e71ec8a4e290ab1f6e67a1aab66e"
+    "lastmod": "2026-12-22",
+    "sig": "09535f91e8799f6d4c100430b428de190f9c400a9e927f31938cf5feb0a34fe4"
   },
   "/nl/handleidingen/meldingencentrum-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "362a645bef524b3d1be08d6cbdef31ba17d87d47734f1b1530be1e7315762a72"
+    "lastmod": "2026-12-22",
+    "sig": "95abe35510becab477817c41f65c5d1a8e46613d9abd95ae40132bbda657a5e7"
   },
   "/nl/handleidingen/motiverende-quotes-op-willekeurige-momenten/": {
     "lastmod": "2026-11-28",
@@ -3068,20 +3068,20 @@
     "sig": "bdeddbbc51581a8ccb651624631620a8049d66ac655fc2b29390e710938b30f0"
   },
   "/nl/vergelijken/alternatieven-voor-de-app-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "9eee31d9cf75707dc708b88cc62871e1d3cb15b384be68b3547f0db20e5b869b"
+    "lastmod": "2026-12-22",
+    "sig": "77bdff81a55421a88b71c4d143024e712a2f726dc8feef7c3697e31d9f4652b9"
   },
   "/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/": {
-    "lastmod": "2026-12-20",
-    "sig": "447b203a0fa18eec1b709c1a33c33f11c465446922ac8bd3458eadb832df37de"
+    "lastmod": "2026-12-22",
+    "sig": "e3a6ebb30f1995acbe20908e2e5821938dbf8d582b11b4086d4737ff1bccb591"
   },
   "/nl/vergelijken/beste-apps-met-motiverende-quotes/": {
-    "lastmod": "2026-12-20",
-    "sig": "7fe7ae220fa2bb48e972ea13c6e05912d843dd385308ffdbfff680445e9ca729"
+    "lastmod": "2026-12-22",
+    "sig": "9c3fa6be6e1389e922a78ad854b30280068e5ddc47427ad751b7713c9909c2eb"
   },
   "/nl/vergelijken/beste-motivatie-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "b0dfdf523a9c398618aa2092d34ef425f796990169dfad3e2c350f138e1b6be4"
+    "lastmod": "2026-12-22",
+    "sig": "09836616ddc9236761f577e3cd467220949cc6b01cea6953c89a2be1bb21d0e5"
   },
   "/nl/vergelijken/beste-quote-widget-apps-voor-android/": {
     "lastmod": "2026-12-20",
@@ -3092,20 +3092,20 @@
     "sig": "fc1f9478ea5cf37572904daa31182115703220c824a67b6f90f2457cfdf673ac"
   },
   "/nl/vergelijken/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "4de91fcfd2d240c6f10cbb4e961bd1edaf83223e4e07ed219bc3babfcf799c47"
+    "lastmod": "2026-12-22",
+    "sig": "f1eb9248715e17ba9603e9a854bebdc015f38ca96958ed6938e16562d2465023"
   },
   "/nl/vergelijken/digitale-of-papieren-open-when-brieven/": {
     "lastmod": "2026-12-15",
     "sig": "5896fa599072bd0fdea86442b6381c2d0084b92fdf7e76a359b9b46abc3f14cb"
   },
   "/nl/vergelijken/top-10-quote-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "d6ae01f15ffe880c2ad9a4c843c6ff16232c26bec32bfab79fe23cde71cf7144"
+    "lastmod": "2026-12-22",
+    "sig": "c9b386f8bec06ed4a6354321482e83b8f46ad0b8c62d05c9d888951f5a7af689"
   },
   "/no/": {
-    "lastmod": "2026-12-20",
-    "sig": "f052b828598ea06f25b3582ab7f2cace6d3ae768dad9eac29630ebeef7864367"
+    "lastmod": "2026-12-22",
+    "sig": "f98eb103aa810be48f392d9b1bb61561d893d979eacf527869542cc826573946"
   },
   "/no/blog/": {
     "lastmod": "2026-12-14",
@@ -3244,8 +3244,8 @@
     "sig": "c7670e2abbb4531251abf5829bbaf89deacefa2d44c7d68860092e1beed1c6c7"
   },
   "/no/guider/bannerstil-varslinger-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "2110a619b6f6f5e205c7dd1d53056985094b204678c0fdad5549bcc6b26326cf"
+    "lastmod": "2026-12-22",
+    "sig": "085fbb4b28fa52032455bcc5a913f06df9c8ebc91caa0055d2489f2713440a76"
   },
   "/no/guider/bibelvers-pa-iphone-laseskjermen/": {
     "lastmod": "2026-12-13",
@@ -3268,8 +3268,8 @@
     "sig": "cfd7f9f783b243b880f059d9f5e6fbe8c5b13c77eee00bf35dbd5440ec5db325"
   },
   "/no/guider/iphone-varslinger-fungerer-ikke/": {
-    "lastmod": "2026-12-16",
-    "sig": "dde067033fded30137972e76801c23c46919b6baba58019da035bcbd98e822d0"
+    "lastmod": "2026-12-22",
+    "sig": "b76d063482e830c9642af797d14153377805e1e2db8f737b4fd59b2576171bff"
   },
   "/no/guider/iphone-widget-oppdateres-ikke/": {
     "lastmod": "2026-12-13",
@@ -3308,32 +3308,32 @@
     "sig": "62090c345f9b3c3a1dcc4263b1fdc927ff674ff3c8335510a5c6eb20a9a6894b"
   },
   "/no/guider/skjule-varslinger-pa-laseskjermen-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "634609375d8dbc477644122389d151538728499e3a2c3bd4233f674bd247a724"
+    "lastmod": "2026-12-22",
+    "sig": "89170da228fc77fb9bc31a75d610bfc109b8f98faeb090d1a640f32ee886025e"
   },
   "/no/guider/sla-pa-varslinger-for-en-app-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "4dbe8fe48a0d375d989363480961906c3f1dcf0f26f1db96875c4cb0ffcb5069"
+    "lastmod": "2026-12-22",
+    "sig": "0146e921c21269f8588eca9980b4532fc80fa438d451179f278605169ce1c16d"
   },
   "/no/guider/standby-iphone/": {
     "lastmod": "2026-12-13",
     "sig": "fb23397b2453c4b2a4b38633c7c15b2e2acfce1264e2e9855f7650b1fcf9866e"
   },
   "/no/guider/tillate-varslinger-i-fokus-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "5fa9835194413f344b9b27d3c6491889e83e0ec3e7605341e5785bdc64a48bfe"
+    "lastmod": "2026-12-22",
+    "sig": "f51170e688822f266b20666d27b45262b8cfc75a70d3b8d46e07b73c230e4ef7"
   },
   "/no/guider/tilpasse-laseskjermen-pa-iphone/": {
     "lastmod": "2026-12-13",
     "sig": "71447c228b800be593301ff2712a09b7a7e519631e44f7234e1f2366b2e841a0"
   },
   "/no/guider/varslingssammendrag-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "5547f58822081b4b387e657ec745296e51159de76adc5e1f02db8561a9a8ac3b"
+    "lastmod": "2026-12-22",
+    "sig": "1ea550f9a6f5352a5881aa9ea001c164367cf6eefd344eb1eb87f4da5d562b8d"
   },
   "/no/guider/varslingssenter-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "8403e42ef982dc7191cc222d9754c31610a60b48cdc4a6948b72d4aae3730180"
+    "lastmod": "2026-12-22",
+    "sig": "ecd279a114c6d5ce849785840b039c0f963b8d597188c8472d73f2ea0ac1cd00"
   },
   "/no/hjelp/": {
     "lastmod": "2026-12-12",
@@ -3372,24 +3372,24 @@
     "sig": "f52a9eb195eff932a402910e8c65f5783ea48dff9d2b7ae6024ae5df3154f8d7"
   },
   "/no/sammenlign/alternativer-til-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "3c8f27b26d6225d5d74a7d4df39d628321d083e3aabd328293f05540edc3a08c"
+    "lastmod": "2026-12-22",
+    "sig": "6a17be80a471ccfbebd6d31b1ff1f35503b383bed4dbce2b2e967b2cb7f63ee6"
   },
   "/no/sammenlign/apne-nar-brev-digitalt-eller-pa-papir/": {
     "lastmod": "2026-12-15",
     "sig": "0570de2f7823b27f8fc1c83e944c5519165f637895be0001ee089d0dc4a8d896"
   },
   "/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/": {
-    "lastmod": "2026-12-20",
-    "sig": "541a4624f6a37a7eec67631ef34145a552ae1fbc2d2ed9862953f75787807e76"
+    "lastmod": "2026-12-22",
+    "sig": "78b6fce2a0dd27cbe89f8e6cbc54d8fbb6de81be7c798c7edf0a25e357f8b67a"
   },
   "/no/sammenlign/beste-apper-for-motiverende-sitater/": {
-    "lastmod": "2026-12-20",
-    "sig": "d5c36948a52de0d3988cae772435dec277c5cbf41640bcef1306ad7db123459e"
+    "lastmod": "2026-12-22",
+    "sig": "6472d5716fddd3590acc8200b69010202b5cf8ec68d1635d9a041f5921bbcec2"
   },
   "/no/sammenlign/beste-motivasjonsapper/": {
-    "lastmod": "2026-12-20",
-    "sig": "eb81561c09bd6da4744614282b63600b6107a0077a9b9a5372835a17f29c744f"
+    "lastmod": "2026-12-22",
+    "sig": "9dc316002a09ef625654f3864fdb4e5e6e7b09db6300b07fa9f81c9b902df349"
   },
   "/no/sammenlign/beste-nettsider-for-apne-nar-brev/": {
     "lastmod": "2026-12-15",
@@ -3400,16 +3400,16 @@
     "sig": "888bad182fd62dbd04ddd151ae33e377850a74e4600a48e08e95e0ba97132db2"
   },
   "/no/sammenlign/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "3701463c45a238899a4fff05d5feb81e297d239a9361c884b34b1290f33221d7"
+    "lastmod": "2026-12-22",
+    "sig": "24d6bd3978e8d77106509afff1d6a7339e5cb8bcd1858c31c1d80e72097db2e9"
   },
   "/no/sammenlign/topp-10-sitatwidget-apper/": {
-    "lastmod": "2026-12-20",
-    "sig": "aaaeb31988bd4ba020f4295f33e6ee209f246615454162276e444a1d62d33868"
+    "lastmod": "2026-12-22",
+    "sig": "0079f039458fed38ac0ae5dc50a3b46344ca3623a3d7ac699d5632ab9339cfe8"
   },
   "/pl/": {
-    "lastmod": "2026-12-20",
-    "sig": "94184c18d30222aaa00fbdb3c25efd64d2d7387cd644cbe6457f6dc3e7f1fd4c"
+    "lastmod": "2026-12-22",
+    "sig": "76a37171d6109b2022364c1a31da7e83e307988445ad92dd0c953875b95e3cb7"
   },
   "/pl/blog/": {
     "lastmod": "2026-12-14",
@@ -3556,8 +3556,8 @@
     "sig": "ce1cf88a55454d4a65dbd27f4ab28400b1911611d7dc6f4e390da464d6267dc4"
   },
   "/pl/poradniki/centrum-powiadomien-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "8d5715fe473a587e8edd1f239391d1236ee6934beb5d891d115fd02e8714bcb0"
+    "lastmod": "2026-12-22",
+    "sig": "984e475c489f9f6965eae628bc7ed7cbb46fe61c363e1108fab38c37b86402e4"
   },
   "/pl/poradniki/cytaty-motywacyjne-o-losowych-porach/": {
     "lastmod": "2026-12-14",
@@ -3588,12 +3588,12 @@
     "sig": "1372170f06c8afa121b748840c381b7e110c8c1f9604a994eaca445b7434f91a"
   },
   "/pl/poradniki/jak-ukryc-powiadomienia-na-ekranie-blokady-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "f823e19fcf306f03af36c70827ceaa7b10fb94b608ae2c573cf4ebc34753edad"
+    "lastmod": "2026-12-22",
+    "sig": "d053d5e5670267ff2b994a85523dd8776650a5b759ddaee123807e05c3e6c55c"
   },
   "/pl/poradniki/jak-wlaczyc-powiadomienia-aplikacji-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "7bf54cc81555b861c2210a53439347cca4de898bafa024a5dd347895228c6e4d"
+    "lastmod": "2026-12-22",
+    "sig": "12b63d347ef1fe8ccd2f52f0e5c3fc47d811e52c2719917ad3b8d6e7cf46146a"
   },
   "/pl/poradniki/jak-zmienic-lub-usunac-ekran-blokady-iphone/": {
     "lastmod": "2026-12-14",
@@ -3612,8 +3612,8 @@
     "sig": "53e913c62b2411dd83e1708c88e7ae4d0e40a13121d97893be8a3c91ee3b49ad"
   },
   "/pl/poradniki/podsumowanie-powiadomien-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "38b1cf4624200ddae1c3ebae36ac8edcac750a939c37def3ea351b62044b17da"
+    "lastmod": "2026-12-22",
+    "sig": "f442995ba3f6a1fbf2f42da9056cabd15752a2f30c0abc91c86f781b895b0691"
   },
   "/pl/poradniki/pomysly-na-ekran-blokady-iphone/": {
     "lastmod": "2026-12-14",
@@ -3624,20 +3624,20 @@
     "sig": "be07c06fdf0c8a9bba987d961e0287405156c2981dffc8a8c0d4420b066d3e68"
   },
   "/pl/poradniki/powiadomienia-iphone-nie-dzialaja/": {
-    "lastmod": "2026-12-16",
-    "sig": "ca7f71115945f6af77830fa32aee79489aab772747ba4b14f8793ece61726a7b"
+    "lastmod": "2026-12-22",
+    "sig": "2c7f3ae54d420ea3378529998b586a8b56ec776871795554152de347ba365263"
   },
   "/pl/poradniki/powiadomienia-w-trybie-skupienia-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "1b8ce66a41b94e1231c9f8bfe442189af16fd1c89aa57ed9f50f402aa63f9814"
+    "lastmod": "2026-12-22",
+    "sig": "674c0e1fecf954596eaeb5ae48d571021df5388c8fe044b33301472d70525fd2"
   },
   "/pl/poradniki/przezroczyste-widzety-iphone/": {
     "lastmod": "2026-12-14",
     "sig": "84dc10dc576bab5f913d22c0b8419797776bafe373b5ed0498f5172ded196808"
   },
   "/pl/poradniki/styl-banerow-powiadomien-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "b454c2b4a65d282a36d86b28fb207014bdfbbc323b96c1fb255faae79b80182d"
+    "lastmod": "2026-12-22",
+    "sig": "06390107adb09040546fb43ba53de5fe1cbaeaffd2ce7411235daa86a2f93fb3"
   },
   "/pl/poradniki/tapeta-z-cytatem-iphone/": {
     "lastmod": "2026-12-14",
@@ -3664,28 +3664,28 @@
     "sig": "15dfc52ca58ddf02c1c9abbec660b292721ef637754152d0e655d13e4c37c86e"
   },
   "/pl/porownania/alternatywy-dla-aplikacji-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "5530b9f959c975f3b703fc5a562c3e1ceb814c11675b41606451e36861015c0b"
+    "lastmod": "2026-12-22",
+    "sig": "fb8d4cacd0c5902575d9611fe85b04b896eb2d6fe3ad1762cbb36101d456175d"
   },
   "/pl/porownania/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "33e8ed6266440875c2c0bf9f1d841b9d87705c820f72f01b9a082f74ea938743"
+    "lastmod": "2026-12-22",
+    "sig": "73d28117eb1b90c855a72a92efc71023da0fc418546e1dbb658c7e394dc4ccc6"
   },
   "/pl/porownania/listy-otworz-gdy-cyfrowe-czy-papierowe/": {
     "lastmod": "2026-12-15",
     "sig": "6662cc0a9262906489876860bfe22e5e3892d08d30dbd8f0d7933b20a28cc6a9"
   },
   "/pl/porownania/najlepsze-aplikacje-motywacyjne/": {
-    "lastmod": "2026-12-20",
-    "sig": "b6d39830f82e9184a942324de7550726c26bb534795b9ef9607cc7181b142be2"
+    "lastmod": "2026-12-22",
+    "sig": "7a7c3a11c97d3371e586472c2e1ee14f9e9492dc6983b2ceabc958d31917b375"
   },
   "/pl/porownania/najlepsze-aplikacje-z-codziennymi-cytatami/": {
-    "lastmod": "2026-12-20",
-    "sig": "c896acfa44b481bca580e5900f5dd5d85ea99d3a51d5a6b729950b9a952f6686"
+    "lastmod": "2026-12-22",
+    "sig": "25dfec026ca028f3f7c199e62f6c24056b517a8867b068c0c0aa0c41d096d20c"
   },
   "/pl/porownania/najlepsze-aplikacje-z-cytatami-motywacyjnymi/": {
-    "lastmod": "2026-12-20",
-    "sig": "1092c8ce576f40567387e22c6185e98ebde4ad6582cbbd754a18368aaf3c5f89"
+    "lastmod": "2026-12-22",
+    "sig": "6a395a0272bb292bd79de4a6ae4e12ce2d171426105cfb1666a00229e76f89b3"
   },
   "/pl/porownania/najlepsze-strony-z-listami-otworz-gdy/": {
     "lastmod": "2026-12-15",
@@ -3696,8 +3696,8 @@
     "sig": "cc14e7fc37a241d6db05856471b43286e1d994179d40c6f8501829b1a2a6c963"
   },
   "/pl/porownania/top-10-aplikacji-z-widzetem-cytatow/": {
-    "lastmod": "2026-12-20",
-    "sig": "c33a119fdca912c6cb86e6e12a699c2cfa8782beff9e022fea9c285f8899e837"
+    "lastmod": "2026-12-22",
+    "sig": "e3e67d6fd0cb8e341627ab14ce0d90fbdfd31d7755b41e51462de06e4bd8ba5b"
   },
   "/pl/pozytywne-cytaty-ekran-blokady/": {
     "lastmod": "2026-12-16",
@@ -3724,8 +3724,8 @@
     "sig": "57e9a4d3ee6479af014279361dc29f5441a62ce41976f1dcc68ba8ef4fccfcf7"
   },
   "/pt/": {
-    "lastmod": "2026-12-20",
-    "sig": "f3da81d3eca700bad81352dabb12c2ec5fcc812a490aa8280b26f44e44ec1890"
+    "lastmod": "2026-12-22",
+    "sig": "30aa56b7f9ec0ed5d9733da9e7025945f5c474eb561eab678f10ae9d1c6a3820"
   },
   "/pt/ajuda/": {
     "lastmod": "2026-11-28",
@@ -3852,48 +3852,48 @@
     "sig": "8de72a3da38061800c5420f10ed126b7dfa3d7e818591ef5e518dbfad4372af4"
   },
   "/pt/comparar/alternativas-ao-app-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "36592321f82a041ce9df773cfe64eb0e2f4e4f569e95cac996352341784e810b"
+    "lastmod": "2026-12-22",
+    "sig": "7e1b25de5597172b19d29086812396a0867defa88d4fddd3730762b666217ddc"
   },
   "/pt/comparar/cartas-abra-quando-digitais-ou-de-papel/": {
     "lastmod": "2026-12-15",
     "sig": "f3dda5ad016341eae4b4dc894d78f24f2fe99f2205e18cb2ac4d707ea1796adf"
   },
   "/pt/comparar/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "a0623dc91a9e97c6c51729f8688757be39e81d08dd5dffbc1e3d1495b6c95776"
+    "lastmod": "2026-12-22",
+    "sig": "7babfd568c7e96e27c13dc179097e24ba618718dce3791895f181e616db6e4c1"
   },
   "/pt/comparar/melhores-apps-de-afirmacoes/": {
-    "lastmod": "2026-12-20",
-    "sig": "0f901c7a166f6f1f94b865d1fb7b761080d8a3911bee52a533b7a5611f90b173"
+    "lastmod": "2026-12-22",
+    "sig": "e9d064e18f28a7f993501b068772e4319ad80512de54cbd818165a5863c675fd"
   },
   "/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/": {
-    "lastmod": "2026-12-20",
-    "sig": "e7089cf4838af873b9b95f5d7c0ce0c35c0036ecd59757c92f579c798a532139"
+    "lastmod": "2026-12-22",
+    "sig": "18ae4022180102d7e270a6d2d28fa5c800e2e3429a4ac6a257bbe7f327c0793b"
   },
   "/pt/comparar/melhores-apps-de-frases-motivacionais/": {
-    "lastmod": "2026-12-20",
-    "sig": "6f09303f8f9ffc412f2575098a4674de8521f4b03d57bb7bb2884bd3b3cb5cf0"
+    "lastmod": "2026-12-22",
+    "sig": "db79a27acbd0a380dda7c1472122d17111b21083be4b2ea9fa821fe48d4016c3"
   },
   "/pt/comparar/melhores-apps-de-versiculos-biblicos/": {
-    "lastmod": "2026-12-20",
-    "sig": "12624fd31a38d8e97897416154c00d7b06ad6fe8e97b3ae96c17c2721f83d1de"
+    "lastmod": "2026-12-22",
+    "sig": "0d4f87737c975f8ce6a51316a5eaa5a4c07ba084ec09d462d73a5471e946306a"
   },
   "/pt/comparar/melhores-apps-de-widget-de-frases-para-android/": {
     "lastmod": "2026-12-20",
     "sig": "431e834cb3424c536469d3c28569d5ae79bd3db9c0aa2685a76d15de648bb474"
   },
   "/pt/comparar/melhores-apps-motivacionais/": {
-    "lastmod": "2026-12-20",
-    "sig": "cbee803235f6dd7be527655eb202ec608bf742fa2154e946f9731376024ecf3a"
+    "lastmod": "2026-12-22",
+    "sig": "f8f3d771bf543033d91166539fbd5e8207a3629c7f820ba75334b9519b9a8603"
   },
   "/pt/comparar/melhores-sites-de-cartas-abra-quando/": {
     "lastmod": "2026-12-15",
     "sig": "9a7c8d14989fd1b140f0cd68e625ca6d8ec04b7c7aa78ad8f540ca6088cea46c"
   },
   "/pt/comparar/top-10-apps-de-widgets-de-frases/": {
-    "lastmod": "2026-12-20",
-    "sig": "044df292934f5d0ac0512a3af48c0dc84c2de4056279442e2794e026aa1292a2"
+    "lastmod": "2026-12-22",
+    "sig": "1692ea0a9a0d5d0b26344f8111dd3d0e0706319f7ddfc12b4dce49dd985ec112"
   },
   "/pt/frases-de-amor-para-enviar/": {
     "lastmod": "2026-12-16",
@@ -3936,20 +3936,20 @@
     "sig": "de534b5db1d5dbfc0831a821a74596afb15b58462640bcc5cee5abaf2e0a2ff2"
   },
   "/pt/guias/ativar-notificacoes-de-um-app-no-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "d43b04a0486353f13f45f3a204bb143421cf055f14f1d4b8bb24f75d34ba91a8"
+    "lastmod": "2026-12-22",
+    "sig": "c281828bda0ff080389fe027ea64ecb597f8ced847e13354aa465f680e0c3238"
   },
   "/pt/guias/central-de-notificacoes-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "7a1846e0905a1f603ca3a32b8bcb96374a74aa4d917b57f68817ce5254ea77da"
+    "lastmod": "2026-12-22",
+    "sig": "ad5df74c1fe9e6b5ab078c6c10849b522f2999b33f7cc37fba223b7a9596d011"
   },
   "/pt/guias/configurar-um-iphone-novo/": {
     "lastmod": "2026-11-26",
     "sig": "f9cd4f7b0f3e4e30e4210b5239f1436903b929c592849895c7a8187984bbd38c"
   },
   "/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "a2e2c5793f996705bd6a8a33901bb1eff69ed35338d17c1e7e13078745fe3eb4"
+    "lastmod": "2026-12-22",
+    "sig": "c14b43fab816502370b68de3f3585993f7947c2a309cccae997d2968f0cc7294"
   },
   "/pt/guias/foco-tela-bloqueada-iphone/": {
     "lastmod": "2026-12-03",
@@ -3992,16 +3992,16 @@
     "sig": "c3f6c04bf227c129abd9c20dd587b7ae3b7aa2f417eb958cf0b400bc140f83e8"
   },
   "/pt/guias/notificacoes-do-iphone-nao-chegam/": {
-    "lastmod": "2026-12-16",
-    "sig": "39dc504def679693d224f052e662728b4e8450945d8fc78a9bd65b69ac9bc61e"
+    "lastmod": "2026-12-22",
+    "sig": "4d42a8a8a6b70c7a3290241f8e18603ad7505856c223b3435d42cc779ca9afaf"
   },
   "/pt/guias/notificacoes-no-modo-foco-do-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "5fdef0c5f6d70e5a543413d2c06f5e8769e655ea3c9e26871640ba036bdfdfaa"
+    "lastmod": "2026-12-22",
+    "sig": "46d104bc0f556a205a0fffaa1cf7f885bca082c7babd6bb3406ef395cd148295"
   },
   "/pt/guias/ocultar-conteudo-das-notificacoes-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "648938b520310d9a885823c23ed2de136953930a2cb0227f626ad9b8ea2b8576"
+    "lastmod": "2026-12-22",
+    "sig": "486a29b7f7444b211d249d983b0fc66d1904ae5742ec2fa3de3712ba09eca8c9"
   },
   "/pt/guias/papel-de-parede-com-frases-no-iphone/": {
     "lastmod": "2026-11-26",
@@ -4012,8 +4012,8 @@
     "sig": "7fadb3da596773fef74ad9596e3e8ca2230f5deb463c42877bd236b0fd5c61ff"
   },
   "/pt/guias/resumo-de-notificacoes-do-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "a290ea4f48fef3ddd7d3809910ee183379f6783e16a494f7a4723470f357ba74"
+    "lastmod": "2026-12-22",
+    "sig": "9ff79abf5422539bbcbcdd813d3e7fb06f29a1446ee771f633490a023dc77132"
   },
   "/pt/guias/versiculo-biblico-na-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-12-03",
@@ -4040,8 +4040,8 @@
     "sig": "848ad84d45d17b7ad0880b750b464fe0902bfb516a650d2be8f21fd0d7d3b875"
   },
   "/sv/": {
-    "lastmod": "2026-12-20",
-    "sig": "b7f91569f070386bc424bec488fc2f0b9f52a162714c7713aa20116073a3fb05"
+    "lastmod": "2026-12-22",
+    "sig": "be0e77a2dac2b69ed28a76eb3da502338252d2f47809452d7502ba3c556ccdaa"
   },
   "/sv/blog/": {
     "lastmod": "2026-12-14",
@@ -4188,8 +4188,8 @@
     "sig": "bfad7f6cea1804e56e49183caee653859ba43397a1e33e505554a40db77e1f8d"
   },
   "/sv/guider/bannerstil-notiser-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "4ff1d132ad36fb82afc2727a2a4d02dad2bd15324f904de4e8a49ae195f292a7"
+    "lastmod": "2026-12-22",
+    "sig": "ca327815cc9c11c9537bb53052c9880ab5eff53542ea2e0a8ccdd97918bb3138"
   },
   "/sv/guider/bibelvers-pa-iphone-laskarmen/": {
     "lastmod": "2026-12-03",
@@ -4204,8 +4204,8 @@
     "sig": "23abea5e979a9dd6bb06e0c190d38ad15d22144e3a37bc72d44b116a114a35c1"
   },
   "/sv/guider/dolja-notiser-pa-laskarmen-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "0672bfe6810f4ede62d84174538ed578989fb91bff27fd8a6f34527925be6c61"
+    "lastmod": "2026-12-22",
+    "sig": "fbad63857e12072b56d94477ec32e4326e14839e995150bca7ae216a9b489bb5"
   },
   "/sv/guider/fokus-laskarm-iphone/": {
     "lastmod": "2026-12-03",
@@ -4224,8 +4224,8 @@
     "sig": "d32d7f29dd01151927b5655ec4b28ab8fbe1f6cc02d77c76a6dd0e206ea2a45b"
   },
   "/sv/guider/iphone-notiser-fungerar-inte/": {
-    "lastmod": "2026-12-16",
-    "sig": "189404687bb32c7cc625013f75be1dd03bd0b71e36165aa9a5d5d3c5222ac272"
+    "lastmod": "2026-12-22",
+    "sig": "e846e8986dfb56d4fb2a3968064483820f18a98906ba0550c583b281b626defe"
   },
   "/sv/guider/iphone-widget-uppdateras-inte/": {
     "lastmod": "2026-11-28",
@@ -4248,16 +4248,16 @@
     "sig": "270c7f2c5e58f3f8cfb6aa32f20bc19c0cdd51e2d39e90b1005666ca8e24f021"
   },
   "/sv/guider/notiscenter-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "c09372482a16c56b32e717f792b0f8b821645166013d8bb1a15e295de5419614"
+    "lastmod": "2026-12-22",
+    "sig": "468387fca516d43f70e9d4aceb2167af56daf94d6d7c64bcb798e09e2709ee37"
   },
   "/sv/guider/notissammanfattning-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "9d0add1884e89235f419c2c6ef5926bc660d5c6aa72015d7050b4a44047c6d29"
+    "lastmod": "2026-12-22",
+    "sig": "8237ad3938212669c3d1e0cb603bbe281d51d174ef7ad9ae37d3ad24fbb6f09d"
   },
   "/sv/guider/sla-pa-notiser-for-en-app-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "99634290c4a65eb029d96a0b4e0cfca3aec02e07334014dad7c448d5ca72cba0"
+    "lastmod": "2026-12-22",
+    "sig": "43061a909583fc24446d92852353d8b87f786d602b8d8bae3310141247e07b13"
   },
   "/sv/guider/stalla-in-ny-iphone/": {
     "lastmod": "2026-12-03",
@@ -4268,8 +4268,8 @@
     "sig": "51d7f1c9549dcbd7165712c10696c2a32fa557eb0b0395d8e27c5ca41c15bf0b"
   },
   "/sv/guider/tillata-notiser-i-fokus-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "02d86f94183a9bc4bbccdaa61075e48661c7abe77ebdae0d6cd459d228e4afcc"
+    "lastmod": "2026-12-22",
+    "sig": "b98ee0442ff557101d09ec31795189a7e6db7cfee0232eb7edcddfd0e0e7cadc"
   },
   "/sv/hjalp/": {
     "lastmod": "2026-12-03",
@@ -4284,40 +4284,40 @@
     "sig": "1e8a44e76d7cf15817ff7e2ac23897b4a4203225eef9e96d053911dae872ab74"
   },
   "/sv/jamfor/alternativ-till-appen-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "da71cf0e2e2faf1b57f690dcc39469528f41a5a9eaffbc191a8e8cb80dd0d202"
+    "lastmod": "2026-12-22",
+    "sig": "bec2ba864fae25540b3f54193df6f085d2c46539d296b474a8eba77b515c6ecd"
   },
   "/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/": {
-    "lastmod": "2026-12-20",
-    "sig": "4e8f3ccd8fab33ff36195b420072470c243a45f50de31c1c2e6088b97fd93113"
+    "lastmod": "2026-12-22",
+    "sig": "f0f1724f33ab7a892f21eb3f39059aa7c694d81c40349714f193e43fae54a324"
   },
   "/sv/jamfor/basta-apparna-for-motiverande-citat/": {
-    "lastmod": "2026-12-20",
-    "sig": "9d0c9593d1a0d2b0db38297aa15a623c5871770dae12bdbdda69ede4cf29d397"
+    "lastmod": "2026-12-22",
+    "sig": "de2f6f9c7c2455930f7b80b8d1b0239455a377066b3d79ba0c8dfb5aac3f4582"
   },
   "/sv/jamfor/basta-citatwidget-apparna-for-android/": {
     "lastmod": "2026-12-20",
     "sig": "ac89b60f745ae0a92c50d376042c4c1276b8c0b2ae7a3faed377f5232574f4d5"
   },
   "/sv/jamfor/basta-motivationsapparna/": {
-    "lastmod": "2026-12-20",
-    "sig": "5d0535c50cfc7ab87b9d9f06e1b40070a6e42f588103a0c21a62fcc42083328b"
+    "lastmod": "2026-12-22",
+    "sig": "82e0306a8294612f40a601272393d76164db2d87a76578fabd1dba81e05990f0"
   },
   "/sv/jamfor/basta-sajterna-for-oppna-nar-brev/": {
     "lastmod": "2026-12-15",
     "sig": "dbf11bb1a736d799ef469db08ecf742f5be61fe3d07442f1a27649145d536902"
   },
   "/sv/jamfor/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "e18923cfc05e64937063b0271f03e308160199269d5243f28d0ce1dfd0ef3c15"
+    "lastmod": "2026-12-22",
+    "sig": "fad57cef8a18da37836fd4fc7cbe2cda66e9ea3bd0a22094d4194a41ce16bae8"
   },
   "/sv/jamfor/oppna-nar-brev-digitalt-eller-pa-papper/": {
     "lastmod": "2026-12-15",
     "sig": "95119820efc18ffdcc8adb8b6a2a8158a4182c91184617aeacc081de081a4786"
   },
   "/sv/jamfor/topp-10-citatwidget-appar/": {
-    "lastmod": "2026-12-20",
-    "sig": "890d5aa163161a1cdcc523f8e5a0cfa834eab5fbd19841febb50c2c8b08119bc"
+    "lastmod": "2026-12-22",
+    "sig": "9472d78e19974fac1a8b4cb1ea4d02e96ce4ac06cde01931de0625292eaa2732"
   },
   "/sv/karlekscitat-till-din-partner/": {
     "lastmod": "2026-12-16",
@@ -4352,8 +4352,8 @@
     "sig": "45a5cc50720dec57e5192e497f86deeee7db8068604a2e71943624791fe5ed55"
   },
   "/zh-hant/": {
-    "lastmod": "2026-12-20",
-    "sig": "61f8d6a568ae6741961ba96da5838c434246fd3b873732b7053ec92169cd891e"
+    "lastmod": "2026-12-22",
+    "sig": "f0cf202e768c99ec8525e68e069738ef04feae0f1a1bba227f81c880e0ed218a"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-12-16",
@@ -4476,20 +4476,20 @@
     "sig": "51aaac29895f7703d7bda862c9beba3a9a942794885d17f938ae28ed931c2f0c"
   },
   "/zh-hant/compare/best-affirmation-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "1ad33948fc34856634eae5783128278f04b1f15bbbf3024727647c60e5c04ae7"
+    "lastmod": "2026-12-22",
+    "sig": "ae771289c0abcc830ec436899f9842b66d1b9f04eb10c8e027572252d68d7556"
   },
   "/zh-hant/compare/best-daily-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "b921be3170e6b343d40612da988c4ba4e95b71380f4a7d5216197fbfda424918"
+    "lastmod": "2026-12-22",
+    "sig": "7e8c76cdda45d82b3e652ec0404bf435f5eb54f0461a32d1e69f9d562a85593e"
   },
   "/zh-hant/compare/best-motivational-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "d5c965ebc29c9658d8bc9af7fcc0efee9fb9af77824c7e17f4ccdf76ef6d9600"
+    "lastmod": "2026-12-22",
+    "sig": "92c599fbe9187140aafccafce124cc5b7df10a71d412bf4c60f6ec77dd078c3b"
   },
   "/zh-hant/compare/best-motivational-quote-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "ca2351b14f49d3fdfc2944d5cb9073905809a8206387e2b0372d6a2482a0faa1"
+    "lastmod": "2026-12-22",
+    "sig": "9e13b01eaef2a0fa2aa2835b2e9e290bc8afa321fae58d1b3f27bafd14fe4723"
   },
   "/zh-hant/compare/best-open-when-letter-websites/": {
     "lastmod": "2026-12-15",
@@ -4500,20 +4500,20 @@
     "sig": "4f3b629a0e32afcd20912beed729df1a7994e69cde64e58b2554c34a58940842"
   },
   "/zh-hant/compare/dailies-vs-motivation/": {
-    "lastmod": "2026-12-20",
-    "sig": "c788d3cb90cae42c1f53bd2fa7f1153fe24188933f589ec0c1a93d2efb4cc8d5"
+    "lastmod": "2026-12-22",
+    "sig": "cdd489f0b12cc25fa1746c01b1b1e21474e250cdc75f941bf2ef7c2f2938782c"
   },
   "/zh-hant/compare/digital-vs-paper-open-when-letters/": {
     "lastmod": "2026-12-15",
     "sig": "c9df93ab4eecd3187f888da82cf6ccee1adf3e271692e1e1c1baf69b8ea93e68"
   },
   "/zh-hant/compare/motivation-app-alternatives/": {
-    "lastmod": "2026-12-20",
-    "sig": "3c35a6b38def9282381c1573c7a78d31e51fab731b02f1d482e2e4a65c41f180"
+    "lastmod": "2026-12-22",
+    "sig": "1101ef3909d5178a7802f267328b3262e48525e04d428115d7972b316400e867"
   },
   "/zh-hant/compare/top-10-quote-widget-apps/": {
-    "lastmod": "2026-12-20",
-    "sig": "4388d0f4dd5fabb114f72ce75e95fac9c5f21702b5cff97b513e71c108394ab6"
+    "lastmod": "2026-12-22",
+    "sig": "16dec2ab5af57ae7dd133268c8ade6899d8e5d454c48ef6c0fa761f9042b0582"
   },
   "/zh-hant/good-morning-quotes/": {
     "lastmod": "2026-12-16",
@@ -4572,32 +4572,32 @@
     "sig": "5eac5ca5471b0acf4711705d917cd3fe3e0424642ced472b7e83535ebdd7de2a"
   },
   "/zh-hant/guides/hide-notification-previews-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "693777bfaddae23859bee685c471f114a6da00fd87f9c5145c7480e9fa8be4a7"
+    "lastmod": "2026-12-22",
+    "sig": "54535991a279f586719149e561ec91ccc155965e16deeefb7876d2be1cc30ad7"
   },
   "/zh-hant/guides/iphone-focus-notifications/": {
-    "lastmod": "2026-12-16",
-    "sig": "17dafa78ebe0175d25bdd119887fed61ed33b51b459daef48ed32a10e4ce9edd"
+    "lastmod": "2026-12-22",
+    "sig": "f28c7c67d962c448a4750367a563cdb28683643f5ff67c9ce6f8dbb1b8505490"
   },
   "/zh-hant/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-11-26",
     "sig": "9f155614e30907d09dbca8d1aa9444522ddf111fbb74431aad8ba5ea20af8d4f"
   },
   "/zh-hant/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-12-16",
-    "sig": "9889967262d78d39ed12344fd9cca6bf2c81a0362c858a6571acbdda2ba87edc"
+    "lastmod": "2026-12-22",
+    "sig": "7630461822b69bc4c8f461ea1097d73ac87fb7bf01fdabac9fa6ccffa6780025"
   },
   "/zh-hant/guides/iphone-notification-center/": {
-    "lastmod": "2026-12-16",
-    "sig": "bca46c0cac088bd48fca46027658d305202c503e4b7d3375986e54336e0961ce"
+    "lastmod": "2026-12-22",
+    "sig": "471185bfff65aee5d057745f9002e6d855d76a4dd82d2c8d43210b4753903fe3"
   },
   "/zh-hant/guides/iphone-notification-summary/": {
-    "lastmod": "2026-12-16",
-    "sig": "f3f9fedf3a43dd32983f85a7b215a39989f84814eb6b8b1833fd848563af95b1"
+    "lastmod": "2026-12-22",
+    "sig": "7fd75da7942e07daa73e1d213a5e8d66b66513c5b6120f1df9726c88ee7a8848"
   },
   "/zh-hant/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-12-16",
-    "sig": "0bd046fd7788366d8b3f892ff0137ed2813a291631acb8170af05369c71b8521"
+    "lastmod": "2026-12-22",
+    "sig": "0a8cda6d081d6859c8045d080323973fc4e554ffd79673c9748cff0cec37ad90"
   },
   "/zh-hant/guides/iphone-standby/": {
     "lastmod": "2026-12-03",
@@ -4628,8 +4628,8 @@
     "sig": "9fd1bcc0fdd06ff4d9c1fff2582cf25717351593c00387e0a44f80677ff34f16"
   },
   "/zh-hant/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-16",
-    "sig": "8b67d1cd041ca408ef98b3556fa1118b0b465387f77146d963250e7b6ba00051"
+    "lastmod": "2026-12-22",
+    "sig": "696fd35f4bc11b5b85b7c910c3d516f061c6cafb5241ef46348e93c6f02e8427"
   },
   "/zh-hant/help/": {
     "lastmod": "2026-11-28",

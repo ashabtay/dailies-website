@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Sieben Alternativen zur App Motivation im Vergleich: worin sich jede unterscheidet, und datierte Bewertungen aus dem App Store.',
     h1='Die besten Alternativen zur App Motivation 2026',
     lede='Motivation von Monkey Taps ist die größte Zitate-App überhaupt, mit über einer Million Bewertungen, und für viele Menschen ist sie genau richtig. Manchmal soll es aber etwas anderes sein: Themen, die du wählst, ein anderes Aussehen, ein Zitat am Tag und sonst nichts, Affirmationen statt Zitaten oder eine Stimme statt Text. Dann schauen viele als Nächstes bei diesen sieben Apps. Hier steht, worin sich jede von Motivation unterscheidet, mit der Bewertung aus ihrem Eintrag im App Store, mit Datum.',
-    meta2='Bewertungen aus dem US-App-Store vom 14. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben, ohne Zahlen',
+    meta2='Bewertungen aus dem US-App-Store vom 14. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben',
     toc=[
         ('short', 'Die kurze Antwort'),
         ('glance', 'Auf einen Blick'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Worin sie sich von Motivation unterscheidet</th><th>Widgets</th><th>Bewertung, 14. Dez. 2026</th></tr>
             <tr><td><strong>Motivation</strong></td><td>Der Maßstab für den Vergleich: die größte Sammlung, Erinnerungen über den Tag verteilt, Apple Watch</td><td>Home-Bildschirm</td><td>4,8 bei 1,1 Mio. Bewertungen</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Themen, die du wählst, jeden Tag ein anderer Moment, und ein versiegeltes Zitat, das du jemandem schicken kannst</td><td>Home-Bildschirm und Sperrbildschirm</td><td>Neu, noch zu wenige Bewertungen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Themen, die du wählst, jeden Tag ein anderer Moment, und ein versiegeltes Zitat, das du jemandem schicken kannst</td><td>Home-Bildschirm und Sperrbildschirm</td><td>4,8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Ein Zitat des Tages, und Siri liest Zitate vor</td><td>Im Eintrag nicht beschrieben</td><td>4,8 bei 66.000 Bewertungen</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Zitate mit Reden, Schlafklängen, Meditationen und einem Gewohnheitstracker</td><td>Zitat-Widgets</td><td>4,9 bei 38.000 Bewertungen</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Berühmte Zitate als bildschirmfüllende Hintergrundbilder</td><td>Ein Widget mit täglichen Zitaten</td><td>4,8 bei 14.700 Bewertungen</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>Frag dich, was du an Motivation ändern würdest. Sind es die Themen, der Zeitpunkt oder das Aussehen, probier Dailies. Willst du weniger, Daily Quote. Willst du mehr an einem Ort, Motivational Quotes Daily. Sind es die Zitate an sich, und du würdest lieber etwas über dich selbst sagen, I am oder ThinkUp. Hörst du lieber zu, als zu lesen, Motivate.</p>
         <p>Alle kannst du kostenlos ausprobieren. Eine davon eine Woche lang neben Motivation zu installieren und die zu behalten, die du dann noch liest, ist eine gute Art, dich zu entscheiden.</p>
         <p>Mehr im direkten Vergleich zeigen der <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/">Vergleich der besten Apps für tägliche Motivationszitate</a> und die <a href="/de/vergleich/top-10-zitate-widget-apps/">Top 10 Zitate-Widget-Apps</a>.</p>
+        <p>Apps für Gewohnheiten, Selbstfürsorge und Fokus neben den Zitate-Apps zeigt der <a href="/de/vergleich/beste-motivations-apps/">Vergleich der besten Motivations-Apps</a>.</p>
       </section>
 """,
     faq_h2='Fragen',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Quellen</h2>
-        <p>Bewertungen, Zahl der Bewertungen und Funktionen stammen aus dem Eintrag jeder App im US-App-Store vom 14. Dezember 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> und <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Welche Apps es bei Google Play gibt, wurde am 9. Dezember 2026 für den <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/">Vergleich der besten Apps für tägliche Motivationszitate</a> geprüft. Eine Funktion steht hier nur, wenn der Eintrag der App sie selbst beschreibt. Dailies wird anhand der aktuellen Version beschrieben, in Worten statt in Zahlen. Weitere Apps haben einen eigenen Vergleich auf der <a href="/de/vergleich/">Vergleichsseite</a>.</p>
+        <p>Bewertungen, Zahl der Bewertungen und Funktionen stammen aus dem Eintrag jeder App im US-App-Store vom 14. Dezember 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> und <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Welche Apps es bei Google Play gibt, wurde am 9. Dezember 2026 für den <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/">Vergleich der besten Apps für tägliche Motivationszitate</a> geprüft. Eine Funktion steht hier nur, wenn der Eintrag der App sie selbst beschreibt. Dailies wird anhand der aktuellen Version beschrieben. Die Bewertung von Dailies ist der Durchschnitt im App Store über alle Länder. Weitere Apps haben einen eigenen Vergleich auf der <a href="/de/vergleich/">Vergleichsseite</a>.</p>
         <p class="doc-meta">Die Preise im App Store ändern sich in dieser Kategorie oft und werden häufig getestet. Prüf den Eintrag, bevor du kaufst.</p>
       </section>""",
 )

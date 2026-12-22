@@ -35,7 +35,7 @@ PAGES = {
         "og_description": "Seven apps compared: what each one sends you every day, what stands out, and dated ratings from the App Store.",
         "h1": "The best daily motivational quote apps in %s" % YEAR,
         "lede": "If you want an app that sends you a motivational quote every day, seven names come up again and again in %s. They are less alike than their listings make them sound: four send quotes, two send affirmations, and one plays you a speech. Here is what each one sends, how it reaches you, what stands out, and the rating on its App Store listing, dated." % YEAR,
-        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build, without figures" % READ_LONG,
+        "meta2": "Ratings read from the US App Store on %s &middot; Dailies described from the shipping build" % READ_LONG,
         "toc": [
             ("short", "The short answer"),
             ("glance", "At a glance"),
@@ -69,7 +69,7 @@ PAGES = {
         <div class="table-scroll">
           <table>
             <tr><th>App</th><th>What it sends each day</th><th>Widgets</th><th>Highlights</th><th>Rating, %(short)s</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>Quotes from topics you follow, at a different moment each day</td><td>Home Screen and Lock Screen</td><td>An envelope you send to someone, and an animated Home Screen widget</td><td>New, too few ratings</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Quotes from topics you follow, at a different moment each day</td><td>Home Screen and Lock Screen</td><td>An envelope you send to someone, and an animated Home Screen widget</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>Quotes by category, as reminders through the day</td><td>Home Screen and Lock Screen</td><td>Apple Watch and Apple TV apps, and streaks</td><td>4.8 from 1.1M ratings</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>One quote of the day, with a reminder to read it</td><td>Not described on the listing</td><td>Siri reads quotes aloud</td><td>4.8 from 66K ratings</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Quote reminders on a schedule you set, plus speeches and sounds</td><td>Quote widgets</td><td>Speeches, sleep sounds, meditations and a habit tracker</td><td>4.9 from 38K ratings</td></tr>
@@ -83,7 +83,7 @@ PAGES = {
 
       <section id="dailies">
         <h2>Dailies</h2>
-        <p>A quote app built around two choices: which quotes reach you, and what they look like. You follow topics you pick, such as <em>when the worry won&rsquo;t sit down</em> or <em>you&rsquo;re allowed to be a beginner</em>, and your feed is made only of those. You set how many quotes a day and the hours they may arrive in, and the app picks a different moment each day, so each one still catches your eye. Between notifications, the current quote waits on a Home Screen widget and, on iPhone and iPad, a Lock Screen widget, on a photograph and in a typeface you chose, with optional quiet effects that move. There are no ads at any tier and no account.</p>
+        <p>A quote app built around two choices: which quotes reach you, and what they look like. You follow topics you pick, such as <em>when the worry won&rsquo;t sit down</em> or <em>you&rsquo;re allowed to be a beginner</em>, and your feed is made only of those. You set how many quotes a day and the hours they may arrive in, and the app picks a different moment each day, so each one still catches your eye. Between notifications, the current quote waits on a Home Screen widget and, on iPhone and iPad, a Lock Screen widget, on a photograph and in a typeface you chose, with optional quiet effects that move. There are no ads at any tier and no account. It runs on iPhone, iPad and Android.</p>
         <p><strong>Best for:</strong> people who want a calm app that gives them a small motivational boost whenever they pick up their phone. And when a quote makes you think of a friend or your partner, you can send it in an <a href="/words-of-encouragement/">envelope</a>: they get a little envelope that opens to your line, with no app needed. The trade: it is new, and it has no Apple Watch app.</p>
       </section>
 
@@ -135,6 +135,7 @@ PAGES = {
         <p>Ask what you will be doing when the motivation reaches you. If the answer is queueing for coffee with one hand free, you want a line you can read in three seconds: Dailies, Motivation, Daily Quote or I am. If it is sitting on a train with headphones, ThinkUp or Motivate can give you more. Then ask whether you want somebody else&rsquo;s words or a sentence about yourself, and whether one quote a day is enough or you would like a few.</p>
         <p>All seven are free to try. Installing two for a fortnight and keeping the one you still read is a perfectly good way to decide.</p>
         <p>If it is mainly affirmations you are after, <a href="/compare/best-affirmation-apps/">the best affirmation apps</a> puts I am and ThinkUp next to Mantra and Innertune. If it is a Bible verse, <a href="/compare/best-bible-verse-widget-apps/">the best Bible verse widget apps</a> covers the apps made for that.</p>
+        <p>For habit trackers, self-care and focus apps next to the quote apps, see <a href="/compare/best-motivational-apps/">the best motivational apps</a>.</p>
       </section>
 """ % {"short": READ_SHORT},
         "faq_h2": "Questions",
@@ -154,7 +155,7 @@ PAGES = {
         ],
         "sources": """      <section id="sources">
         <h2>Sources</h2>
-        <p>Ratings, rating counts, devices and languages were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(dq)s, %(mqd)s, %(iam)s, %(thinkup)s and %(motivate)s. Motivational Quotes Daily on Android was read from its %(mqd_play)s the same day. Feature claims come from the same listings and from the six comparison pages linked above, which also carry each app&rsquo;s prices with the date they were read. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>. Dailies is described from the shipping build, in words rather than figures.</p>
+        <p>Ratings, rating counts, devices and languages were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(dq)s, %(mqd)s, %(iam)s, %(thinkup)s and %(motivate)s. Motivational Quotes Daily on Android was read from its %(mqd_play)s the same day. Feature claims come from the same listings and from the six comparison pages linked above, which also carry each app&rsquo;s prices with the date they were read. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>. Dailies is described from the shipping build. Its rating is the App Store average across all countries.</p>
         <p class="doc-meta">App Store prices in this category change often and are frequently tested. Check the listing before you buy.</p>
       </section>""" % {
             "long": READ_LONG,

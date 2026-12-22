@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Sju alternativ till appen Motivation jämförda: hur var och en skiljer sig, och daterade betyg från App Store.',
     h1='De bästa alternativen till appen Motivation 2026',
     lede='Motivation, från Monkey Taps, är den största citatappen som finns, med över en miljon betyg, och för många är den precis rätt. Kanske vill du ha något lite annorlunda: ämnen du väljer, ett annat utseende, ett citat om dagen och inget mer, affirmationer i stället för citat, eller en röst i stället för text. Det är till de här sju apparna folk brukar gå härnäst. Här är hur var och en skiljer sig från Motivation, med betyget på dess sida i App Store, daterat.',
-    meta2='Betygen lästa från amerikanska App Store den 14 december 2026 &middot; Dailies beskrivs utifrån den aktuella versionen, utan siffror',
+    meta2='Betygen lästa från amerikanska App Store den 14 december 2026 &middot; Dailies beskrivs utifrån den aktuella versionen',
     toc=[
         ('short', 'Det korta svaret'),
         ('glance', 'I korthet'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Hur den skiljer sig från Motivation</th><th>Widgetar</th><th>Betyg, 14 dec 2026</th></tr>
             <tr><td><strong>Motivation</strong></td><td>Den att jämföra med: det största biblioteket, påminnelser under dagen, Apple Watch</td><td>Hemskärmen</td><td>4,8 av 1,1 miljoner betyg</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Ämnen du väljer, ett nytt tillfälle varje dag, och ett förseglat citat du kan skicka till en vän</td><td>Hemskärmen och låsskärmen</td><td>Ny, för få betyg än</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Ämnen du väljer, ett nytt tillfälle varje dag, och ett förseglat citat du kan skicka till en vän</td><td>Hemskärmen och låsskärmen</td><td>4,8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Ett dagens citat, och Siri läser upp citat</td><td>Beskrivs inte på appens sida</td><td>4,8 av 66&nbsp;000 betyg</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Citat med tal, sömnljud, meditationer och en vanespårare</td><td>Citatwidgetar</td><td>4,9 av 38&nbsp;000 betyg</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Kända citat som bakgrundsbilder i helskärm</td><td>En widget med dagliga citat</td><td>4,8 av 14&nbsp;700 betyg</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>Fråga dig vad du skulle ändra på i Motivation. Om det är ämnena, tidpunkten eller utseendet, prova Dailies. Om du vill ha mindre, Daily Quote. Om du vill ha mer på ett ställe, Motivational Quotes Daily. Om det är citaten i sig, och du hellre vill säga något om dig själv, I am eller ThinkUp. Om du hellre lyssnar än läser, Motivate.</p>
         <p>Alla är gratis att prova. Att installera en bredvid Motivation i en vecka och behålla den du fortfarande läser är ett bra sätt att bestämma sig.</p>
         <p>Fler jämförelser sida vid sida finns i <a href="/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/">de bästa apparna för dagliga motiverande citat</a> och <a href="/sv/jamfor/topp-10-citatwidget-appar/">topp 10 appar med citatwidgetar</a>.</p>
+        <p>Vill du se appar för vanor, egenvård och fokus bredvid citatapparna, se <a href="/sv/jamfor/basta-motivationsapparna/">de bästa motivationsapparna</a>.</p>
       </section>
 """,
     faq_h2='Frågor',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Källor</h2>
-        <p>Betyg, antal betyg och funktioner lästes från varje apps sida i amerikanska App Store den 14 december 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> och <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Vilka appar som finns på Google Play lästes den 9 december 2026 för <a href="/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/">de bästa apparna för dagliga motiverande citat</a>. En funktion nämns här bara när appens egen sida beskriver den. Dailies beskrivs utifrån den aktuella versionen, i ord och inte i siffror. Fler appar har en egen jämförelse på <a href="/sv/jamfor/">sidan med jämförelser</a>.</p>
+        <p>Betyg, antal betyg och funktioner lästes från varje apps sida i amerikanska App Store den 14 december 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> och <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Vilka appar som finns på Google Play lästes den 9 december 2026 för <a href="/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/">de bästa apparna för dagliga motiverande citat</a>. En funktion nämns här bara när appens egen sida beskriver den. Dailies beskrivs utifrån den aktuella versionen. Betyget för Dailies är genomsnittet i App Store för alla länder. Fler appar har en egen jämförelse på <a href="/sv/jamfor/">sidan med jämförelser</a>.</p>
         <p class="doc-meta">Priserna i App Store ändras ofta i den här kategorin och testas flitigt. Kolla appens sida innan du köper.</p>
       </section>""",
 )

@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='مقارنة بين سبعة بدائل لتطبيق Motivation: كيف يختلف كل منها، وتقييمات مؤرخة من App Store.',
     h1='أفضل بدائل تطبيق Motivation في 2026',
     lede='Motivation، من Monkey Taps، أكبر تطبيق اقتباسات على الإطلاق، بأكثر من مليون تقييم، وهو لكثيرين الخيار المناسب تمامًا. وهناك من يبحث عن شيء مختلف قليلًا: مواضيع من اختيارك، أو مظهر مختلف، أو اقتباس واحد في اليوم لا أكثر، أو توكيدات بدل الاقتباسات، أو صوت بدل النص. وهذه التطبيقات السبعة هي المحطة التالية في البحث. وهنا كيف يختلف كل منها عن Motivation، مع تقييمه في صفحته على App Store، مؤرخًا.',
-    meta2='التقييمات مأخوذة من App Store الأمريكي في 14 ديسمبر 2026 &middot; وصف Dailies مأخوذ من النسخة المنشورة، بلا أرقام',
+    meta2='التقييمات مأخوذة من App Store الأمريكي في 14 ديسمبر 2026 &middot; وصف Dailies مأخوذ من النسخة المنشورة',
     toc=[
         ('short', 'الجواب المختصر'),
         ('glance', 'نظرة سريعة'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>التطبيق</th><th>كيف يختلف عن Motivation</th><th>الأدوات</th><th>التقييم، 14 ديسمبر 2026</th></tr>
             <tr><td><strong>Motivation</strong></td><td>المرجع للمقارنة: أكبر مكتبة، وتذكيرات على مدار اليوم، وApple Watch</td><td>الشاشة الرئيسية</td><td>4.8 من 1.1&nbsp;مليون تقييم</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>مواضيع من اختيارك، ولحظة مختلفة كل يوم، واقتباس في ظرف مغلق يُرسَل إلى صديق</td><td>الشاشة الرئيسية وشاشة القفل</td><td>جديد، والتقييمات قليلة جدًا</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>مواضيع من اختيارك، ولحظة مختلفة كل يوم، واقتباس في ظرف مغلق يُرسَل إلى صديق</td><td>الشاشة الرئيسية وشاشة القفل</td><td>4.8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>اقتباس اليوم، ويقرأ Siri الاقتباسات بصوت عالٍ</td><td>غير موصوفة في صفحته</td><td>4.8 من 66 ألف تقييم</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>اقتباسات مع خطابات وأصوات للنوم وتأملات ومتتبّع للعادات</td><td>أدوات للاقتباسات</td><td>4.9 من 38 ألف تقييم</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>اقتباسات شهيرة كخلفيات بملء الشاشة</td><td>أداة للاقتباسات اليومية</td><td>4.8 من 14.7 ألف تقييم</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>السؤال هو: ما الذي يستحق التغيير في Motivation؟ إن كانت المواضيع أو التوقيت أو المظهر، فـDailies يستحق التجربة. وإن كانت الرغبة في القليل، فـDaily Quote. وإن كانت الرغبة في المزيد في مكان واحد، فـMotivational Quotes Daily. وإن كانت الاقتباسات نفسها، مع تفضيل قول شيء عن النفس، فـI am أو ThinkUp. وإن كان الاستماع مفضّلًا على القراءة، فـMotivate.</p>
         <p>كلها مجانية للتجربة. وتثبيت أحدها بجانب Motivation لمدة أسبوع، ثم الإبقاء على الذي ما زالت قراءته مستمرة، طريقة جيدة للحسم.</p>
         <p>ولمزيد من المقارنات جنبًا إلى جنب، هناك صفحتا <a href="/ar/compare/best-daily-motivational-quote-apps/">أفضل تطبيقات الاقتباسات التحفيزية اليومية</a> و<a href="/ar/compare/top-10-quote-widget-apps/">أفضل 10 تطبيقات لأدوات الاقتباسات</a>.</p>
+        <p>ولمقارنة تطبيقات العادات والعناية بالنفس والتركيز إلى جانب تطبيقات الاقتباسات، هناك صفحة <a href="/ar/compare/best-motivational-apps/">أفضل التطبيقات التحفيزية</a>.</p>
       </section>
 """,
     faq_h2='أسئلة',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>المصادر</h2>
-        <p>قُرئت التقييمات وأعدادها والميزات من صفحة كل تطبيق على App Store الأمريكي في 14 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a> و<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a> و<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a> و<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a> و<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> و<a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. وقُرئ توفّر التطبيقات على Google Play في 9 ديسمبر 2026 لصفحة <a href="/ar/compare/best-daily-motivational-quote-apps/">أفضل تطبيقات الاقتباسات التحفيزية اليومية</a>. ولا تُذكر هنا ميزة إلا إذا وصفتها صفحة التطبيق نفسه. أما Dailies فموصوف من النسخة المنشورة، بالكلمات لا بالأرقام. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>.</p>
+        <p>قُرئت التقييمات وأعدادها والميزات من صفحة كل تطبيق على App Store الأمريكي في 14 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a> و<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a> و<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a> و<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a> و<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> و<a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. وقُرئ توفّر التطبيقات على Google Play في 9 ديسمبر 2026 لصفحة <a href="/ar/compare/best-daily-motivational-quote-apps/">أفضل تطبيقات الاقتباسات التحفيزية اليومية</a>. ولا تُذكر هنا ميزة إلا إذا وصفتها صفحة التطبيق نفسه. أما Dailies فموصوف من النسخة المنشورة. وتقييم Dailies هو متوسط App Store في جميع البلدان. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>.</p>
         <p class="doc-meta">أسعار App Store في هذه الفئة تتغير كثيرًا وتخضع للاختبار باستمرار. يُستحسن التحقق من صفحة التطبيق قبل الشراء.</p>
       </section>""",
 )

@@ -24,7 +24,7 @@ PAGES["en"] = dict(
     og_description="I am, Mantra, ThinkUp, Innertune and Dailies: which you read, which you listen to, and dated figures from the App Store.",
     h1="The best affirmation apps for iPhone",
     lede="Affirmation apps come in two kinds that look alike in the App Store: ones you read, a line at a time on your Lock Screen, and ones you listen to, a session with headphones in. Here are the four that come up most, plus Dailies, which is not an affirmation app at all but is where some people land when affirmations do not stick. What each one does, who it suits, and the figures from each App Store listing, dated.",
-    meta2="Ratings read from the US App Store on 3 December 2026 &middot; Dailies described from the shipping build, without figures",
+    meta2="Ratings read from the US App Store on 3 December 2026 &middot; Dailies described from the shipping build",
     toc=[("short", "The short answer"), ("glance", "At a glance"), ("i-am", "I am"), ("mantra", "Mantra"),
          ("thinkup", "ThinkUp"), ("innertune", "Innertune"), ("dailies", "Dailies"),
          ("choose", "How to choose"), ("faq", "Questions")],
@@ -52,7 +52,7 @@ PAGES["en"] = dict(
             <tr><td><strong>Mantra</strong></td><td>Affirmations to read, write and record, and guided sessions</td><td>Not described on the listing</td><td>iPhone, iPad, Apple Watch</td><td>4.8 from 35K ratings</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmations you record and listen to, over music</td><td>None listed</td><td>iPhone, Apple Watch, Android</td><td>4.7 from 7.5K ratings</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Affirmation playlists to listen to, with voices and beats</td><td>None listed</td><td>iPhone, Android</td><td>4.8 from 12K ratings</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Quotes from topics you pick, and your own lines</td><td>Yes</td><td>iPhone, iPad, Android</td><td>New, too few ratings to mean much yet</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Quotes from topics you pick, and your own lines</td><td>Yes</td><td>iPhone, iPad, Android</td><td>4.8</td></tr>
           </table>
         </div>
         <p>All five are free to download with a paid tier on top. Prices in this category are tested heavily, so they are on each app&rsquo;s own comparison page, dated, rather than here.</p>
@@ -108,7 +108,7 @@ PAGES["en"] = dict(
     ],
     sources="""      <section id="sources">
         <h2>Sources</h2>
-        <p>Ratings, rating counts, devices, languages and features were read from each app&rsquo;s US App Store listing on 3 December 2026: %s, %s, %s and %s. I am&rsquo;s Lock Screen widget is described from %s, and each app&rsquo;s presence on Google Play was checked the same day. The four comparison pages linked above carry each app&rsquo;s prices with the date they were read. Dailies is described from the shipping build, in words rather than figures. The best motivational quote apps have <a href="/compare/best-motivational-quote-apps/">a roundup of their own</a>, and more comparisons are on the <a href="/compare/">comparisons page</a>.</p>
+        <p>Ratings, rating counts, devices, languages and features were read from each app&rsquo;s US App Store listing on 3 December 2026: %s, %s, %s and %s. I am&rsquo;s Lock Screen widget is described from %s, and each app&rsquo;s presence on Google Play was checked the same day. The four comparison pages linked above carry each app&rsquo;s prices with the date they were read. Dailies is described from the shipping build. Its rating is the App Store average across all countries. The best motivational quote apps have <a href="/compare/best-motivational-quote-apps/">a roundup of their own</a>, and more comparisons are on the <a href="/compare/">comparisons page</a>.</p>
         <p class="doc-meta">App Store prices in this category change often and are frequently tested. Check the listing before you buy.</p>
       </section>""" % (src(IAM, "I am"), src(MANTRA, "Mantra"), src(THINKUP, "ThinkUp"), src(INNERTUNE, "Innertune"),
                        src(IAM_BLOG, "its own guide to it")),
@@ -150,7 +150,7 @@ _page(c, dict(
     og_description="I am, Mantra, ThinkUp, Innertune y Dailies: cuáles se leen, cuáles se escuchan y cifras del App Store con fecha.",
     h1="Las mejores apps de afirmaciones para iPhone",
     lede="Las apps de afirmaciones son de dos tipos que en el App Store se ven iguales: las que lees, una línea a la vez en tu pantalla de bloqueo, y las que escuchas, una sesión con audífonos puestos. Aquí están las cuatro que más salen, más Dailies, que no es una app de afirmaciones pero es adonde llega alguna gente cuando las afirmaciones no le funcionan. Qué hace cada una, a quién le sirve y las cifras de su ficha en el App Store, con fecha.",
-    meta2="Calificaciones leídas en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026 &middot; Dailies descrita a partir de la versión publicada, sin cifras",
+    meta2="Calificaciones leídas en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026 &middot; Dailies descrita a partir de la versión publicada",
     toc=_toc("La respuesta corta", "De un vistazo", "Cómo elegir", "Preguntas"),
     body="""
       <section id="disclosure">
@@ -176,7 +176,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Afirmaciones para leer, escribir y grabar, y sesiones guiadas</td><td>Su ficha no lo describe</td><td>iPhone, iPad, Apple Watch</td><td>4.8 con 35 mil calificaciones</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Afirmaciones que grabas y escuchas, sobre música</td><td>No aparece</td><td>iPhone, Apple Watch, Android</td><td>4.7 con 7.5 mil calificaciones</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Listas de afirmaciones para escuchar, con voces y ritmos</td><td>No aparece</td><td>iPhone, Android</td><td>4.8 con 12 mil calificaciones</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frases de los temas que eliges, y tus propias líneas</td><td>Sí</td><td>iPhone, iPad, Android</td><td>Nueva, con muy pocas calificaciones para que digan algo</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frases de los temas que eliges, y tus propias líneas</td><td>Sí</td><td>iPhone, iPad, Android</td><td>4.8</td></tr>
           </table>
         </div>
         <p>Las cinco se descargan gratis y tienen un nivel de pago encima. Los precios en esta categoría se prueban mucho, así que están en la página de comparación de cada app, con fecha, y no aquí.</p>
@@ -231,7 +231,7 @@ _page(c, dict(
          "Funcionan mejor cuando te las crees. Un estudio de Joanne Wood encontró que las afirmaciones positivas muy fuertes pueden salir al revés en personas que se sienten mal, así que las frases modestas y concretas suelen ayudar más que las grandes promesas."),
     ],
     sources=_sources("Fuentes",
-        "Las calificaciones, el número de calificaciones, los dispositivos, los idiomas y las funciones se leyeron en la ficha de cada app en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026: %s, %s, %s y %s. El widget de I am para la pantalla de bloqueo se describe a partir de %s, y la presencia de cada app en Google Play se revisó el mismo día. Las cuatro páginas de comparación enlazadas arriba tienen los precios de cada app con la fecha en que se leyeron. Dailies se describe a partir de la versión publicada, con palabras y no con cifras. Las mejores apps de frases motivadoras tienen <a href=\"%s\">su propia comparativa</a>, y hay más comparaciones en la <a href=\"%s\">página de comparativas</a>." % (
+        "Las calificaciones, el número de calificaciones, los dispositivos, los idiomas y las funciones se leyeron en la ficha de cada app en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026: %s, %s, %s y %s. El widget de I am para la pantalla de bloqueo se describe a partir de %s, y la presencia de cada app en Google Play se revisó el mismo día. Las cuatro páginas de comparación enlazadas arriba tienen los precios de cada app con la fecha en que se leyeron. Dailies se describe a partir de la versión publicada. Su calificación es el promedio del App Store en todos los países. Las mejores apps de frases motivadoras tienen <a href=\"%s\">su propia comparativa</a>, y hay más comparaciones en la <a href=\"%s\">página de comparativas</a>." % (
             _srcs(c) + (src(IAM_BLOG, "su propia guía"), u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/"))),
         "Los precios del App Store en esta categoría cambian seguido y se prueban mucho. Revisa la ficha antes de comprar."),
 ))
@@ -247,7 +247,7 @@ _page(c, dict(
     og_description="I am, Mantra, ThinkUp, Innertune e Dailies: quais você lê, quais você escuta e números da App Store com data.",
     h1="Os melhores apps de afirmações para iPhone",
     lede="Os apps de afirmações são de dois tipos que parecem iguais na App Store: os que você lê, uma frase de cada vez na Tela Bloqueada, e os que você escuta, uma sessão com fones de ouvido. Aqui estão os quatro que mais aparecem, mais o Dailies, que não é um app de afirmações, mas é onde algumas pessoas chegam quando as afirmações não pegam. O que cada um faz, para quem serve e os números da página de cada um na App Store, com data.",
-    meta2="Notas lidas na App Store dos Estados Unidos em 3 de dezembro de 2026 &middot; Dailies descrito a partir da versão publicada, sem números",
+    meta2="Notas lidas na App Store dos Estados Unidos em 3 de dezembro de 2026 &middot; Dailies descrito a partir da versão publicada",
     toc=_toc("A resposta curta", "Lado a lado", "Como escolher", "Perguntas"),
     body="""
       <section id="disclosure">
@@ -273,7 +273,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Afirmações para ler, escrever e gravar, e sessões guiadas</td><td>A página dele não descreve</td><td>iPhone, iPad, Apple Watch</td><td>4,8 com 35 mil avaliações</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Afirmações que você grava e escuta, com música</td><td>Nenhum listado</td><td>iPhone, Apple Watch, Android</td><td>4,7 com 7,5 mil avaliações</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Playlists de afirmações para escutar, com vozes e batidas</td><td>Nenhum listado</td><td>iPhone, Android</td><td>4,8 com 12 mil avaliações</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frases dos temas que você escolhe, e as suas próprias</td><td>Sim</td><td>iPhone, iPad, Android</td><td>Novo, ainda com poucas avaliações para dizer muita coisa</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frases dos temas que você escolhe, e as suas próprias</td><td>Sim</td><td>iPhone, iPad, Android</td><td>4,8</td></tr>
           </table>
         </div>
         <p>Os cinco são gratuitos para baixar, com um plano pago por cima. Os preços nesta categoria passam por muitos testes, então estão na página de comparação de cada app, com data, e não aqui.</p>
@@ -328,7 +328,7 @@ _page(c, dict(
          "Funcionam melhor quando você acredita nelas. Uma pesquisa de Joanne Wood mostrou que afirmações positivas muito fortes podem ter o efeito contrário em quem está se sentindo mal, então frases modestas e concretas costumam ajudar mais do que grandes promessas."),
     ],
     sources=_sources("Fontes",
-        "Notas, número de avaliações, aparelhos, idiomas e recursos foram lidos na página de cada app na App Store dos Estados Unidos em 3 de dezembro de 2026: %s, %s, %s e %s. O widget do I am para a Tela Bloqueada é descrito a partir do %s, e a presença de cada app no Google Play foi conferida no mesmo dia. As quatro páginas de comparação acima trazem os preços de cada app com a data em que foram lidos. O Dailies é descrito a partir da versão publicada, com palavras e não com números. Os melhores apps de frases motivacionais têm <a href=\"%s\">uma comparação só deles</a>, e há mais comparações na <a href=\"%s\">página de comparações</a>." % (
+        "Notas, número de avaliações, aparelhos, idiomas e recursos foram lidos na página de cada app na App Store dos Estados Unidos em 3 de dezembro de 2026: %s, %s, %s e %s. O widget do I am para a Tela Bloqueada é descrito a partir do %s, e a presença de cada app no Google Play foi conferida no mesmo dia. As quatro páginas de comparação acima trazem os preços de cada app com a data em que foram lidos. O Dailies é descrito a partir da versão publicada. A nota dele é a média da App Store em todos os países. Os melhores apps de frases motivacionais têm <a href=\"%s\">uma comparação só deles</a>, e há mais comparações na <a href=\"%s\">página de comparações</a>." % (
             _srcs(c) + (src(IAM_BLOG, "próprio guia dele"), u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/"))),
         "Os preços da App Store nesta categoria mudam com frequência e passam por muitos testes. Confira a página do app antes de comprar."),
 ))
@@ -344,7 +344,7 @@ _page(c, dict(
     og_description="I am, Mantra, ThinkUp, Innertune und Dailies: welche du liest, welche du hörst, und datierte Zahlen aus dem App Store.",
     h1="Die besten Affirmations-Apps fürs iPhone",
     lede="Affirmations-Apps gibt es in zwei Sorten, die im App Store gleich aussehen: solche, die du liest, eine Zeile nach der anderen auf dem Sperrbildschirm, und solche, die du hörst, eine Sitzung mit Kopfhörern. Hier sind die vier, die am häufigsten genannt werden, und dazu Dailies, das gar keine Affirmations-App ist, bei dem aber manche landen, wenn Affirmationen nicht greifen. Was jede tut, für wen sie passt, und die Zahlen aus ihrem Eintrag im App Store, mit Datum.",
-    meta2="Bewertungen aus dem US-App-Store vom 3. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben, ohne Zahlen",
+    meta2="Bewertungen aus dem US-App-Store vom 3. Dezember 2026 &middot; Dailies anhand der aktuellen Version beschrieben",
     toc=_toc("Die kurze Antwort", "Auf einen Blick", "Wie du wählst", "Fragen"),
     body="""
       <section id="disclosure">
@@ -370,7 +370,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Affirmationen zum Lesen, Schreiben und Aufnehmen, dazu geführte Sitzungen</td><td>Im Eintrag nicht beschrieben</td><td>iPhone, iPad, Apple Watch</td><td>4,8 bei 35.000 Bewertungen</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmationen, die du aufnimmst und anhörst, mit Musik</td><td>Keines aufgeführt</td><td>iPhone, Apple Watch, Android</td><td>4,7 bei 7.500 Bewertungen</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Affirmations-Playlists zum Hören, mit Stimmen und Beats</td><td>Keines aufgeführt</td><td>iPhone, Android</td><td>4,8 bei 12.000 Bewertungen</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Zitate aus Themen, die du wählst, und deine eigenen Zeilen</td><td>Ja</td><td>iPhone, iPad, Android</td><td>Neu, noch zu wenige Bewertungen, um viel zu sagen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Zitate aus Themen, die du wählst, und deine eigenen Zeilen</td><td>Ja</td><td>iPhone, iPad, Android</td><td>4,8</td></tr>
           </table>
         </div>
         <p>Alle fünf lassen sich kostenlos laden und haben eine Bezahlstufe obendrauf. Die Preise in dieser Kategorie werden stark getestet, deshalb stehen sie datiert auf der Vergleichsseite jeder App und nicht hier.</p>
@@ -425,7 +425,7 @@ _page(c, dict(
          "Am besten, wenn du sie glaubst. Forschung von Joanne Wood hat gezeigt, dass starke positive Sätze bei Menschen, denen es schlecht geht, nach hinten losgehen können, darum helfen bescheidene, konkrete Sätze oft mehr als große Behauptungen."),
     ],
     sources=_sources("Quellen",
-        "Bewertungen, Zahl der Bewertungen, Geräte, Sprachen und Funktionen stammen aus dem Eintrag jeder App im US-App-Store vom 3. Dezember 2026: %s, %s, %s und %s. Das Sperrbildschirm-Widget von I am ist nach %s beschrieben, und die Präsenz jeder App bei Google Play wurde am selben Tag geprüft. Die vier oben verlinkten Vergleichsseiten nennen die Preise jeder App mit dem Datum, an dem sie abgelesen wurden. Dailies wird anhand der aktuellen Version beschrieben, in Worten statt in Zahlen. Die besten Apps für Motivationszitate haben <a href=\"%s\">einen eigenen Vergleich</a>, und weitere Vergleiche stehen auf der <a href=\"%s\">Vergleichsseite</a>." % (
+        "Bewertungen, Zahl der Bewertungen, Geräte, Sprachen und Funktionen stammen aus dem Eintrag jeder App im US-App-Store vom 3. Dezember 2026: %s, %s, %s und %s. Das Sperrbildschirm-Widget von I am ist nach %s beschrieben, und die Präsenz jeder App bei Google Play wurde am selben Tag geprüft. Die vier oben verlinkten Vergleichsseiten nennen die Preise jeder App mit dem Datum, an dem sie abgelesen wurden. Dailies wird anhand der aktuellen Version beschrieben. Die Bewertung von Dailies ist der Durchschnitt im App Store über alle Länder. Die besten Apps für Motivationszitate haben <a href=\"%s\">einen eigenen Vergleich</a>, und weitere Vergleiche stehen auf der <a href=\"%s\">Vergleichsseite</a>." % (
             _srcs(c) + (src(IAM_BLOG, "ihrer eigenen Anleitung"), u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/"))),
         "Die Preise im App Store ändern sich in dieser Kategorie oft und werden häufig getestet. Prüf den Eintrag, bevor du kaufst."),
 ))
@@ -441,7 +441,7 @@ _page(c, dict(
     og_description="I am, Mantra, ThinkUp, Innertune e Dailies: quali si leggono, quali si ascoltano e dati dell’App Store datati.",
     h1="Le migliori app di affermazioni per iPhone",
     lede="Le app di affermazioni sono di due tipi che sull’App Store sembrano uguali: quelle che leggi, una frase alla volta sulla schermata di blocco, e quelle che ascolti, una sessione con le cuffie. Ecco le quattro che saltano fuori più spesso, più Dailies, che non è un’app di affermazioni ma è dove arriva qualcuno quando le affermazioni non fanno presa. Cosa fa ognuna, per chi è adatta e i dati della sua scheda sull’App Store, con la data.",
-    meta2="Valutazioni lette dall’App Store statunitense il 3 dicembre 2026 &middot; Dailies descritta dalla versione attuale, senza cifre",
+    meta2="Valutazioni lette dall’App Store statunitense il 3 dicembre 2026 &middot; Dailies descritta dalla versione attuale",
     toc=_toc("In breve", "A colpo d’occhio", "Come scegliere", "Domande"),
     body="""
       <section id="disclosure">
@@ -467,7 +467,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>Affermazioni da leggere, scrivere e registrare, e sessioni guidate</td><td>Non descritto nella scheda</td><td>iPhone, iPad, Apple Watch</td><td>4,8 su 35 mila valutazioni</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affermazioni che registri e ascolti, con la musica</td><td>Nessuno indicato</td><td>iPhone, Apple Watch, Android</td><td>4,7 su 7.500 valutazioni</td></tr>
             <tr><td><strong>Innertune</strong></td><td>Playlist di affermazioni da ascoltare, con voci e basi</td><td>Nessuno indicato</td><td>iPhone, Android</td><td>4,8 su 12 mila valutazioni</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Frasi da temi che scegli tu, e le tue frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>Nuova, ancora troppo poche valutazioni per dire molto</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Frasi da temi che scegli tu, e le tue frasi</td><td>Sì</td><td>iPhone, iPad, Android</td><td>4,8</td></tr>
           </table>
         </div>
         <p>Tutte e cinque si scaricano gratis e hanno un livello a pagamento in più. In questa categoria i prezzi vengono testati molto, quindi sono nella pagina di confronto di ogni app, con la data, e non qui.</p>
@@ -522,7 +522,7 @@ _page(c, dict(
          "Funzionano meglio quando ci credi. Una ricerca di Joanne Wood ha trovato che le frasi positive molto forti possono avere l’effetto opposto su chi si sente giù, quindi frasi modeste e concrete di solito aiutano più delle grandi promesse."),
     ],
     sources=_sources("Fonti",
-        "Valutazioni, numero di valutazioni, dispositivi, lingue e funzioni sono stati letti dalla scheda di ogni app sull’App Store statunitense il 3 dicembre 2026: %s, %s, %s e %s. Il widget di I am per la schermata di blocco è descritto dalla %s, e la presenza di ogni app su Google Play è stata verificata lo stesso giorno. Le quattro pagine di confronto linkate sopra riportano i prezzi di ogni app con la data in cui sono stati letti. Dailies è descritta dalla versione attuale, a parole e non con le cifre. Le migliori app di frasi motivazionali hanno <a href=\"%s\">un confronto tutto loro</a>, e altri confronti sono nella <a href=\"%s\">pagina dei confronti</a>." % (
+        "Valutazioni, numero di valutazioni, dispositivi, lingue e funzioni sono stati letti dalla scheda di ogni app sull’App Store statunitense il 3 dicembre 2026: %s, %s, %s e %s. Il widget di I am per la schermata di blocco è descritto dalla %s, e la presenza di ogni app su Google Play è stata verificata lo stesso giorno. Le quattro pagine di confronto linkate sopra riportano i prezzi di ogni app con la data in cui sono stati letti. Dailies è descritta dalla versione attuale. La sua valutazione è la media dell’App Store in tutti i paesi. Le migliori app di frasi motivazionali hanno <a href=\"%s\">un confronto tutto loro</a>, e altri confronti sono nella <a href=\"%s\">pagina dei confronti</a>." % (
             _srcs(c) + (src(IAM_BLOG, "sua guida"), u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/"))),
         "In questa categoria i prezzi su App Store cambiano spesso e vengono testati di frequente. Controlla la scheda prima di acquistare."),
 ))
@@ -538,7 +538,7 @@ _page(c, dict(
     og_description="I am、Mantra、ThinkUp、Innertune、Dailies。読むアプリと聴くアプリ、そして日付つきの App Store の数値。",
     h1="iPhone のおすすめアファメーションアプリ",
     lede="アファメーションアプリには、App Store では同じように見えるふたつの種類があります。ロック画面で一行ずつ読むものと、イヤホンをつけてセッションとして聴くものです。ここでは、よく名前の挙がる4つに加えて、Dailies を取り上げます。Dailies はアファメーションアプリではありませんが、アファメーションがしっくりこなかった人がたどり着く場所のひとつです。それぞれが何をするのか、誰に向いているのか、そして各 App Store のページの数値を、日付つきでまとめました。",
-    meta2="評価は2026年12月3日に米国 App Store で確認 &middot; Dailies は現行バージョンをもとに、数値を使わずに説明",
+    meta2="評価は2026年12月3日に米国 App Store で確認 &middot; Dailies は現行バージョンをもとに説明",
     toc=_toc("結論から", "ひと目で比較", "選び方", "よくある質問"),
     body="""
       <section id="disclosure">
@@ -564,7 +564,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>読む、書く、録音するアファメーションと、ガイドつきセッション</td><td>ページに記載なし</td><td>iPhone、iPad、Apple Watch</td><td>4.8（評価3.5万件）</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>自分で録音して、音楽にのせて聴くアファメーション</td><td>記載なし</td><td>iPhone、Apple Watch、Android</td><td>4.7（評価7500件）</td></tr>
             <tr><td><strong>Innertune</strong></td><td>声とビートつきの、聴くアファメーションのプレイリスト</td><td>記載なし</td><td>iPhone、Android</td><td>4.8（評価1.2万件）</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>自分で選んだトピックの名言と、自分の言葉</td><td>あり</td><td>iPhone、iPad、Android</td><td>新しいアプリのため、まだ評価が少なく参考になりません</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>自分で選んだトピックの名言と、自分の言葉</td><td>あり</td><td>iPhone、iPad、Android</td><td>4.8</td></tr>
           </table>
         </div>
         <p>5つとも無料でダウンロードでき、その上に有料プランがあります。このカテゴリの価格は頻繁にテストされているので、ここではなく、各アプリとの比較ページに日付つきで載せています。</p>
@@ -619,7 +619,7 @@ _page(c, dict(
          "信じられるときに、いちばんよく効きます。Joanne Wood の研究では、強い肯定の言葉は、気分が落ちている人には逆効果になりうることがわかりました。だから、大きな宣言より、控えめで具体的な一文のほうが助けになりやすいのです。"),
     ],
     sources=_sources("出典",
-        "評価、評価の件数、対応デバイス、言語、機能は、2026年12月3日に各アプリの米国 App Store のページ（%s、%s、%s、%s）で確認しました。I am のロック画面ウィジェットは %s をもとに説明しており、各アプリが Google Play にあるかどうかも同じ日に確認しました。上でリンクした4つの比較ページには、各アプリの価格を確認した日付つきで載せています。Dailies は現行バージョンをもとに、数値ではなく言葉で説明しています。おすすめの名言アプリには <a href=\"%s\">別の比較ページ</a> があり、ほかの比較は <a href=\"%s\">比較ページ</a> にあります。" % (
+        "評価、評価の件数、対応デバイス、言語、機能は、2026年12月3日に各アプリの米国 App Store のページ（%s、%s、%s、%s）で確認しました。I am のロック画面ウィジェットは %s をもとに説明しており、各アプリが Google Play にあるかどうかも同じ日に確認しました。上でリンクした4つの比較ページには、各アプリの価格を確認した日付つきで載せています。Dailies は現行バージョンをもとに説明しています。Dailies の評価は、すべての国の App Store の平均です。おすすめの名言アプリには <a href=\"%s\">別の比較ページ</a> があり、ほかの比較は <a href=\"%s\">比較ページ</a> にあります。" % (
             _srcs(c) + (src(IAM_BLOG, "同社自身のガイド"), u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/"))),
         "このカテゴリの App Store の価格はよく変わり、頻繁にテストされています。購入の前にページを確かめてください。"),
 ))
@@ -635,7 +635,7 @@ _page(c, dict(
     og_description="I am、Mantra、ThinkUp、Innertune 和 Dailies：哪些用讀的、哪些用聽的，以及附日期的 App Store 數字。",
     h1="iPhone 最好用的肯定語 App",
     lede="肯定語 App 分成兩種，在 App Store 上看起來卻差不多：一種是用讀的，在鎖定畫面上一次一句；一種是用聽的，戴上耳機進行一段練習。這裡整理最常被提到的四個，再加上 Dailies。Dailies 不是肯定語 App，卻是有些人在肯定語不太管用時會轉向的地方。每一個做什麼、適合誰，以及各自 App Store 頁面上的數字，都附上日期。",
-    meta2="評分讀自美國 App Store，2026年12月3日 &middot; Dailies 依目前發行的版本描述，不列數字",
+    meta2="評分讀自美國 App Store，2026年12月3日 &middot; Dailies 依目前發行的版本描述",
     toc=_toc("簡短的答案", "一覽", "怎麼選", "常見問題"),
     body="""
       <section id="disclosure">
@@ -661,7 +661,7 @@ _page(c, dict(
             <tr><td><strong>Mantra</strong></td><td>可以讀、寫、錄音的肯定語，還有引導練習</td><td>頁面未說明</td><td>iPhone、iPad、Apple Watch</td><td>4.8（3.5萬則評分）</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>自己錄音、配上音樂來聽的肯定語</td><td>未列出</td><td>iPhone、Apple Watch、Android</td><td>4.7（7500則評分）</td></tr>
             <tr><td><strong>Innertune</strong></td><td>用聽的肯定語播放清單，有人聲和節拍</td><td>未列出</td><td>iPhone、Android</td><td>4.8（1.2萬則評分）</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>來自你自己挑的主題的句子，還有你寫的句子</td><td>有</td><td>iPhone、iPad、Android</td><td>新上架，評分還太少，參考價值不大</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>來自你自己挑的主題的句子，還有你寫的句子</td><td>有</td><td>iPhone、iPad、Android</td><td>4.8</td></tr>
           </table>
         </div>
         <p>五個都可以免費下載，另有付費方案。這個類別的價格常在測試，所以價格放在各 App 的比較頁上並附上日期，不放在這裡。</p>
@@ -716,7 +716,7 @@ _page(c, dict(
          "在你相信它的時候最有用。Joanne Wood 的研究發現，太強烈的正面句子對心情低落的人可能適得其反，所以低調而具體的句子，通常比宏大的宣言更有幫助。"),
     ],
     sources=_sources("資料來源",
-        "評分、評分數、支援裝置、語言和功能，皆於2026年12月3日讀自各 App 的美國 App Store 頁面：%s、%s、%s 和 %s。I am 的鎖定畫面小工具依據%s描述，各 App 是否上架 Google Play 也在同一天確認。上面連結的四個比較頁，列有各 App 的價格與讀取日期。Dailies 依目前發行的版本描述，用文字而不用數字。最好用的名言 App 有<a href=\"%s\">自己的比較頁</a>，更多比較請見<a href=\"%s\">比較頁面</a>。" % (
+        "評分、評分數、支援裝置、語言和功能，皆於2026年12月3日讀自各 App 的美國 App Store 頁面：%s、%s、%s 和 %s。I am 的鎖定畫面小工具依據%s描述，各 App 是否上架 Google Play 也在同一天確認。上面連結的四個比較頁，列有各 App 的價格與讀取日期。Dailies 依目前發行的版本描述。Dailies 的評分是所有國家/地區 App Store 的平均。最好用的名言 App 有<a href=\"%s\">自己的比較頁</a>，更多比較請見<a href=\"%s\">比較頁面</a>。" % (
             _srcs(c) + (src(IAM_BLOG, "它自己的教學"), u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/"))),
         "這個類別的 App Store 價格經常變動，也常在測試。購買前請先查看頁面。"),
 ))

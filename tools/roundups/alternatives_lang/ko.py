@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Motivation 앱의 대안 일곱 개 비교: 각 앱이 어떻게 다른지, 그리고 날짜를 밝힌 App Store 평점.',
     h1='2026년 Motivation 앱의 가장 좋은 대안',
     lede='Monkey Taps의 Motivation은 평가가 백만 개가 넘는 가장 큰 글귀 앱이고, 많은 사람에게 딱 맞는 앱이에요. 그런데 조금 다른 것을 원하는 사람도 있어요. 내가 고른 주제, 다른 모습, 하루에 글귀 하나만, 글귀 대신 확언, 또는 글 대신 목소리요. 그럴 때 사람들이 다음으로 찾는 앱이 이 일곱 개예요. 각 앱이 Motivation과 어떻게 다른지, App Store 페이지의 평점과 함께 날짜를 밝혀 정리했어요.',
-    meta2='평점은 2026년 12월 14일 미국 App Store에서 확인 &middot; Dailies는 현재 배포 버전을 기준으로 수치 없이 설명',
+    meta2='평점은 2026년 12월 14일 미국 App Store에서 확인 &middot; Dailies는 현재 배포 버전을 기준으로 설명',
     toc=[
         ('short', '짧은 답'),
         ('glance', '한눈에 보기'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>앱</th><th>Motivation과 다른 점</th><th>위젯</th><th>평점, 2026년 12월 14일</th></tr>
             <tr><td><strong>Motivation</strong></td><td>비교의 기준: 가장 큰 라이브러리, 하루 동안 오는 알림, Apple Watch</td><td>홈 화면</td><td>평가 110만 개, 평점 4.8</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>내가 고른 주제, 매일 다른 순간, 그리고 친구에게 보낼 수 있는 봉투 속 글귀</td><td>홈 화면과 잠금 화면</td><td>새로 나온 앱이라 아직 평가가 적음</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>내가 고른 주제, 매일 다른 순간, 그리고 친구에게 보낼 수 있는 봉투 속 글귀</td><td>홈 화면과 잠금 화면</td><td>4.8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>오늘의 글귀 하나, 그리고 Siri가 글귀를 소리 내어 읽어 줌</td><td>페이지에 설명 없음</td><td>평가 6.6만 개, 평점 4.8</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>글귀와 함께 연설, 수면 사운드, 명상, 습관 트래커</td><td>글귀 위젯</td><td>평가 3.8만 개, 평점 4.9</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>유명한 명언을 전체 화면 배경화면으로</td><td>매일 명언 위젯</td><td>평가 1.47만 개, 평점 4.8</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>Motivation에서 무엇을 바꾸고 싶은지 생각해 보세요. 주제, 타이밍, 모습이라면 Dailies를 써 보세요. 더 적은 것을 원한다면 Daily Quote. 한곳에 더 많은 것을 원한다면 Motivational Quotes Daily. 다른 사람의 글귀보다 나에 대한 말을 하고 싶다면 I am이나 ThinkUp. 읽기보다 듣고 싶다면 Motivate예요.</p>
         <p>모두 무료로 써 볼 수 있어요. 일주일 동안 Motivation 옆에 하나를 깔아 두고, 그때까지도 읽고 있는 쪽을 남기는 것이 좋은 방법이에요.</p>
         <p>더 많은 앱을 나란히 보려면 <a href="/ko/compare/best-daily-motivational-quote-apps/">매일 동기 부여 글귀를 보내 주는 최고의 앱</a>과 <a href="/ko/compare/top-10-quote-widget-apps/">명언 위젯 앱 TOP 10</a>을 보세요.</p>
+        <p>습관, 자기 돌봄, 집중 앱까지 글귀 앱과 나란히 보려면 <a href="/ko/compare/best-motivational-apps/">최고의 동기 부여 앱</a>을 보세요.</p>
       </section>
 """,
     faq_h2='자주 묻는 질문',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>출처</h2>
-        <p>평점, 평가 수, 기능은 2026년 12월 14일 각 앱의 미국 App Store 페이지에서 확인했어요: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Google Play에 있는 앱은 <a href="/ko/compare/best-daily-motivational-quote-apps/">매일 동기 부여 글귀를 보내 주는 최고의 앱</a>을 위해 2026년 12월 9일에 확인했어요. 기능은 그 앱의 페이지에 직접 나와 있을 때만 여기에 적었어요. Dailies는 현재 배포 버전을 기준으로 수치 대신 말로 설명해요. 다른 앱도 <a href="/ko/compare/">비교 페이지</a>에 각각의 비교가 있어요.</p>
+        <p>평점, 평가 수, 기능은 2026년 12월 14일 각 앱의 미국 App Store 페이지에서 확인했어요: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a>, <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Google Play에 있는 앱은 <a href="/ko/compare/best-daily-motivational-quote-apps/">매일 동기 부여 글귀를 보내 주는 최고의 앱</a>을 위해 2026년 12월 9일에 확인했어요. 기능은 그 앱의 페이지에 직접 나와 있을 때만 여기에 적었어요. Dailies는 현재 배포 버전을 기준으로 설명해요. Dailies의 평점은 모든 국가 App Store의 평균이에요. 다른 앱도 <a href="/ko/compare/">비교 페이지</a>에 각각의 비교가 있어요.</p>
         <p class="doc-meta">이 분야의 App Store 가격은 자주 바뀌고 테스트도 많이 해요. 구입하기 전에 앱 페이지를 확인하세요.</p>
       </section>""",
 )

@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='10の名言ウィジェットアプリを比較しました。それぞれのウィジェットに何が表示されるか、どう整えられるか。App Store の評価は日付つきです。',
     h1='名言ウィジェットアプリ トップ10',
     lede='名言ウィジェットは、ホーム画面やロック画面に一文を置いてくれます。何も開かなくても、スマートフォンを手に取るたびに目に入ります。名言ウィジェットを探していると、何度も名前の挙がるアプリが10あります。それぞれがどこに名言を表示するのか、どうやって自分らしくできるのか、ほかに何ができるのか、そして App Store のページの評価を、日付つきでまとめました。',
-    meta2='評価は2026年12月11日に米国 App Store で確認 &middot; Dailies は現行バージョンをもとに、数値を使わずに説明',
+    meta2='評価は2026年12月11日に米国 App Store で確認 &middot; Dailies は現行バージョンをもとに説明',
     toc=[
         ('short', '結論から'),
         ('glance', 'ひと目で比較'),
@@ -45,7 +45,7 @@ PAGE = dict(
         <div class="table-scroll">
           <table>
             <tr><th>アプリ</th><th>名言が表示される場所</th><th>自分らしく整える</th><th>特徴</th><th>評価（2026年12月11日）</th></tr>
-            <tr><td><strong>Dailies</strong></td><td>ホーム画面とロック画面</td><td>写真、動くエフェクト</td><td>誰かに送れる封筒と、動くホーム画面のウィジェット</td><td>新しいアプリのため、まだ評価が少ない</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>ホーム画面とロック画面</td><td>写真、動くエフェクト</td><td>誰かに送れる封筒と、動くホーム画面のウィジェット</td><td>4.8</td></tr>
             <tr><td><strong>Motivation</strong></td><td>ホーム画面</td><td>フォント、色、テーマ、プレミアムでは自分の写真も</td><td>最大のライブラリと、Apple Watch</td><td>4.8（評価110万件）</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>毎日の名言ウィジェット</td><td>背景とフォント</td><td>数千の有名な名言を、全画面の壁紙に</td><td>4.8（評価1.47万件）</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>ホーム画面とロック画面</td><td>40種類以上のデザイン、フォント、色、自分の写真</td><td>時刻、日付、バッテリーのウィジェットも。33の言語</td><td>4.5（評価322件）</td></tr>
@@ -125,6 +125,7 @@ PAGE = dict(
         <p>まず、名言をどこに置きたいかから考えてみてください。ここで紹介するアプリは、どれもホーム画面に対応しています。ロック画面については、Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Flint、そしてふたつの Quote Widget アプリが、ページにロック画面のウィジェットを記載しています。次に、そこで何が変わってほしいかを考えます。1日にひとつの名言か、見るたびに新しい名言か、1日を通していくつかか。最後に、誰の言葉がほしいかを決めます。有名な名言のライブラリか、フォローする人か、自分で選んだトピックか、自分のために書かれた言葉か。</p>
         <p>10のアプリはどれも無料で試せます。ふたつのウィジェットを1週間並べて置き、まだ読んでいるほうを残してください。</p>
         <p>毎日名言を届けてくれるアプリについては、<a href="/ja/compare/best-daily-motivational-quote-apps/">毎日名言が届くおすすめのアプリ</a>をご覧ください。聖書の言葉なら、このリストでは Tendr と Quote widget+ が扱っています。</p>
+        <p>習慣、セルフケア、集中のアプリも名言アプリと並べて見たいなら、<a href="/ja/compare/best-motivational-apps/">おすすめモチベーションアプリ</a>をご覧ください。</p>
       </section>
 """,
     faq_h2='よくある質問',
@@ -142,7 +143,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>出典</h2>
-        <p>評価、評価件数、機能は、2026年12月11日にそれぞれのアプリの米国 App Store のページで確認しました。<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>、<a href="https://apps.apple.com/us/app/affirmations-quote-widget/id1513892101" rel="nofollow">Affirmations &amp; Quote Widget</a>、<a href="https://apps.apple.com/us/app/motivation-widget-and-quotes/id1668567814" rel="nofollow">Motivation Widget and Quotes</a>、<a href="https://apps.apple.com/us/app/quote-widget/id1159644585" rel="nofollow">Quote widget+</a>、<a href="https://apps.apple.com/us/app/tendr-widgets-quotes/id6757603618" rel="nofollow">Tendr</a>、<a href="https://apps.apple.com/us/app/quote-widget-daily-motivation/id6443703993" rel="nofollow">Quote Widget: Daily Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-widget-daily-motivation/id1540493973" rel="nofollow">Quotes Widget: Daily Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-widget-flint/id6777640612" rel="nofollow">Quotes Widget: Flint</a>。機能は、そのアプリ自身のページに記載がある場合にだけ載せています。Dailies は現行バージョンをもとに、数値ではなく言葉で説明しています。ほかのアプリについても、<a href="/ja/compare/">比較ページ</a>にそれぞれの比較があります。</p>
+        <p>評価、評価件数、機能は、2026年12月11日にそれぞれのアプリの米国 App Store のページで確認しました。<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>、<a href="https://apps.apple.com/us/app/affirmations-quote-widget/id1513892101" rel="nofollow">Affirmations &amp; Quote Widget</a>、<a href="https://apps.apple.com/us/app/motivation-widget-and-quotes/id1668567814" rel="nofollow">Motivation Widget and Quotes</a>、<a href="https://apps.apple.com/us/app/quote-widget/id1159644585" rel="nofollow">Quote widget+</a>、<a href="https://apps.apple.com/us/app/tendr-widgets-quotes/id6757603618" rel="nofollow">Tendr</a>、<a href="https://apps.apple.com/us/app/quote-widget-daily-motivation/id6443703993" rel="nofollow">Quote Widget: Daily Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-widget-daily-motivation/id1540493973" rel="nofollow">Quotes Widget: Daily Motivation</a>、<a href="https://apps.apple.com/us/app/quotes-widget-flint/id6777640612" rel="nofollow">Quotes Widget: Flint</a>。機能は、そのアプリ自身のページに記載がある場合にだけ載せています。Dailies は現行バージョンをもとに説明しています。Dailies の評価は、すべての国の App Store の平均です。ほかのアプリについても、<a href="/ja/compare/">比較ページ</a>にそれぞれの比較があります。</p>
         <p class="doc-meta">このカテゴリの App Store の価格はよく変わり、頻繁にテストされています。購入の前にページを確かめてください。</p>
       </section>""",
 )

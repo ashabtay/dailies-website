@@ -6,7 +6,7 @@ PAGE = dict(
     og_description='Zeven alternatieven voor de app Motivation vergeleken: waarin elke app verschilt, en beoordelingen uit de App Store, met datum.',
     h1='De beste alternatieven voor de app Motivation in 2026',
     lede='Motivation, van Monkey Taps, is de grootste quote-app die er is, met meer dan een miljoen beoordelingen, en voor veel mensen is hij precies goed. Anderen willen iets net anders: onderwerpen die je zelf kiest, een andere look, één quote per dag en verder niets, affirmaties in plaats van quotes, of een stem in plaats van tekst. Bij deze zeven apps kijken mensen dan verder. Hier lees je waarin elke app van Motivation verschilt en welke beoordeling op de App Store-pagina staat, met datum.',
-    meta2='Beoordelingen gelezen in de Amerikaanse App Store op 14 december 2026 &middot; Dailies beschreven vanuit de huidige versie, zonder cijfers',
+    meta2='Beoordelingen gelezen in de Amerikaanse App Store op 14 december 2026 &middot; Dailies beschreven vanuit de huidige versie',
     toc=[
         ('short', 'Het korte antwoord'),
         ('glance', 'In één oogopslag'),
@@ -41,7 +41,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Waarin de app verschilt van Motivation</th><th>Widgets</th><th>Beoordeling, 14 dec. 2026</th></tr>
             <tr><td><strong>Motivation</strong></td><td>Het ijkpunt: de grootste bibliotheek, herinneringen door de dag heen, Apple Watch</td><td>Beginscherm</td><td>4,8 op basis van 1,1 mln. beoordelingen</td></tr>
-            <tr><td><strong>Dailies</strong></td><td>Onderwerpen die je zelf kiest, elke dag een ander moment, en een quote in een envelop die je naar een vriend of vriendin stuurt</td><td>Beginscherm en toegangsscherm</td><td>Nieuw, nog te weinig beoordelingen</td></tr>
+            <tr><td><strong>Dailies</strong></td><td>Onderwerpen die je zelf kiest, elke dag een ander moment, en een quote in een envelop die je naar een vriend of vriendin stuurt</td><td>Beginscherm en toegangsscherm</td><td>4,8</td></tr>
             <tr><td><strong>Daily Quote</strong></td><td>Eén quote van de dag, en Siri leest quotes voor</td><td>Niet beschreven op de App Store-pagina</td><td>4,8 op basis van 66K beoordelingen</td></tr>
             <tr><td><strong>Motivational Quotes Daily</strong></td><td>Quotes met speeches, slaapgeluiden, meditaties en een gewoontetracker</td><td>Quotewidgets</td><td>4,9 op basis van 38K beoordelingen</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Beroemde quotes als achtergrond voor het hele scherm</td><td>Een widget met dagelijkse quotes</td><td>4,8 op basis van 14,7K beoordelingen</td></tr>
@@ -105,6 +105,7 @@ PAGE = dict(
         <p>Vraag je af wat je aan Motivation zou veranderen. Gaat het om de onderwerpen, het moment of de look, probeer dan Dailies. Wil je minder, dan Daily Quote. Wil je meer op één plek, dan Motivational Quotes Daily. Gaat het om quotes zelf, en zeg je liever iets over jezelf, dan I am of ThinkUp. Luister je liever dan dat je leest, dan Motivate.</p>
         <p>Je kunt ze allemaal gratis proberen. Er een een week lang naast Motivation installeren en de app houden die je dan nog leest, is een goede manier om te kiezen.</p>
         <p>Meer apps naast elkaar vind je in <a href="/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/">de beste apps met dagelijkse motiverende quotes</a> en <a href="/nl/vergelijken/top-10-quote-widget-apps/">de top 10 apps met quotewidgets</a>.</p>
+        <p>Voor apps voor gewoontes, zelfzorg en focus naast de quote-apps, lees <a href="/nl/vergelijken/beste-motivatie-apps/">de beste motivatie-apps</a>.</p>
       </section>
 """,
     faq_h2='Vragen',
@@ -124,7 +125,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Bronnen</h2>
-        <p>Beoordelingen, aantallen beoordelingen en functies zijn op 14 december 2026 gelezen op de pagina van elke app in de Amerikaanse App Store: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> en <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Welke apps op Google Play staan, is op 9 december 2026 gelezen voor <a href="/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/">de beste apps met dagelijkse motiverende quotes</a>. Een functie staat hier alleen als de eigen App Store-pagina van de app hem beschrijft. Dailies is beschreven vanuit de huidige versie, in woorden in plaats van cijfers. Meer apps hebben een eigen vergelijking op de <a href="/nl/vergelijken/">pagina met vergelijkingen</a>.</p>
+        <p>Beoordelingen, aantallen beoordelingen en functies zijn op 14 december 2026 gelezen op de pagina van elke app in de Amerikaanse App Store: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> en <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Welke apps op Google Play staan, is op 9 december 2026 gelezen voor <a href="/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/">de beste apps met dagelijkse motiverende quotes</a>. Een functie staat hier alleen als de eigen App Store-pagina van de app hem beschrijft. Dailies is beschreven vanuit de huidige versie. De beoordeling van Dailies is het gemiddelde in de App Store over alle landen. Meer apps hebben een eigen vergelijking op de <a href="/nl/vergelijken/">pagina met vergelijkingen</a>.</p>
         <p class="doc-meta">Prijzen in de App Store veranderen in deze categorie vaak en worden regelmatig getest. Bekijk de App Store-pagina voordat je iets koopt.</p>
       </section>""",
 )
