@@ -216,6 +216,13 @@
     });
   });
 
+  // The Open When page has a button that does what a tap on the wax does.
+  var write = form.querySelector('.en-write');
+  if (write) {
+    write.hidden = false;
+    write.addEventListener('click', send);
+  }
+
   // Return in a name field does what a tap on the wax does: it opens the
   // Open When composer. (The form has no submit button.)
   form.addEventListener('submit', function (e) { e.preventDefault(); });

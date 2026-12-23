@@ -632,6 +632,16 @@ html.pl-locked, html.pl-locked body{overflow:hidden}
 .en-name{display:inline-block; padding:0 .3em; border-radius:6px; background:rgba(244,236,220,.2); border-bottom:1px dashed rgba(244,236,220,.7)}
 .en-list .en-name{background:var(--chip-on); border-bottom-color:var(--accent-dim)}
 
+/* the Open When letters page: its button, and the list of posts */
+.en-write{width:100%; border:0; font:inherit; font-weight:600; cursor:pointer}
+.en-write[hidden]{display:none}
+.ow-ideas{list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:10px}
+.wp-body .ow-ideas a{display:block; padding:11px 16px; border:1px solid var(--rule); border-radius:999px; color:var(--text); text-decoration:none}
+.wp-body .ow-ideas a:hover{border-color:var(--accent)}
+.wp-body .ow-sample .btn{border:1px solid var(--rule); color:var(--text); text-decoration:none}
+.ow-label{margin:0 0 -4px 2px; color:var(--text-dim); font:italic 18px/1.3 var(--f-display)}
+.en-fields[hidden]{display:none}
+
 /* the body of both pages */
 .wp-body{padding:clamp(40px,5vw,66px) 0 clamp(20px,3vw,40px)}
 .wp-body > section{margin-bottom:clamp(46px,5.5vw,70px)}

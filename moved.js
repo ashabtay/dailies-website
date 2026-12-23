@@ -26,7 +26,6 @@
   "/es-es/guias/frases-graciosas-cada-dia-iphone/": "/es-es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/",
   "/no/guider/morsomme-sitater-hver-dag-iphone/": "/no/guider/sitater-pa-iphone-laseskjermen/",
   "/pl/poradniki/zabawne-cytaty-na-kazdy-dzien-iphone/": "/pl/poradniki/cytaty-na-ekranie-blokady-iphone/",
-  "/open-when-letters/": "/blog/how-to-write-open-when-letters/",
   "/blog/how-to-stop-procrastinating/": "/blog/discipline-and-consistency-quotes/",
   "/es/blog/como-dejar-de-procrastinar/": "/es/blog/frases-de-disciplina-y-constancia/",
   "/pt/blog/como-parar-de-procrastinar/": "/pt/blog/frases-de-disciplina-e-constancia/",

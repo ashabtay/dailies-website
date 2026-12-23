@@ -1,15 +1,13 @@
-/* The lines of the retired /open-when-letters/ page, by moment.
+/* The lines of /open-when-letters/ (English only, edited by hand, not by
+   tools/play_pages.py), by moment.
 
-   /e/ still loads this, so a letter sealed there before the page was taken
-   off reads as it did; its More link now goes to the encouragement page.
+   /e/ loads this too, so a letter sealed there from the page reads as it
+   did.
 
    Built from sets play-lines.js already has, so every line is still word for
    word from the app's corpus. Each moment is also the "open when" key the
    letter carries (play.js WHEN), so the chip a sender picks is what the
-   envelope says on its front.
-
-   Before this ships it belongs in tools/play/lines.json and play_pages.py,
-   like the other envelope pages, with every language. */
+   envelope says on its front. */
 (function () {
   'use strict';
   var D = window.DailiesLines;
