@@ -5,14 +5,14 @@
    home page and the posts need no envelope page in between. The envelope
    page's lines and play.js load on the first click only.
 
-     <a href="/words-of-encouragement/" data-write>              a house line
+     <a href="/open-when-letters/" data-write>                   a house line
      <a href="..." data-write data-q="e616fae0" data-w="push">   that line, at
                                                                   that moment
 
    data-q is a line of play-lines.js (its short id); data-w is one of the
    app's moments (play.js WHEN). Should anything fail to load, or the line
    not be there, the link is followed as an ordinary link: its href is the
-   envelope page, which opens on the same line. */
+   envelope page, on the same line, or the Open When landing page. */
 (function () {
   'use strict';
   var loading = null;
