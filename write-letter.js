@@ -2,7 +2,7 @@
 
    A link marked data-write opens the site's Open When composer
    (/open-when-composer.js, through play.js openLetter) in place, so the
-   home page and the posts need no envelope page in between. The envelope
+   posts need no envelope page in between. The envelope
    page's lines and play.js load on the first click only.
 
      <a href="/open-when-letters/" data-write>                   a house line

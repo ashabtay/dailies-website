@@ -89,6 +89,8 @@ def signature(path):
     # The language menu is chrome, not content: adding a language to the site
     # rewrites it on every page and must not move every page's date.
     s = re.sub(r'<details class="lang">.*?</details>(?:<script>.*?</script>)?', "", s, flags=re.S)
+    # So is the footer's link to the letters page, added to every page at once.
+    s = re.sub(r'<a href="/open-when-letters/"(?: aria-current="page")?>Open When letters</a>\s*(?=<a href="/compare/">)', "", s)
     s = re.sub(r"\s+", " ", s).strip()
     return hashlib.sha256(s.encode("utf-8")).hexdigest()
 
