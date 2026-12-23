@@ -12,8 +12,7 @@
    data-q is a line of play-lines.js (its short id); data-w is one of the
    app's moments (play.js WHEN). Should anything fail to load, or the line
    not be there, the link is followed as an ordinary link: its href is the
-   Open When letters page (or, in a language without one, the envelope
-   page), which opens on the same line. */
+   envelope page, on the same line, or the Open When landing page. */
 (function () {
   'use strict';
   var loading = null;
