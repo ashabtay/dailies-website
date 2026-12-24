@@ -4,11 +4,9 @@ Writes the "best ... apps" roundups that are not the original one: the Bible
 verse widget apps, the by-year list and the rest, in every language they
 exist in.
 
-Run it from the root of this repo, then app_card.py (the download card),
-languages.py and sitemap.py:
+Run it from the root of this repo, then languages.py and sitemap.py:
 
     python3 tools/roundup_pages.py
-    python3 tools/app_card.py
     python3 tools/languages.py
     python3 tools/sitemap.py
 
