@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>規模最大的句子 App，由 Monkey Taps 開發，有超過一百萬則評分。它的頁面描述了主畫面小工具，想放幾個都可以，並能在 App 裡用字型和顏色設計外觀，另外還有一天當中的提醒，以及依類別分的句子。它也能在 Apple Watch 上使用，提供十四種語言。免費方案有廣告；付費版會移除廣告，並加入主題樣式和你自己的背景照片。</p>
-        <p><strong>最適合：</strong>想要安全、評價好的選擇的人。<a href="/zh-hant/compare/dailies-vs-motivation/">Dailies vs Motivation</a> 會詳細說明兩者的差異。</p>
+        <p><strong>最適合：</strong>想要安全、評價好的選擇的人。<a href="/zh-hant/compare/best-daily-motivational-quote-apps/#vs-motivation">Dailies vs Motivation</a> 會詳細說明兩者的差異。</p>
       </section>
 
       <section id="quotes-daily-inspiration">
@@ -125,7 +125,7 @@ PAGE = dict(
         <p>先想想你想把句子放在哪裡。這裡的每個 App 都支援主畫面；至於鎖定畫面，Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Flint 和兩個 Quote Widget App 都在頁面上描述了鎖定畫面小工具。接著想想上面應該怎麼變換：一天一句、每次看都是新的一句，還是一天當中出現幾句。最後決定你想要誰的話：一個名言庫、你追蹤的人、你挑的主題，或為你寫的句子。</p>
         <p>十個都可以免費試用。把兩個小工具並排放一個星期，留下你還在讀的那一個。</p>
         <p>想找每天送你一句話的 App，請看<a href="/zh-hant/compare/best-daily-motivational-quote-apps/">最好的每日激勵句子 App</a>。如果你想要聖經經文，這份清單上的 Tendr 和 Quote widget+ 都有。</p>
-        <p>想把習慣、自我照顧和專注的 App 跟句子 App 放在一起比較，請看<a href="/zh-hant/compare/best-motivational-apps/">最好的激勵 App</a>。</p>
+        <p>想把習慣、自我照顧和專注的 App 跟句子 App 放在一起比較，請看<a href="/zh-hant/compare/best-daily-motivational-quote-apps/#more-apps">最好的激勵 App</a>。</p>
       </section>
 """,
     faq_h2='常見問題',

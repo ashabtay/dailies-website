@@ -61,7 +61,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>規模最大的句子 App，由 Monkey Taps 開發，在 Google Play 上的下載次數超過一千萬。你可以選擇感興趣的類別，從自尊、家庭到運動和職涯，除了主畫面小工具上的句子，一天當中也會收到提醒。它也能在 Wear OS 手錶上使用。這個 App 含有廣告，並提供 App 內購買。</p>
-        <p><strong>最適合：</strong>想要安全、評價好的選擇的人。<a href="/zh-hant/compare/dailies-vs-motivation/">Dailies vs Motivation</a> 會詳細說明兩者的差異。</p>
+        <p><strong>最適合：</strong>想要安全、評價好的選擇的人。<a href="/zh-hant/compare/best-daily-motivational-quote-apps/#vs-motivation">Dailies vs Motivation</a> 會詳細說明兩者的差異。</p>
       </section>
 
       <section id="daily-365">

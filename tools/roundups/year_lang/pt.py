@@ -18,6 +18,8 @@ PAGE = dict(
         ('thinkup', 'ThinkUp'),
         ('motivate', 'Motivate'),
         ('every-day', 'Uma frase todo dia'),
+        ('vs-motivation', 'Dailies vs Motivation'),
+        ('more-apps', 'Mais apps lado a lado'),
         ('choose', 'Como escolher'),
         ('faq', 'Perguntas'),
     ],
@@ -49,7 +51,7 @@ PAGE = dict(
             <tr><td><strong>Motivate</strong></td><td>Novos vídeos motivacionais e uma notificação para assistir</td><td>Só na Tela de Início</td><td>Discursos completos, com vídeos novos todo dia</td><td>4,8 com 8.300 avaliações</td></tr>
           </table>
         </div>
-        <p>Os sete são gratuitos para baixar, com um plano pago por cima. Os preços nesta categoria passam por muitos testes, então eles ficam na página de comparação de cada app, com data, e não aqui.</p>
+        <p>Os sete são gratuitos para baixar, com um plano pago por cima.</p>
       </section>
 
       <section id="dailies">
@@ -61,7 +63,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>O maior app de frases que existe, feito pela Monkey Taps, com mais de um milhão de avaliações. Ele envia algumas frases ao longo do dia, mantém a frase do momento em widgets da Tela de Início e da Tela Bloqueada e deixa você navegar por milhares de outras por categoria. Está em mais aparelhos do que qualquer outro desta lista, incluindo Apple Watch e Apple TV, funciona em catorze idiomas e conta sequências de dias, se é isso que te faz voltar. O plano gratuito tem anúncios; o premium tira os anúncios e libera mais temas e as suas próprias fotos.</p>
-        <p><strong>Melhor para:</strong> quem quer a escolha segura e bem avaliada, principalmente no Apple Watch. <a href="/pt/comparar/dailies-vs-motivation/">Dailies vs Motivation</a> entra nas diferenças.</p>
+        <p><strong>Melhor para:</strong> quem quer a escolha segura e bem avaliada, principalmente no Apple Watch. <a href="#vs-motivation">Dailies vs Motivation</a> entra nas diferenças.</p>
       </section>
 
       <section id="daily-quote">
@@ -101,12 +103,36 @@ PAGE = dict(
         <p>Um widget faz o mesmo trabalho sem notificação. Dailies, Motivation e I am mantêm a frase do momento na Tela de Início e na Tela Bloqueada, então ela está lá toda vez que você pega o iPhone.</p>
       </section>
 
+      <section id="vs-motivation">
+        <h2>Dailies vs Motivation</h2>
+        <div class="table-scroll">
+          <table>
+            <tr><th>Se você&hellip;</th><th>Escolha</th></tr>
+            <tr><td>Quer usar no Apple Watch, na Apple TV ou no iMessage</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Lê num idioma que o Dailies não oferece</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Precisa de uma sequência de dias para não desistir</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Quer controle de verdade sobre o visual da frase: fundos, fontes, efeitos</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>Quer seguir temas que você escolhe</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>Quer um app sem nenhum anúncio e sem login</td><td><strong>Dailies</strong></td></tr>
+          </table>
+        </div>
+        <p>O Motivation é o app maior, mais seguro e mais testado por muita gente, e em idiomas e aparelhos não há comparação. O Dailies é para quem quer a mesma frase diária com uma mira mais precisa, com o visual que escolheu, chegando sem hora marcada.</p>
+      </section>
+
+      <section id="more-apps">
+        <h2>Mais apps lado a lado</h2>
+        <ul>
+          <li><strong><a href="https://apps.apple.com/us/app/mantra-daily-affirmations/id1202851636" rel="nofollow">Mantra</a></strong> se você quer ler afirmações e também praticar: escrever as suas, gravar a sua voz, seguir sessões guiadas.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/innertune-daily-affirmations/id6443625379" rel="nofollow">Innertune</a></strong> se você quer playlists de afirmações tocando ao fundo, enquanto trabalha ou na hora de dormir.</li>
+        </ul>
+        <p>Para ver apps de hábitos, autocuidado e foco ao lado dos apps de frases, veja <a href="/pt/comparar/melhores-apps-motivacionais/">os melhores apps motivacionais</a>.</p>
+      </section>
+
       <section id="choose">
         <h2>Como escolher</h2>
         <p>Pergunte a si o que você vai estar fazendo quando a motivação chegar. Se a resposta é esperar na fila do café com uma mão livre, você quer uma frase que dê para ler em três segundos: Dailies, Motivation, Daily Quote ou I am. Se é uma viagem de trem com fones de ouvido, o ThinkUp ou o Motivate podem te dar mais. Depois pergunte se você quer as palavras de outra pessoa ou uma frase sobre você, e se uma frase por dia basta ou se você gostaria de algumas.</p>
         <p>Dá para experimentar os sete de graça. Instalar dois por duas semanas e ficar com o que você ainda lê é um jeito perfeitamente bom de decidir.</p>
-        <p>Se o que você procura são principalmente afirmações, <a href="/pt/comparar/melhores-apps-de-afirmacoes/">os melhores apps de afirmações</a> coloca o I am e o ThinkUp ao lado do Mantra e do Innertune. Se é um versículo da Bíblia, <a href="/pt/comparar/melhores-apps-de-versiculos-biblicos/">os melhores apps de versículos bíblicos</a> mostra os apps feitos para isso.</p>
-        <p>Para ver apps de hábitos, autocuidado e foco ao lado dos apps de frases, veja <a href="/pt/comparar/melhores-apps-motivacionais/">os melhores apps motivacionais</a>.</p>
+        <p>Se o que você procura é um versículo da Bíblia, <a href="/pt/comparar/melhores-apps-de-versiculos-biblicos/">os melhores apps de versículos bíblicos</a> mostra os apps feitos para isso.</p>
       </section>
 """,
     faq_h2='Perguntas',
@@ -126,7 +152,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Fontes</h2>
-        <p>Notas, número de avaliações, aparelhos e idiomas foram lidos na página de cada app na App Store dos Estados Unidos em 9 de dezembro de 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> e <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. O Motivational Quotes Daily no Android foi lido na <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">página dele no Google Play</a> no mesmo dia. O que dizemos sobre os recursos vem das mesmas páginas e das seis páginas de comparação indicadas acima, que também trazem os preços de cada app com a data em que foram lidos. Outros apps têm uma comparação própria na <a href="/pt/comparar/">página de comparações</a>. O Dailies é descrito a partir da versão publicada. A nota dele é a média da App Store em todos os países.</p>
+        <p>Notas, número de avaliações, aparelhos e idiomas foram lidos na página de cada app na App Store dos Estados Unidos em 9 de dezembro de 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> e <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. O Motivational Quotes Daily no Android foi lido na <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">página dele no Google Play</a> no mesmo dia. O que dizemos sobre os recursos vem das mesmas páginas. Outros apps têm uma comparação própria na <a href="/pt/comparar/">página de comparações</a>. O Dailies é descrito a partir da versão publicada. A nota dele é a média da App Store em todos os países.</p>
         <p class="doc-meta">Os preços da App Store nesta categoria mudam com frequência e passam por muitos testes. Confira a página do app antes de comprar.</p>
       </section>""",
 )

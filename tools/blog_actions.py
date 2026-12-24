@@ -32,6 +32,9 @@ The one exception is tools/kept-lines.json: lines that were in quotes.db when
 their page was written and that the app has since removed, or whose
 translation it withdrew. They keep their place and their buttons until the
 page itself changes; the run lists how many it read from there.
+
+tools/retired-lines.json holds the lines of pages taken off the site. They stay
+in lines/blog-<lang>.json for good, so a letter already sent on one still opens.
 """
 import glob
 import html
@@ -46,6 +49,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # dailies repo next to this one.
 DB = os.environ.get("DAILIES_DB") or os.path.join(ROOT, "..", "dailies", "assets", "quotes.db")
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
+RETIRED = os.path.join(ROOT, "tools", "retired-lines.json")
 
 # The site's languages, and each one's column suffix in quotes.db. Spain
 # Spanish quotes the same Spanish columns as Mexico (the app has one Spanish
@@ -214,6 +218,12 @@ def main():
     for path, out in writes:
         open(path, "w", encoding="utf-8").write(out)
         changed += 1
+
+    # A page taken off the site leaves its lines behind: a letter already sent
+    # on one of them must still open.
+    for l, m in json.load(open(RETIRED, encoding="utf-8"))["lines"].items():
+        for sid, v in m.items():
+            lines[l].setdefault(sid, v)
 
     os.makedirs("lines", exist_ok=True)
     for l, m in lines.items():

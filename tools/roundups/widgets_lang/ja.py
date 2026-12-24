@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>いちばん大きな名言アプリで、開発は Monkey Taps、評価は100万件を超えています。ページには、ホーム画面のウィジェットを好きなだけ置けて、アプリの中でフォントや色を選んで整えられること、さらに1日を通したリマインダーと、カテゴリ別の名言が書かれています。Apple Watch でも動き、14の言語で読めます。無料版には広告があり、プレミアムでは広告が消えて、テーマと自分の背景写真が使えるようになります。</p>
-        <p><strong>向いている人：</strong>評判がよく安心して選べるものがほしい人。違いは <a href="/ja/compare/dailies-vs-motivation/">Dailies vs Motivation</a> で詳しく比べています。</p>
+        <p><strong>向いている人：</strong>評判がよく安心して選べるものがほしい人。違いは <a href="/ja/compare/best-daily-motivational-quote-apps/#vs-motivation">Dailies vs Motivation</a> で詳しく比べています。</p>
       </section>
 
       <section id="quotes-daily-inspiration">
@@ -125,7 +125,7 @@ PAGE = dict(
         <p>まず、名言をどこに置きたいかから考えてみてください。ここで紹介するアプリは、どれもホーム画面に対応しています。ロック画面については、Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Flint、そしてふたつの Quote Widget アプリが、ページにロック画面のウィジェットを記載しています。次に、そこで何が変わってほしいかを考えます。1日にひとつの名言か、見るたびに新しい名言か、1日を通していくつかか。最後に、誰の言葉がほしいかを決めます。有名な名言のライブラリか、フォローする人か、自分で選んだトピックか、自分のために書かれた言葉か。</p>
         <p>10のアプリはどれも無料で試せます。ふたつのウィジェットを1週間並べて置き、まだ読んでいるほうを残してください。</p>
         <p>毎日名言を届けてくれるアプリについては、<a href="/ja/compare/best-daily-motivational-quote-apps/">毎日名言が届くおすすめのアプリ</a>をご覧ください。聖書の言葉なら、このリストでは Tendr と Quote widget+ が扱っています。</p>
-        <p>習慣、セルフケア、集中のアプリも名言アプリと並べて見たいなら、<a href="/ja/compare/best-motivational-apps/">おすすめモチベーションアプリ</a>をご覧ください。</p>
+        <p>習慣、セルフケア、集中のアプリも名言アプリと並べて見たいなら、<a href="/ja/compare/best-daily-motivational-quote-apps/#more-apps">おすすめモチベーションアプリ</a>をご覧ください。</p>
       </section>
 """,
     faq_h2='よくある質問',

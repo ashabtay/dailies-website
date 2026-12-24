@@ -18,6 +18,8 @@ PAGE = dict(
         ('thinkup', 'ThinkUp'),
         ('motivate', 'Motivate'),
         ('every-day', 'اقتباس كل يوم'),
+        ('vs-motivation', 'Dailies مقابل Motivation'),
+        ('more-apps', 'مزيد من التطبيقات جنبًا إلى جنب'),
         ('choose', 'طريقة الاختيار'),
         ('faq', 'أسئلة'),
     ],
@@ -49,7 +51,7 @@ PAGE = dict(
             <tr><td><strong>Motivate</strong></td><td>فيديوهات تحفيزية جديدة، وإشعار للمشاهدة</td><td>الشاشة الرئيسية فقط</td><td>خطابات كاملة، مع فيديوهات جديدة كل يوم</td><td>4.8 من 8.3 ألف تقييم</td></tr>
           </table>
         </div>
-        <p>التطبيقات السبعة كلها مجانية التنزيل، مع خطة مدفوعة فوق ذلك. والأسعار في هذه الفئة تخضع لاختبارات كثيرة، لذا هي موجودة في صفحة المقارنة الخاصة بكل تطبيق، بتاريخها، لا هنا.</p>
+        <p>التطبيقات السبعة كلها مجانية التنزيل، مع خطة مدفوعة فوق ذلك.</p>
       </section>
 
       <section id="dailies">
@@ -61,7 +63,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>أكبر تطبيق اقتباسات على الإطلاق، من Monkey Taps، بأكثر من مليون تقييم. يرسل بضعة اقتباسات على مدار اليوم، ويعرض الحالي منها في أدوات الشاشة الرئيسية وشاشة القفل، ويتيح تصفح آلاف غيرها حسب الفئة. وهو متاح على أجهزة أكثر من أي تطبيق آخر هنا، بما فيها Apple Watch وApple TV، ويتوفر بأربع عشرة لغة، ويعدّ سلاسل الأيام إن كان هذا ما يعيدك إليه. خطته المجانية فيها إعلانات؛ والنسخة المدفوعة تزيلها وتفتح سمات أكثر وصورك الخاصة.</p>
-        <p><strong>الأنسب:</strong> للخيار الآمن الحاصل على تقييمات جيدة، ولا سيما على Apple Watch. وتتناول صفحة <a href="/ar/compare/dailies-vs-motivation/">Dailies مقابل Motivation</a> الفروق بالتفصيل.</p>
+        <p><strong>الأنسب:</strong> للخيار الآمن الحاصل على تقييمات جيدة، ولا سيما على Apple Watch. وتتناول صفحة <a href="#vs-motivation">Dailies مقابل Motivation</a> الفروق بالتفصيل.</p>
       </section>
 
       <section id="daily-quote">
@@ -101,11 +103,39 @@ PAGE = dict(
         <p>والأداة تؤدي المهمة نفسها دون إشعار. يُبقي Dailies وMotivation وI am السطر الحالي على الشاشة الرئيسية وشاشة القفل، فيكون أمامك كلما أمسكت iPhone.</p>
       </section>
 
+      <section id="vs-motivation">
+        <h2>Dailies مقابل Motivation</h2>
+        <div class="table-scroll">
+          <table>
+            <tr><th>إن&hellip;</th><th>الاختيار</th></tr>
+            <tr><td>أردته على Apple Watch أو Apple TV أو في iMessage</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>كانت قراءتك بلغة لا يوفرها Dailies</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>كانت سلسلة الأيام هي ما يدفعك إلى الاستمرار</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>أردت تحكمًا حقيقيًا في مظهر الاقتباس: الخلفيات والتأثيرات</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>أردت متابعة مواضيع من اختيارك</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>أردت تطبيقًا بلا إعلانات إطلاقًا، وبلا تسجيل دخول</td><td><strong>Dailies</strong></td></tr>
+          </table>
+        </div>
+        <p>Motivation هو التطبيق الأكبر والأضمن والأوسع إثباتًا، وفي اللغات والأجهزة لا مجال للمقارنة. أما Dailies فيقدّم السطر اليومي نفسه موجّهًا بدقة أكبر، بالمظهر الذي اخترته، ويصل دون موعد.</p>
+      </section>
+
+      <section id="more-apps">
+        <h2>مزيد من التطبيقات جنبًا إلى جنب</h2>
+        <ul>
+          <li><strong><a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a></strong> إن أردت مكتبة كبيرة وبسيطة من الاقتباسات الشهيرة، تتحول إلى خلفيات.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a></strong> إن أردت مدرّبًا يساعد على بناء روتين صباحي، خطوة بخطوة.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a></strong> إن أردت متتبّعًا أنيقًا للعادات يملأ نفسه بنفسه من Apple Health.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a></strong> إن كان تحويل قائمة المهام إلى لعبة هو المفضّل.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a></strong> إن أردت وقفة لطيفة مع النفس كل يوم، مع حيوان أليف يكبر مع كل عناية بالنفس.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a></strong> إن كان المطلوب قبل كل شيء الابتعاد عن الهاتف وإنجاز العمل.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a></strong> إن كانت الأفكار هي ما يحفّزك، وأعجبتك فكرة الإلمام بأهم نقاط كتاب غير روائي في خمس عشرة دقيقة.</li>
+        </ul>
+      </section>
+
       <section id="choose">
         <h2>طريقة الاختيار</h2>
         <p>السؤال الأول هو ما يشغلك فعلًا لحظة وصول التحفيز. فإن كان الجواب الوقوف في طابور القهوة ويد واحدة حرة، فالمطلوب سطر يُقرأ في ثلاث ثوانٍ: Dailies أو Motivation أو Daily Quote أو I am. وإن كان الجلوس في قطار بالسماعات، فبإمكان ThinkUp أو Motivate تقديم المزيد. ثم السؤال التالي: هل المطلوب كلمات غيرك أم جملة عن نفسك؟ وهل يكفي اقتباس واحد في اليوم أم المرغوب بضعة اقتباسات؟</p>
         <p>التطبيقات السبعة كلها مجانية للتجربة. وتثبيت اثنين لمدة أسبوعين ثم الإبقاء على الذي استمرت قراءتك له طريقة جيدة تمامًا للحسم.</p>
-        <p>ولمقارنة تطبيقات العادات والعناية بالنفس والتركيز إلى جانب تطبيقات الاقتباسات، هناك صفحة <a href="/ar/compare/best-motivational-apps/">أفضل التطبيقات التحفيزية</a>.</p>
       </section>
 """,
     faq_h2='أسئلة',
@@ -125,7 +155,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>المصادر</h2>
-        <p>قُرئت التقييمات وأعدادها والأجهزة واللغات من صفحة كل تطبيق على App Store الأمريكي في 9 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a> و<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a> و<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a> و<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> و<a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. وقُرئ Motivational Quotes Daily على Android من <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">صفحته على Google Play</a> في اليوم نفسه. وما يُذكر عن الميزات مأخوذ من الصفحات نفسها ومن صفحات المقارنة الست المذكورة أعلاه، وفيها أيضًا أسعار كل تطبيق مع تاريخ قراءتها. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>. أما Dailies فموصوف من النسخة المنشورة. وتقييم Dailies هو متوسط App Store في جميع البلدان.</p>
+        <p>قُرئت التقييمات وأعدادها والأجهزة واللغات من صفحة كل تطبيق على App Store الأمريكي في 9 ديسمبر 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a> و<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a> و<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a> و<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a> و<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> و<a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. وقُرئ Motivational Quotes Daily على Android من <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">صفحته على Google Play</a> في اليوم نفسه. وما يُذكر عن الميزات مأخوذ من الصفحات نفسها. ولتطبيقات أخرى مقارنة خاصة بكل منها في <a href="/ar/compare/">صفحة المقارنات</a>. أما Dailies فموصوف من النسخة المنشورة. وتقييم Dailies هو متوسط App Store في جميع البلدان.</p>
         <p class="doc-meta">أسعار App Store في هذه الفئة تتغير كثيرًا وتخضع للاختبار باستمرار. يُستحسن التحقق من صفحة التطبيق قبل الشراء.</p>
       </section>""",
 )

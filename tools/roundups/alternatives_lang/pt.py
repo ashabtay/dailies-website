@@ -61,7 +61,7 @@ PAGE = dict(
       <section id="dailies">
         <h2>Dailies</h2>
         <p>A alternativa mais próxima, e a que é diferente em mais pontos. Você segue temas que você escolhe, como <em>quando a preocupação não passa</em> ou <em>você pode ser iniciante</em>, e o seu feed é feito só deles. Quando uma frase faz você pensar em alguém, dá para mandar a frase selada num <a href="/pt/palavras-de-incentivo/">envelope</a>: a pessoa abre e encontra a sua frase, sem precisar de app. Você define quantas frases por dia e os horários em que elas podem chegar, e o app escolhe um momento diferente a cada dia, para que cada frase ainda chame a sua atenção. A frase do momento fica esperando num widget da Tela de Início e, no iPhone e no iPad, num widget da Tela Bloqueada, sobre uma fotografia e numa fonte que você escolheu, com efeitos discretos, se quiser, que se mexem. Não há anúncios em nenhum plano e não há conta. Ele também está no Android.</p>
-        <p><strong>Melhor para:</strong> quem gosta do que o Motivation faz, mas quer algo mais tranquilo e mais com a sua cara. <a href="/pt/comparar/dailies-vs-motivation/">Dailies vs Motivation</a> entra em cada diferença.</p>
+        <p><strong>Melhor para:</strong> quem gosta do que o Motivation faz, mas quer algo mais tranquilo e mais com a sua cara. <a href="/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/#vs-motivation">Dailies vs Motivation</a> entra em cada diferença.</p>
       </section>
 
       <section id="daily-quote">

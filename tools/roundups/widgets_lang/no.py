@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>Den største sitatappen som finnes, laget av Monkey Taps, med over en million vurderinger. Siden beskriver widgeter for Hjem-skjermen, så mange du vil, som du utformer inne i appen med skrifter og farger, pluss påminnelser gjennom dagen og sitater etter kategori. Den finnes også for Apple Watch og på fjorten språk. Gratisversjonen har reklame; premium fjerner den og legger til temaer og ditt eget bakgrunnsbilde.</p>
-        <p><strong>Passer best for:</strong> deg som vil ha det trygge, godt anmeldte valget. <a href="/no/sammenlign/dailies-vs-motivation/">Dailies vs Motivation</a> går gjennom forskjellene.</p>
+        <p><strong>Passer best for:</strong> deg som vil ha det trygge, godt anmeldte valget. <a href="/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/#vs-motivation">Dailies vs Motivation</a> går gjennom forskjellene.</p>
       </section>
 
       <section id="quotes-daily-inspiration">
@@ -125,7 +125,7 @@ PAGE = dict(
         <p>Begynn med hvor du vil ha sitatet. Alle appene her klarer Hjem-skjermen; for låst skjerm beskriver Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint og begge Quote Widget-appene en widget på sidene sine. Spør deg deretter hva som skal endre seg på den: ett sitat om dagen, et nytt hver gang du ser, eller noen gjennom dagen. Bestem til slutt hvem sine ord du vil ha: et bibliotek med kjente sitater, mennesker du følger, emner du velger eller linjer skrevet for deg.</p>
         <p>Alle ti er gratis å prøve. Legg til to widgeter side om side i en uke, og behold den du fortsatt leser.</p>
         <p>For apper som sender deg et sitat hver dag, se <a href="/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/">de beste appene for daglige motiverende sitater</a>.</p>
-        <p>Vil du se apper for vaner, egenomsorg og fokus ved siden av sitatappene, se <a href="/no/sammenlign/beste-motivasjonsapper/">de beste motivasjonsappene</a>.</p>
+        <p>Vil du se apper for vaner, egenomsorg og fokus ved siden av sitatappene, se <a href="/no/sammenlign/beste-apper-for-daglige-motiverende-sitater/#more-apps">de beste motivasjonsappene</a>.</p>
       </section>
 """,
     faq_h2='Spørsmål',

@@ -18,6 +18,8 @@ PAGE = dict(
         ('thinkup', 'ThinkUp'),
         ('motivate', 'Motivate'),
         ('every-day', 'Elke dag een quote'),
+        ('vs-motivation', 'Dailies vs Motivation'),
+        ('more-apps', 'Meer apps naast elkaar'),
         ('choose', 'Zo kies je'),
         ('faq', 'Vragen'),
     ],
@@ -49,7 +51,7 @@ PAGE = dict(
             <tr><td><strong>Motivate</strong></td><td>Nieuwe motiverende video&rsquo;s, en een melding om te gaan kijken</td><td>Alleen beginscherm</td><td>Volledige speeches, met elke dag nieuwe video&rsquo;s</td><td>4,8 op basis van 8,3K beoordelingen</td></tr>
           </table>
         </div>
-        <p>Alle zeven zijn gratis te downloaden, met een betaalde versie erbovenop. Prijzen worden in deze categorie veel getest, dus ze staan met datum op de eigen vergelijkingspagina van elke app, en niet hier.</p>
+        <p>Alle zeven zijn gratis te downloaden, met een betaalde versie erbovenop.</p>
       </section>
 
       <section id="dailies">
@@ -61,7 +63,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>De grootste quote-app die er is, gemaakt door Monkey Taps, met meer dan een miljoen beoordelingen. De app stuurt overdag een handvol quotes, houdt de huidige op widgets voor het beginscherm en het toegangsscherm, en laat je per categorie door duizenden andere bladeren. Hij staat op meer apparaten dan wat dan ook hier, Apple Watch en Apple TV inbegrepen, is er in veertien talen, en telt reeksen als dat is wat je terug laat komen. De gratis versie heeft advertenties; premium haalt ze weg en ontgrendelt meer thema&rsquo;s en je eigen foto&rsquo;s.</p>
-        <p><strong>Het beste voor:</strong> de veilige keuze met goede recensies, vooral op een Apple Watch. <a href="/nl/vergelijken/dailies-vs-motivation/">Dailies vs Motivation</a> gaat dieper in op de verschillen.</p>
+        <p><strong>Het beste voor:</strong> de veilige keuze met goede recensies, vooral op een Apple Watch. <a href="#vs-motivation">Dailies vs Motivation</a> gaat dieper in op de verschillen.</p>
       </section>
 
       <section id="daily-quote">
@@ -101,11 +103,39 @@ PAGE = dict(
         <p>Een widget doet hetzelfde werk zonder melding. Dailies, Motivation en I am houden de huidige zin op het beginscherm en het toegangsscherm, zodat hij er staat elke keer dat je je iPhone pakt.</p>
       </section>
 
+      <section id="vs-motivation">
+        <h2>Dailies vs Motivation</h2>
+        <div class="table-scroll">
+          <table>
+            <tr><th>Als je&hellip;</th><th>Kies</th></tr>
+            <tr><td>Hem op een Apple Watch, Apple TV of in iMessage wilt</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Leest in een taal die Dailies niet aanbiedt</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Door een streak gemotiveerd blijft</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Echt zeggenschap wilt over hoe de quote eruitziet: achtergronden, lettertypen, effecten</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>Onderwerpen wilt volgen die je zelf kiest</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>Een app wilt zonder enige advertentie, en zonder inlog</td><td><strong>Dailies</strong></td></tr>
+          </table>
+        </div>
+        <p>Motivation is de grotere, veiligere en breder beproefde app, en op talen en apparaten is het verschil groot. Dailies is voor als je dezelfde dagelijkse zin preciezer gericht wilt, in de stijl die je zelf koos, en zonder vaste afspraak.</p>
+      </section>
+
+      <section id="more-apps">
+        <h2>Meer apps naast elkaar</h2>
+        <ul>
+          <li><strong><a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a></strong> als je een grote, eenvoudige bibliotheek met beroemde quotes wilt om er achtergronden van te maken.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a></strong> als je een coach wilt die je stap voor stap helpt een ochtendroutine op te bouwen.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a></strong> als je een overzichtelijke gewoontetracker wilt die zichzelf invult vanuit de Gezondheid-app.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a></strong> als je van je takenlijst liever een spel maakt.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a></strong> als je elke dag een rustig moment wilt om bij jezelf in te checken, met een huisdier dat groeit als je goed voor jezelf zorgt.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a></strong> als je vooral van je telefoon af wilt blijven om je werk af te krijgen.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a></strong> als ideeën je motiveren en je graag de kern van een non-fictieboek in vijftien minuten hebt.</li>
+        </ul>
+      </section>
+
       <section id="choose">
         <h2>Zo kies je</h2>
         <p>Vraag je af wat je aan het doen bent als de motivatie je bereikt. Sta je met één hand vrij in de rij voor koffie, dan wil je een zin die je in drie seconden leest: Dailies, Motivation, Daily Quote of I am. Zit je met een koptelefoon in de trein, dan kunnen ThinkUp of Motivate je meer geven. Vraag je daarna af of je de woorden van iemand anders wilt of een zin over jezelf, en of één quote per dag genoeg is of dat je er graag een paar wilt.</p>
         <p>Alle zeven kun je gratis proberen. Er twee installeren voor twee weken en de app houden die je dan nog leest, is een prima manier om te kiezen.</p>
-        <p>Voor apps voor gewoontes, zelfzorg en focus naast de quote-apps, lees <a href="/nl/vergelijken/beste-motivatie-apps/">de beste motivatie-apps</a>.</p>
       </section>
 """,
     faq_h2='Vragen',
@@ -125,7 +155,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Bronnen</h2>
-        <p>Beoordelingen, aantallen beoordelingen, apparaten en talen zijn op 9 december 2026 gelezen op de pagina van elke app in de Amerikaanse App Store: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> en <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily voor Android is dezelfde dag gelezen op de <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">pagina op Google Play</a>. Beweringen over functies komen van dezelfde pagina&rsquo;s en van de zes vergelijkingspagina&rsquo;s hierboven, waar ook de prijzen van elke app staan, met de datum waarop ze gelezen zijn. Meer apps hebben een eigen vergelijking op de <a href="/nl/vergelijken/">pagina met vergelijkingen</a>. Dailies is beschreven vanuit de huidige versie. De beoordeling van Dailies is het gemiddelde in de App Store over alle landen.</p>
+        <p>Beoordelingen, aantallen beoordelingen, apparaten en talen zijn op 9 december 2026 gelezen op de pagina van elke app in de Amerikaanse App Store: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> en <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily voor Android is dezelfde dag gelezen op de <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">pagina op Google Play</a>. Beweringen over functies komen van dezelfde pagina&rsquo;s. Meer apps hebben een eigen vergelijking op de <a href="/nl/vergelijken/">pagina met vergelijkingen</a>. Dailies is beschreven vanuit de huidige versie. De beoordeling van Dailies is het gemiddelde in de App Store over alle landen.</p>
         <p class="doc-meta">Prijzen in de App Store veranderen in deze categorie vaak en worden regelmatig getest. Bekijk de App Store-pagina voordat je iets koopt.</p>
       </section>""",
 )

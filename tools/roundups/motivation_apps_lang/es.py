@@ -124,7 +124,7 @@ PAGE = dict(
         <h2>Cómo elegir</h2>
         <p>Empieza por lo que suele frenarte. Si es el ánimo bajo o un momento difícil, ayuda una buena frase en el momento justo, y eso es lo que hacen Dailies, Motivation, I am y ThinkUp. Si es no saber por dónde empezar, Fabulous te da una rutina. Si es mantener el ritmo, Streaks y Habitica lo convierten en una cadena o en un juego. Si es el propio teléfono, Forest. Si primero quieres sentirte bien contigo, Finch. Si quieres ideas nuevas, Headway.</p>
         <p>También funcionan juntas. Un widget de frases en tu pantalla de inicio y un registro de hábitos conviven bien: uno te recuerda por qué, el otro lleva la cuenta.</p>
-        <p>Si buscas solo apps de frases, mira <a href="/es/comparar/mejores-apps-de-frases-motivadoras-diarias/">las mejores apps de frases motivadoras diarias</a> y <a href="/es/comparar/top-10-apps-de-widgets-de-frases/">el top 10 de apps de widgets de frases</a>. Para afirmaciones, <a href="/es/comparar/mejores-apps-de-afirmaciones/">las mejores apps de afirmaciones</a>.</p>
+        <p>Si buscas solo apps de frases, mira <a href="/es/comparar/mejores-apps-de-frases-motivadoras-diarias/">las mejores apps de frases motivadoras diarias</a> y <a href="/es/comparar/top-10-apps-de-widgets-de-frases/">el top 10 de apps de widgets de frases</a>.</p>
       </section>
 """,
     faq_h2='Preguntas',

@@ -61,7 +61,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>Monkey Taps가 만든 가장 큰 명언 앱으로, Google Play 다운로드가 천만 회를 넘어요. 자존감과 가족부터 운동과 커리어까지 관심 있는 카테고리를 고르면, 하루 동안 알림을 받고 홈 화면 위젯에서도 명언을 볼 수 있어요. Wear OS 시계에서도 쓸 수 있어요. 광고와 인앱 구매가 있어요.</p>
-        <p><strong>이런 분께 좋아요:</strong> 평가가 좋은 안전한 선택을 원하는 사람. 차이는 <a href="/ko/compare/dailies-vs-motivation/">Dailies vs Motivation</a>에서 자세히 다뤄요.</p>
+        <p><strong>이런 분께 좋아요:</strong> 평가가 좋은 안전한 선택을 원하는 사람. 차이는 <a href="/ko/compare/best-daily-motivational-quote-apps/#vs-motivation">Dailies vs Motivation</a>에서 자세히 다뤄요.</p>
       </section>
 
       <section id="daily-365">

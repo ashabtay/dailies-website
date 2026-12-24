@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>Największa aplikacja z cytatami, jaka istnieje, od Monkey Taps, z ponad milionem ocen. Jej opis w sklepie wymienia widżety na ekran główny, tyle, ile chcesz, stylizowane w aplikacji czcionkami i kolorami, do tego przypomnienia w ciągu dnia i cytaty według kategorii. Działa też na Apple Watch i jest dostępna w czternastu językach. Wersja darmowa ma reklamy; premium je usuwa i dodaje motywy oraz własne zdjęcie w tle.</p>
-        <p><strong>Dla kogo:</strong> to bezpieczny, dobrze oceniany wybór. Różnice opisuje strona <a href="/pl/porownania/dailies-vs-motivation/">Dailies vs Motivation</a>.</p>
+        <p><strong>Dla kogo:</strong> to bezpieczny, dobrze oceniany wybór. Różnice opisuje strona <a href="/pl/porownania/najlepsze-aplikacje-z-codziennymi-cytatami/#vs-motivation">Dailies vs Motivation</a>.</p>
       </section>
 
       <section id="quotes-daily-inspiration">
@@ -125,7 +125,7 @@ PAGE = dict(
         <p>Zacznij od tego, gdzie chcesz mieć cytat. Każda aplikacja w tym zestawieniu obsługuje ekran główny; widżet na ekran blokady opisują w sklepie Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint i obie aplikacje Quote Widget. Potem zastanów się, co ma się na nim zmieniać: jeden cytat dziennie, nowy za każdym spojrzeniem czy kilka w ciągu dnia. Na koniec zdecyduj, czyje słowa chcesz czytać: bibliotekę słynnych cytatów, ludzi, których obserwujesz, tematy, które wybierasz, czy zdania napisane dla ciebie.</p>
         <p>Wszystkie dziesięć można wypróbować za darmo. Dodaj dwa widżety obok siebie na tydzień i zostaw ten, który wciąż czytasz.</p>
         <p>Aplikacje, które codziennie wysyłają cytat, opisuje strona <a href="/pl/porownania/najlepsze-aplikacje-z-codziennymi-cytatami/">najlepsze aplikacje z codziennymi cytatami motywacyjnymi</a>.</p>
-        <p>Aplikacje do nawyków, dbania o siebie i skupienia obok aplikacji z cytatami porównuje strona <a href="/pl/porownania/najlepsze-aplikacje-motywacyjne/">najlepsze aplikacje motywacyjne</a>.</p>
+        <p>Aplikacje do nawyków, dbania o siebie i skupienia obok aplikacji z cytatami porównuje strona <a href="/pl/porownania/najlepsze-aplikacje-z-codziennymi-cytatami/#more-apps">najlepsze aplikacje motywacyjne</a>.</p>
       </section>
 """,
     faq_h2='Pytania',

@@ -18,6 +18,8 @@ PAGE = dict(
         ('thinkup', 'ThinkUp'),
         ('motivate', 'Motivate'),
         ('every-day', 'Una frase ogni giorno'),
+        ('vs-motivation', 'Dailies vs Motivation'),
+        ('more-apps', 'Altre app a confronto'),
         ('choose', 'Come scegliere'),
         ('faq', 'Domande'),
     ],
@@ -49,7 +51,7 @@ PAGE = dict(
             <tr><td><strong>Motivate</strong></td><td>Nuovi video motivazionali e una notifica per guardarli</td><td>Solo schermata Home</td><td>Discorsi completi, con nuovi video ogni giorno</td><td>4,8 su 8,3 mila valutazioni</td></tr>
           </table>
         </div>
-        <p>Tutte e sette si scaricano gratis e hanno un piano a pagamento. In questa categoria i prezzi vengono testati molto, quindi li trovi nella pagina di confronto dedicata a ciascuna app, con la data, invece che qui.</p>
+        <p>Tutte e sette si scaricano gratis e hanno un piano a pagamento.</p>
       </section>
 
       <section id="dailies">
@@ -61,7 +63,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>La più grande app di frasi che ci sia, di Monkey Taps, con oltre un milione di valutazioni. Manda qualche frase durante la giornata, tiene quella del momento nei widget della schermata Home e della schermata di blocco, e ti fa sfogliare migliaia di altre frasi per categoria. È su più dispositivi di qualsiasi altra app qui, Apple Watch e Apple TV compresi, è disponibile in quattordici lingue e conta i giorni consecutivi se è questo che ti fa tornare. La versione gratuita ha la pubblicità; premium la toglie e sblocca altri temi grafici e le tue foto.</p>
-        <p><strong>Ideale per:</strong> chi vuole la scelta sicura e con ottime recensioni, soprattutto su Apple Watch. <a href="/it/confronto/dailies-vs-motivation/">Dailies vs Motivation</a> approfondisce le differenze.</p>
+        <p><strong>Ideale per:</strong> chi vuole la scelta sicura e con ottime recensioni, soprattutto su Apple Watch. <a href="#vs-motivation">Dailies vs Motivation</a> approfondisce le differenze.</p>
       </section>
 
       <section id="daily-quote">
@@ -101,12 +103,42 @@ PAGE = dict(
         <p>Un widget fa lo stesso lavoro senza notifiche. Dailies, Motivation e I am tengono la frase del momento sulla schermata Home e sulla schermata di blocco, così è lì ogni volta che prendi in mano il tuo iPhone.</p>
       </section>
 
+      <section id="vs-motivation">
+        <h2>Dailies vs Motivation</h2>
+        <div class="table-scroll">
+          <table>
+            <tr><th>Se&hellip;</th><th>Scegli</th></tr>
+            <tr><td>La vuoi su Apple Watch, Apple TV o in iMessage</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Leggi in una lingua che Dailies non offre</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Una serie di giorni ti aiuta ad andare avanti</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>Vuoi un vero controllo sull'aspetto della frase: sfondi, font, effetti</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>Vuoi seguire temi che scegli tu</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>Vuoi un'app senza nessuna pubblicità, e senza accesso</td><td><strong>Dailies</strong></td></tr>
+          </table>
+        </div>
+        <p>Motivation è l'app più grande, più sicura e più collaudata, e su lingue e dispositivi non c'è partita. Dailies è per chi vuole la stessa frase quotidiana con una mira più precisa, con l'aspetto che ha scelto, in arrivo senza appuntamento.</p>
+      </section>
+
+      <section id="more-apps">
+        <h2>Altre app a confronto</h2>
+        <ul>
+          <li><strong><a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a></strong> se vuoi una raccolta grande e semplice di frasi celebri da trasformare in sfondi.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/mantra-daily-affirmations/id1202851636" rel="nofollow">Mantra</a></strong> se vuoi leggere le affermazioni e anche esercitarti: scriverne di tue, registrare la tua voce, seguire sessioni guidate.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/innertune-daily-affirmations/id6443625379" rel="nofollow">Innertune</a></strong> se vuoi playlist di affermazioni in sottofondo, mentre lavori o mentre ti addormenti.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a></strong> se vuoi un coach che ti aiuti a costruire una routine del mattino, passo dopo passo.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a></strong> se vuoi un tracker delle abitudini pulito, che si compila con i dati dell’app Salute.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a></strong> se preferisci trasformare la tua lista di cose da fare in un gioco.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a></strong> se vuoi un momento gentile ogni giorno per vedere come stai, con un animaletto che cresce quando ti prendi cura di te.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a></strong> se quello che ti serve di più è stare lontano dal telefono e portare a termine il lavoro.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a></strong> se ti motivano le idee e ti piace avere i punti chiave di un saggio in quindici minuti.</li>
+        </ul>
+      </section>
+
       <section id="choose">
         <h2>Come scegliere</h2>
         <p>Chiediti cosa starai facendo quando la motivazione ti raggiunge. Se la risposta è in fila per il caffè con una mano libera, ti serve una frase da leggere in tre secondi: Dailies, Motivation, Daily Quote o I am. Se è in treno con le cuffie, ThinkUp o Motivate possono darti di più. Poi chiediti se vuoi le parole di qualcun altro o una frase su di te, e se ti basta una frase al giorno o ne vorresti qualcuna in più.</p>
         <p>Tutte e sette si possono provare gratis. Installarne due per un paio di settimane e tenere quella che leggi ancora è un ottimo modo per decidere.</p>
-        <p>Se cerchi soprattutto affermazioni, <a href="/it/confronto/migliori-app-di-affermazioni/">le migliori app di affermazioni</a> mette I am e ThinkUp accanto a Mantra e Innertune. Se cerchi un versetto della Bibbia, <a href="/it/confronto/migliori-app-di-versetti-biblici/">le migliori app di versetti biblici</a> passa in rassegna le app nate per questo.</p>
-        <p>Per app di abitudini, cura di sé e concentrazione accanto alle app di frasi, guarda <a href="/it/confronto/migliori-app-motivazionali/">le migliori app motivazionali</a>.</p>
+        <p>Se cerchi un versetto della Bibbia, <a href="/it/confronto/migliori-app-di-versetti-biblici/">le migliori app di versetti biblici</a> passa in rassegna le app nate per questo.</p>
       </section>
 """,
     faq_h2='Domande',
@@ -126,7 +158,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>Fonti</h2>
-        <p>Valutazioni, numero di valutazioni, dispositivi e lingue sono stati letti dalla scheda di ciascuna app sull’App Store statunitense il 9 dicembre 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> e <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily per Android è stata letta dalla sua <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">scheda su Google Play</a> lo stesso giorno. Le funzioni descritte vengono dalle stesse schede e dalle sei pagine di confronto citate sopra, che riportano anche i prezzi di ciascuna app con la data in cui sono stati letti. Altre app hanno un confronto dedicato nella <a href="/it/confronto/">pagina dei confronti</a>. Dailies è descritta a partire dalla versione attuale. La sua valutazione è la media dell’App Store in tutti i paesi.</p>
+        <p>Valutazioni, numero di valutazioni, dispositivi e lingue sono stati letti dalla scheda di ciascuna app sull’App Store statunitense il 9 dicembre 2026: <a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>, <a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>, <a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>, <a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>, <a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> e <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>. Motivational Quotes Daily per Android è stata letta dalla sua <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">scheda su Google Play</a> lo stesso giorno. Le funzioni descritte vengono dalle stesse schede. Altre app hanno un confronto dedicato nella <a href="/it/confronto/">pagina dei confronti</a>. Dailies è descritta a partire dalla versione attuale. La sua valutazione è la media dell’App Store in tutti i paesi.</p>
         <p class="doc-meta">In questa categoria i prezzi su App Store cambiano spesso e vengono testati di frequente. Controlla la scheda prima di acquistare.</p>
       </section>""",
 )
