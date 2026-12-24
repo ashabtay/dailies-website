@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>Die größte Zitate-App überhaupt, von Monkey Taps, mit über einer Million Bewertungen. Ihr Eintrag beschreibt Widgets für den Home-Bildschirm, so viele du willst, in der App mit Schriften und Farben gestaltet, dazu Erinnerungen über den Tag verteilt und Zitate nach Kategorien. Sie läuft auch auf der Apple Watch und ist in vierzehn Sprachen verfügbar. Die kostenlose Version zeigt Werbung; Premium entfernt sie und bringt Designs und dein eigenes Hintergrundfoto dazu.</p>
-        <p><strong>Am besten für:</strong> die sichere, gut bewertete Wahl. <a href="/de/vergleich/dailies-vs-motivation/">Dailies vs Motivation</a> geht auf die Unterschiede ein.</p>
+        <p><strong>Am besten für:</strong> die sichere, gut bewertete Wahl. <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/#vs-motivation">Dailies vs Motivation</a> geht auf die Unterschiede ein.</p>
       </section>
 
       <section id="quotes-daily-inspiration">

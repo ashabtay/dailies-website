@@ -18,6 +18,8 @@ PAGE = dict(
         ('thinkup', 'ThinkUp'),
         ('motivate', 'Motivate'),
         ('every-day', '每天一句'),
+        ('vs-motivation', 'Dailies vs Motivation'),
+        ('more-apps', '更多 App 的比較'),
         ('choose', '怎麼選'),
         ('faq', '常見問題'),
     ],
@@ -49,7 +51,7 @@ PAGE = dict(
             <tr><td><strong>Motivate</strong></td><td>新的激勵影片，以及一則提醒你去看的通知</td><td>僅限主畫面</td><td>完整長度的演講，每天都有新影片</td><td>4.8（8,300則評分）</td></tr>
           </table>
         </div>
-        <p>七個都可以免費下載，另有付費方案。這個類別的價格經常在測試，所以價格放在每個 App 各自的比較頁面上並附上日期，而不是放在這裡。</p>
+        <p>七個都可以免費下載，另有付費方案。</p>
       </section>
 
       <section id="dailies">
@@ -61,7 +63,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>規模最大的句子 App，由 Monkey Taps 開發，有超過一百萬則評分。它一天當中會送來幾句話，把目前的那一句放在主畫面和鎖定畫面小工具上，還能讓你依類別瀏覽另外數千句。它支援的裝置比這裡任何一個都多，包括 Apple Watch 和 Apple TV，提供十四種語言，如果連續紀錄能讓你一直回來，它也會幫你計算。它的免費方案有廣告；付費版會移除廣告，並解鎖更多主題樣式和你自己的照片。</p>
-        <p><strong>最適合：</strong>想要安全、評價好的選擇的人，尤其是在 Apple Watch 上。<a href="/zh-hant/compare/dailies-vs-motivation/">Dailies vs Motivation</a> 會詳細說明兩者的差異。</p>
+        <p><strong>最適合：</strong>想要安全、評價好的選擇的人，尤其是在 Apple Watch 上。<a href="#vs-motivation">Dailies vs Motivation</a> 會詳細說明兩者的差異。</p>
       </section>
 
       <section id="daily-quote">
@@ -101,12 +103,41 @@ PAGE = dict(
         <p>小工具不用通知也能做到同樣的事。Dailies、Motivation 和 I am 會把目前的那一句留在主畫面和鎖定畫面上，所以每次你拿起 iPhone，它都在那裡。</p>
       </section>
 
+      <section id="vs-motivation">
+        <h2>Dailies vs Motivation</h2>
+        <div class="table-scroll">
+          <table>
+            <tr><th>如果你&hellip;</th><th>選擇</th></tr>
+            <tr><td>想在 Apple Watch、Apple TV 或 iMessage 上使用</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>讀的語言 Dailies 沒有提供</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>靠連續紀錄撐下去</td><td><strong>Motivation</strong></td></tr>
+            <tr><td>想真正掌控句子的外觀：背景、效果</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>想追蹤你自己挑的主題</td><td><strong>Dailies</strong></td></tr>
+            <tr><td>想要一款完全沒有廣告、也不用登入的 App</td><td><strong>Dailies</strong></td></tr>
+          </table>
+        </div>
+        <p>Motivation 是更大、更保險、經過更廣泛驗證的 App，在語言和裝置上更是遙遙領先。Dailies 則是給這樣的讀者：想要同樣的每日一句，但瞄得更準、呈現成自己選的樣子，而且不必約好時間就會到來。</p>
+      </section>
+
+      <section id="more-apps">
+        <h2>更多 App 的比較</h2>
+        <ul>
+          <li><strong><a href="https://apps.apple.com/us/app/quotes-daily-inspiration/id627194294" rel="nofollow">Quotes Daily Inspiration</a></strong>，如果你想要一個簡單的大型名言庫，可以把句子做成背景圖片。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/mantra-daily-affirmations/id1202851636" rel="nofollow">Mantra</a></strong>，如果你想讀肯定語，也想練習：自己寫、錄下自己的聲音、跟著引導練習。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/innertune-daily-affirmations/id6443625379" rel="nofollow">Innertune</a></strong>，如果你想在工作時或入睡時，讓肯定語播放清單在背景播放。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303" rel="nofollow">Fabulous</a></strong>，如果你想要一位教練，一步一步幫你建立晨間例行公事。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/streaks/id963034692" rel="nofollow">Streaks</a></strong>，如果你想要一個簡潔的習慣追蹤 App，能從 Apple「健康」自動幫你打勾。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113" rel="nofollow">Habitica</a></strong>，如果你寧可把待辦清單變成一場遊戲。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/finch-self-care-pet/id1528595748" rel="nofollow">Finch</a></strong>，如果你想每天溫和地關心一下自己，還有一隻會在你照顧自己時長大的寵物。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515" rel="nofollow">Forest</a></strong>，如果你最需要的是放下手機、把事情做完。</li>
+          <li><strong><a href="https://apps.apple.com/us/app/headway-daily-micro-learning/id1457185832" rel="nofollow">Headway</a></strong>，如果能激勵你的是想法，而且你喜歡在十五分鐘內掌握一本非小說類書籍的重點。</li>
+        </ul>
+      </section>
+
       <section id="choose">
         <h2>怎麼選</h2>
         <p>問問自己，動力送到你面前時，你實際上會在做什麼。如果答案是排隊買咖啡、只有一隻手有空，你需要的是三秒就能讀完的一句話：Dailies、Motivation、Daily Quote 或 I am。如果是戴著耳機坐在火車上，ThinkUp 或 Motivate 能給你更多。接著再問，你想要的是別人的話，還是一句關於你自己的話，以及一天一句就夠了，還是想要多幾句。</p>
         <p>七個都可以免費試用。裝兩個用上兩個星期，留下你還在讀的那一個，就是很好的決定方式。</p>
-        <p>如果你主要想找肯定語，<a href="/zh-hant/compare/best-affirmation-apps/">最好用的肯定語 App</a> 把 I am 和 ThinkUp 跟 Mantra、Innertune 放在一起比較。</p>
-        <p>想把習慣、自我照顧和專注的 App 跟句子 App 放在一起比較，請看<a href="/zh-hant/compare/best-motivational-apps/">最好的激勵 App</a>。</p>
       </section>
 """,
     faq_h2='常見問題',
@@ -126,7 +157,7 @@ PAGE = dict(
     ],
     sources="""      <section id="sources">
         <h2>資料來源</h2>
-        <p>評分、評分數、支援裝置和語言，於2026年12月9日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>、<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>、<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>、<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> 和 <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>。Android 版的 Motivational Quotes Daily 於同一天讀自它的 <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">Google Play 頁面</a>。功能說明來自同樣的頁面，以及上面連結的六個比較頁面，那些頁面也列出了每個 App 的價格和讀取日期。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。Dailies 依目前發行的版本描述。Dailies 的評分是所有國家/地區 App Store 的平均。</p>
+        <p>評分、評分數、支援裝置和語言，於2026年12月9日讀自各 App 的美國 App Store 頁面：<a href="https://apps.apple.com/us/app/motivation-daily-quotes/id876080126" rel="nofollow">Motivation</a>、<a href="https://apps.apple.com/us/app/daily-quote-positive-quotes/id586028606" rel="nofollow">Daily Quote</a>、<a href="https://apps.apple.com/us/app/motivational-quotes-daily/id1440414093" rel="nofollow">Motivational Quotes Daily</a>、<a href="https://apps.apple.com/us/app/i-am-daily-affirmations/id874656917" rel="nofollow">I am</a>、<a href="https://apps.apple.com/us/app/thinkup-daily-affirmations-app/id906660772" rel="nofollow">ThinkUp</a> 和 <a href="https://apps.apple.com/us/app/motivate-daily-motivation/id1068278823" rel="nofollow">Motivate</a>。Android 版的 Motivational Quotes Daily 於同一天讀自它的 <a href="https://play.google.com/store/apps/details?id=net.sumitk.quotesmeditation" rel="nofollow">Google Play 頁面</a>。功能說明來自同樣的頁面。更多 App 在<a href="/zh-hant/compare/">比較頁面</a>上各有自己的比較。Dailies 依目前發行的版本描述。Dailies 的評分是所有國家/地區 App Store 的平均。</p>
         <p class="doc-meta">這個類別的 App Store 價格經常變動，也常在測試。購買前請先查看頁面。</p>
       </section>""",
 )

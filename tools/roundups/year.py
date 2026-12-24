@@ -9,7 +9,7 @@ each app's own store listing and dated; re-read them before changing the date.
 
 YEAR = "2026"
 PUBLISHED = "2026-12-09"
-MODIFIED = "2026-12-09"
+MODIFIED = "2026-12-24"
 READ_LONG = "9 December 2026"
 READ_SHORT = "9 Dec 2026"
 
@@ -47,6 +47,7 @@ PAGES = {
             ("thinkup", "ThinkUp"),
             ("motivate", "Motivate"),
             ("every-day", "A quote every day"),
+            ('more-apps', 'More apps side by side'),
             ("choose", "How to choose"),
             ("faq", "Questions"),
         ],
@@ -78,7 +79,7 @@ PAGES = {
             <tr><td><strong>Motivate</strong></td><td>New motivational videos, and a notification to watch</td><td>Home Screen only</td><td>Full-length speeches, with new videos every day</td><td>4.8 from 8.3K ratings</td></tr>
           </table>
         </div>
-        <p>All seven are free to download with a paid tier on top. Prices in this category are tested heavily, so they are on each app&rsquo;s own comparison page, dated, rather than here.</p>
+        <p>All seven are free to download with a paid tier on top.</p>
       </section>
 
       <section id="dailies">
@@ -130,12 +131,20 @@ PAGES = {
         <p>A widget does the same job without a notification. Dailies, Motivation and I am keep the current line on the Home Screen and the Lock Screen, so it is there each time you pick up your iPhone.</p>
       </section>
 
+      <section id="more-apps">
+        <h2>More apps side by side</h2>
+        <ul>
+          <li><strong><a href="https://apps.apple.com/us/app/mantra-daily-affirmations/id1202851636" rel="nofollow">Mantra</a></strong> if you want to read affirmations and also practice them: write your own, record your voice, follow guided sessions.</li>
+          <li><strong><a href="https://apps.apple.com/us/app/innertune-daily-affirmations/id6443625379" rel="nofollow">Innertune</a></strong> if you want affirmation playlists to play in the background, while you work or as you fall asleep.</li>
+        </ul>
+        <p>For habit trackers, self-care and focus apps next to the quote apps, see <a href="/compare/best-motivational-apps/">the best motivational apps</a>.</p>
+      </section>
+
       <section id="choose">
         <h2>How to choose</h2>
         <p>Ask what you will be doing when the motivation reaches you. If the answer is queueing for coffee with one hand free, you want a line you can read in three seconds: Dailies, Motivation, Daily Quote or I am. If it is sitting on a train with headphones, ThinkUp or Motivate can give you more. Then ask whether you want somebody else&rsquo;s words or a sentence about yourself, and whether one quote a day is enough or you would like a few.</p>
         <p>All seven are free to try. Installing two for a fortnight and keeping the one you still read is a perfectly good way to decide.</p>
-        <p>If it is mainly affirmations you are after, <a href="/compare/best-affirmation-apps/">the best affirmation apps</a> puts I am and ThinkUp next to Mantra and Innertune. If it is a Bible verse, <a href="/compare/best-bible-verse-widget-apps/">the best Bible verse widget apps</a> covers the apps made for that.</p>
-        <p>For habit trackers, self-care and focus apps next to the quote apps, see <a href="/compare/best-motivational-apps/">the best motivational apps</a>.</p>
+        <p>If it is a Bible verse you are after, <a href="/compare/best-bible-verse-widget-apps/">the best Bible verse widget apps</a> covers the apps made for that.</p>
       </section>
 """ % {"short": READ_SHORT},
         "faq_h2": "Questions",
@@ -155,7 +164,7 @@ PAGES = {
         ],
         "sources": """      <section id="sources">
         <h2>Sources</h2>
-        <p>Ratings, rating counts, devices and languages were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(dq)s, %(mqd)s, %(iam)s, %(thinkup)s and %(motivate)s. Motivational Quotes Daily on Android was read from its %(mqd_play)s the same day. Feature claims come from the same listings and from the six comparison pages linked above, which also carry each app&rsquo;s prices with the date they were read. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>. Dailies is described from the shipping build. Its rating is the App Store average across all countries.</p>
+        <p>Ratings, rating counts, devices and languages were read from each app&rsquo;s US App Store listing on %(long)s: %(motivation)s, %(dq)s, %(mqd)s, %(iam)s, %(thinkup)s and %(motivate)s. Motivational Quotes Daily on Android was read from its %(mqd_play)s the same day. Feature claims come from the same listings. More apps have a comparison of their own on the <a href="/compare/">comparisons page</a>. Dailies is described from the shipping build. Its rating is the App Store average across all countries.</p>
         <p class="doc-meta">App Store prices in this category change often and are frequently tested. Check the listing before you buy.</p>
       </section>""" % {
             "long": READ_LONG,

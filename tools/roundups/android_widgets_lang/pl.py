@@ -61,7 +61,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>Największa aplikacja z cytatami, jaka istnieje, od Monkey Taps, z ponad dziesięcioma milionami pobrań w Google Play. Wybierasz kategorie, które cię interesują, od poczucia własnej wartości i rodziny po ćwiczenia i karierę, i dostajesz przypomnienia w ciągu dnia oraz cytaty na widżecie na ekranie głównym. Działa też na zegarkach z Wear OS. Aplikacja zawiera reklamy i zakupy w aplikacji.</p>
-        <p><strong>Dla kogo:</strong> to bezpieczny, dobrze oceniany wybór. Różnice opisuje strona <a href="/pl/porownania/dailies-vs-motivation/">Dailies vs Motivation</a>.</p>
+        <p><strong>Dla kogo:</strong> to bezpieczny, dobrze oceniany wybór. Różnice opisuje strona <a href="/pl/porownania/najlepsze-aplikacje-z-codziennymi-cytatami/#vs-motivation">Dailies vs Motivation</a>.</p>
       </section>
 
       <section id="daily-365">

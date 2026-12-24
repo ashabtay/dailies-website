@@ -156,7 +156,7 @@ PAGES = {
         <h2>How to choose</h2>
         <p>Start with what usually stops you. If it is a low mood or a hard moment, a good line at the right time helps, and that is what Dailies, Motivation, I am and ThinkUp do. If it is not knowing where to start, Fabulous gives you a routine. If it is keeping going, Streaks and Habitica make a chain or a game of it. If it is the phone itself, Forest. If you want to feel better about yourself first, Finch. If you want new ideas, Headway.</p>
         <p>They also work together. A quote widget on your Home Screen and a habit tracker sit side by side well: one reminds you why, the other keeps count.</p>
-        <p>For quote apps only, see <a href="/compare/best-daily-motivational-quote-apps/">the best daily motivational quote apps</a> and <a href="/compare/top-10-quote-widget-apps/">the top 10 quote widget apps</a>. For affirmations, <a href="/compare/best-affirmation-apps/">the best affirmation apps</a>.</p>
+        <p>For quote apps only, see <a href="/compare/best-daily-motivational-quote-apps/">the best daily motivational quote apps</a> and <a href="/compare/top-10-quote-widget-apps/">the top 10 quote widget apps</a>.</p>
       </section>
 """ % {"short": READ_SHORT},
         "faq_h2": "Questions",

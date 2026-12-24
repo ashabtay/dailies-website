@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Writes the "best ... apps" roundups that are not the original one: the Bible
-verse widget apps, the affirmation apps and the by-year list, in every
-language they exist in.
+verse widget apps, the by-year list and the rest, in every language they
+exist in.
 
 Run it from the root of this repo, then app_card.py (the download card),
 languages.py and sitemap.py:
@@ -12,8 +12,8 @@ languages.py and sitemap.py:
     python3 tools/languages.py
     python3 tools/sitemap.py
 
-Each page is built on the same language's /compare/best-motivational-quote-apps/
-page, so the nav, the store badges (with that language's badge artwork and its
+Each page is built on the same language's
+/compare/best-daily-motivational-quote-apps/ page (itself one of these), so the nav, the store badges (with that language's badge artwork and its
 web-compare campaign token), the footer and the byline come from a page that
 is already right. What this script puts in is the <title>, description,
 canonical and og tags, the header, the article itself, and the three JSON-LD
@@ -35,10 +35,10 @@ BASE = "https://mydailies.app"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import languages  # noqa: E402
 from roundups import (  # noqa: E402
-    affirmations, alternatives, android_widgets, bible, motivation_apps, widgets, year)
+    alternatives, android_widgets, bible, motivation_apps, widgets, year)
 
-TOPICS = [bible, affirmations, year, widgets, motivation_apps, alternatives, android_widgets]
-TEMPLATE_ROW = "/compare/best-motivational-quote-apps/"
+TOPICS = [bible, year, widgets, motivation_apps, alternatives, android_widgets]
+TEMPLATE_ROW = "/compare/best-daily-motivational-quote-apps/"
 CODES = [c for c, *_ in languages.LANGS]
 
 

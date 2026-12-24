@@ -241,7 +241,7 @@ _page(c, dict(
         "Las calificaciones, el número de calificaciones, los dispositivos, los idiomas y las compras dentro de la app se leyeron en la ficha de cada app en la tienda de Estados Unidos del App Store el 3 de diciembre de 2026: %s, %s, %s y %s. Los widgets de YouVersion se describen a partir de %s, y las traducciones y el chat de Bible Widget a partir de %s, leídos el mismo día, igual que la presencia de cada app en Google Play. Dailies se describe a partir de la versión publicada. Su calificación es el promedio del App Store en todos los países. Las mejores apps de frases motivadoras tienen <a href=\"%s\">su propia comparativa</a>, y hay más comparaciones en la <a href=\"%s\">página de comparativas</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "su página de ayuda sobre widgets"), src(BW_SITE, "su propio sitio"),
-            u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
+            u(c, "/compare/best-daily-motivational-quote-apps/"), u(c, "/compare/")),
         "Los precios del App Store en esta categoría cambian seguido y se prueban mucho. Revisa la ficha antes de comprar."),
 ))
 
@@ -340,7 +340,7 @@ _page(c, dict(
         "Notas, número de avaliações, aparelhos, idiomas e compras dentro do app foram lidos na página de cada app na App Store dos Estados Unidos em 3 de dezembro de 2026: %s, %s, %s e %s. Os widgets do YouVersion são descritos a partir da %s, e as traduções e o chat do Bible Widget a partir do %s, lidos no mesmo dia, assim como a presença de cada app no Google Play. O Dailies é descrito a partir da versão publicada. A nota dele é a média da App Store em todos os países. Os melhores apps de frases motivacionais têm <a href=\"%s\">uma comparação só deles</a>, e há mais comparações na <a href=\"%s\">página de comparações</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "página de ajuda sobre widgets"), src(BW_SITE, "próprio site"),
-            u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
+            u(c, "/compare/best-daily-motivational-quote-apps/"), u(c, "/compare/")),
         "Os preços da App Store nesta categoria mudam com frequência e passam por muitos testes. Confira a página do app antes de comprar."),
 ))
 
@@ -439,7 +439,7 @@ _page(c, dict(
         "Bewertungen, Zahl der Bewertungen, Geräte, Sprachen und In-App-Käufe stammen aus dem Eintrag jeder App im US-App-Store vom 3. Dezember 2026: %s, %s, %s und %s. Die Widgets von YouVersion sind nach %s beschrieben, die Übersetzungen und der Chat von Bible Widget nach %s, beides am selben Tag gelesen, ebenso wie die Präsenz jeder App bei Google Play. Dailies wird anhand der aktuellen Version beschrieben. Die Bewertung von Dailies ist der Durchschnitt im App Store über alle Länder. Die besten Apps für Motivationszitate haben <a href=\"%s\">einen eigenen Vergleich</a>, und weitere Vergleiche stehen auf der <a href=\"%s\">Vergleichsseite</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "ihrer Hilfeseite zu Widgets"), src(BW_SITE, "ihrer eigenen Website"),
-            u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
+            u(c, "/compare/best-daily-motivational-quote-apps/"), u(c, "/compare/")),
         "Die Preise im App Store ändern sich in dieser Kategorie oft und werden häufig getestet. Prüf den Eintrag, bevor du kaufst."),
 ))
 
@@ -538,7 +538,7 @@ _page(c, dict(
         "Valutazioni, numero di valutazioni, dispositivi, lingue e acquisti in-app sono stati letti dalla scheda di ogni app sull’App Store statunitense il 3 dicembre 2026: %s, %s, %s e %s. I widget di YouVersion sono descritti dalla %s, le traduzioni e la chat di Bible Widget dal %s, entrambi letti lo stesso giorno, come la presenza di ogni app su Google Play. Dailies è descritta dalla versione attuale. La sua valutazione è la media dell’App Store in tutti i paesi. Le migliori app di frasi motivazionali hanno <a href=\"%s\">un confronto tutto loro</a>, e altri confronti sono nella <a href=\"%s\">pagina dei confronti</a>." % (
             src(YV, "YouVersion Bible App"), src(BWS, "Bible Widgets"), src(BW, "Bible Widget"), src(WS, "Widgetsmith"),
             src(YV_HELP, "sua pagina di aiuto sui widget"), src(BW_SITE, "suo sito"),
-            u(c, "/compare/best-motivational-quote-apps/"), u(c, "/compare/")),
+            u(c, "/compare/best-daily-motivational-quote-apps/"), u(c, "/compare/")),
         "In questa categoria i prezzi su App Store cambiano spesso e vengono testati di frequente. Controlla la scheda prima di acquistare."),
 ))
 

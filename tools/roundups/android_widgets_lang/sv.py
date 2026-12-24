@@ -61,7 +61,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>Den största citatappen som finns, gjord av Monkey Taps, med över tio miljoner nedladdningar på Google Play. Du väljer kategorierna som intresserar dig, från självkänsla och familj till träning och karriär, och får påminnelser under dagen och citat i widgeten på startskärmen. Den fungerar också på klockor med Wear OS. Appen innehåller reklam och har köp i appen.</p>
-        <p><strong>Passar bäst för:</strong> dig som vill ha det säkra, väl recenserade valet. <a href="/sv/jamfor/dailies-vs-motivation/">Dailies vs Motivation</a> går igenom skillnaderna.</p>
+        <p><strong>Passar bäst för:</strong> dig som vill ha det säkra, väl recenserade valet. <a href="/sv/jamfor/basta-apparna-for-dagliga-motiverande-citat/#vs-motivation">Dailies vs Motivation</a> går igenom skillnaderna.</p>
       </section>
 
       <section id="daily-365">

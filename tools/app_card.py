@@ -188,7 +188,6 @@ COMPARE = {  # English address: kind of card
     "/compare/best-motivational-quote-apps/": "quote",
     "/compare/best-daily-motivational-quote-apps/": "quote",
     "/compare/best-motivational-apps/": "quote",
-    "/compare/best-affirmation-apps/": "quote",
     "/compare/motivation-app-alternatives/": "quote",
     "/compare/dailies-vs-motivation/": "quote",
     "/compare/top-10-quote-widget-apps/": "quote",

@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>La app de frases más grande que existe, hecha por Monkey Taps, con más de un millón de valoraciones. Manda frases como recordatorios a lo largo del día, mantiene la del momento en widgets de la pantalla de inicio, todos los que quieras, y te deja explorar por categoría. También funciona en Apple Watch y está disponible en catorce idiomas. Su nivel gratis tiene anuncios; premium los quita y suma temas y tu propia foto de fondo.</p>
-        <p><strong>Ideal para:</strong> la opción segura y bien valorada. <a href="/es-es/comparar/dailies-vs-motivation/">Dailies vs Motivation</a> entra en las diferencias.</p>
+        <p><strong>Ideal para:</strong> la opción segura y bien valorada. <a href="/es-es/comparar/mejores-apps-de-frases-motivadoras-diarias/#vs-motivation">Dailies vs Motivation</a> entra en las diferencias.</p>
       </section>
 
       <section id="i-am">
@@ -124,7 +124,7 @@ PAGE = dict(
         <h2>Cómo elegir</h2>
         <p>Empieza por lo que suele frenarte. Si es el ánimo bajo o un momento difícil, ayuda una buena frase en el momento justo, y eso es lo que hacen Dailies, Motivation, I am y ThinkUp. Si es no saber por dónde empezar, Fabulous te da una rutina. Si es mantener el ritmo, Streaks y Habitica lo convierten en una cadena o en un juego. Si es el propio móvil, Forest. Si primero quieres sentirte bien contigo, Finch. Si quieres ideas nuevas, Headway.</p>
         <p>También funcionan juntas. Un widget de frases en tu pantalla de inicio y un registro de hábitos conviven bien: uno te recuerda por qué, el otro lleva la cuenta.</p>
-        <p>Si buscas solo apps de frases, mira <a href="/es-es/comparar/mejores-apps-de-frases-motivadoras-diarias/">las mejores apps de frases motivadoras diarias</a> y <a href="/es-es/comparar/top-10-apps-de-widgets-de-frases/">el top 10 de apps de widgets de frases</a>. Para afirmaciones, <a href="/es-es/comparar/mejores-apps-de-afirmaciones/">las mejores apps de afirmaciones</a>.</p>
+        <p>Si buscas solo apps de frases, mira <a href="/es-es/comparar/mejores-apps-de-frases-motivadoras-diarias/">las mejores apps de frases motivadoras diarias</a> y <a href="/es-es/comparar/top-10-apps-de-widgets-de-frases/">el top 10 de apps de widgets de frases</a>.</p>
       </section>
 """,
     faq_h2='Preguntas',

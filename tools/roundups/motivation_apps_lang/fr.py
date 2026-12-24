@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>La plus grande app de citations qui existe, éditée par Monkey Taps, avec plus d’un million de notes. Elle envoie des citations en rappels au fil de la journée, garde celle du moment sur des widgets pour l’écran d’accueil, autant que tu veux, et te laisse parcourir les citations par catégorie. Elle tourne aussi sur Apple Watch et existe en quatorze langues. Sa formule gratuite contient de la publicité&nbsp;; premium la retire et ajoute des thèmes et ta propre photo en fond.</p>
-        <p><strong>Idéale pour&nbsp;:</strong> le choix sûr et bien noté. <a href="/fr/comparer/dailies-vs-motivation/">Dailies vs Motivation</a> détaille les différences.</p>
+        <p><strong>Idéale pour&nbsp;:</strong> le choix sûr et bien noté. <a href="/fr/comparer/meilleures-applis-de-citations-motivantes-quotidiennes/#vs-motivation">Dailies vs Motivation</a> détaille les différences.</p>
       </section>
 
       <section id="i-am">

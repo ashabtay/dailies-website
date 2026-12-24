@@ -69,7 +69,7 @@ PAGE = dict(
       <section id="motivation">
         <h2>Motivation</h2>
         <p>Die größte Zitate-App überhaupt, von Monkey Taps, mit über einer Million Bewertungen. Sie schickt Zitate als Erinnerungen über den Tag verteilt, hält das aktuelle in Widgets auf dem Home-Bildschirm bereit, so viele du willst, und lässt dich nach Kategorien stöbern. Sie läuft auch auf der Apple Watch und ist in vierzehn Sprachen verfügbar. Die kostenlose Version zeigt Werbung; Premium entfernt sie und bringt Designs und dein eigenes Hintergrundfoto dazu.</p>
-        <p><strong>Am besten für:</strong> die sichere, gut bewertete Wahl. <a href="/de/vergleich/dailies-vs-motivation/">Dailies vs Motivation</a> geht auf die Unterschiede ein.</p>
+        <p><strong>Am besten für:</strong> die sichere, gut bewertete Wahl. <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/#vs-motivation">Dailies vs Motivation</a> geht auf die Unterschiede ein.</p>
       </section>
 
       <section id="i-am">
@@ -124,7 +124,7 @@ PAGE = dict(
         <h2>Wie du wählst</h2>
         <p>Fang mit dem an, was dich normalerweise bremst. Ist es eine gedrückte Stimmung oder ein schwerer Moment, hilft ein guter Satz zur richtigen Zeit, und genau das machen Dailies, Motivation, I am und ThinkUp. Weißt du nicht, wo du anfangen sollst, gibt dir Fabulous eine Routine. Geht es ums Dranbleiben, machen Streaks und Habitica eine Kette oder ein Spiel daraus. Ist es das Handy selbst, Forest. Willst du dich zuerst mit dir selbst wohler fühlen, Finch. Willst du neue Ideen, Headway.</p>
         <p>Sie funktionieren auch zusammen. Ein Zitate-Widget auf dem Home-Bildschirm und ein Gewohnheitstracker passen gut nebeneinander: Das eine erinnert dich an das Warum, das andere zählt mit.</p>
-        <p>Nur für Zitate-Apps gibt es den <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/">Vergleich der besten Apps für tägliche Motivationszitate</a> und die <a href="/de/vergleich/top-10-zitate-widget-apps/">Top 10 Zitate-Widget-Apps</a>. Für Affirmationen gibt es den <a href="/de/vergleich/beste-affirmations-apps/">Vergleich der besten Affirmations-Apps</a>.</p>
+        <p>Nur für Zitate-Apps gibt es den <a href="/de/vergleich/beste-apps-fuer-taegliche-motivationszitate/">Vergleich der besten Apps für tägliche Motivationszitate</a> und die <a href="/de/vergleich/top-10-zitate-widget-apps/">Top 10 Zitate-Widget-Apps</a>.</p>
       </section>
 """,
     faq_h2='Fragen',
