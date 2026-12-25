@@ -56,6 +56,7 @@ BASE = "https://mydailies.app"
 # itself lives in languages.py, which is the one record of which page is a
 # translation of which; add a page there, not here.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import google_hidden  # noqa: E402
 import languages  # noqa: E402
 
 PAGES = [(row[i], languages.file_for(row[i])[len(ROOT) + 1:])
@@ -84,6 +85,7 @@ def signature(path):
     inline scripts and the JSON-LD, both of which are content a crawler sees.
     """
     s = open(os.path.join(ROOT, path), encoding="utf-8").read()
+    hidden = google_hidden.TAG in s
     s = re.sub(r"<head\b.*?</head>", "", s, flags=re.S | re.I)
     s = re.sub(r"<!--.*?-->", "", s, flags=re.S)
     # The language menu is chrome, not content: adding a language to the site
@@ -92,6 +94,9 @@ def signature(path):
     # So is the footer's link to the letters page, added to every page at once.
     s = re.sub(r'<a href="/open-when-letters/"(?: aria-current="page")?>Open When letters</a>\s*(?=<a href="/compare/">)', "", s)
     s = re.sub(r"\s+", " ", s).strip()
+    # Going in or out of Google is a change a crawler has to come back for.
+    if hidden:
+        s += google_hidden.TAG
     return hashlib.sha256(s.encode("utf-8")).hexdigest()
 
 
