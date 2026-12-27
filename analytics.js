@@ -419,6 +419,38 @@
     else if (held.length < 20) held.push([event, clean]);
   }
 
+  /* ---------------------------------------------- recordings for a reader */
+  /* /circle/ is where somebody records something for a Dailies reader who
+     sent them a link; circle.js reports through dailiesAnalytics.circle().
+
+       circle_page_viewed    the invitation opened; `can_record`
+       circle_page_recorded  a take was finished; `seconds`, `kind` (m4a or
+                             caf), `kb`, `own` (their own words, no line)
+       circle_page_sent      ...and sent; `seconds`, `kind`, `nth` this visit
+       circle_page_told      Tell them was tapped; `how` share or copy
+       circle_page_failed    `step` record or send, with a `reason`
+       circle_page_invalid   the link did not open; `reason` link, crypto,
+                             missing, fetch, decrypt, field or page
+
+     Never a name, a line or a sound. Held until the banner is answered, as
+     above, and the banner waits until they have been told. */
+
+  var CIRCLE_KINDS = { viewed: 1, recorded: 1, sent: 1, told: 1, failed: 1, invalid: 1 };
+  var CIRCLE_KEYS = ['can_record', 'seconds', 'kind', 'kb', 'own', 'nth', 'how', 'step', 'reason'];
+
+  function circle(kind, props) {
+    if (!CIRCLE_KINDS[kind]) return;
+    var clean = {};
+    CIRCLE_KEYS.forEach(function (k) {
+      if (!props || !(k in props)) return;
+      var v = props[k];
+      if (typeof v === 'boolean' || (typeof v === 'number' && isFinite(v))) clean[k] = v;
+      else if (typeof v === 'string' && SAFE_STRING.test(v)) clean[k] = v;
+    });
+    if (window.posthog && window.posthog.capture) track('circle_page_' + kind, clean);
+    else if (held.length < 20) held.push(['circle_page_' + kind, clean]);
+  }
+
   function releaseHeld(state) {
     var list = held;
     held = [];
@@ -438,6 +470,7 @@
     track: track,
     play: play,
     envelope: envelope,
+    circle: circle,
     consentDecided: function (state, choice) {
       track('consent_decided', {
         choice: choice,

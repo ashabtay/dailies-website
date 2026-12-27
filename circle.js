@@ -1,0 +1,464 @@
+/* ============================================================================
+   /circle/: somebody records something for a Dailies reader.
+
+   The reader's app stores an invitation (the two names, locked) and sends the
+   link, /circle/#<id>.<key>. This page opens it, records, locks the recording
+   with the same key and stores it for the reader's app to collect. The key is
+   in the #fragment, which no browser sends to a server, so the store
+   (server/envelope-links/src/circle.js in the app repo) holds a voice it
+   cannot hear. Collecting takes a second secret that only the app has, so
+   this link records and never plays back what was sent.
+
+   What is locked, as bytes: how long the JSON is (4 bytes, big-endian), the
+   JSON, then the sound. The JSON is {v: 1, k: 'm4a' or 'caf', ms, line}, with
+   the line they were offered, or '' when they said their own. The app writes
+   down what was actually said; the line only helps it with punctuation.
+
+   The words are here in one place, English only, like the app's Circle.
+   Nothing on this page is reported but the counts in analytics.js.
+   ========================================================================= */
+(function () {
+  'use strict';
+
+  var SHORTEST = 700, LONGEST = 30000;      // ms, as in the app (Circle)
+  var MAX_BYTES = 600 * 1024;               // MAX_RECORDING in the Worker
+  var LINK_RE = /^([A-Za-z0-9_-]{10})\.([A-Za-z0-9_-]{22})$/;
+
+  /* The lines offered, the same as the app's (lib/l10n/circle_copy.dart). */
+  var LINES = [
+    '{name}, I believe in you.',
+    "I'm proud of you, {name}.",
+    "{name}, you've got this.",
+    "Whatever today brings, {name}, I'm on your side.",
+    "{name}, I've seen what you can do. Go do it.",
+    "I'm so glad you're in my life, {name}.",
+    "Keep going, {name}. I'm right here with you.",
+    '{name}, you make the people around you better.',
+    'I love you, {name}.',
+    '{name}, you are stronger than you know.',
+    "You've come so far, {name}. I see it.",
+    '{name}, I never doubted you for a second.'
+  ];
+
+  /* {r} is the reader who asked, {n} the person recording. */
+  var S = {
+    readHead: 'Hi {n}. {r} would love to hear your voice.',
+    readSub: 'Read this out loud, or say it your own way. {r} can play it any time.',
+    ownSub: 'Say anything you want {r} to hear. They can play it any time.',
+    another: 'Another line',
+    own: 'Say your own',
+    suggest: 'Use a suggestion',
+    tap: 'Tap to record',
+    tapDone: 'Tap when you are done',
+    record: 'Record',
+    stopRec: 'Stop recording',
+    promise: 'Only {r} can hear it.',
+    short: 'That was very short. Try once more.',
+    failed: 'That did not record. Try once more.',
+    silent: 'Nothing could be heard. Check that your microphone is on, then try once more.',
+    denied: 'Your browser needs the microphone to record. Allow it for this page in your browser settings, then tap record again.',
+    noMic: 'No microphone was found. Try opening this link on your phone.',
+    reviewHead: 'Have a listen',
+    reviewSub: 'Happy with it? Send it to {r}.',
+    play: 'Play',
+    stop: 'Stop',
+    send: 'Send to {r}',
+    sending: 'Sending',
+    again: 'Record again',
+    sendFailed: 'That did not send. Your recording is still here, so check your connection and try again.',
+    sendLater: 'That could not be sent right now. Your recording is still here, so keep this page open and try again a little later.',
+    sentHead: 'Thank you, {n}.',
+    sentSub: 'Your voice is in {r}\u2019s circle now. Let them know it is there.',
+    tell: 'Tell {r}',
+    tellText: 'I just recorded something for you. Open Dailies to hear it.',
+    copied: 'Copied',
+    more: 'Record another one',
+    getApp: 'Get Dailies',
+    goneHead: 'This link no longer works',
+    goneSub: 'Ask the person who sent it for a new one.',
+    fullHead: 'Your recordings are with {r}',
+    fullSub: 'This link has taken all it can. Ask {r} for a new one to send more.',
+    offHead: 'This did not load',
+    offSub: 'Check your connection and try again.',
+    retry: 'Try again',
+    cantHead: 'This browser cannot record',
+    cantSub: 'Open the link in Safari or Chrome to record for {r}.',
+    copyLink: 'Copy link'
+  };
+
+  /* ------------------------------------------------------------- pure */
+
+  function fill(text, names) {
+    return text.replace(/\{([rn])\}/g, function (_, k) { return names[k]; });
+  }
+  function lineFor(i, reader) { return LINES[i % LINES.length].replace('{name}', reader); }
+
+  function fromB64(s) {
+    var bin = atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4));
+    var out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function openBox(box, key) {
+    var b = fromB64(box);
+    return crypto.subtle.importKey('raw', fromB64(key), 'AES-GCM', false, ['decrypt'])
+      .then(function (k) { return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, k, b.slice(12)); })
+      .then(function (plain) { return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(plain)); });
+  }
+
+  /* A name as the app sends it: a short single line, or null. */
+  function name(raw) {
+    if (typeof raw !== 'string') return null;
+    var s = raw.replace(/[\u0000-\u001f\u007f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
+    return s && Array.from(s).length <= 40 ? s : null;
+  }
+  function validInvite(o) {
+    var r = o && o.v === 1 && name(o.from), n = r && name(o.to);
+    return n ? { r: r, n: n } : null;
+  }
+
+  /* The length, the JSON and the sound, as one run of bytes. */
+  function pack(meta, sound) {
+    var json = new TextEncoder().encode(JSON.stringify(meta));
+    var out = new Uint8Array(4 + json.length + sound.length);
+    new DataView(out.buffer).setUint32(0, json.length);
+    out.set(json, 4);
+    out.set(sound, 4 + json.length);
+    return out;
+  }
+  /* A 12-byte nonce, then ciphertext and tag. */
+  function lock(plain, key, nonce) {
+    var iv = nonce || crypto.getRandomValues(new Uint8Array(12));
+    return crypto.subtle.importKey('raw', fromB64(key), 'AES-GCM', false, ['encrypt'])
+      .then(function (k) { return crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv }, k, plain); })
+      .then(function (ct) {
+        var out = new Uint8Array(12 + ct.byteLength);
+        out.set(iv);
+        out.set(new Uint8Array(ct), 12);
+        return out;
+      });
+  }
+  function clock(ms) {
+    var s = Math.floor(ms / 1000);
+    return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
+  }
+
+  window.DailiesCircle = { fill: fill, lineFor: lineFor, lines: LINES, openBox: openBox, name: name, validInvite: validInvite, pack: pack, lock: lock, clock: clock };
+
+  var stage = document.getElementById('stage');
+  if (!stage) return;                       // test.html: the functions only
+
+  /* ------------------------------------------------------------- page */
+
+  function $(id) { return document.getElementById(id); }
+  function report(kind, props) {
+    if (window.dailiesAnalytics && window.dailiesAnalytics.circle) window.dailiesAnalytics.circle(kind, props);
+  }
+
+  /* On this machine only, ?keys=http://localhost:8787 points the page at a
+     local copy of the Worker, as on /sealed/. */
+  var WORKER = (function () {
+    var live = 'https://envelope-links.hi-569.workers.dev';
+    if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return live;
+    var k = new URLSearchParams(location.search).get('keys');
+    return k && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(k) ? k : live;
+  })();
+
+  var names = { r: 'them', n: '' };
+  var id, key, format;
+  var at = Math.floor(Math.random() * LINES.length), ownWords = false;
+  var take = null;                          // {ms, blob, line, kind, bytes}, not sent yet
+  var sentCount = 0, left = 0;
+
+  document.querySelectorAll('[data-s]').forEach(function (el) { el.textContent = S[el.getAttribute('data-s')]; });
+
+  function show(which) {
+    $('loading').hidden = true;
+    ['read', 'review', 'sent', 'stop'].forEach(function (s) { $(s).hidden = s !== which; });
+    window.scrollTo(0, 0);
+    var head = $(which + 'Head');
+    if (head) head.focus({ preventScroll: true });
+  }
+  function stopPage(head, sub, button, act) {
+    $('stopHead').textContent = fill(head, names);
+    $('stopSub').textContent = fill(sub, names);
+    $('stopBtn').hidden = !button;
+    if (button) { $('stopBtn').textContent = button; $('stopBtn').onclick = act; }
+    show('stop');
+  }
+  function problem(el, text) { el.textContent = text || ''; el.hidden = !text; }
+
+  function request(path, options, ms) {
+    var ctl = new AbortController();
+    var t = setTimeout(function () { ctl.abort(); }, ms);
+    options = options || {};
+    options.signal = ctl.signal;
+    options.cache = 'no-store';
+    options.referrerPolicy = 'no-referrer';
+    return fetch(WORKER + '/v1/circle/invites/' + id + path, options).then(
+      function (r) { clearTimeout(t); return r; },
+      function (e) { clearTimeout(t); throw e; });
+  }
+
+  function load() {
+    var m = LINK_RE.exec(location.hash.slice(1));
+    if (!m || !window.crypto || !crypto.subtle) {
+      report('invalid', { reason: m ? 'crypto' : 'link' });
+      return stopPage(S.goneHead, S.goneSub);
+    }
+    id = m[1]; key = m[2];
+    request('', null, 12000).then(function (r) {
+      if (r.status === 404) throw 'missing';
+      if (!r.ok) throw 'fetch';
+      return r.json();
+    }, function () { throw 'fetch'; }).then(function (j) {
+      return openBox(j.box, key).then(validInvite, function () { throw 'decrypt'; }).then(function (invite) {
+        if (!invite) throw 'field';
+        names = invite;
+        left = j.left;
+        document.title = fill('{r} would love to hear your voice', names);
+        format = window.MediaRecorder && MediaRecorder.isTypeSupported && navigator.mediaDevices && navigator.mediaDevices.getUserMedia
+          ? CircleAudio.pick(function (t) { return MediaRecorder.isTypeSupported(t); }) : null;
+        if (left < 1) return stopPage(S.fullHead, S.fullSub);
+        report('viewed', { can_record: !!format });
+        if (!format) return stopPage(S.cantHead, S.cantSub, S.copyLink, function () { copy(location.href, $('stopBtn')); });
+        drawRead();
+        show('read');
+      });
+    }).catch(function (reason) {
+      reason = typeof reason === 'string' ? reason : 'page';
+      report('invalid', { reason: reason });
+      if (reason === 'fetch') stopPage(S.offHead, S.offSub, S.retry, function () { $('stop').hidden = true; $('loading').hidden = false; load(); });
+      else stopPage(S.goneHead, S.goneSub);
+    });
+  }
+
+  function drawRead() {
+    $('readHead').textContent = fill(S.readHead, names);
+    $('readSub').textContent = fill(ownWords ? S.ownSub : S.readSub, names);
+    $('promise').textContent = fill(S.promise, names);
+    $('line').textContent = lineFor(at, names.r);
+    $('lineCard').hidden = ownWords;
+    $('another').hidden = ownWords;
+    $('ownLabel').textContent = ownWords ? S.suggest : S.own;
+    drawMic(false);
+  }
+  function drawMic(on) {
+    $('read').classList.toggle('recording', on);
+    $('mic').setAttribute('aria-label', on ? S.stopRec : S.record);
+    $('hint').textContent = on ? S.tapDone + '  0:00' : S.tap;
+    $('halo').style.transform = '';
+  }
+
+  $('another').onclick = function () { at++; drawRead(); };
+  $('own').onclick = function () { ownWords = !ownWords; drawRead(); };
+
+  /* -------------------------------------------------------- recording */
+
+  var rec = null;                           // the take being made
+  var starting = false;
+
+  $('mic').onclick = function () { rec ? finish() : start(); };
+
+  function start() {
+    if (starting) return;
+    starting = true;
+    problem($('problem'), null);
+    // Made inside the tap, or iOS leaves it asleep. It only draws the level.
+    var Ctx = window.AudioContext || window.webkitAudioContext, ctx = null;
+    try { ctx = new Ctx(); if (ctx.resume) ctx.resume(); } catch (e) {}
+    navigator.mediaDevices.getUserMedia({
+      // One voice. Echo is off because nothing plays meanwhile, and taking it
+      // out thins the voice.
+      audio: { channelCount: 1, echoCancellation: false, noiseSuppression: true, autoGainControl: true }
+    }).then(function (stream) {
+      var r = new MediaRecorder(stream, { mimeType: format.mime, audioBitsPerSecond: format.bits });
+      var mine = { r: r, stream: stream, ctx: ctx, chunks: [], ended: false };
+      r.ondataavailable = function (e) { if (e.data && e.data.size) mine.chunks.push(e.data); };
+      r.onstop = function () { made(mine); };
+      r.onerror = function () { finish(); };
+      r.onstart = function () { mine.from = performance.now(); };
+      // The microphone taken away: a call came in, or it was unplugged.
+      stream.getAudioTracks()[0].onended = function () { finish(); };
+      r.start();
+      mine.from = performance.now();
+      rec = mine;
+      starting = false;
+      drawMic(true);
+      watch(mine);
+    }).catch(function (e) {
+      starting = false;
+      if (ctx) ctx.close();
+      var why = e && e.name;
+      var denied = why === 'NotAllowedError' || why === 'SecurityError';
+      problem($('problem'), denied ? S.denied : why === 'NotFoundError' ? S.noMic : S.failed);
+      report('failed', { step: 'record', reason: denied ? 'denied' : why === 'NotFoundError' ? 'no_mic' : 'other' });
+    });
+  }
+
+  /* The ring that moves with the voice, the time, and the end of it. */
+  function watch(mine) {
+    var level = null, data;
+    try {
+      level = mine.ctx.createAnalyser();
+      level.fftSize = 1024;
+      data = new Uint8Array(level.fftSize);
+      mine.ctx.createMediaStreamSource(mine.stream).connect(level);
+    } catch (e) { level = null; }
+    mine.timer = setInterval(function () {
+      var ms = performance.now() - mine.from;
+      if (ms >= LONGEST) return finish();
+      $('hint').textContent = S.tapDone + '  ' + clock(ms);
+      if (!level) return;
+      level.getByteTimeDomainData(data);
+      var sum = 0;
+      for (var i = 0; i < data.length; i++) sum += (data[i] - 128) * (data[i] - 128);
+      var loud = Math.min(1, Math.sqrt(sum / data.length) / 26);
+      $('halo').style.transform = 'scale(' + (0.92 + 0.4 * loud).toFixed(3) + ')';
+    }, 90);
+  }
+
+  function finish() {
+    var mine = rec;
+    if (!mine || mine.ended) return;
+    mine.ended = true;
+    mine.ms = Math.min(LONGEST, Math.round(performance.now() - mine.from));
+    clearInterval(mine.timer);
+    if (mine.r.state === 'inactive') made(mine); else mine.r.stop();
+  }
+
+  function made(mine) {
+    if (rec !== mine) return;
+    if (!mine.ended) { mine.ended = true; mine.ms = Math.round(performance.now() - mine.from); clearInterval(mine.timer); }
+    rec = null;
+    mine.stream.getTracks().forEach(function (t) { t.onended = null; t.stop(); });   // the browser's red dot goes with it
+    if (mine.ctx) mine.ctx.close();
+    drawMic(false);
+    if (mine.ms < SHORTEST) return problem($('problem'), S.short);
+    var blob = new Blob(mine.chunks, { type: mine.r.mimeType || format.mime });
+    blob.arrayBuffer().then(function (buf) {
+      var done = CircleAudio.finish(new Uint8Array(buf), blob.type || format.mime);
+      if (CircleAudio.silent(done, mine.ms)) throw new Error('silent');
+      if (done.bytes.length > MAX_BYTES - 2048) throw new Error('size');
+      take = { ms: mine.ms, blob: blob, line: ownWords ? '' : lineFor(at, names.r), kind: done.kind, bytes: done.bytes };
+      report('recorded', { seconds: Math.round(mine.ms / 1000), kind: done.kind, kb: Math.round(done.bytes.length / 1024), own: ownWords });
+      drawReview();
+      show('review');
+    }).catch(function (e) {
+      take = null;
+      var why = e && (e.message === 'size' || e.message === 'silent') ? e.message : 'format';
+      problem($('problem'), why === 'silent' ? S.silent : S.failed);
+      report('failed', { step: 'record', reason: why });
+    });
+  }
+
+  // Away from the page the microphone may go silent, so the take ends here
+  // and is kept to listen to.
+  document.addEventListener('visibilitychange', function () { if (document.hidden && rec) finish(); });
+  window.addEventListener('beforeunload', function (e) { if (take || rec) { e.preventDefault(); e.returnValue = ''; } });
+
+  /* ----------------------------------------------------------- review */
+
+  var player = null, playUrl = null, raf = 0;
+
+  function drawReview() {
+    quiet();
+    $('reviewSub').textContent = fill(S.reviewSub, names);
+    $('sendLabel').textContent = fill(S.send, names);
+    $('secs').textContent = clock(Math.max(1000, take.ms));
+    problem($('sendProblem'), null);
+  }
+  function quiet() {
+    if (player) { player.onended = player.onerror = null; player.pause(); player = null; }
+    if (playUrl) { URL.revokeObjectURL(playUrl); playUrl = null; }
+    cancelAnimationFrame(raf);
+    $('take').classList.remove('playing');
+    $('play').setAttribute('aria-label', S.play);
+    $('fill').style.transform = 'scaleX(0)';
+  }
+  $('play').onclick = function () {
+    if (player) return quiet();
+    playUrl = URL.createObjectURL(take.blob);
+    player = new Audio(playUrl);
+    player.onended = player.onerror = quiet;
+    $('take').classList.add('playing');
+    $('play').setAttribute('aria-label', S.stop);
+    var p = player.play();
+    if (p) p.catch(quiet);
+    var ms = take.ms;
+    (function draw() {
+      if (!player) return;
+      $('fill').style.transform = 'scaleX(' + Math.min(1, player.currentTime * 1000 / ms) + ')';
+      raf = requestAnimationFrame(draw);
+    })();
+  };
+  $('again').onclick = function () { quiet(); take = null; drawRead(); show('read'); };
+
+  function busy(on) {
+    $('send').disabled = $('again').disabled = on;
+    $('sendSpin').hidden = !on;
+    $('sendLabel').textContent = on ? S.sending : fill(S.send, names);
+  }
+
+  $('send').onclick = function () {
+    quiet();
+    problem($('sendProblem'), null);
+    busy(true);
+    var mine = take;
+    // Locked once: a second try sends the very same bytes.
+    var ready = mine.locked ? Promise.resolve(mine.locked)
+      : lock(pack({ v: 1, k: mine.kind, ms: mine.ms, line: mine.line }, mine.bytes), key).then(function (b) { return (mine.locked = b); });
+    ready.then(function (body) {
+      return request('/recordings', { method: 'POST', body: new Blob([body], { type: 'application/octet-stream' }) }, 45000);
+    }).then(function (r) {
+      if (r.status === 201) return r.json();
+      throw r.status === 404 ? 'missing' : r.status === 409 ? 'full' : r.status === 429 ? 'later' : 'http';
+    }).then(function (j) {
+      busy(false);
+      take = null;
+      sentCount++;
+      left = j.left;
+      report('sent', { seconds: Math.round(mine.ms / 1000), kind: mine.kind, nth: sentCount });
+      drawSent();
+      show('sent');
+    }).catch(function (why) {
+      busy(false);
+      why = typeof why === 'string' ? why : 'network';
+      report('failed', { step: 'send', reason: why });
+      if (why === 'missing' || why === 'full') {
+        take = null;
+        return why === 'full' ? stopPage(S.fullHead, S.fullSub) : stopPage(S.goneHead, S.goneSub);
+      }
+      problem($('sendProblem'), why === 'later' ? S.sendLater : S.sendFailed);
+    });
+  };
+
+  /* ------------------------------------------------------------- sent */
+
+  function drawSent() {
+    $('sentHead').textContent = fill(S.sentHead, names);
+    $('sentSub').textContent = fill(S.sentSub, names);
+    $('tell').textContent = fill(S.tell, names);
+    $('more').hidden = left < 1;
+  }
+  function copy(text, button) {
+    var was = button.textContent;
+    navigator.clipboard.writeText(text).then(function () {
+      button.textContent = S.copied;
+      setTimeout(function () { button.textContent = was; }, 1800);
+    }, function () {});
+  }
+  /* The cookie question waits for this too (consent.js). Telling them is the
+     only way the reader hears of it before next opening the app, and the
+     question would stand right on top of the button. */
+  function told() { document.dispatchEvent(new CustomEvent('dailies:consent-ready')); }
+  $('tell').onclick = function () {
+    var phone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || navigator.maxTouchPoints > 1;
+    report('told', { how: navigator.share && phone ? 'share' : 'copy' });
+    if (navigator.share && phone) navigator.share({ text: S.tellText }).then(told, function () {});
+    else { copy(S.tellText, $('tell')); setTimeout(told, 1800); }
+  };
+  $('more').onclick = function () { at++; drawRead(); show('read'); };
+
+  load();
+})();
