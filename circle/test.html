@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Circle recording tests</title>
+<!--
+  Checks for circle.js and circle-audio.js. Open /circle/test.html over
+  ./serve.sh; every line should read "ok". The last group records for real,
+  from a tone made on the page, in every format this browser has.
+-->
+<style>
+  body{font:14px/1.5 ui-monospace,Menlo,monospace; background:#191c1d; color:#f0e6d2; margin:24px}
+  .ok{color:#9db081} .fail{color:#e0806a; font-weight:700}
+</style>
+</head>
+<body>
+<div id="summary">running</div>
+<ol id="out"></ol>
+<script src="/circle-audio.js"></script>
+<script src="/circle.js"></script>
+<script>
+(async function () {
+  var C = window.DailiesCircle, A = window.CircleAudio, pass = 0, fail = 0;
+  function show(ok, name, detail) {
+    var li = document.createElement('li');
+    li.className = ok ? 'ok' : 'fail';
+    li.textContent = (ok ? 'ok   ' : 'FAIL ') + name + (ok ? '' : '  -> ' + detail);
+    document.getElementById('out').appendChild(li);
+    ok ? pass++ : fail++;
+  }
+  function eq(name, got, want) { got = JSON.stringify(got); want = JSON.stringify(want); show(got === want, name, 'got ' + got + ', want ' + want); }
+  function throws(name, f) { try { f(); show(false, name, 'did not throw'); } catch (e) { show(true, name); } }
+
+  // ---- the format
+  var has = function () { var l = [].slice.call(arguments); return function (t) { return l.indexOf(t) !== -1; }; };
+  var AAC = 'audio/mp4;codecs=mp4a.40.2', OPUS = 'audio/webm;codecs=opus';
+  eq('AAC first', A.pick(has(OPUS, AAC, 'audio/mp4')), { mime: AAC, bits: 48000 });
+  eq('Opus in WebM without AAC, never Opus in MP4', A.pick(has(OPUS, 'audio/mp4', 'audio/mp4;codecs=opus')), { mime: OPUS, bits: 32000 });
+  eq('an old Safari', A.pick(has('audio/mp4')), { mime: 'audio/mp4', bits: 48000 });
+  eq('neither', A.pick(has('audio/ogg')), null);
+  eq('AAC is sent as it is', A.finish(new Uint8Array([1, 2]), AAC).kind, 'm4a');
+  eq('Opus packet lengths', [[0x08], [0x78], [0xFC], [0xF9], [0x1B, 2]].map(function (p) { return A.opusFrames(p); }), [960, 960, 960, 1920, 5760]);
+  eq('silence is told from a voice', [A.silent({ bytes: { length: 4643 } }, 6843), A.silent({ bytes: { length: 1076 } }, 6468), A.silent({ bytes: { length: 20195 } }, 5513)], [true, true, false]);
+  throws('noise is not WebM', function () { A.webmToCaf(new Uint8Array(50)); });
+
+  // ---- names and lines
+  eq('a name is trimmed to one line', C.name('  Dana \n Lee '), 'Dana Lee');
+  eq('direction marks are dropped', C.name('\u202eDana'), 'Dana');
+  eq('no name', [C.name(''), C.name(null), C.name('x'.repeat(41))], [null, null, null]);
+  eq('an invitation needs both names', [C.validInvite({ v: 1, from: 'Amit' }), C.validInvite({ v: 2, from: 'A', to: 'B' }), C.validInvite(null)], [null, null, null]);
+  eq('an invitation', C.validInvite({ v: 1, from: 'Amit', to: 'Dana' }), { r: 'Amit', n: 'Dana' });
+  eq('every line carries the name', C.lines.every(function (_, i) { return C.lineFor(i, 'Amit').indexOf('Amit') !== -1; }), true);
+  eq('a name with a pattern in it stays itself', C.fill('{r} and {n}', { r: '{n}', n: '$&' }), '{n} and $&');
+  eq('the clock', [C.clock(0), C.clock(9900), C.clock(30000)], ['0:00', '0:09', '0:30']);
+
+  // ---- the lock: this vector is in the app's test/circle_invites_test.dart too
+  var key = 'AAECAwQFBgcICQoLDA0ODw', nonce = new Uint8Array(12).map(function (_, i) { return 100 + i; });
+  var packed = C.pack({ v: 1, k: 'm4a', ms: 1500, line: 'Hi' }, new Uint8Array([1, 2, 3, 4]));
+  var locked = await C.lock(packed, key, nonce);
+  eq('the locked bytes', btoa(String.fromCharCode.apply(null, locked)), 'ZGVmZ2hpamtsbW5vGmJOgqAgztihD3sy7egRzl28Gd2+i7Ap1lWAoozC29HWlTxBqSIF2eN6WkePgUCkSl3a25wWCDfDHAmcBiaB');
+  var box = btoa(String.fromCharCode.apply(null, await C.lock(new TextEncoder().encode('{"v":1,"from":"Amit","to":"Dana"}'), key))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  eq('an invitation opens with its key', await C.openBox(box, key), { v: 1, from: 'Amit', to: 'Dana' });
+  eq('and with no other', await C.openBox(box, 'BAECAwQFBgcICQoLDA0ODw').catch(function () { return 'shut'; }), 'shut');
+
+  // ---- real recordings
+  try {
+    var ctx = new AudioContext({ sampleRate: 48000 });
+    await Promise.race([ctx.resume(), new Promise(function (r) { setTimeout(r, 1000); })]);
+    if (ctx.state !== 'running') show(true, '(recordings skipped: this browser wants a tap first)');
+    else for (var t of [AAC, OPUS].filter(function (t) { return MediaRecorder.isTypeSupported(t); })) {
+      var dest = ctx.createMediaStreamDestination(), osc = ctx.createOscillator(), chunks = [];
+      osc.connect(dest); osc.start();
+      var f = A.pick(has(t)), r = new MediaRecorder(dest.stream, { mimeType: t, audioBitsPerSecond: f.bits });
+      r.ondataavailable = function (e) { chunks.push(e.data); };
+      r.start();
+      await new Promise(function (go) { setTimeout(go, 2000); });
+      await new Promise(function (go) { r.onstop = go; r.stop(); });
+      var made = A.finish(new Uint8Array(await new Blob(chunks).arrayBuffer()), t);
+      eq(t + ' becomes', made.kind, t === AAC ? 'm4a' : 'caf');
+      show(made.bytes.length > 1000 && made.bytes.length < 30000, 'two seconds stay small', made.bytes.length + ' bytes');
+    }
+  } catch (e) { show(false, 'recording', e); }
+  document.getElementById('summary').textContent = 'SUMMARY ' + pass + ' ok, ' + fail + ' failed';
+})();
+</script>
+</body>
+</html>
