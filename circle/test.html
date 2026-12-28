@@ -52,14 +52,16 @@
   var plain = { r: 'Amit', n: 'Dana', rel: 'other', need: [], w: '' };
   eq('an invitation from before relationships', C.validInvite({ v: 1, from: 'Amit', to: 'Dana' }), plain);
   eq('what is not known is not said', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'constructor', need: ['money', {}, 'toString'] }), plain);
+  eq('a coworker, asked before that was taken out', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'coworker', need: ['push'] }).rel, 'other');
   eq('an invitation', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'friend', need: ['calm', 'calm', 'love', 'memory', 'push'] }),
     { r: 'Amit', n: 'Dana', rel: 'friend', need: ['calm', 'memory'], w: 'a moment of calm and a favorite memory of you two' });
 
   // ---- the ideas
-  var RELS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'coworker', 'other'];
+  var RELS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'other'];
   var all = function (rel, need) { return C.ideasFor(rel, need, 'Amit'); };
-  eq('at least three for everything anybody can be asked', RELS.every(function (r) { return C.needsOf(r).every(function (n) { return all(r, [n]).length >= 3; }); }), true);
-  eq('no love from a friend, a coworker or someone else', ['friend', 'coworker', 'other'].map(function (r) { return C.needsOf(r).indexOf('love') === -1 && !/love you/i.test(all(r, []).join(' ')); }), [true, true, true]);
+  eq('more than one page of them for everything anybody can be asked', RELS.every(function (r) { return C.needsOf(r).every(function (n) { return all(r, [n]).length > 4; }); }), true);
+  eq('no love from a friend or someone else', ['friend', 'other'].map(function (r) { return C.needsOf(r).indexOf('love') === -1 && !/love you/i.test(all(r, []).join(' ')); }), [true, true]);
+  eq('nothing is offered twice', RELS.every(function (r) { return C.needsOf(r).every(function (n) { var l = all(r, [n]); return new Set(l).size === l.length; }); }), true);
   eq('a child does not call a parent by name', /Amit/.test(all('child', []).join(' ')), false);
   eq('no name leaves no hole', RELS.concat('any').some(function (r) { return C.needsOf('partner').some(function (n) { return /\{| ,|,\.|^,|^[a-z]/.test(C.ideasFor(r, [n], '').join('|')); }); }), false);
   eq('both things asked for from the start', all('friend', ['calm', 'smile']).slice(0, 2), ["Breathe, Amit. I'm only a phone call away.", 'Amit, life is a lot more fun with you in it.']);

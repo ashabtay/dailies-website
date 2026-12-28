@@ -50,6 +50,8 @@ button{font:inherit; color:inherit}
 h1,p{margin:0}
 .nm{unicode-bidi:isolate}
 :focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+/* Focus goes to a page's heading for screen readers. It is not something to press. */
+h1:focus{outline:none}
 
 .page{min-height:100vh; min-height:100svh; display:flex; flex-direction:column; padding:env(safe-area-inset-top) 20px 0}
 .top{width:min(100%,1100px); margin-inline:auto; padding:13px 0 2px}

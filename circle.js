@@ -31,84 +31,185 @@
      child does not call a parent by name, so those have none. */
   var IDEAS = {
     encouragement: {
-      any: ['{name}, I believe in you.', "Keep going, {name}. You're closer than you think.", "{name}, you've got this."],
+      any: [
+        '{name}, I believe in you.',
+        "Keep going, {name}. You're closer than you think.",
+        "{name}, you've got this.",
+        "{name}, I'm cheering for you today.",
+        "You're doing better than you think, {name}.",
+        '{name}, every step you take counts.',
+        "{name}, it's a joy to watch you go after what you want.",
+        "{name}, whatever you're working on, I'm behind you."
+      ],
       partner: ["Whatever today brings, {name}, we're in it together."],
       parent: ["I'm so proud of you, {name}. Keep going."],
       child: ["You always cheer for me. Today I'm cheering for you."],
       sibling: ["{name}, I've been on your side since day one, and I still am."],
       friend: ["{name}, I'm in your corner, always."],
-      family: ['{name}, the whole family is behind you.'],
-      coworker: ['{name}, the work you do makes a real difference.']
+      family: ['{name}, the whole family is behind you.']
     },
     confidence: {
-      any: ["{name}, I've seen what you can do. Go do it.", "{name}, you're ready for this.", '{name}, I never doubted you for a second.'],
+      any: [
+        "{name}, I've seen what you can do. Go do it.",
+        "{name}, you're ready for this.",
+        '{name}, I never doubted you for a second.',
+        '{name}, trust yourself. I do.',
+        'You know more than you give yourself credit for, {name}.',
+        '{name}, walk in like you belong there, because you do.',
+        "{name}, you've done big things before, and you did them well.",
+        '{name}, if anyone can do it, you can.'
+      ],
       partner: ['{name}, nobody I know is braver than you.'],
       parent: ["{name}, I've watched you become someone remarkable."],
       child: ["You taught me to be brave. You're the bravest person I know."],
       sibling: ["{name}, I've looked up to you for longer than I've admitted."],
       friend: ["{name}, I'd bet on you every single time."],
-      family: ["{name}, you've always had it in you. We all see it."],
-      coworker: ["{name}, when it's in your hands, I know it'll be good."]
+      family: ["{name}, you've always had it in you. We all see it."]
     },
     push: {
-      any: ['{name}, today is a good day to start.', "Go on, {name}. One step and you're moving.", '{name}, go show them.'],
+      any: [
+        '{name}, today is a good day to start.',
+        "Go on, {name}. One step and you're moving.",
+        '{name}, go show them.',
+        '{name}, this is your moment. Take it.',
+        'Ready, {name}? Three, two, one, go.',
+        '{name}, start small, but start now.',
+        '{name}, the first step is the one that counts. Take it today.',
+        "{name}, I can't wait to hear how it goes."
+      ],
       partner: ["Go get it, {name}. I can't wait to celebrate with you."],
       parent: ['Off you go, {name}. You were made for this.'],
       child: ["You always tell me to try. Now it's your turn!"],
       sibling: ['Up you get, {name}. I want to brag about you later.'],
       friend: ['Come on, {name}. Go do it, then call me and tell me everything.'],
-      family: ['Go for it, {name}. You have a whole family cheering.'],
-      coworker: ["{name}, you've done the work. Now go and show it."]
+      family: ['Go for it, {name}. You have a whole family cheering.']
     },
     calm: {
-      any: ["Take a slow breath, {name}. You're doing great.", "{name}, there's no rush. One thing at a time.", "You've got time, {name}. All the time you need."],
+      any: [
+        "Take a slow breath, {name}. You're doing great.",
+        "{name}, there's no rush. One thing at a time.",
+        "You've got time, {name}. All the time you need.",
+        '{name}, drop your shoulders and breathe with me.',
+        'Let today be simple, {name}.',
+        "{name}, you're exactly where you need to be.",
+        '{name}, sit back for a minute. The world can wait.',
+        "One breath in, one breath out, {name}. That's all for now."
+      ],
       partner: ["Take a breath, {name}. I'm right here."],
       parent: ["Slow down a moment, {name}. You're doing beautifully."],
       child: ['Take a big breath with me. In, and out.'],
       sibling: ['Easy, {name}. We always figure it out.'],
       friend: ["Breathe, {name}. I'm only a phone call away."],
-      family: ["{name}, take a breath. We're all right here."],
-      coworker: ["{name}, one thing at a time. You've got this handled."]
+      family: ["{name}, take a breath. We're all right here."]
     },
     comfort: {
-      any: ["{name}, I'm thinking of you.", '{name}, you mean more to people than you know.', "{name}, I'm so glad you're here."],
+      any: [
+        "{name}, I'm thinking of you.",
+        '{name}, you mean more to people than you know.',
+        "{name}, I'm so glad you're here.",
+        '{name}, call me any time. I mean it.',
+        '{name}, this is me giving you a hug from here.',
+        "{name}, you're one of the good ones.",
+        '{name}, I hope you feel how much you matter.',
+        "{name}, I'm right beside you."
+      ],
       partner: ["{name}, here's a hug until I see you."],
       parent: ['{name}, you always have a home with me.'],
       child: ["I'm sending you the biggest hug."],
       sibling: ["{name}, wherever you are, you've got me."],
       friend: ["{name}, I'm here for you, day or night."],
-      family: ["{name}, there's always a seat for you at our table."],
-      coworker: ["{name}, I'm really glad we work together."]
+      family: ["{name}, there's always a seat for you at our table."]
     },
     love: {
-      partner: ['I love you, {name}. Every single day.', "{name}, you're my favorite person.", "You're the best part of my day, {name}."],
-      parent: ['I love you, {name}. Always have, always will.', "{name}, being your parent is the best thing I've ever done.", 'I love you exactly as you are, {name}.'],
-      child: ['I love you so much.', "I'm so lucky you're mine.", "You're my favorite person in the whole world."],
-      sibling: ['I love you, {name}. I should say it more often.', "{name}, I'm so glad I got you.", "Of everyone I could have grown up with, {name}, I'd pick you."],
-      family: ['We love you, {name}.', "{name}, I'm so proud you're family.", "{name}, you're one of the best parts of this family."]
+      partner: [
+        'I love you, {name}. Every single day.',
+        "{name}, you're my favorite person.",
+        "You're the best part of my day, {name}.",
+        "{name}, I'd choose you again today.",
+        '{name}, home is wherever you are.',
+        '{name}, I fall for you a little more every day.',
+        "I love the life we're making, {name}.",
+        '{name}, I love you just the way you are.'
+      ],
+      parent: [
+        'I love you, {name}. Always have, always will.',
+        "{name}, being your parent is the best thing I've ever done.",
+        'I love you exactly as you are, {name}.',
+        '{name}, I love you to the moon and back.',
+        '{name}, you make me so proud, every single day.',
+        '{name}, my heart is full because of you.',
+        "{name}, you'll always be my baby, however tall you get.",
+        "I love the person you've become, {name}."
+      ],
+      child: [
+        'I love you so much.',
+        "I'm so lucky you're mine.",
+        "You're my favorite person in the whole world.",
+        'I love you to the moon and back.',
+        'Thank you for everything you do for me.',
+        'You give the best hugs in the world.',
+        'I love spending time with you.',
+        "My heart is happy when I'm with you."
+      ],
+      sibling: [
+        'I love you, {name}. I should say it more often.',
+        "{name}, I'm so glad I got you.",
+        "Of everyone I could have grown up with, {name}, I'd pick you.",
+        '{name}, life is better with you as my teammate.',
+        "I love that we'll always have each other, {name}.",
+        "{name}, you'll always be my favorite.",
+        '{name}, nobody knows me like you do, and I love that.',
+        "{name}, you were my first friend, and you're still the best one."
+      ],
+      family: [
+        'We love you, {name}.',
+        "{name}, I'm so proud you're family.",
+        "{name}, you're one of the best parts of this family.",
+        "{name}, you're loved by every one of us.",
+        "{name}, this family is better because you're in it.",
+        "{name}, there's so much love here for you.",
+        "{name}, we're so lucky you're ours.",
+        "{name}, I love you, and I'm glad I get to say it."
+      ]
     },
     smile: {
-      any: ['{name}, you make the people around you better.', '{name}, the room gets brighter when you walk in.', 'I hope something lovely finds you today, {name}.'],
+      any: [
+        '{name}, you make the people around you better.',
+        '{name}, the room gets brighter when you walk in.',
+        'I hope something lovely finds you today, {name}.',
+        '{name}, your laugh is one of my favorite sounds.',
+        '{name}, this is your sign to do something fun today.',
+        "{name}, I'd pick you for my team every time.",
+        '{name}, thanks for being exactly who you are.',
+        "{name}, somebody is smiling because of you right now. It's me."
+      ],
       partner: ["{name}, I'm smiling just thinking about you."],
       parent: ["{name}, you've made me smile since the day I met you."],
       child: ['You make me laugh more than anyone.'],
       sibling: ['{name}, nobody makes me laugh like you do.'],
       friend: ['{name}, life is a lot more fun with you in it.'],
-      family: ['{name}, every family get-together is better with you there.'],
-      coworker: ["{name}, work is better on the days you're around."]
+      family: ['{name}, every family get-together is better with you there.']
     },
     memory: {
-      any: ['{name}, I still smile when I think about the time we...', '{name}, one of my favorite moments with you was...', "{name}, I'll never forget the day we..."],
+      any: [
+        '{name}, I still smile when I think about the time we...',
+        '{name}, one of my favorite moments with you was...',
+        "{name}, I'll never forget the day we...",
+        "{name}, do you remember that time we couldn't stop laughing?",
+        "{name}, a day with you I'd happily live again is...",
+        '{name}, I knew you were special when you...',
+        '{name}, the story I always tell about us is...',
+        '{name}, thank you for the time you...'
+      ],
       partner: ['{name}, I still think about the day we met.'],
       parent: ['{name}, when you were little, you used to...'],
       child: ['My favorite thing we do together is...'],
       sibling: ['{name}, remember when we were kids and...'],
       friend: ['{name}, remember the time we...'],
-      family: ['{name}, one of my favorite family days with you was...'],
-      coworker: ['{name}, the project I loved doing with you was...']
+      family: ['{name}, one of my favorite family days with you was...']
     }
   };
-  var RELATIONS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'coworker', 'other'];
+  var RELATIONS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'other'];
   var CLOSE = ['partner', 'parent', 'child', 'sibling', 'family'];
 
   /* What was asked for, as this person reads it. */
@@ -223,7 +324,8 @@
     var s = raw.replace(/[\u0000-\u001f\u007f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
     return s && Array.from(s).length <= 40 ? s : null;
   }
-  /* An invitation from before relationships were asked about has neither, and
+  /* What was asked for is a list: one thing, or two in links from 28 December.
+     An invitation from before relationships were asked about has neither, and
      anything this page does not know is as good as not said. */
   function validInvite(o) {
     var r = o && o.v === 1 && name(o.from), n = r && name(o.to);
@@ -396,7 +498,6 @@
       li.appendChild(b);
       list.appendChild(li);
     });
-    $('moreIdeas').hidden = ideas.length <= IDEAS_SHOWN;
   }
   function drawMic(on) {
     $('read').classList.toggle('recording', on);
