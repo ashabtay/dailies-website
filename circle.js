@@ -1,9 +1,10 @@
 /* ============================================================================
-   /circle/: somebody records something for a Dailies reader.
+   /locket/: somebody records something for a Dailies reader's voice locket,
+   which was called Circle until 28 December 2026.
 
-   The reader's app stores an invitation (the two names, who this person is to
-   the reader and what the reader would love from them, locked) and sends the
-   link, /circle/?by=<whatsapp, messages, copy or system>#<id>.<key>. This page opens it, records, locks the recording
+   The reader's app stores an invitation (the two names and who this person is
+   to the reader, locked) and sends the link,
+   /locket/?by=<whatsapp, messages, copy or system>#<id>.<key>. This page opens it, records, locks the recording
    with the same key and stores it for the reader's app to collect. The key is
    in the #fragment, which no browser sends to a server, so the store
    (server/envelope-links/src/circle.js in the app repo) holds a voice it
@@ -15,7 +16,7 @@
    the line they were offered, or '' when they said their own. The app writes
    down what was actually said; the line only helps it with punctuation.
 
-   The words are here in one place, English only, like the app's Circle.
+   The words are here in one place, English only, like the app's.
    Nothing on this page is reported but the counts in analytics.js.
    ========================================================================= */
 (function () {
@@ -25,8 +26,8 @@
   var MAX_BYTES = 600 * 1024;               // MAX_RECORDING in the Worker
   var LINK_RE = /^([A-Za-z0-9_-]{10})\.([A-Za-z0-9_-]{22})$/;
 
-  /* Something to start from, for whoever wants it: by what the reader asked
-     for, then by who this person is to them. `any` is fine from anybody. The
+  /* Something to start from, for whoever wants it: by what it gives the
+     reader, then by who this person is to them. `any` is fine from anybody. The
      same as the app's (CircleCopy.ideas in lib/l10n/circle_copy.dart). A
      child does not call a parent by name, so those have none. */
   var IDEAS = {
@@ -212,7 +213,8 @@
   var RELATIONS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'other'];
   var CLOSE = ['partner', 'parent', 'child', 'sibling', 'family'];
 
-  /* What was asked for, as this person reads it. */
+  /* What was asked for, as this person reads it. Only in invitations from 27
+     and 28 December 2026, when the app had that question. */
   var WANTED = {
     encouragement: 'some encouragement',
     confidence: 'a boost of confidence',
@@ -224,13 +226,13 @@
     memory: 'a favorite memory of you two'
   };
   var IDEAS_SHOWN = 4;
-  var APP_LINK = 'https://mydailies.app/circle/open/';
+  var APP_LINK = 'https://mydailies.app/locket/open/';
 
   /* {r} is the reader who asked, {n} the person recording. */
   var S = {
     readHead: 'Hi {n}. {r} would love to hear your voice.',
     askedSub: '{r} is hoping for {w}. Say it in your own words. A few seconds is plenty.',
-    ownSub: 'Say anything you like, in your own words. A few seconds is plenty.',
+    ownSub: 'Record something short, in your own words. It goes in {r}\u2019s voice locket, to play whenever {r} needs to hear your voice.',
     readSub: 'Read this out loud, or use it as a start.',
     own: 'Use my own words',
     ideas: 'Need an idea?',
@@ -255,13 +257,13 @@
     sendFailed: 'That did not send. Your recording is still here, so check your connection and try again.',
     sendLater: 'That could not be sent right now. Your recording is still here, so keep this page open and try again a little later.',
     sentHead: 'Thank you, {n}.',
-    sentSub: 'Your voice is in {r}\u2019s circle now. Let them know it is there.',
+    sentSub: 'Your voice is in {r}\u2019s voice locket now. Let them know it is there.',
     tell: 'Tell {r}',
     tellWhatsapp: 'Tell {r} on WhatsApp',
     tellMessages: 'Text {r}',
     tellCopy: 'Copy a message for {r}',
     otherWay: 'Send it another way',
-    tellText: '{r}, I just recorded something for you. I hope it makes your day. Tap to hear it:',
+    tellText: '{r}, I just recorded something for your voice locket. Play it whenever you need to hear me:',
     copied: 'Copied',
     more: 'Record another one',
     getApp: 'Get Dailies',
@@ -324,8 +326,8 @@
     var s = raw.replace(/[\u0000-\u001f\u007f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
     return s && Array.from(s).length <= 40 ? s : null;
   }
-  /* What was asked for is a list: one thing, or two in links from 28 December.
-     An invitation from before relationships were asked about has neither, and
+  /* What was asked for is a list, of one thing or two. Most invitations have
+     none (see WANTED), the first ones have no relationship either, and
      anything this page does not know is as good as not said. */
   function validInvite(o) {
     var r = o && o.v === 1 && name(o.from), n = r && name(o.to);
@@ -506,6 +508,13 @@
     $('halo').style.transform = '';
   }
 
+  // Out of sight until somebody asks for them.
+  $('askIdeas').onclick = function () {
+    var open = $('ideaBox').hidden;
+    $('ideaBox').hidden = !open;
+    $('askIdeas').setAttribute('aria-expanded', open);
+    if (open) $('ideaBox').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
   $('moreIdeas').onclick = function () { at = (at + IDEAS_SHOWN) % ideas.length; drawIdeas(); };
   $('own').onclick = function () { idea = ''; drawRead(); };
 

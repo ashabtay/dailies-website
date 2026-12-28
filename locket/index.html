@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Someone would love to hear your voice</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Record something short for them, right here. No app needed.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Someone would love to hear your voice">
+<meta property="og:description" content="Record something short for them, right here. No app needed.">
+<!-- No og:url and no canonical link, on purpose, as on /sealed/: a messaging
+     app's preview card opens the og:url, and the invitation lives in the
+     #fragment, which an og:url cannot carry. -->
+<meta property="og:image" content="https://mydailies.app/locket/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A microphone, and the words: Your voice would mean a lot">
+<meta property="og:site_name" content="Dailies">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191c1d">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Figtree:wght@400;500;600;700&display=swap">
+<!--
+  Where somebody records something for a Dailies reader's voice locket. Opened
+  from a link the reader sent: /locket/#<id>.<key>. circle.js runs it (the
+  feature's first name), circle-audio.js picks the format. Checks:
+  /locket/test.html.
+-->
+<style>
+:root{
+  --ground:#191c1d; --ground-deep:#101314; --panel:#202523;
+  --rule:rgba(240,230,210,.13);
+  --text:#f0e6d2; --text-dim:#aeaa9c; --text-faint:#959a8d;
+  --accent:#9db081; --accent-dim:#7d8f63; --live:#e0806a;
+  --f-display:Fraunces,Georgia,"Times New Roman",serif;
+  --f-body:Figtree,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--ground); color:var(--text); font-family:var(--f-body); font-size:16.5px; line-height:1.55;
+  -webkit-font-smoothing:antialiased; min-height:100vh;
+  background-image:radial-gradient(120% 70% at 50% 38%, #22282a 0%, var(--ground) 58%, var(--ground-deep) 100%); background-attachment:fixed}
+a{color:inherit}
+button{font:inherit; color:inherit}
+[hidden]{display:none !important}
+h1,p{margin:0}
+.nm{unicode-bidi:isolate}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+/* Focus goes to a page's heading for screen readers. It is not something to press. */
+h1:focus{outline:none}
+
+.page{min-height:100vh; min-height:100svh; display:flex; flex-direction:column; padding:env(safe-area-inset-top) 20px 0}
+.top{width:min(100%,1100px); margin-inline:auto; padding:13px 0 2px}
+.brand{display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-weight:600; font-size:16px; letter-spacing:-.02em; color:var(--text-dim)}
+.brand img{width:27px; height:27px; border-radius:7px}
+
+.stage{flex:1; display:flex; flex-direction:column; width:min(100%,440px); margin-inline:auto}
+.stage > section{flex:1; display:flex; flex-direction:column; padding:26px 0 8px}
+@media (min-width:700px){ .stage > section{flex:0 1 auto; margin-block:auto; padding:20px 0} }
+h1{font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; font-size:clamp(28px,7.8vw,35px); line-height:1.14; letter-spacing:-.014em; text-wrap:balance}
+.sub{margin-top:11px; color:var(--text-dim); text-wrap:pretty}
+
+/* The line on offer. Large enough to read off a phone held for talking. */
+.line{margin:24px 0 0; min-height:164px; display:grid; place-items:center; padding:26px 24px; text-align:center;
+  background:rgba(157,176,129,.1); border:1px solid rgba(157,176,129,.26); border-radius:24px}
+.line p{font-family:var(--f-display); font-optical-sizing:auto; font-size:clamp(23px,6.6vw,28px); line-height:1.26; letter-spacing:-.01em; text-wrap:balance}
+.pills{display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:14px; transition:opacity .16s}
+.pill{display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:0 17px; border-radius:99px; cursor:pointer;
+  background:rgba(240,230,210,.05); border:1px solid var(--rule); font-size:14.5px; font-weight:600; color:#c9d5b6}
+.pill svg{width:18px; height:18px}
+.recording .pills,.recording .ideas{opacity:.35; pointer-events:none}
+
+/* Somewhere to start, for whoever asks: their own words come first. */
+.ideas{margin-top:22px; transition:opacity .16s}
+.ideas ul{margin:8px 0 0; padding:0; list-style:none; display:grid; gap:8px}
+.idea{display:block; width:100%; min-height:46px; padding:11px 17px; border-radius:16px; cursor:pointer; text-align:start;
+  background:rgba(240,230,210,.05); border:1px solid var(--rule); font-size:15.5px; line-height:1.4}
+.idea:hover{background:rgba(240,230,210,.09)}
+.ideas .textlink{display:block; margin:4px auto 0}
+
+/* The microphone, low on the page where the thumb is. */
+.foot-act{margin-top:auto; padding-top:26px; display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center}
+.mic{position:relative; width:132px; height:132px; padding:0; border:0; background:none; cursor:pointer; display:grid; place-items:center;
+  -webkit-tap-highlight-color:transparent; border-radius:50%}
+.mic .halo{position:absolute; left:16px; top:16px; width:100px; height:100px; border-radius:50%; background:var(--accent); opacity:.17; transition:transform .11s linear}
+.mic .disc{position:relative; width:82px; height:82px; border-radius:50%; background:var(--accent); display:grid; place-items:center; color:#191c1d}
+.mic svg{width:38px; height:38px}
+.mic .i-stop{display:none}
+.recording .mic .halo,.recording .mic .disc{background:var(--live)}
+.recording .mic .halo{opacity:.26}
+.recording .mic .i-mic{display:none}
+.recording .mic .i-stop{display:block}
+.mic:disabled{opacity:.5; cursor:default}
+.hint{font-size:15px; font-weight:600; color:var(--text-dim); font-variant-numeric:tabular-nums}
+.recording .hint{color:var(--live)}
+.promise{margin-top:10px; font-size:13.5px; color:var(--text-faint)}
+.problem{margin-top:20px; padding:13px 17px; border-radius:16px; background:rgba(224,128,106,.12); border:1px solid rgba(224,128,106,.3); font-size:15px; line-height:1.45}
+
+/* The take, to listen back to. */
+.take{margin:26px 0 0; display:flex; align-items:center; gap:16px; padding:18px; border-radius:24px;
+  background:rgba(157,176,129,.1); border:1px solid rgba(157,176,129,.26)}
+.play{flex:none; width:58px; height:58px; border:0; border-radius:50%; background:var(--accent); color:#191c1d; cursor:pointer; display:grid; place-items:center}
+.play svg{width:28px; height:28px}
+.play .i-stop,.playing .play .i-play{display:none}
+.playing .play .i-stop{display:block}
+.bar{flex:1; height:5px; border-radius:3px; background:rgba(240,230,210,.14); overflow:hidden}
+.bar i{display:block; height:100%; width:100%; background:var(--accent); transform:scaleX(0); transform-origin:0 50%}
+[dir=rtl] .bar i{transform-origin:100% 50%}
+.secs{flex:none; font-size:14px; color:var(--text-dim); font-variant-numeric:tabular-nums}
+
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; width:100%; min-height:56px; padding:13px 24px; border-radius:99px;
+  border:1px solid transparent; background:var(--text); color:var(--ground); font-size:16.5px; font-weight:700; text-decoration:none; cursor:pointer}
+.btn:disabled{opacity:.6; cursor:default}
+.btn .spin{width:18px; height:18px; border-radius:50%; border:2.5px solid rgba(25,28,29,.25); border-top-color:var(--ground); animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.textlink{background:none; border:0; min-height:46px; padding:8px 12px; cursor:pointer; font-size:15px; font-weight:600; color:var(--text-dim); text-decoration:none}
+.textlink:hover{color:var(--text)}
+.stack{display:flex; flex-direction:column; align-items:center; gap:6px; width:100%}
+
+.done-mark{width:74px; height:74px; border-radius:50%; background:rgba(157,176,129,.16); color:var(--accent); display:grid; place-items:center; margin:6px 0 24px}
+.done-mark svg{width:36px; height:36px}
+.foot{display:flex; justify-content:center; gap:22px; padding:14px 0 calc(16px + env(safe-area-inset-bottom)); font-size:13px; color:var(--text-faint)}
+.foot a{text-decoration:none}
+.nojs{margin:30vh auto 0; text-align:center; color:var(--text-dim)}
+.loading{margin:auto; width:26px; height:26px; border-radius:50%; border:3px solid var(--rule); border-top-color:var(--accent); animation:spin .9s linear infinite}
+@media (prefers-reduced-motion:reduce){ .mic .halo{transition:none} .loading,.btn .spin{animation-duration:2.4s} }
+</style>
+</head>
+<body data-consent="deferred" data-analytics="private">
+
+<div class="page">
+  <header class="top"><a class="brand" href="/"><img src="/icon.png" alt=""><span>Dailies</span></a></header>
+
+  <main class="stage" id="stage">
+    <div class="loading" id="loading" role="status" aria-label="Loading"></div>
+
+    <section id="read" hidden>
+      <h1 id="readHead" tabindex="-1"></h1>
+      <p class="sub" id="readSub"></p>
+      <div id="picked" hidden>
+        <div class="line"><p id="line" dir="auto" aria-live="polite"></p></div>
+        <div class="pills"><button class="pill" id="own" type="button" data-s="own"></button></div>
+      </div>
+      <p class="problem" id="problem" role="alert" hidden></p>
+      <div class="foot-act">
+        <button class="mic" id="mic" type="button">
+          <span class="halo" id="halo"></span>
+          <span class="disc">
+            <svg class="i-mic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 14.5a3.2 3.2 0 0 0 3.2-3.2V6.2a3.2 3.2 0 0 0-6.4 0v5.1a3.2 3.2 0 0 0 3.2 3.2Zm5.8-3.4a5.8 5.8 0 0 1-11.6 0H4.4a7.6 7.6 0 0 0 6.7 7.5v2.9h1.8v-2.9a7.6 7.6 0 0 0 6.7-7.5h-1.8Z"/></svg>
+            <svg class="i-stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.4"/></svg>
+          </span>
+        </button>
+        <p class="hint" id="hint" aria-hidden="true"></p>
+        <p class="promise" id="promise"></p>
+      </div>
+      <div class="ideas" id="ideas">
+        <button class="textlink" id="askIdeas" type="button" aria-expanded="false" aria-controls="ideaBox" data-s="ideas"></button>
+        <div id="ideaBox" hidden>
+          <ul id="ideaList"></ul>
+          <button class="textlink" id="moreIdeas" type="button" data-s="moreIdeas"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="review" hidden>
+      <h1 id="reviewHead" tabindex="-1" data-s="reviewHead"></h1>
+      <p class="sub" id="reviewSub"></p>
+      <div class="take" id="take">
+        <button class="play" id="play" type="button">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.2 5.3v13.4c0 .8.9 1.3 1.6.9l10.4-6.7c.6-.4.6-1.3 0-1.7L9.8 4.4c-.7-.4-1.6.1-1.6.9Z"/></svg>
+          <svg class="i-stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.4"/></svg>
+        </button>
+        <span class="bar" aria-hidden="true"><i id="fill"></i></span>
+        <span class="secs" id="secs"></span>
+      </div>
+      <p class="problem" id="sendProblem" role="alert" hidden></p>
+      <div class="foot-act stack">
+        <button class="btn" id="send" type="button"><span class="spin" id="sendSpin" hidden></span><span id="sendLabel"></span></button>
+        <button class="textlink" id="again" type="button" data-s="again"></button>
+      </div>
+    </section>
+
+    <section id="sent" hidden>
+      <div class="done-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.8 4.6 4.6L19.2 7.6"/></svg></div>
+      <h1 id="sentHead" tabindex="-1"></h1>
+      <p class="sub" id="sentSub"></p>
+      <div class="foot-act stack">
+        <a class="btn" id="tell" href="#" role="button"></a>
+        <button class="textlink" id="otherWay" type="button" data-s="otherWay"></button>
+        <button class="textlink" id="more" type="button" data-s="more"></button>
+        <a class="textlink" href="/get/?c=circle" data-s="getApp"></a>
+      </div>
+    </section>
+
+    <section id="stop" hidden>
+      <h1 id="stopHead" tabindex="-1"></h1>
+      <p class="sub" id="stopSub"></p>
+      <div class="foot-act stack"><button class="btn" id="stopBtn" type="button" hidden></button></div>
+    </section>
+
+    <noscript><p class="nojs">Recording here needs JavaScript.</p></noscript>
+  </main>
+
+  <footer class="foot">
+    <a href="/privacy/">Privacy</a>
+    <a href="#" data-cookie-settings>Cookies</a>
+  </footer>
+</div>
+
+<script src="/analytics.js"></script>
+<script src="/consent.js"></script>
+<script src="/circle-audio.js"></script>
+<script src="/circle.js"></script>
+</body>
+</html>

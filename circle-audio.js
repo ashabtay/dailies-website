@@ -1,5 +1,5 @@
 /* ============================================================================
-   The sound half of /circle/: which format to record in, and what is sent.
+   The sound half of /locket/: which format to record in, and what is sent.
 
    A recording has to play on the phone of the person who asked for it, and
    Apple's players open far fewer formats than browsers record. Measured on
