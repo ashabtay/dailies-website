@@ -16,7 +16,9 @@
    the line they were offered, or '' when they said their own. The app writes
    down what was actually said; the line only helps it with punctuation.
 
-   The words are here in one place, English only, like the app's.
+   The words are here in English, and in locket/words/ in the app's other
+   languages. The page speaks the reader's language, which the invitation
+   carries (l), and the browser's when it has none.
    Nothing on this page is reported but the counts in analytics.js.
    ========================================================================= */
 (function () {
@@ -28,7 +30,8 @@
 
   /* Something to start from, for whoever wants it: by what it gives the
      reader, then by who this person is to them. `any` is fine from anybody. The
-     same as the app's (CircleCopy.ideas in lib/l10n/circle_copy.dart). A
+     same as the app's (CircleCopy.ideas in lib/l10n/circle_copy.dart), and so
+     are the other languages' (circle_<xx>.dart there, locket/words/ here). A
      child does not call a parent by name, so those have none. */
   var IDEAS = {
     encouragement: {
@@ -214,7 +217,8 @@
   var CLOSE = ['partner', 'parent', 'child', 'sibling', 'family'];
 
   /* What was asked for, as this person reads it. Only in invitations from 27
-     and 28 December 2026, when the app had that question. */
+     and 28 December 2026, when the app had that question and was in English
+     here: no other language says it. */
   var WANTED = {
     encouragement: 'some encouragement',
     confidence: 'a boost of confidence',
@@ -276,8 +280,33 @@
     retry: 'Try again',
     cantHead: 'This browser cannot record',
     cantSub: 'Open the link in Safari or Chrome to record for {r}.',
-    copyLink: 'Copy link'
+    copyLink: 'Copy link',
+    title: '{r} would love to hear your voice',
+    privacy: 'Privacy',
+    cookies: 'Cookies',
+    loading: 'Loading'
   };
+
+  /* The languages of locket/words/, and what <html lang> calls them. */
+  var LANGS = { en: 'en', es: 'es-MX', 'es-es': 'es-ES', pt: 'pt-BR', fr: 'fr-FR', it: 'it', de: 'de-DE', nl: 'nl', sv: 'sv', no: 'nb', pl: 'pl',
+    'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant-TW', ja: 'ja', ko: 'ko', ar: 'ar' };
+  var LANG = 'en';
+  function known(l) { return typeof l === 'string' && Object.prototype.hasOwnProperty.call(LANGS, l); }
+
+  /* The browser's language, as the app reads a phone's. */
+  function readerLang(tag) {
+    var t = String(tag || '').toLowerCase(), l = t.split('-')[0];
+    if (l === 'zh') return /hant|-(tw|hk|mo)\b/.test(t) ? 'zh-hant' : 'zh-hans';
+    if (l === 'nb' || l === 'nn') return 'no';
+    if (t.indexOf('es-es') === 0) return 'es-es';
+    return known(l) ? l : 'en';
+  }
+  /* The one the page speaks: the reader's who asked, else the browser's. Two
+     people with Spanish get the Spanish of the one who is here. */
+  function pageLang(sent, reader) {
+    if (!known(sent)) return reader;
+    return /^es/.test(sent) && /^es/.test(reader) ? reader : sent;
+  }
 
   /* ------------------------------------------------------------- pure */
 
@@ -287,20 +316,23 @@
   /* A line with the reader's name, or with the name and its commas taken out. */
   function line(template, reader) {
     if (reader) return template.split('{name}').join(reader);
-    var bare = template.replace(', {name},', ',').replace(', {name}', '').replace('{name}, ', '');
-    return bare.charAt(0).toUpperCase() + bare.slice(1);
+    return nameless(template).replace(/\p{L}/u, function (c) { return c.toUpperCase(); });
   }
+  function nameless(template) { return template.replace(/^\{name\}[,，、،]\s*/, '').replace(/[,，、،]\s*\{name\}/, ''); }
   function needsOf(rel) {
     return Object.keys(IDEAS).filter(function (n) { return n !== 'love' || CLOSE.indexOf(rel) !== -1; });
   }
   /* What this person is offered to say, closest first: written for the two of
-     them, then fine from anybody. As ideasFor in the app. */
+     them, then fine from anybody. As ideasFor in the app: a Korean child only
+     gets their own, since the rest speak as one speaks to a friend, and a line
+     that says the name in the middle needs a name. */
   function ideasFor(rel, need, reader) {
-    var out = [], wanted = need.length ? need : needsOf(rel);
-    [rel, 'any'].forEach(function (who) {
+    var out = [], wanted = need.length ? need : needsOf(rel), child = rel === 'child';
+    if (child) reader = '';
+    (child && LANG === 'ko' ? [rel] : [rel, 'any']).forEach(function (who) {
       var lists = wanted.map(function (n) { return IDEAS[n][who] || []; });
       for (var i = 0; lists.some(function (l) { return i < l.length; }); i++) {
-        lists.forEach(function (l) { if (i < l.length) out.push(line(l[i], rel === 'child' ? '' : reader)); });
+        lists.forEach(function (l) { if (i < l.length && (reader || nameless(l[i]).indexOf('{name}') === -1)) out.push(line(l[i], reader)); });
       }
     });
     return out;
@@ -336,7 +368,7 @@
     var need = (Array.isArray(o.need) ? o.need : []).filter(function (x, i, all) {
       return can.indexOf(x) !== -1 && all.indexOf(x) === i;
     }).slice(0, 2);
-    return { r: r, n: n, rel: rel, need: need, w: wanted(need) };
+    return { r: r, n: n, rel: rel, need: need, w: wanted(need), l: known(o.l) ? o.l : '' };
   }
 
   /* The way back: the one the invitation came by. No number is known, so
@@ -380,7 +412,31 @@
     return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
   }
 
-  window.DailiesCircle = { fill: fill, ideas: IDEAS, ideasFor: ideasFor, needsOf: needsOf, wayBack: wayBack, wayUrl: wayUrl, openBox: openBox, name: name, validInvite: validInvite, pack: pack, lock: lock, clock: clock };
+  /* The page in one language, when its words are here. A file that does not
+     come leaves the page as it is: in English. Answers what it speaks. */
+  var ENGLISH = { s: S, ideas: IDEAS }, words = { en: ENGLISH };
+  function speak(l) {
+    function use() {
+      LANG = words[l] ? l : 'en';
+      S = {};
+      Object.keys(ENGLISH.s).forEach(function (k) { S[k] = words[LANG].s[k] || ENGLISH.s[k]; });
+      IDEAS = words[LANG].ideas;
+      document.documentElement.lang = LANGS[LANG];
+      document.documentElement.dir = LANG === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-s]').forEach(function (el) { el.textContent = S[el.getAttribute('data-s')]; });
+      return LANG;
+    }
+    if (words[l] || !known(l)) return Promise.resolve(use());
+    return new Promise(function (done) {
+      var el = document.createElement('script'), t = setTimeout(done, 8000);
+      el.onload = function () { if (window.DailiesCircleWords) words[l] = window.DailiesCircleWords; window.DailiesCircleWords = null; clearTimeout(t); done(); };
+      el.onerror = function () { clearTimeout(t); done(); };
+      el.src = '/locket/words/' + l + '.js';
+      document.head.appendChild(el);
+    }).then(use);
+  }
+
+  window.DailiesCircle = { speak: speak, words: function () { return { s: S, ideas: IDEAS }; }, langs: Object.keys(LANGS), readerLang: readerLang, pageLang: pageLang, fill: fill, ideasFor: ideasFor, needsOf: needsOf, wayBack: wayBack, wayUrl: wayUrl, openBox: openBox, name: name, validInvite: validInvite, pack: pack, lock: lock, clock: clock };
 
   var stage = document.getElementById('stage');
   if (!stage) return;                       // test.html: the functions only
@@ -411,7 +467,9 @@
   var take = null;                          // {ms, blob, line, kind, bytes}, not sent yet
   var sentCount = 0, left = 0;
 
-  document.querySelectorAll('[data-s]').forEach(function (el) { el.textContent = S[el.getAttribute('data-s')]; });
+  // Said before consent.js loads, which asks in the language of the page.
+  var HERE = readerLang(navigator.language);
+  document.documentElement.lang = LANGS[HERE];
 
   function show(which) {
     $('loading').hidden = true;
@@ -444,8 +502,10 @@
   function load() {
     var m = LINK_RE.exec(location.hash.slice(1));
     if (!m || !window.crypto || !crypto.subtle) {
-      report('invalid', { reason: m ? 'crypto' : 'link' });
-      return stopPage(S.goneHead, S.goneSub);
+      return speak(HERE).then(function () {
+        report('invalid', { reason: m ? 'crypto' : 'link' });
+        stopPage(S.goneHead, S.goneSub);
+      });
     }
     id = m[1]; key = m[2];
     request('', null, 12000).then(function (r) {
@@ -455,10 +515,12 @@
     }, function () { throw 'fetch'; }).then(function (j) {
       return openBox(j.box, key).then(validInvite, function () { throw 'decrypt'; }).then(function (invite) {
         if (!invite) throw 'field';
+        return speak(pageLang(invite.l, HERE)).then(function () { return invite; });
+      }).then(function (invite) {
         names = invite;
         left = j.left;
         ideas = ideasFor(names.rel, names.need, names.r);
-        document.title = fill('{r} would love to hear your voice', names);
+        document.title = fill(S.title, names);
         format = window.MediaRecorder && MediaRecorder.isTypeSupported && navigator.mediaDevices && navigator.mediaDevices.getUserMedia
           ? CircleAudio.pick(function (t) { return MediaRecorder.isTypeSupported(t); }) : null;
         if (left < 1) return stopPage(S.fullHead, S.fullSub);
@@ -470,6 +532,9 @@
     }).catch(function (reason) {
       reason = typeof reason === 'string' ? reason : 'page';
       report('invalid', { reason: reason });
+      return speak(HERE).then(function () { return reason; });
+    }).then(function (reason) {
+      if (!reason) return;
       if (reason === 'fetch') stopPage(S.offHead, S.offSub, S.retry, function () { $('stop').hidden = true; $('loading').hidden = false; load(); });
       // Something of the page's own did not arrive. The link is fine.
       else if (reason === 'page') stopPage(S.offHead, S.offSub, S.retry, function () { location.reload(); });
@@ -479,7 +544,7 @@
 
   function drawRead() {
     $('readHead').textContent = fill(S.readHead, names);
-    $('readSub').textContent = fill(idea ? S.readSub : names.need.length ? S.askedSub : S.ownSub, names);
+    $('readSub').textContent = fill(idea ? S.readSub : names.need.length && LANG === 'en' ? S.askedSub : S.ownSub, names);
     $('promise').textContent = fill(S.promise, names);
     $('line').textContent = idea;
     $('picked').hidden = !idea;

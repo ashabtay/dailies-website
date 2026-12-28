@@ -49,12 +49,12 @@
   eq('direction marks are dropped', C.name('\u202eDana'), 'Dana');
   eq('no name', [C.name(''), C.name(null), C.name('x'.repeat(41))], [null, null, null]);
   eq('an invitation needs both names', [C.validInvite({ v: 1, from: 'Amit' }), C.validInvite({ v: 2, from: 'A', to: 'B' }), C.validInvite(null)], [null, null, null]);
-  var plain = { r: 'Amit', n: 'Dana', rel: 'other', need: [], w: '' };
+  var plain = { r: 'Amit', n: 'Dana', rel: 'other', need: [], w: '', l: '' };
   eq('an invitation from before relationships', C.validInvite({ v: 1, from: 'Amit', to: 'Dana' }), plain);
   eq('what is not known is not said', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'constructor', need: ['money', {}, 'toString'] }), plain);
   eq('a coworker, asked before that was taken out', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'coworker', need: ['push'] }).rel, 'other');
   eq('an invitation', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'friend', need: ['calm', 'calm', 'love', 'memory', 'push'] }),
-    { r: 'Amit', n: 'Dana', rel: 'friend', need: ['calm', 'memory'], w: 'a moment of calm and a favorite memory of you two' });
+    { r: 'Amit', n: 'Dana', rel: 'friend', need: ['calm', 'memory'], w: 'a moment of calm and a favorite memory of you two', l: '' });
 
   // ---- the ideas
   var RELS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'other'];
@@ -65,6 +65,26 @@
   eq('a child does not call a parent by name', /Amit/.test(all('child', []).join(' ')), false);
   eq('no name leaves no hole', RELS.concat('any').some(function (r) { return C.needsOf('partner').some(function (n) { return /\{| ,|,\.|^,|^[a-z]/.test(C.ideasFor(r, [n], '').join('|')); }); }), false);
   eq('both things asked for from the start', all('friend', ['calm', 'smile']).slice(0, 2), ["Breathe, Amit. I'm only a phone call away.", 'Amit, life is a lot more fun with you in it.']);
+
+  // ---- the languages
+  eq('the language comes with the invitation', ['de', 'zh-hans', 'constructor', 5].map(function (l) { return C.validInvite({ v: 1, from: 'A', to: 'B', l: l }).l; }), ['de', 'zh-hans', '', '']);
+  eq('the browser\u2019s language', ['en-GB', 'es-419', 'es-ES', 'pt-PT', 'nn-NO', 'zh-CN', 'zh-Hant-HK', 'zh-TW', 'he', '', null].map(C.readerLang),
+    ['en', 'es', 'es-es', 'pt', 'no', 'zh-hans', 'zh-hant', 'zh-hant', 'en', 'en', 'en']);
+  eq('the reader\u2019s before the browser\u2019s', [C.pageLang('de', 'fr'), C.pageLang('', 'fr'), C.pageLang('en', 'fr'), C.pageLang('es', 'es-es')], ['de', 'fr', 'en', 'es-es']);
+  function places(t) { return (t.match(/\{\w+\}/g) || []).filter(function (x, i, a) { return a.indexOf(x) === i; }).sort().join(); }
+  var english = C.words();
+  for (var lang of C.langs) {
+    eq(lang + ' loads', await C.speak(lang), lang);
+    var w = C.words();
+    if (lang !== 'en') {
+      var skip = ['askedSub'];
+      eq(lang + ' has every line, with the names in it', Object.keys(english.s).filter(function (k) { return skip.indexOf(k) === -1 && (places(w.s[k]) !== places(english.s[k]) || (w.s[k] === english.s[k] && !/^(Stop|Stopp|Cookies|Privacy|Record)$/.test(w.s[k]))); }), []);
+      eq(lang + ' has every idea', Object.keys(english.ideas).filter(function (n) { return Object.keys(english.ideas[n]).some(function (r) { return !w.ideas[n][r] || w.ideas[n][r].length !== english.ideas[n][r].length; }); }), []);
+    }
+    var said = RELS.map(function (r) { return C.ideasFor(r, [], '').concat(C.ideasFor(r, [], 'Noa')); });
+    eq(lang + ' ideas read whole', said.reduce(function (a, l) { return a.concat(l.filter(function (t) { return /[{}]|^[\s,\uFF0C\u3001\u060C]|[,\uFF0C\u3001\u060C]\s*[.\u3002!?,\uFF0C\u3001\u060C]/.test(t); })); }, []), []);
+  }
+  await C.speak('en');
 
   // ---- the way back
   eq('the way it came', ['whatsapp', 'messages', 'copy', 'system', null].map(function (b) { return C.wayBack(b, 'ios'); }), ['whatsapp', 'messages', 'copy', 'share', 'share']);
