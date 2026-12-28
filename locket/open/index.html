@@ -53,20 +53,55 @@ a{color:inherit; text-decoration:none}
 <body>
 <main>
   <div class="disc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.2 5.3v13.4c0 .8.9 1.3 1.6.9l10.4-6.7c.6-.4.6-1.3 0-1.7L9.8 4.4c-.7-.4-1.6.1-1.6.9Z"/></svg></div>
-  <h1>There is something for you to hear</h1>
+  <h1 id="head">There is something for you to hear</h1>
   <p id="sub">It is waiting in your Voice Locket.</p>
   <a class="btn" id="open" href="dailies://circle">Open Dailies</a>
-  <a class="get" href="/get/?c=circle">Get Dailies</a>
+  <a class="get" id="get" href="/get/?c=circle">Get Dailies</a>
 </main>
 <script>
 (function () {
   'use strict';
+  /* In the browser's language, as circle.js reads it. The words are the ones of
+     locket/words/: the heading, the line under it, that line on a computer,
+     and the two buttons. */
+  var WORDS = {
+    es: ["Hay algo para que escuches", "Te espera en tu Relicario de voces.", "Abre Dailies en tu teléfono. Te espera en tu Relicario de voces.", "Abrir Dailies", "Obtener Dailies"],
+    pt: ["Tem algo para você ouvir", "Está à sua espera no seu Relicário de Vozes.", "Abra o Dailies no celular. Está à sua espera no seu Relicário de Vozes.", "Abrir o Dailies", "Baixar o Dailies"],
+    fr: ["Il y a quelque chose à écouter pour toi", "Ça t’attend dans ton Médaillon vocal.", "Ouvre Dailies sur ton téléphone. Ça t’attend dans ton Médaillon vocal.", "Ouvrir Dailies", "Obtenir Dailies"],
+    it: ["C’è qualcosa da ascoltare per te", "Ti aspetta nel tuo Medaglione di voci.", "Apri Dailies sul telefono. Ti aspetta nel tuo Medaglione di voci.", "Apri Dailies", "Scarica Dailies"],
+    de: ["Es gibt etwas für dich zu hören", "Es wartet in deinem Stimmenmedaillon.", "Öffne Dailies auf deinem Telefon. Es wartet in deinem Stimmenmedaillon.", "Dailies öffnen", "Dailies laden"],
+    nl: ["Er is iets voor je om naar te luisteren", "Het wacht op je in je Stemmenmedaillon.", "Open Dailies op je telefoon. Het wacht op je in je Stemmenmedaillon.", "Open Dailies", "Download Dailies"],
+    sv: ["Det finns något för dig att lyssna på", "Det väntar i din Röstmedaljong.", "Öppna Dailies på telefonen. Det väntar i din Röstmedaljong.", "Öppna Dailies", "Hämta Dailies"],
+    no: ["Det er noe du kan lytte til", "Det venter i Stemmemedaljongen din.", "Åpne Dailies på telefonen. Det venter i Stemmemedaljongen din.", "Åpne Dailies", "Last ned Dailies"],
+    pl: ["Coś czeka, żeby tego posłuchać", "Czeka w twoim Medalionie głosów.", "Otwórz Dailies na telefonie. Nagranie czeka w twoim Medalionie głosów.", "Otwórz Dailies", "Pobierz Dailies"],
+    'zh-hans': ["有一段话想让你听", "它在你的声音吊坠里等你。", "请在手机上打开Dailies。它在你的声音吊坠里等你。", "打开Dailies", "获取Dailies"],
+    'zh-hant': ["有一段話想讓你聽", "它在你的聲音墜飾裡等你。", "請在手機上打開Dailies。它在你的聲音墜飾裡等你。", "打開Dailies", "取得Dailies"],
+    ja: ["あなたに聞いてほしい声があります", "声のペンダントで待っています。", "スマートフォンでDailiesを開いてください。声のペンダントで待っています。", "Dailiesを開く", "Dailiesを入手"],
+    ko: ["들어 볼 목소리가 있어요", "목소리 펜던트에서 기다리고 있어요.", "휴대폰에서 Dailies를 여세요. 목소리 펜던트에서 기다리고 있어요.", "Dailies 열기", "Dailies 받기"],
+    ar: ["هناك ما يستحق الاستماع إليه", "إنه بانتظارك في قلادة الأصوات.", "يمكنك فتح Dailies على هاتفك. التسجيل بانتظارك في قلادة الأصوات.", "فتح Dailies", "تنزيل Dailies"],
+    'es-es': ["Hay algo para que escuches", "Te espera en tu Relicario de voces.", "Abre Dailies en tu teléfono. Te espera en tu Relicario de voces.", "Abrir Dailies", "Obtener Dailies"]
+  };
+  var LANGS = { es: 'es-MX', 'es-es': 'es-ES', pt: 'pt-BR', fr: 'fr-FR', de: 'de-DE', no: 'nb', 'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant-TW' };
+  function $(id) { return document.getElementById(id); }
+  var tag = (navigator.language || '').toLowerCase(), l = tag.split('-')[0];
+  if (l === 'zh') l = /hant|-(tw|hk|mo)\b/.test(tag) ? 'zh-hant' : 'zh-hans';
+  else if (l === 'nb' || l === 'nn') l = 'no';
+  else if (tag.indexOf('es-es') === 0) l = 'es-es';
+  var w = Object.prototype.hasOwnProperty.call(WORDS, l) && WORDS[l];
+  if (w) {
+    document.documentElement.lang = LANGS[l] || l;
+    if (l === 'ar') document.documentElement.dir = 'rtl';
+    document.title = $('head').textContent = w[0];
+    $('sub').textContent = w[1];
+    $('open').textContent = w[3];
+    $('get').textContent = w[4];
+  }
   var ua = navigator.userAgent;
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
   if (ios) location.href = 'dailies://circle';
   else if (!/Android/i.test(ua)) {
-    document.getElementById('open').hidden = true;
-    document.getElementById('sub').textContent = 'Open Dailies on your phone. It is waiting in your Voice Locket.';
+    $('open').hidden = true;
+    $('sub').textContent = w ? w[2] : 'Open Dailies on your phone. It is waiting in your Voice Locket.';
   }
 })();
 </script>
