@@ -1,5 +1,5 @@
 /* ============================================================================
-   /locket/: somebody records something for a Dailies reader's voice locket,
+   /locket/: somebody records something for a Dailies reader's Voice Locket,
    which was called Circle until 28 December 2026.
 
    The reader's app stores an invitation (the two names and who this person is
@@ -232,7 +232,7 @@
   var S = {
     readHead: 'Hi {n}. {r} would love to hear your voice.',
     askedSub: '{r} is hoping for {w}. Say it in your own words. A few seconds is plenty.',
-    ownSub: 'Record something short, in your own words. It goes in {r}\u2019s voice locket, to play whenever {r} needs to hear your voice.',
+    ownSub: 'Record something short, in your own words. It goes in {r}\u2019s Voice Locket, to play whenever {r} needs to hear your voice.',
     readSub: 'Read this out loud, or use it as a start.',
     own: 'Use my own words',
     ideas: 'Need an idea?',
@@ -257,13 +257,13 @@
     sendFailed: 'That did not send. Your recording is still here, so check your connection and try again.',
     sendLater: 'That could not be sent right now. Your recording is still here, so keep this page open and try again a little later.',
     sentHead: 'Thank you, {n}.',
-    sentSub: 'Your voice is in {r}\u2019s voice locket now. Let them know it is there.',
+    sentSub: 'Your voice is in {r}\u2019s Voice Locket now. Let them know it is there.',
     tell: 'Tell {r}',
     tellWhatsapp: 'Tell {r} on WhatsApp',
     tellMessages: 'Text {r}',
     tellCopy: 'Copy a message for {r}',
     otherWay: 'Send it another way',
-    tellText: '{r}, I just recorded something for your voice locket. Play it whenever you need to hear me:',
+    tellText: '{r}, I just recorded something for your Voice Locket. Play it whenever you need to hear me:',
     copied: 'Copied',
     more: 'Record another one',
     getApp: 'Get Dailies',
