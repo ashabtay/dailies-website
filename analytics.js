@@ -427,7 +427,8 @@
        circle_page_recorded  a take was finished; `seconds`, `kind` (m4a or
                              caf), `kb`, `own` (their own words, no line)
        circle_page_sent      ...and sent; `seconds`, `kind`, `nth` this visit
-       circle_page_told      Tell them was tapped; `how` share or copy
+       circle_page_told      Tell them was tapped; `how` whatsapp,
+                             messages, share or copy
        circle_page_failed    `step` record or send, with a `reason`
        circle_page_invalid   the link did not open; `reason` link, crypto,
                              missing, fetch, decrypt, field or page

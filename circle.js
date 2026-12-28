@@ -1,8 +1,9 @@
 /* ============================================================================
    /circle/: somebody records something for a Dailies reader.
 
-   The reader's app stores an invitation (the two names, locked) and sends the
-   link, /circle/#<id>.<key>. This page opens it, records, locks the recording
+   The reader's app stores an invitation (the two names, who this person is to
+   the reader and what the reader would love from them, locked) and sends the
+   link, /circle/?by=<whatsapp, messages, copy or system>#<id>.<key>. This page opens it, records, locks the recording
    with the same key and stores it for the reader's app to collect. The key is
    in the #fragment, which no browser sends to a server, so the store
    (server/envelope-links/src/circle.js in the app repo) holds a voice it
@@ -24,30 +25,115 @@
   var MAX_BYTES = 600 * 1024;               // MAX_RECORDING in the Worker
   var LINK_RE = /^([A-Za-z0-9_-]{10})\.([A-Za-z0-9_-]{22})$/;
 
-  /* The lines offered, the same as the app's (lib/l10n/circle_copy.dart). */
-  var LINES = [
-    '{name}, I believe in you.',
-    "I'm proud of you, {name}.",
-    "{name}, you've got this.",
-    "Whatever today brings, {name}, I'm on your side.",
-    "{name}, I've seen what you can do. Go do it.",
-    "I'm so glad you're in my life, {name}.",
-    "Keep going, {name}. I'm right here with you.",
-    '{name}, you make the people around you better.',
-    'I love you, {name}.',
-    '{name}, you are stronger than you know.',
-    "You've come so far, {name}. I see it.",
-    '{name}, I never doubted you for a second.'
-  ];
+  /* Something to start from, for whoever wants it: by what the reader asked
+     for, then by who this person is to them. `any` is fine from anybody. The
+     same as the app's (CircleCopy.ideas in lib/l10n/circle_copy.dart). A
+     child does not call a parent by name, so those have none. */
+  var IDEAS = {
+    encouragement: {
+      any: ['{name}, I believe in you.', "Keep going, {name}. You're closer than you think.", "{name}, you've got this."],
+      partner: ["Whatever today brings, {name}, we're in it together."],
+      parent: ["I'm so proud of you, {name}. Keep going."],
+      child: ["You always cheer for me. Today I'm cheering for you."],
+      sibling: ["{name}, I've been on your side since day one, and I still am."],
+      friend: ["{name}, I'm in your corner, always."],
+      family: ['{name}, the whole family is behind you.'],
+      coworker: ['{name}, the work you do makes a real difference.']
+    },
+    confidence: {
+      any: ["{name}, I've seen what you can do. Go do it.", "{name}, you're ready for this.", '{name}, I never doubted you for a second.'],
+      partner: ['{name}, nobody I know is braver than you.'],
+      parent: ["{name}, I've watched you become someone remarkable."],
+      child: ["You taught me to be brave. You're the bravest person I know."],
+      sibling: ["{name}, I've looked up to you for longer than I've admitted."],
+      friend: ["{name}, I'd bet on you every single time."],
+      family: ["{name}, you've always had it in you. We all see it."],
+      coworker: ["{name}, when it's in your hands, I know it'll be good."]
+    },
+    push: {
+      any: ['{name}, today is a good day to start.', "Go on, {name}. One step and you're moving.", '{name}, go show them.'],
+      partner: ["Go get it, {name}. I can't wait to celebrate with you."],
+      parent: ['Off you go, {name}. You were made for this.'],
+      child: ["You always tell me to try. Now it's your turn!"],
+      sibling: ['Up you get, {name}. I want to brag about you later.'],
+      friend: ['Come on, {name}. Go do it, then call me and tell me everything.'],
+      family: ['Go for it, {name}. You have a whole family cheering.'],
+      coworker: ["{name}, you've done the work. Now go and show it."]
+    },
+    calm: {
+      any: ["Take a slow breath, {name}. You're doing great.", "{name}, there's no rush. One thing at a time.", "You've got time, {name}. All the time you need."],
+      partner: ["Take a breath, {name}. I'm right here."],
+      parent: ["Slow down a moment, {name}. You're doing beautifully."],
+      child: ['Take a big breath with me. In, and out.'],
+      sibling: ['Easy, {name}. We always figure it out.'],
+      friend: ["Breathe, {name}. I'm only a phone call away."],
+      family: ["{name}, take a breath. We're all right here."],
+      coworker: ["{name}, one thing at a time. You've got this handled."]
+    },
+    comfort: {
+      any: ["{name}, I'm thinking of you.", '{name}, you mean more to people than you know.', "{name}, I'm so glad you're here."],
+      partner: ["{name}, here's a hug until I see you."],
+      parent: ['{name}, you always have a home with me.'],
+      child: ["I'm sending you the biggest hug."],
+      sibling: ["{name}, wherever you are, you've got me."],
+      friend: ["{name}, I'm here for you, day or night."],
+      family: ["{name}, there's always a seat for you at our table."],
+      coworker: ["{name}, I'm really glad we work together."]
+    },
+    love: {
+      partner: ['I love you, {name}. Every single day.', "{name}, you're my favorite person.", "You're the best part of my day, {name}."],
+      parent: ['I love you, {name}. Always have, always will.', "{name}, being your parent is the best thing I've ever done.", 'I love you exactly as you are, {name}.'],
+      child: ['I love you so much.', "I'm so lucky you're mine.", "You're my favorite person in the whole world."],
+      sibling: ['I love you, {name}. I should say it more often.', "{name}, I'm so glad I got you.", "Of everyone I could have grown up with, {name}, I'd pick you."],
+      family: ['We love you, {name}.', "{name}, I'm so proud you're family.", "{name}, you're one of the best parts of this family."]
+    },
+    smile: {
+      any: ['{name}, you make the people around you better.', '{name}, the room gets brighter when you walk in.', 'I hope something lovely finds you today, {name}.'],
+      partner: ["{name}, I'm smiling just thinking about you."],
+      parent: ["{name}, you've made me smile since the day I met you."],
+      child: ['You make me laugh more than anyone.'],
+      sibling: ['{name}, nobody makes me laugh like you do.'],
+      friend: ['{name}, life is a lot more fun with you in it.'],
+      family: ['{name}, every family get-together is better with you there.'],
+      coworker: ["{name}, work is better on the days you're around."]
+    },
+    memory: {
+      any: ['{name}, I still smile when I think about the time we...', '{name}, one of my favorite moments with you was...', "{name}, I'll never forget the day we..."],
+      partner: ['{name}, I still think about the day we met.'],
+      parent: ['{name}, when you were little, you used to...'],
+      child: ['My favorite thing we do together is...'],
+      sibling: ['{name}, remember when we were kids and...'],
+      friend: ['{name}, remember the time we...'],
+      family: ['{name}, one of my favorite family days with you was...'],
+      coworker: ['{name}, the project I loved doing with you was...']
+    }
+  };
+  var RELATIONS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'coworker', 'other'];
+  var CLOSE = ['partner', 'parent', 'child', 'sibling', 'family'];
+
+  /* What was asked for, as this person reads it. */
+  var WANTED = {
+    encouragement: 'some encouragement',
+    confidence: 'a boost of confidence',
+    push: 'a push',
+    calm: 'a moment of calm',
+    comfort: 'a hug',
+    love: 'a little love',
+    smile: 'a smile',
+    memory: 'a favorite memory of you two'
+  };
+  var IDEAS_SHOWN = 4;
+  var APP_LINK = 'https://mydailies.app/circle/open/';
 
   /* {r} is the reader who asked, {n} the person recording. */
   var S = {
     readHead: 'Hi {n}. {r} would love to hear your voice.',
-    readSub: 'Read this out loud, or say it your own way. {r} can play it any time.',
-    ownSub: 'Say anything you want {r} to hear. They can play it any time.',
-    another: 'Another line',
-    own: 'Say your own',
-    suggest: 'Use a suggestion',
+    askedSub: '{r} is hoping for {w}. Say it in your own words. A few seconds is plenty.',
+    ownSub: 'Say anything you like, in your own words. A few seconds is plenty.',
+    readSub: 'Read this out loud, or use it as a start.',
+    own: 'Use my own words',
+    ideas: 'Need an idea?',
+    moreIdeas: 'More ideas',
     tap: 'Tap to record',
     tapDone: 'Tap when you are done',
     record: 'Record',
@@ -70,7 +156,11 @@
     sentHead: 'Thank you, {n}.',
     sentSub: 'Your voice is in {r}\u2019s circle now. Let them know it is there.',
     tell: 'Tell {r}',
-    tellText: 'I just recorded something for you. Open Dailies to hear it.',
+    tellWhatsapp: 'Tell {r} on WhatsApp',
+    tellMessages: 'Text {r}',
+    tellCopy: 'Copy a message for {r}',
+    otherWay: 'Send it another way',
+    tellText: '{r}, I just recorded something for you. I hope it makes your day. Tap to hear it:',
     copied: 'Copied',
     more: 'Record another one',
     getApp: 'Get Dailies',
@@ -89,9 +179,30 @@
   /* ------------------------------------------------------------- pure */
 
   function fill(text, names) {
-    return text.replace(/\{([rn])\}/g, function (_, k) { return names[k]; });
+    return text.replace(/\{([rnw])\}/g, function (_, k) { return names[k]; });
   }
-  function lineFor(i, reader) { return LINES[i % LINES.length].replace('{name}', reader); }
+  /* A line with the reader's name, or with the name and its commas taken out. */
+  function line(template, reader) {
+    if (reader) return template.split('{name}').join(reader);
+    var bare = template.replace(', {name},', ',').replace(', {name}', '').replace('{name}, ', '');
+    return bare.charAt(0).toUpperCase() + bare.slice(1);
+  }
+  function needsOf(rel) {
+    return Object.keys(IDEAS).filter(function (n) { return n !== 'love' || CLOSE.indexOf(rel) !== -1; });
+  }
+  /* What this person is offered to say, closest first: written for the two of
+     them, then fine from anybody. As ideasFor in the app. */
+  function ideasFor(rel, need, reader) {
+    var out = [], wanted = need.length ? need : needsOf(rel);
+    [rel, 'any'].forEach(function (who) {
+      var lists = wanted.map(function (n) { return IDEAS[n][who] || []; });
+      for (var i = 0; lists.some(function (l) { return i < l.length; }); i++) {
+        lists.forEach(function (l) { if (i < l.length) out.push(line(l[i], rel === 'child' ? '' : reader)); });
+      }
+    });
+    return out;
+  }
+  function wanted(need) { return need.map(function (n) { return WANTED[n]; }).join(' and '); }
 
   function fromB64(s) {
     var bin = atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4));
@@ -112,9 +223,31 @@
     var s = raw.replace(/[\u0000-\u001f\u007f\u200e\u200f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
     return s && Array.from(s).length <= 40 ? s : null;
   }
+  /* An invitation from before relationships were asked about has neither, and
+     anything this page does not know is as good as not said. */
   function validInvite(o) {
     var r = o && o.v === 1 && name(o.from), n = r && name(o.to);
-    return n ? { r: r, n: n } : null;
+    if (!n) return null;
+    var rel = RELATIONS.indexOf(o.rel) !== -1 ? o.rel : 'other', can = needsOf(rel);
+    var need = (Array.isArray(o.need) ? o.need : []).filter(function (x, i, all) {
+      return can.indexOf(x) !== -1 && all.indexOf(x) === i;
+    }).slice(0, 2);
+    return { r: r, n: n, rel: rel, need: need, w: wanted(need) };
+  }
+
+  /* The way back: the one the invitation came by. No number is known, so
+     WhatsApp and Messages open with the words written and the person to pick.
+     A computer has no Messages to count on. */
+  function wayBack(by, platform) {
+    if (by === 'whatsapp') return 'whatsapp';
+    if (by === 'messages') return platform === 'other' ? 'copy' : 'messages';
+    if (by === 'copy' || platform === 'other') return 'copy';
+    return 'share';
+  }
+  function wayUrl(way, text, platform) {
+    if (way === 'whatsapp') return 'https://wa.me/?text=' + encodeURIComponent(text);
+    if (way === 'messages') return 'sms:' + (platform === 'android' ? '?' : '&') + 'body=' + encodeURIComponent(text);
+    return null;
   }
 
   /* The length, the JSON and the sound, as one run of bytes. */
@@ -143,7 +276,7 @@
     return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
   }
 
-  window.DailiesCircle = { fill: fill, lineFor: lineFor, lines: LINES, openBox: openBox, name: name, validInvite: validInvite, pack: pack, lock: lock, clock: clock };
+  window.DailiesCircle = { fill: fill, ideas: IDEAS, ideasFor: ideasFor, needsOf: needsOf, wayBack: wayBack, wayUrl: wayUrl, openBox: openBox, name: name, validInvite: validInvite, pack: pack, lock: lock, clock: clock };
 
   var stage = document.getElementById('stage');
   if (!stage) return;                       // test.html: the functions only
@@ -164,9 +297,13 @@
     return k && /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(k) ? k : live;
   })();
 
-  var names = { r: 'them', n: '' };
+  var PLATFORM = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1) ? 'ios'
+    : /Android/i.test(navigator.userAgent) ? 'android' : 'other';
+  var BY = new URLSearchParams(location.search).get('by');
+
+  var names = { r: 'them', n: '', rel: 'other', need: [], w: '' };
   var id, key, format;
-  var at = Math.floor(Math.random() * LINES.length), ownWords = false;
+  var ideas = [], at = 0, idea = '';        // the idea they go with, '' for their own words
   var take = null;                          // {ms, blob, line, kind, bytes}, not sent yet
   var sentCount = 0, left = 0;
 
@@ -216,6 +353,7 @@
         if (!invite) throw 'field';
         names = invite;
         left = j.left;
+        ideas = ideasFor(names.rel, names.need, names.r);
         document.title = fill('{r} would love to hear your voice', names);
         format = window.MediaRecorder && MediaRecorder.isTypeSupported && navigator.mediaDevices && navigator.mediaDevices.getUserMedia
           ? CircleAudio.pick(function (t) { return MediaRecorder.isTypeSupported(t); }) : null;
@@ -229,19 +367,36 @@
       reason = typeof reason === 'string' ? reason : 'page';
       report('invalid', { reason: reason });
       if (reason === 'fetch') stopPage(S.offHead, S.offSub, S.retry, function () { $('stop').hidden = true; $('loading').hidden = false; load(); });
+      // Something of the page's own did not arrive. The link is fine.
+      else if (reason === 'page') stopPage(S.offHead, S.offSub, S.retry, function () { location.reload(); });
       else stopPage(S.goneHead, S.goneSub);
     });
   }
 
   function drawRead() {
     $('readHead').textContent = fill(S.readHead, names);
-    $('readSub').textContent = fill(ownWords ? S.ownSub : S.readSub, names);
+    $('readSub').textContent = fill(idea ? S.readSub : names.need.length ? S.askedSub : S.ownSub, names);
     $('promise').textContent = fill(S.promise, names);
-    $('line').textContent = lineFor(at, names.r);
-    $('lineCard').hidden = ownWords;
-    $('another').hidden = ownWords;
-    $('ownLabel').textContent = ownWords ? S.suggest : S.own;
+    $('line').textContent = idea;
+    $('picked').hidden = !idea;
+    $('ideas').hidden = !!idea;
+    drawIdeas();
     drawMic(false);
+  }
+  function drawIdeas() {
+    var list = $('ideaList');
+    list.textContent = '';
+    ideas.slice(0, IDEAS_SHOWN).forEach(function (_, i) {
+      var text = ideas[(at + i) % ideas.length], li = document.createElement('li'), b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'idea';
+      b.dir = 'auto';
+      b.textContent = text;
+      b.onclick = function () { idea = text; drawRead(); window.scrollTo(0, 0); $('mic').focus({ preventScroll: true }); };
+      li.appendChild(b);
+      list.appendChild(li);
+    });
+    $('moreIdeas').hidden = ideas.length <= IDEAS_SHOWN;
   }
   function drawMic(on) {
     $('read').classList.toggle('recording', on);
@@ -250,8 +405,8 @@
     $('halo').style.transform = '';
   }
 
-  $('another').onclick = function () { at++; drawRead(); };
-  $('own').onclick = function () { ownWords = !ownWords; drawRead(); };
+  $('moreIdeas').onclick = function () { at = (at + IDEAS_SHOWN) % ideas.length; drawIdeas(); };
+  $('own').onclick = function () { idea = ''; drawRead(); };
 
   /* -------------------------------------------------------- recording */
 
@@ -340,8 +495,8 @@
       var done = CircleAudio.finish(new Uint8Array(buf), blob.type || format.mime);
       if (CircleAudio.silent(done, mine.ms)) throw new Error('silent');
       if (done.bytes.length > MAX_BYTES - 2048) throw new Error('size');
-      take = { ms: mine.ms, blob: blob, line: ownWords ? '' : lineFor(at, names.r), kind: done.kind, bytes: done.bytes };
-      report('recorded', { seconds: Math.round(mine.ms / 1000), kind: done.kind, kb: Math.round(done.bytes.length / 1024), own: ownWords });
+      take = { ms: mine.ms, blob: blob, line: idea, kind: done.kind, bytes: done.bytes };
+      report('recorded', { seconds: Math.round(mine.ms / 1000), kind: done.kind, kb: Math.round(done.bytes.length / 1024), own: !idea });
       drawReview();
       show('review');
     }).catch(function (e) {
@@ -438,7 +593,13 @@
   function drawSent() {
     $('sentHead').textContent = fill(S.sentHead, names);
     $('sentSub').textContent = fill(S.sentSub, names);
-    $('tell').textContent = fill(S.tell, names);
+    var way = wayBack(BY, PLATFORM);
+    $('tell').textContent = fill({ whatsapp: S.tellWhatsapp, messages: S.tellMessages, copy: S.tellCopy, share: S.tell }[way], names);
+    // A real link, which is what a phone hands to WhatsApp or Messages.
+    var url = wayUrl(way, message(), PLATFORM);
+    $('tell').href = url || '#';
+    if (url && PLATFORM === 'other') { $('tell').target = '_blank'; $('tell').rel = 'noopener'; }
+    $('otherWay').hidden = way === 'share' || (way === 'copy' && !navigator.share);
     $('more').hidden = left < 1;
   }
   function copy(text, button) {
@@ -452,13 +613,20 @@
      only way the reader hears of it before next opening the app, and the
      question would stand right on top of the button. */
   function told() { document.dispatchEvent(new CustomEvent('dailies:consent-ready')); }
-  $('tell').onclick = function () {
-    var phone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || navigator.maxTouchPoints > 1;
-    report('told', { how: navigator.share && phone ? 'share' : 'copy' });
-    if (navigator.share && phone) navigator.share({ text: S.tellText }).then(told, function () {});
-    else { copy(S.tellText, $('tell')); setTimeout(told, 1800); }
+  function message() { return fill(S.tellText, names) + '\n' + APP_LINK; }
+  function tell(way, button) {
+    if (way === 'share' && !navigator.share) way = 'copy';
+    report('told', { how: way });
+    if (way === 'share') navigator.share({ text: message() }).then(told, function () {});
+    else { if (way === 'copy') copy(message(), button); setTimeout(told, 1800); }
+  }
+  $('tell').onclick = function (e) {
+    var way = wayBack(BY, PLATFORM);
+    if (way === 'share' || way === 'copy') e.preventDefault();
+    tell(way, $('tell'));
   };
-  $('more').onclick = function () { at++; drawRead(); show('read'); };
+  $('otherWay').onclick = function () { tell('share', $('otherWay')); };
+  $('more').onclick = function () { idea = ''; drawRead(); show('read'); };
 
   load();
 })();
