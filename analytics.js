@@ -420,7 +420,7 @@
   }
 
   /* ---------------------------------------------- recordings for a reader */
-  /* /circle/ is where somebody records something for a Dailies reader who
+  /* /locket/ (once /circle/) is where somebody records something for a Dailies reader who
      sent them a link; circle.js reports through dailiesAnalytics.circle().
 
        circle_page_viewed    the invitation opened; `can_record`
