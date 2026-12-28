@@ -49,8 +49,25 @@
   eq('direction marks are dropped', C.name('\u202eDana'), 'Dana');
   eq('no name', [C.name(''), C.name(null), C.name('x'.repeat(41))], [null, null, null]);
   eq('an invitation needs both names', [C.validInvite({ v: 1, from: 'Amit' }), C.validInvite({ v: 2, from: 'A', to: 'B' }), C.validInvite(null)], [null, null, null]);
-  eq('an invitation', C.validInvite({ v: 1, from: 'Amit', to: 'Dana' }), { r: 'Amit', n: 'Dana' });
-  eq('every line carries the name', C.lines.every(function (_, i) { return C.lineFor(i, 'Amit').indexOf('Amit') !== -1; }), true);
+  var plain = { r: 'Amit', n: 'Dana', rel: 'other', need: [], w: '' };
+  eq('an invitation from before relationships', C.validInvite({ v: 1, from: 'Amit', to: 'Dana' }), plain);
+  eq('what is not known is not said', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'constructor', need: ['money', {}, 'toString'] }), plain);
+  eq('an invitation', C.validInvite({ v: 1, from: 'Amit', to: 'Dana', rel: 'friend', need: ['calm', 'calm', 'love', 'memory', 'push'] }),
+    { r: 'Amit', n: 'Dana', rel: 'friend', need: ['calm', 'memory'], w: 'a moment of calm and a favorite memory of you two' });
+
+  // ---- the ideas
+  var RELS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'coworker', 'other'];
+  var all = function (rel, need) { return C.ideasFor(rel, need, 'Amit'); };
+  eq('at least three for everything anybody can be asked', RELS.every(function (r) { return C.needsOf(r).every(function (n) { return all(r, [n]).length >= 3; }); }), true);
+  eq('no love from a friend, a coworker or someone else', ['friend', 'coworker', 'other'].map(function (r) { return C.needsOf(r).indexOf('love') === -1 && !/love you/i.test(all(r, []).join(' ')); }), [true, true, true]);
+  eq('a child does not call a parent by name', /Amit/.test(all('child', []).join(' ')), false);
+  eq('no name leaves no hole', RELS.concat('any').some(function (r) { return C.needsOf('partner').some(function (n) { return /\{| ,|,\.|^,|^[a-z]/.test(C.ideasFor(r, [n], '').join('|')); }); }), false);
+  eq('both things asked for from the start', all('friend', ['calm', 'smile']).slice(0, 2), ["Breathe, Amit. I'm only a phone call away.", 'Amit, life is a lot more fun with you in it.']);
+
+  // ---- the way back
+  eq('the way it came', ['whatsapp', 'messages', 'copy', 'system', null].map(function (b) { return C.wayBack(b, 'ios'); }), ['whatsapp', 'messages', 'copy', 'share', 'share']);
+  eq('on a computer', ['whatsapp', 'messages', 'copy', 'system', null].map(function (b) { return C.wayBack(b, 'other'); }), ['whatsapp', 'copy', 'copy', 'copy', 'copy']);
+  eq('with the words written', [C.wayUrl('whatsapp', 'a b', 'ios'), C.wayUrl('messages', 'a b', 'ios'), C.wayUrl('messages', 'a b', 'android')], ['https://wa.me/?text=a%20b', 'sms:&body=a%20b', 'sms:?body=a%20b']);
   eq('a name with a pattern in it stays itself', C.fill('{r} and {n}', { r: '{n}', n: '$&' }), '{n} and $&');
   eq('the clock', [C.clock(0), C.clock(9900), C.clock(30000)], ['0:00', '0:09', '0:30']);
 
