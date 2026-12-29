@@ -26,10 +26,6 @@ app removed the quote, or withdrew that translation, after the page was
 written). A line quotes.db lacks is read from there, so a rerun keeps the
 page as it is, and the run lists them; a line in neither stops the run.
 
-Spain Spanish (es-es) reads the Spanish columns, with the app's Spain topic
-names (kTopicNamesEsEs in the app's lib/l10n/catalog_es_es.dart) over the
-Mexican ones where the app has them.
-
 Each page is written from that language's "strength to keep going" post, so
 the nav, the footer, the store badges and the scripts stay the blog's own:
 this script replaces the head's text, the header, the photograph, the table
@@ -55,14 +51,11 @@ BACKGROUNDS = os.path.join(ROOT, "..", "dailies", "assets", "backgrounds")
 HERE = os.path.join(ROOT, "tools", "authors")
 SITE = "https://mydailies.app"
 LANGS = [l[0] for l in languages.LANGS]
-# quotes.db's column suffix per language. Spain Spanish reads the Spanish
-# columns: the app has one Spanish corpus for Mexico and Spain.
+# quotes.db's column suffix per language.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "ar": "Ar", "es-es": "Es"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "ar": "Ar"}
 TEMPLATE = "/blog/quotes-about-strength-to-keep-going/"
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
-# The app's own Spain topic names, by slug (see topic_name).
-ES_ES_CATALOG = os.path.join(ROOT, "..", "dailies", "lib", "l10n", "catalog_es_es.dart")
 # The hub card's icon, a line drawing like the other cards' (see the blog hub).
 ICON = {
     "rumi": '<path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.4 6.4 0 0 0 10.1 10.1z"/><path d="M17 4.5v3M15.5 6h3"/>',
@@ -115,9 +108,7 @@ def h1_of(url):
 
 def kept_lines():
     """{lang: {quoteId: {text, author, source, sourceDbId, ...}}} from tools/kept-lines.json."""
-    lines = json.load(open(KEPT, encoding="utf-8"))["lines"]
-    lines["es-es"] = lines.get("es", {})
-    return lines
+    return json.load(open(KEPT, encoding="utf-8"))["lines"]
 
 
 KEPT_USED = set()
@@ -139,24 +130,7 @@ def quote(db, qid, lang):
     return {"text": r[0], "author": r[1], "source": r[2]}
 
 
-def es_es_topic_names():
-    """kTopicNamesEsEs from the app: the Spain names, where Spain differs."""
-    try:
-        dart = open(ES_ES_CATALOG, encoding="utf-8").read()
-    except OSError:
-        sys.exit("no %s: the app checkout must have Spain Spanish" % ES_ES_CATALOG)
-    m = re.search(r"kTopicNamesEsEs\s*=\s*\{(.*?)\};", dart, re.S)
-    if not m:
-        sys.exit("no kTopicNamesEsEs in " + ES_ES_CATALOG)
-    names = dict(re.findall(r"'([a-z0-9-]+)':\s*'([^']*)'", m.group(1)))
-    if not names:
-        sys.exit("kTopicNamesEsEs is empty in " + ES_ES_CATALOG)
-    return names
-
-
 def topic_name(db, slug, lang):
-    if lang == "es-es" and slug in ES_ES_TOPICS:
-        return ES_ES_TOPICS[slug]
     s = COL[lang]
     col = "displayName" + ({"zh-hant": "Hant"}.get(lang, s))
     r = db.execute(f"select {col} from topics where slug=?", (slug,)).fetchone()
@@ -349,7 +323,6 @@ _s = open(os.path.join(ROOT, "play-lines.js"), encoding="utf-8").read()
 _d = json.loads(_s[_s.index("=") + 1:].strip().rstrip(";"))
 PLAY_URLS = (_d["wallUrl"], _d["encUrl"])
 KEPT_LINES = kept_lines()
-ES_ES_TOPICS = es_es_topic_names()
 
 
 def main():

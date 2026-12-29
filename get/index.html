@@ -134,26 +134,22 @@ p{color:var(--text-dim); font-size:17px; line-height:1.5; margin:0 0 28px}
     ko: { line: '등을 떠밀어 줄 한마디가 필요한 날이 있어요. 마음의 여유가, 더 나은 집중이, 나에게 조금 더 다정해도 된다는 허락이 필요한 날도 있고요.', alt: 'App Store에서 다운로드하기', w: 169, play: 'Google Play에서 다운로드' },
     'zh-hant': { line: '有些日子，你需要有人推你一把。有些日子，你需要靜一靜、更專注一點，或允許自己對自己好一點。', alt: '在 App Store 下載', w: 142, play: 'Google Play 立即下載' },
     nl: { line: 'Sommige dagen heb je een duwtje nodig. Andere dagen rust, meer focus of de ruimte om milder voor jezelf te zijn.', alt: 'Download in de App Store', w: 156, play: 'Ontdek het op Google Play' },
-    ar: { line: 'بعض الأيام تحتاج إلى دفعة، وبعضها إلى لحظة هدوء، أو تركيز أفضل، أو إذن بقليل من اللطف بالنفس.', alt: 'تنزيل من App Store', w: 156, play: 'احصل عليه من Google Play' },
-    /* Spain: the Mexican line in Spain's words, on the Spanish badges. */
-    'es-es': { line: 'Hay días en que necesitas un empujón. Hay días en que necesitas calmarte, concentrarte mejor o darte permiso para ser más amable contigo.', alt: 'Consíguelo en el App Store', w: 156, play: 'Disponible en Google Play', art: 'es' }
+    ar: { line: 'بعض الأيام تحتاج إلى دفعة، وبعضها إلى لحظة هدوء، أو تركيز أفضل، أو إذن بقليل من اللطف بالنفس.', alt: 'تنزيل من App Store', w: 156, play: 'احصل عليه من Google Play' }
   };
   /* Chinese is Traditional only when the browser says so (Hant, or Taiwan,
-     Hong Kong or Macau); Simplified has no page of its own and stays English.
-     Spanish is Spain's only for a browser set to Spain (es-ES). */
+     Hong Kong or Macau); Simplified has no page of its own and stays English. */
   var tag = (navigator.language || 'en').toLowerCase();
   var lang = tag.slice(0, 2);
   if (lang === 'zh') lang = /hant|-tw|-hk|-mo/.test(tag) ? 'zh-hant' : 'en';
-  if (tag.indexOf('es-es') === 0) lang = 'es-es';
   if (!STRINGS[lang]) lang = 'en';
   var S = STRINGS[lang];
-  document.documentElement.lang = lang === 'zh-hant' ? 'zh-Hant-TW' : lang === 'es-es' ? 'es-ES' : lang;
+  document.documentElement.lang = lang === 'zh-hant' ? 'zh-Hant-TW' : lang;
   if (lang === 'ar') document.documentElement.dir = 'rtl';
 
   document.getElementById('line').textContent = S.line;
   var badge = document.getElementById('badge');
   var art = S.art || lang;
-  badge.src = '/img/app-store-badge' + (lang === 'es-es' ? '-es-es' : art === 'en' ? '' : '-' + art) + '.svg';
+  badge.src = '/img/app-store-badge' + (art === 'en' ? '' : '-' + art) + '.svg';
   badge.alt = S.alt;
   badge.width = S.w;
   var playBadge = document.getElementById('playBadge');

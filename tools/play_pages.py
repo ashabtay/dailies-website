@@ -61,7 +61,7 @@ STORE = "https://apps.apple.com/{sf}/app/dailies-motivational-quotes/id680421041
 # screenshots (a computer shows the storefront in the link; a phone opens its
 # own country's store either way).
 # Norway's and Poland's pages open their own country's store too.
-STOREFRONT = {"es-es": "es", "ja": "jp"}
+STOREFRONT = {"ja": "jp"}
 BADGE = {
     "en": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
     "es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
@@ -74,7 +74,6 @@ BADGE = {
     "zh-hant": ("/img/app-store-badge-zh-hant.svg", 142, "在 App Store 下載"),
     "nl": ("/img/app-store-badge-nl.svg", 156, "Download in de App Store"),
     "ar": ("/img/app-store-badge-ar.svg", 156, "تنزيل من App Store"),
-    "es-es": ("/img/app-store-badge-es-es.svg", 156, "Consíguelo en el App Store"),
 }
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
@@ -84,7 +83,7 @@ PLAY = "https://play.google.com/store/apps/details?id=com.ashabtay.dailies{hl}&a
 # instead of whatever the browser or Google account says. The Play app on a
 # phone uses the phone's language either way. Latin American Spanish is
 # es-419, Spain's plain es; Traditional Chinese is Taiwan's zh-TW.
-PLAY_HL = {"en": "en", "es": "es-419", "es-es": "es", "pt": "pt-BR", "fr": "fr", "de": "de", "ja": "ja",
+PLAY_HL = {"en": "en", "es": "es-419", "pt": "pt-BR", "fr": "fr", "de": "de", "ja": "ja",
            "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "ar": "ar"}
 PLAY_ALT = {
     "en": "Get it on Google Play",
@@ -98,7 +97,6 @@ PLAY_ALT = {
     "zh-hant": "Google Play 立即下載",
     "nl": "Ontdek het op Google Play",
     "ar": "احصل عليه من Google Play",
-    "es-es": "Disponible en Google Play",
 }
 # Languages with no Google Play badge file of their own yet: they show the English one.
 PLAY_BADGE_EN = set()
@@ -124,15 +122,14 @@ DEVICE_SCRIPT = ("<script>/* Store badges: a phone sees its own store's, anythin
                  "else if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))"
                  "e.className+=' is-ios'})(navigator.userAgent,document.documentElement)</script>")
 HTML_LANG = {"en": "en", "es": "es-MX", "pt": "pt-BR", "fr": "fr-FR", "de": "de-DE", "ja": "ja",
-             "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "ar": "ar",
-             "es-es": "es-ES"}
+             "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "ar": "ar"}
 # Written right to left. languages.py gives <html> the same dir="rtl", so a
 # page this script writes is already what languages.py would leave.
 RTL = {"ar"}
 # Spain Spanish is the Mexican page in Spain's words (play_copy.py): its
 # lines, their authors, the background names and every picture are the
 # Spanish ones (quotes.db's Es columns), so it has no pictures of its own.
-SAME_AS = {"es-es": "es"}
+SAME_AS = {}
 
 
 def base(lang):
@@ -142,7 +139,7 @@ def base(lang):
 
 HUB = {"en": "guides", "es": "es/guias", "pt": "pt/guias", "fr": "fr/guides", "de": "de/anleitungen", "ja": "ja/guides",
        "it": "it/guide", "ko": "ko/guides", "zh-hant": "zh-hant/guides",
-       "nl": "nl/handleidingen", "ar": "ar/guides", "es-es": "es-es/guias"}
+       "nl": "nl/handleidingen", "ar": "ar/guides"}
 
 FONT_LATIN = os.path.join(ROOT, "tools/play/Lora-Regular.ttf")
 FONT_JA = "/System/Library/Fonts/ヒラギノ明朝 ProN.ttc"

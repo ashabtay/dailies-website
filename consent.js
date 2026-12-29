@@ -331,7 +331,7 @@
   /* The banner speaks the page's language, read off <html lang>: es-MX on
      /es/, pt-BR on /pt/, fr-FR on /fr/, de-DE on /de/, ja on /ja/, it on /it/,
      ko on /ko/, zh-Hant-TW on /zh-hant/, nl on /nl/, ar on /ar/,
-     es-ES on /es-es/, English everywhere else. sv, nb and pl are for /locket/ only, which speaks
+     English everywhere else. es-ES, sv, nb and pl are for /locket/ and /sealed/, which speak
      the app's languages, not the site's. The Cookie Policy itself is English only (see tools/languages.py),
      and the translated banners say so where they link to it. Same meaning in
      all fifteen; change one, change the others. */
@@ -639,7 +639,7 @@
       save: 'حفظ الاختيارات'
     }
   };
-  /* Spain Spanish (/es-es/): the Mexican banner with Spain's present perfect. */
+  /* Spain Spanish: the Mexican banner with Spain's present perfect. */
   WORDS['es-es'] = Object.assign({}, WORDS.es, {
     askBody: 'Este sitio quiere medir cómo se usa y qué anuncio te ha traído hasta aquí. ' +
       'No se guarda nada a menos que digas que sí, y la app es un tema aparte. Ambas cosas se ' +

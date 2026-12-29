@@ -47,11 +47,7 @@ HELP_PAGES = [
     "ko/help/index.html",
     "zh-hant/help/index.html",
     "nl/help/index.html",
-    "sv/hjalp/index.html",
     "ar/help/index.html",
-    "es-es/ayuda/index.html",
-    "no/hjelp/index.html",
-    "pl/pomoc/index.html",
 ]
 
 MONTHS = {}
