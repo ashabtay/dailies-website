@@ -330,8 +330,9 @@
   /* ------------------------------------------------------------- the words */
   /* The banner speaks the page's language, read off <html lang>: es-MX on
      /es/, pt-BR on /pt/, fr-FR on /fr/, de-DE on /de/, ja on /ja/, it on /it/,
-     ko on /ko/, zh-Hant-TW on /zh-hant/, nl on /nl/, sv on /sv/, ar on /ar/,
-     es-ES on /es-es/, no on /no/ (nb on /get/ and the 404), pl on /pl/, English everywhere else. The Cookie Policy itself is English only (see tools/languages.py),
+     ko on /ko/, zh-Hant-TW on /zh-hant/, nl on /nl/, ar on /ar/,
+     es-ES on /es-es/, English everywhere else. sv, nb and pl are for /locket/ only, which speaks
+     the app's languages, not the site's. The Cookie Policy itself is English only (see tools/languages.py),
      and the translated banners say so where they link to it. Same meaning in
      all fifteen; change one, change the others. */
 
@@ -591,7 +592,7 @@
       mktBody: 'Piksler fra Google, Meta og TikTok. De måler hvilken annonse som førte til en nedlasting, og lar disse plattformene vise deg annonser.',
       save: 'Lagre valg'
     },
-    /* Polish: <html lang="pl"> on /pl/. The reader's gender is never
+    /* Polish. The reader's gender is never
        decided: present tense, imperatives and impersonal forms only. */
     pl: {
       askTitle: 'Krótko o plikach cookie',

@@ -33,6 +33,10 @@ their page was written and that the app has since removed, or whose
 translation it withdrew. They keep their place and their buttons until the
 page itself changes; the run lists how many it read from there.
 
+lines/blog-sv.json, blog-no.json and blog-pl.json are the lines of languages the
+site no longer has. Nothing writes them any more; keep them, since an envelope
+already sent in one still opens on its line.
+
 tools/retired-lines.json holds the lines of pages taken off the site. They stay
 in lines/blog-<lang>.json for good, so a letter already sent on one still opens.
 """
@@ -54,11 +58,8 @@ RETIRED = os.path.join(ROOT, "tools", "retired-lines.json")
 # The site's languages, and each one's column suffix in quotes.db. Spain
 # Spanish quotes the same Spanish columns as Mexico (the app has one Spanish
 # corpus), so lines/blog-es-es.json is the Spanish file under Spain's name.
-# Norwegian is the app's Bokmål, whose columns end in Nb; its pages are /no/.
-# Polish is Pl, on /pl/.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "sv": "Sv", "ar": "Ar", "es-es": "Es", "no": "Nb",
-       "pl": "Pl"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "ar": "Ar", "es-es": "Es"}
 
 WALL_MAX = 140   # the maker's own-words limit (wallpaper.js)
 ENV_MAX = 200    # the envelope's (play.js, MAX_OWN)
@@ -74,18 +75,15 @@ LABELS = {
     "ko": ("배경화면으로 만들기", "봉투에 담아 보내기"),
     "zh-hant": ("做成背景圖片", "裝進信封送出"),
     "nl": ("Maak er een achtergrond van", "Verstuur hem in een envelop"),
-    "sv": ("Gör den till bakgrundsbild", "Skicka den i ett kuvert"),
     "ar": ("تحويلها إلى خلفية", "إرسالها في ظرف"),
     "es-es": ("Hazla fondo de pantalla", "Envíala en un sobre"),
-    "no": ("Gjør det til bakgrunnsbilde", "Send det i en konvolutt"),
-    "pl": ("Zrób z tego tapetę", "Wyślij w kopercie"),
 }
 
 # On the Open When posts, a line sits in a <section data-w="<moment>">, and
 # its envelope button opens the Open When composer in place on that line at
 # that moment (data-write, /write-letter.js), in the languages that have the
 # posts. Without the script it is the usual link to the envelope page.
-OW_LABEL = {"en": "Put it in an Open When letter", "zh-hant": "把它放進一封 Open When 信", "sv": "Lägg det i ett öppna när-brev", "no": "Legg det i et åpne når-brev", "ja": "オープンウェンレターに入れる", "it": "Mettila in una lettera Apri quando…", "nl": "Zet hem in een Open when-brief", "pt": "Coloque numa carta Abra quando…", "fr": "Mets-la dans une lettre à ouvrir quand…", "ko": "Open When 편지에 담아 보세요", "de": "Steck es in einen Öffne-wenn-Brief", "ar": "وضعه في رسالة Open When", "pl": "Włóż do listu „Otwórz, gdy…”", "es": "Ponla en una carta «Ábrela cuando»", "es-es": "Ponla en una carta «Ábrela cuando»"}
+OW_LABEL = {"en": "Put it in an Open When letter", "zh-hant": "把它放進一封 Open When 信", "ja": "オープンウェンレターに入れる", "it": "Mettila in una lettera Apri quando…", "nl": "Zet hem in een Open when-brief", "pt": "Coloque numa carta Abra quando…", "fr": "Mets-la dans une lettre à ouvrir quand…", "ko": "Open When 편지에 담아 보세요", "de": "Steck es in einen Öffne-wenn-Brief", "ar": "وضعه في رسالة Open When", "es": "Ponla en una carta «Ábrela cuando»", "es-es": "Ponla en una carta «Ábrela cuando»"}
 WHEN_AT = re.compile(r'<section [^>]*data-w="([a-z_]+)"')
 
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py

@@ -54,7 +54,7 @@
   var SHADE = [[0, .16], [.30, .10], [.50, .34], [.80, .34], [1, .20]];
   /* Lora has no kana, hangul or hanzi: each CJK language names the system's
      own serif after it, so the line is drawn in that language's forms.
-     Dutch, Swedish, Norwegian and Polish are all Lora (it has every letter they use). Lora has
+     Dutch is Lora (it has every letter they use). Lora has
      no Arabic at all, so Arabic does not start with it: the line is drawn
      whole in the system's Arabic face, never Lora's punctuation and digits
      between Arabic words. */
@@ -267,13 +267,9 @@
      way a Lock Screen shows them (no AM or PM). */
   var dateEl = root.querySelector('.wp-date'), timeEl = root.querySelector('.wp-time');
   var LOCALE = { en: 'en-US', es: 'es-MX', pt: 'pt-BR', fr: 'fr-FR', de: 'de-DE', ja: 'ja-JP',
-                 it: 'it-IT', ko: 'ko-KR', 'zh-hant': 'zh-TW', nl: 'nl-NL', sv: 'sv-SE',
+                 it: 'it-IT', ko: 'ko-KR', 'zh-hant': 'zh-TW', nl: 'nl-NL',
                  // Spain's Lock Screen reads the 24-hour clock (21:05), as es-ES formats it.
                  'es-es': 'es-ES',
-                 // Norwegian Bokmål, 24-hour like the Lock Screen there.
-                 no: 'nb-NO',
-                 // Polish, 24-hour like the Lock Screen there.
-                 pl: 'pl-PL',
                  // Western digits, as the app and the site write Arabic.
                  ar: 'ar-u-nu-latn' }[lang];
   function tick() {

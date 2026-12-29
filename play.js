@@ -7,7 +7,7 @@
    their name on it opens to the line. From there they can send one back,
    pass it on, make it a wallpaper, or read more lines like it, and every one
    of those ends on the App Store badge (campaign token web-envelope, with
-   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -sv, -ar, -es-es, -no, -pl), so App Store Connect shows what envelopes send.
+   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -ar, -es-es), so App Store Connect shows what envelopes send.
 
    The lines live in play-lines.js (window.DailiesLines), written by
    tools/play_pages.py from the app's own quotes.db. This file needs it.
@@ -29,7 +29,9 @@
          back and the More link lead back to the same kind of lines
      to  the friend's name, 0-40 characters (needed for a line with {name})
      f   the sender's name, 0-40 characters
-     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl sv ar es-es no pl
+     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl ar es-es
+         (sv, no or pl on an envelope from when the site had those languages:
+         the line keeps its language, the page around it speaks English)
      k   which background the card wears (an index into DailiesLines.bg)
 
    ---------------------------------------------------------------------------
@@ -49,7 +51,10 @@
 
   var D = window.DailiesLines;
   if (!D) return;
-  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'sv', 'ar', 'es-es', 'no', 'pl'];
+  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'ar', 'es-es'];
+  /* Languages the site no longer has. An envelope sealed in one still opens to
+     its own line (env.tl), on an English page. */
+  var RETIRED = ['sv', 'no', 'pl'];
   /* Spain Spanish shows the Mexican lines (quotes.db's Spanish), the Spanish
      Google Play badge, Apple's Spain badge and the Mexican words wherever
      Spain's are the same. */
@@ -314,84 +319,6 @@
       goHome: 'Naar mydailies.app',
       badgeAlt: 'Download in de App Store', privacy: 'Privacy', cookies: 'Cookie-instellingen'
     },
-    sv: {
-      tapToWrite: "Tryck för att skriva", tapHint: "Tryck på vaxet för att skriva ditt brev.",
-      getApp: 'Hämta Dailies',
-      holdToSeal: 'Håll för att försegla', sealHint: 'Håll fingret på vaxet för att försegla.',
-      msgRead: '{to}, jag tänkte på dig när jag läste det här.', msgReadNone: 'Jag tänkte på dig när jag läste det här.', msgOwn: '{to}, jag skrev något till dig.', msgOwnNone: 'Jag skrev något till dig.', subject: 'Jag tänkte på dig',
-      message: 'Meddelande', wrote: '{from} skrev det här till dig.', wroteNoName: 'Någon skrev det här till dig.',
-      makeWall: 'Gör den till bakgrundsbild',
-      close: 'Stäng',
-      sealTitle: 'Försegla den till någon',
-      sealed: 'Förseglat. Skicka det nu.', share: 'Skicka',
-      email: 'E-post',
-      bridgeSent: 'Vill du ha en sådan rad till dig själv varje morgon? Dailies lägger en på din låsskärm.',
-      eTitle: 'Ett brev till dig', forName: 'Till {to}', forYou: 'Till dig',
-      fromName: 'från {from}', openIt: 'Öppna det', openNote: 'Ingen app behövs.',
-      picked: '{from} valde den här raden åt dig.', pickedNoName: 'Någon valde den här raden åt dig.',
-      sendBack: 'Skicka ett tillbaka till {from}', sendBackNoName: 'Skicka ett tillbaka',
-      readMore: 'Fler uppmuntrande ord',
-      bridgeTitle: 'En sådan rad, varje morgon',
-      bridgeBody: 'Dailies lägger en ny på din låsskärm varje dag, vald efter det som är viktigt för dig.',
-      badTitle: 'Det här brevet kom inte fram helt.',
-      badBody: 'Länken verkar ofullständig. Be den som skickade den att skicka den igen.',
-      goHome: 'Till mydailies.app',
-      badgeAlt: 'Hämta i App Store', privacy: 'Integritet', cookies: 'Cookieinställningar'
-    },
-    /* Norwegian Bokmål (/no/, <html lang="no">). */
-    no: {
-      tapToWrite: "Trykk for å skrive", tapHint: "Trykk på voksen for å skrive brevet ditt.",
-      getApp: 'Last ned Dailies',
-      holdToSeal: 'Hold for å forsegle', sealHint: 'Trykk og hold på voksen for å forsegle.',
-      msgRead: '{to}, jeg tenkte på deg da jeg leste dette.', msgReadNone: 'Jeg tenkte på deg da jeg leste dette.', msgOwn: '{to}, jeg skrev noe til deg.', msgOwnNone: 'Jeg skrev noe til deg.', subject: 'Jeg tenkte på deg',
-      message: 'Melding', wrote: '{from} skrev dette til deg.', wroteNoName: 'Noen skrev dette til deg.',
-      makeWall: 'Gjør det til bakgrunnsbilde',
-      close: 'Lukk',
-      sealTitle: 'Forsegl den til noen',
-      sealed: 'Forseglet. Send det nå.', share: 'Send',
-      email: 'E-post',
-      bridgeSent: 'Vil du ha en sånn linje til deg selv hver morgen? Dailies legger en på låst skjerm.',
-      eTitle: 'Et brev til deg', forName: 'Til {to}', forYou: 'Til deg',
-      fromName: 'fra {from}', openIt: 'Åpne det', openNote: 'Ingen app trengs.',
-      picked: '{from} valgte denne linjen til deg.', pickedNoName: 'Noen valgte denne linjen til deg.',
-      sendBack: 'Send et tilbake til {from}', sendBackNoName: 'Send et tilbake',
-      readMore: 'Flere oppmuntrende ord',
-      bridgeTitle: 'En sånn linje, hver morgen',
-      bridgeBody: 'Dailies legger en ny på låst skjerm hver dag, valgt etter det som betyr noe for deg.',
-      badTitle: 'Dette brevet kom ikke helt fram.',
-      badBody: 'Lenken ser ufullstendig ut. Be den som sendte den, om å sende den på nytt.',
-      goHome: 'Til mydailies.app',
-      badgeAlt: 'Download on the App Store', privacy: 'Personvern', cookies: 'Cookieinnstillinger'
-    },
-    /* Polish (/pl/). Like Arabic, it never decides anyone's gender, the
-       reader's or the sender's: no past tense for either, the present for
-       what {from} does, and names stay in the nominative (after a colon,
-       never after a preposition that would decline them). The envelope's
-       words are the app's own (strings_pl.dart). */
-    pl: {
-      tapToWrite: "Stuknij, aby napisać", tapHint: "Stuknij w wosk, aby napisać list.",
-      getApp: 'Pobierz Dailies',
-      holdToSeal: 'Przytrzymaj, aby zapieczętować', sealHint: 'Dotknij i przytrzymaj wosk, aby zapieczętować.',
-      msgRead: '{to}, to od razu skojarzyło mi się z tobą.', msgReadNone: 'To od razu skojarzyło mi się z tobą.', msgOwn: '{to}, mam dla ciebie kilka słów od siebie.', msgOwnNone: 'Mam dla ciebie kilka słów od siebie.', subject: 'Myślę o tobie',
-      message: 'Wiadomość', wrote: '{from} pisze do ciebie.', wroteNoName: 'Ktoś pisze do ciebie.',
-      makeWall: 'Zrób z tego tapetę',
-      close: 'Zamknij',
-      sealTitle: 'Zapieczętuj dla kogoś',
-      sealed: 'Zapieczętowane. Teraz wyślij.', share: 'Wyślij',
-      email: 'E-mail',
-      bridgeSent: 'Chcesz takich słów dla siebie co rano? Dailies pokazuje je na ekranie blokady.',
-      eTitle: 'List dla ciebie', forName: 'Dla: {to}', forYou: 'Dla ciebie',
-      fromName: 'Od: {from}', openIt: 'Otwórz', openNote: 'Aplikacja nie jest potrzebna.',
-      picked: '{from} przesyła ci te słowa.', pickedNoName: 'Ktoś przesyła ci te słowa.',
-      sendBack: 'Odeślij list: {from}', sendBackNoName: 'Odeślij list',
-      readMore: 'Więcej słów otuchy',
-      bridgeTitle: 'Takie słowa każdego ranka',
-      bridgeBody: 'Dailies codziennie pokazuje nowe na ekranie blokady, dobrane do tego, co jest dla ciebie ważne.',
-      badTitle: 'Ten list nie dotarł w całości.',
-      badBody: 'Link wygląda na niepełny. Poproś o wysłanie go jeszcze raz.',
-      goHome: 'Przejdź do mydailies.app',
-      badgeAlt: 'Download on the App Store', privacy: 'Prywatność', cookies: 'Ustawienia plików cookie'
-    },
     /* Arabic never decides anyone's gender, the reader's or the sender's:
        verbal nouns for the buttons, nominal or passive sentences for what
        {from} did, and the neutral ـك for "you". */
@@ -436,13 +363,11 @@
      Traditional only when the tag says so (Hant, or Taiwan, Hong Kong or
      Macau): the site has no Simplified pages, so Simplified falls to English.
      Spanish is Spain's only when the tag says Spain (es-ES), and Mexico's
-     for every other Spanish, as the app does. Norwegian is no on its pages,
-     and nb or nn may come from elsewhere: all three are the site's no. */
+     for every other Spanish, as the app does. */
   function pickLang(tag) {
     var t = String(tag || '').toLowerCase(), c = t.slice(0, 2);
     if (c === 'zh') return /hant|-tw|-hk|-mo/.test(t) ? 'zh-hant' : 'en';
     if (t.indexOf('es-es') === 0) return 'es-es';
-    if (c === 'nb' || c === 'nn') return 'no';
     return LANGS.indexOf(c) === -1 ? 'en' : c;
   }
   function S() { return STRINGS[lang] || STRINGS.en; }
@@ -457,6 +382,7 @@
      quotes.db, word for word, and fetched only when an address names one.
      ready() runs a page's script once they are in, or straight away. */
   var BLOG_ID = /^b-[0-9a-f]{8}$/;
+  function textLang(l) { return LANGS.indexOf(l) === -1 && RETIRED.indexOf(l) === -1 ? 'en' : l; }
   function blogLang() {
     var raw = location.hash.slice(1);
     if (!raw) return null;
@@ -464,7 +390,7 @@
     if (raw.indexOf('=') !== -1) return null;
     try {
       var o = JSON.parse(fromB64Url(raw));
-      if (o && typeof o.q === 'string' && BLOG_ID.test(o.q)) return LANGS.indexOf(o.l) === -1 ? 'en' : o.l;
+      if (o && typeof o.q === 'string' && BLOG_ID.test(o.q)) return textLang(o.l);
     } catch (e) {}
     return null;
   }
@@ -541,10 +467,10 @@
   function ct(base) { return lang === 'en' ? base : base + '-' + lang; }
 
   /* The App Store storefront: Spain's pages open Spain's store and the
-     Japanese pages Japan's, the Norwegian Norway's, the Polish Poland's,
+     Japanese pages Japan's,
      every other language the US one
      (tools/play_pages.py STOREFRONT). */
-  var STOREFRONT = { 'es-es': 'es', ja: 'jp', no: 'no', pl: 'pl' };
+  var STOREFRONT = { 'es-es': 'es', ja: 'jp' };
   function storeUrl(base) {
     return 'https://apps.apple.com/' + (STOREFRONT[lang] || 'us') +
       '/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=' +
@@ -557,7 +483,7 @@
      hl= asks Play's web page for the page's language (play_pages.py PLAY_HL). */
   var PLAY_HL = {
     en: 'en', es: 'es-419', 'es-es': 'es', pt: 'pt-BR', fr: 'fr', de: 'de', ja: 'ja',
-    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', sv: 'sv', ar: 'ar', no: 'no', pl: 'pl'
+    it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', ar: 'ar'
   };
   function playUrl(base) {
     return 'https://play.google.com/store/apps/details?id=com.ashabtay.dailies' +
@@ -569,8 +495,8 @@
     en: 'Get it on Google Play', es: 'Disponible en Google Play', pt: 'Disponível no Google Play',
     fr: 'Disponible sur Google Play', de: 'Jetzt bei Google Play', ja: 'Google Play で手に入れよう',
     it: 'Disponibile su Google Play', ko: 'Google Play에서 다운로드', 'zh-hant': 'Google Play 立即下載',
-    nl: 'Ontdek het op Google Play', sv: 'Ladda ned på Google Play', ar: 'احصل عليه من Google Play',
-    'es-es': 'Disponible en Google Play', no: 'Get it on Google Play', pl: 'Get it on Google Play'
+    nl: 'Ontdek het op Google Play', ar: 'احصل عليه من Google Play',
+    'es-es': 'Disponible en Google Play'
   };
 
   /* Both stores' badges in the page's language, the same artwork and sizes
@@ -659,7 +585,7 @@
     if (q && isNamed(q) && !to) return { reason: 'field' };
     var k = (typeof o.k === 'number' && o.k >= 0 && o.k < D.bg.length) ? Math.floor(o.k) : 0;
     return {
-      env: { q: own ? '' : q, t: own, to: to, f: clean(o.f, MAX_NAME), l: LANGS.indexOf(o.l) === -1 ? 'en' : o.l, k: k,
+      env: { q: own ? '' : q, t: own, to: to, f: clean(o.f, MAX_NAME), l: LANGS.indexOf(o.l) === -1 ? 'en' : o.l, tl: textLang(o.l), k: k,
         p: typeof o.p === 'string' && D.sets[o.p] && D.sets[o.p].kind === 'enc' ? o.p : 'encouragement',
         w: typeof o.w === 'string' && WHEN.indexOf(o.w) !== -1 ? o.w : '',
         x: typeof o.x === 'string' ? words(o.x) : '' }
@@ -686,8 +612,9 @@
   }
 
   /* What an envelope says: the sender's own words, or the line. */
-  function envText(env, l) { return env.t || lineText(env.q, l, env.to); }
-  function envAuthor(env, l) { return env.t ? '' : lineAuthor(env.q, l); }
+  function retired(env) { return RETIRED.indexOf(env.tl) === -1 ? '' : env.tl; }
+  function envText(env, l) { return env.t || lineText(env.q, retired(env) || l, env.to); }
+  function envAuthor(env, l) { return env.t ? '' : lineAuthor(env.q, retired(env) || l); }
 
   /* The wallpaper maker in a language, opened on an envelope's words. A
      {name} line takes the friend's name with it. */

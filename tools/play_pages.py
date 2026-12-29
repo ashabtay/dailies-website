@@ -61,7 +61,7 @@ STORE = "https://apps.apple.com/{sf}/app/dailies-motivational-quotes/id680421041
 # screenshots (a computer shows the storefront in the link; a phone opens its
 # own country's store either way).
 # Norway's and Poland's pages open their own country's store too.
-STOREFRONT = {"es-es": "es", "ja": "jp", "no": "no", "pl": "pl"}
+STOREFRONT = {"es-es": "es", "ja": "jp"}
 BADGE = {
     "en": ("/img/app-store-badge.svg", 156, "Download on the App Store"),
     "es": ("/img/app-store-badge-es.svg", 156, "Descárgalo en el App Store"),
@@ -73,11 +73,8 @@ BADGE = {
     "ko": ("/img/app-store-badge-ko.svg", 169, "App Store에서 다운로드하기"),
     "zh-hant": ("/img/app-store-badge-zh-hant.svg", 142, "在 App Store 下載"),
     "nl": ("/img/app-store-badge-nl.svg", 156, "Download in de App Store"),
-    "sv": ("/img/app-store-badge-sv.svg", 156, "Hämta i App Store"),
     "ar": ("/img/app-store-badge-ar.svg", 156, "تنزيل من App Store"),
     "es-es": ("/img/app-store-badge-es-es.svg", 156, "Consíguelo en el App Store"),
-    "no": ("/img/app-store-badge-no.svg", 156, "Last ned fra App Store"),
-    "pl": ("/img/app-store-badge-pl.svg", 156, "Pobierz w App Store"),
 }
 # Google's badge, in each language (img/google-play-badge*.png, Google's own
 # artwork with its clear space trimmed so it stands as tall as Apple's). The
@@ -88,8 +85,7 @@ PLAY = "https://play.google.com/store/apps/details?id=com.ashabtay.dailies{hl}&a
 # phone uses the phone's language either way. Latin American Spanish is
 # es-419, Spain's plain es; Traditional Chinese is Taiwan's zh-TW.
 PLAY_HL = {"en": "en", "es": "es-419", "es-es": "es", "pt": "pt-BR", "fr": "fr", "de": "de", "ja": "ja",
-           "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "sv": "sv", "ar": "ar", "no": "no",
-           "pl": "pl"}
+           "it": "it", "ko": "ko", "zh-hant": "zh-TW", "nl": "nl", "ar": "ar"}
 PLAY_ALT = {
     "en": "Get it on Google Play",
     "es": "Disponible en Google Play",
@@ -101,11 +97,8 @@ PLAY_ALT = {
     "ko": "Google Play에서 다운로드",
     "zh-hant": "Google Play 立即下載",
     "nl": "Ontdek het op Google Play",
-    "sv": "Ladda ned på Google Play",
     "ar": "احصل عليه من Google Play",
     "es-es": "Disponible en Google Play",
-    "no": "Last ned på Google Play",
-    "pl": "Pobierz z Google Play",
 }
 # Languages with no Google Play badge file of their own yet: they show the English one.
 PLAY_BADGE_EN = set()
@@ -131,8 +124,8 @@ DEVICE_SCRIPT = ("<script>/* Store badges: a phone sees its own store's, anythin
                  "else if(/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1))"
                  "e.className+=' is-ios'})(navigator.userAgent,document.documentElement)</script>")
 HTML_LANG = {"en": "en", "es": "es-MX", "pt": "pt-BR", "fr": "fr-FR", "de": "de-DE", "ja": "ja",
-             "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "sv": "sv", "ar": "ar",
-             "es-es": "es-ES", "no": "nb", "pl": "pl"}
+             "it": "it", "ko": "ko", "zh-hant": "zh-Hant-TW", "nl": "nl", "ar": "ar",
+             "es-es": "es-ES"}
 # Written right to left. languages.py gives <html> the same dir="rtl", so a
 # page this script writes is already what languages.py would leave.
 RTL = {"ar"}
@@ -149,8 +142,7 @@ def base(lang):
 
 HUB = {"en": "guides", "es": "es/guias", "pt": "pt/guias", "fr": "fr/guides", "de": "de/anleitungen", "ja": "ja/guides",
        "it": "it/guide", "ko": "ko/guides", "zh-hant": "zh-hant/guides",
-       "nl": "nl/handleidingen", "sv": "sv/guider", "ar": "ar/guides", "es-es": "es-es/guias",
-       "no": "no/guider", "pl": "pl/poradniki"}
+       "nl": "nl/handleidingen", "ar": "ar/guides", "es-es": "es-es/guias"}
 
 FONT_LATIN = os.path.join(ROOT, "tools/play/Lora-Regular.ttf")
 FONT_JA = "/System/Library/Fonts/ヒラギノ明朝 ProN.ttc"
