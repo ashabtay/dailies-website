@@ -54,7 +54,7 @@ LANGS = [l[0] for l in languages.LANGS]
 # quotes.db's column suffix per language.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
        "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "ar": "Ar"}
-TEMPLATE = "/blog/quotes-about-strength-to-keep-going/"
+TEMPLATE = "/blog/motivational-quotes-for-hard-times/"
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 # The hub card's icon, a line drawing like the other cards' (see the blog hub).
 ICON = {

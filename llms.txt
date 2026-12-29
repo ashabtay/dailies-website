@@ -45,14 +45,12 @@ Dated, sourced side-by-side comparisons of Dailies and other quote and affirmati
 - [How to put quotes on your iPhone Lock Screen](https://mydailies.app/guides/quotes-on-your-iphone-lock-screen/)
 - [How to get motivational quotes at random times of day](https://mydailies.app/guides/motivational-quotes-at-random-times/)
 - [How to make an aesthetic quote widget for your Home Screen](https://mydailies.app/guides/aesthetic-quote-widget-iphone/)
-- [How to put affirmations on your iPhone Lock Screen](https://mydailies.app/guides/affirmations-on-iphone-lock-screen/)
 - [How to put a Bible verse on your iPhone Lock Screen](https://mydailies.app/guides/bible-verse-on-iphone-lock-screen/)
 - [How to add a widget to your Home Screen](https://mydailies.app/guides/add-a-widget-to-your-home-screen/)
 - [All guides](https://mydailies.app/guides/)
 
 ## Blog
 
-- [How to motivate yourself when you have no motivation](https://mydailies.app/blog/how-to-motivate-yourself/)
 - [Motivational quotes for hard times](https://mydailies.app/blog/motivational-quotes-for-hard-times/)
 - [Morning motivation: quotes to start your day](https://mydailies.app/blog/morning-motivation-quotes/)
 - [All posts](https://mydailies.app/blog/)
