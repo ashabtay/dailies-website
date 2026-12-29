@@ -2,6 +2,10 @@
  "note": "Quotes whose only page was taken off the site. tools/blog_actions.py keeps them in lines/blog-<lang>.json, so an Open When letter or a wallpaper link already sent on one still opens. Never remove a line from here.",
  "lines": {
   "en": {
+   "012676b3": [
+    "We are always getting away from the present moment.",
+    "H. G. Wells"
+   ],
    "01935fb5": [
     "Be the kind of person whose company feels better than any flattery.",
     "Marcus Aurelius"
@@ -42,6 +46,10 @@
     "Let life's small blows be like hail on a roof. It rattles for a while, harms no one inside, and melts away.",
     "Seneca"
    ],
+   "1b851033": [
+    "Life is too short to waste a precious part of it pretending to be someone else.",
+    "Alfred de Vigny"
+   ],
    "1bcadb7a": [
     "Whoever has been good to you all your life, don't hold one hurt against them.",
     "Johann Wolfgang von Goethe"
@@ -49,6 +57,10 @@
    "225e60c9": [
     "Being unbreakable doesn't mean nothing ever hits you. It means nothing breaks you.",
     "Seneca"
+   ],
+   "230d12d2": [
+    "When distractions are rare, the smallest joy has a flavor you never knew.",
+    "Émile Souvestre"
    ],
    "230d1be6": [
     "Some flaws are part of what makes a person who they are. We would be sorry if old friends gave up certain quirks.",
@@ -65,6 +77,10 @@
    "272b5a70": [
     "What you have can be taken from you. What you have had, never.",
     "Seneca"
+   ],
+   "2792daca": [
+    "While fireworks are going off, nobody looks at the starry sky.",
+    "Marie von Ebner-Eschenbach"
    ],
    "27d0d2d2": [
     "There's no shame in falling short, as long as you truly tried.",
@@ -85,6 +101,10 @@
    "30f71221": [
     "Calm is nothing more than a mind kept in good order.",
     "Marcus Aurelius"
+   ],
+   "3170e8b5": [
+    "Thinking has, many a time, made me sad, darling; but doing never did in all my life.",
+    "Elizabeth Gaskell"
    ],
    "335b28b0": [
     "Don't fear that your life will someday end. Fear never having started to live it well.",
@@ -173,6 +193,10 @@
    "7b0f0d35": [
     "All things outgrow their beginnings. A seed is the smallest part of what it becomes.",
     "Seneca"
+   ],
+   "7daa9a94": [
+    "Call it vanity if you like: we all need, now and then, to be reassured of our worth.",
+    "Vauvenargues"
    ],
    "813e1300": [
     "A misfortune we see with our own eyes is smaller than one our imagination drives deep into our mind.",
@@ -394,6 +418,10 @@
     "Use your time honestly! If you want to understand something, don't look far.",
     "Johann Wolfgang von Goethe"
    ],
+   "e16bd8fb": [
+    "Why not be a dear friend to yourself?",
+    "Alain"
+   ],
    "e466539a": [
     "Let the past go, trust the future, and give your full care to doing right in the present.",
     "Marcus Aurelius"
@@ -456,9 +484,17 @@
    ]
   },
   "es": {
+   "012676b3": [
+    "Siempre estamos escapando del momento presente.",
+    "H. G. Wells"
+   ],
    "01935fb5": [
     "Sé la clase de persona cuya compañía se siente mejor que cualquier halago.",
     "Marco Aurelio"
+   ],
+   "0197c829": [
+    "Muchos son tercos con el camino que una vez tomaron; pocos, con la meta.",
+    "Friedrich Nietzsche"
    ],
    "01a4817c": [
     "Pon tu atención en lo que tienes enfrente, sea un pensamiento, un acto o una palabra.",
@@ -512,6 +548,10 @@
     "Que los pequeños golpes de la vida sean como granizo en el techo. Hace ruido un rato, no daña a nadie adentro y se derrite.",
     "Séneca"
    ],
+   "1b851033": [
+    "La vida es demasiado corta para que perdamos una parte preciosa de ella fingiendo lo que no somos.",
+    "Alfred de Vigny"
+   ],
    "1bcadb7a": [
     "A quien toda la vida te ha hecho bien, no le tomes en cuenta una ofensa.",
     "Johann Wolfgang von Goethe"
@@ -523,6 +563,10 @@
    "22889f02": [
     "Ten buen ánimo y no dependas de otros para tu paz. Sostente con tus propios pies, sin que nadie te cargue.",
     "Marco Aurelio"
+   ],
+   "230d12d2": [
+    "La escasez de distracciones da a la menor alegría un sabor desconocido.",
+    "Émile Souvestre"
    ],
    "230d1be6": [
     "Ciertos defectos son necesarios para que cada quien exista como es. Nos desagradaría que los viejos amigos se deshicieran de ciertas manías.",
@@ -540,9 +584,21 @@
     "Lo que tienes te lo pueden quitar. Lo que has tenido, nunca.",
     "Séneca"
    ],
+   "2792daca": [
+    "Mientras arden los fuegos artificiales, nadie mira el cielo estrellado.",
+    "Marie von Ebner-Eschenbach"
+   ],
    "27d0d2d2": [
     "No hay vergüenza en no alcanzar la meta, si de verdad lo intentaste.",
     "Séneca"
+   ],
+   "29f0020f": [
+    "La pirámide no se empieza por la cima.",
+    "Romain Rolland"
+   ],
+   "2b95e421": [
+    "Muchas cosas que eran algo, dejándolas, fueron nada; y otras que eran nada, por haber hecho caso de ellas, fueron mucho.",
+    "Baltasar Gracián"
    ],
    "2d3ae0e3": [
     "Mantente en el momento presente.",
@@ -560,6 +616,10 @@
     "¿Para qué pasar tanto tiempo en vela, peleándote con el mundo? Solo la alegría y un espíritu recto te darán al fin alguna ganancia.",
     "Johann Wolfgang von Goethe"
    ],
+   "3170e8b5": [
+    "Pensar me ha entristecido muchas veces, querida; hacer, nunca en toda mi vida.",
+    "Elizabeth Gaskell"
+   ],
    "33e352f5": [
     "Quien no se cree demasiado es mucho más de lo que cree.",
     "Johann Wolfgang von Goethe"
@@ -575,6 +635,10 @@
    "3dd0e53d": [
     "El mañana es incierto. El hoy está en tus manos. Vive ahora.",
     "Séneca"
+   ],
+   "40253bf4": [
+    "El fondo del valor quizá esté siempre en la confianza que depositamos en las pequeñas causas acumuladas.",
+    "Alain"
    ],
    "428606e9": [
     "Basta de discutir cómo debe ser una buena persona. Sé esa persona.",
@@ -607,6 +671,14 @@
    "523a6e96": [
     "Tanto de lo que se ve enorme de noche parece pequeño, hasta gracioso, a la luz del día.",
     "Séneca"
+   ],
+   "5342ff22": [
+    "Nuestro carácter es el efecto de una elección que se renueva sin cesar.",
+    "Henri Bergson"
+   ],
+   "58b20786": [
+    "Toda la desdicha de los seres humanos viene de una sola cosa: no saber quedarse en reposo en una habitación.",
+    "Blaise Pascal"
    ],
    "58b9a4c2": [
     "Boca arriba, una tortuga sigue meciéndose y estirándose hasta volver a quedar sobre sus patas.",
@@ -656,6 +728,10 @@
     "Haz lo que esté en tus manos con dignidad sencilla, calidez, libertad y justicia.",
     "Marco Aurelio"
    ],
+   "7daa9a94": [
+    "Por mucha vanidad que se nos reproche, a veces necesitamos que nos aseguren que valemos.",
+    "Vauvenargues"
+   ],
    "7df27f4b": [
     "Mira con claridad en este momento, haz el bien a otros en este momento, acepta lo que venga en este momento. Con eso basta.",
     "Marco Aurelio"
@@ -663,6 +739,10 @@
    "813e1300": [
     "La desgracia que vemos con los ojos es menor que cuando nuestra imaginación hunde el mal con violencia en nuestro ánimo.",
     "Johann Wolfgang von Goethe"
+   ],
+   "81ad09c9": [
+    "Solo que hace falta tiempo para acostumbrarte a quien eres y perdonarte.",
+    "Alain"
    ],
    "83ccd088": [
     "Todo lo inteligente ya se ha pensado; solo hay que intentar pensarlo otra vez.",
@@ -900,6 +980,10 @@
     "Nos atrae la altura, no los escalones; con la cima a la vista, caminamos a gusto por la llanura.",
     "Johann Wolfgang von Goethe"
    ],
+   "eb2a3e28": [
+    "Los consejos más fáciles de practicar son los más útiles.",
+    "Vauvenargues"
+   ],
    "ebf7f822": [
     "El bienestar no mira hacia adelante ni hacia atrás, ¡y así el instante se vuelve eterno!",
     "Johann Wolfgang von Goethe"
@@ -946,6 +1030,10 @@
    ]
   },
   "pt": {
+   "012676b3": [
+    "Estamos sempre fugindo do momento presente.",
+    "H. G. Wells"
+   ],
    "01935fb5": [
     "Seja o tipo de pessoa cuja companhia vale mais do que qualquer elogio.",
     "Marco Aurélio"
@@ -990,6 +1078,10 @@
     "Não é o que as pessoas fazem que nos perturba, mas o modo como vemos isso. Largue o julgamento, e a raiva vai embora.",
     "Marco Aurélio"
    ],
+   "10f92c10": [
+    "Consegue mais a mediania com dedicação do que a superioridade sem ela.",
+    "Baltasar Gracián"
+   ],
    "138cf69b": [
     "Quando tiver coisas boas, aproveite-as com simplicidade. Quando não tiver, não sinta falta delas.",
     "Marco Aurélio"
@@ -1002,6 +1094,10 @@
     "Que os pequenos golpes da vida sejam como granizo no telhado. Faz barulho por um tempo, não machuca ninguém lá dentro e derrete.",
     "Sêneca"
    ],
+   "1b851033": [
+    "A vida é curta demais para perdermos uma parte preciosa dela fingindo ser o que não somos.",
+    "Alfred de Vigny"
+   ],
    "1bcadb7a": [
     "Se alguém fez bem a você a vida inteira, não cobre dessa pessoa uma ofensa.",
     "Johann Wolfgang von Goethe"
@@ -1013,6 +1109,10 @@
    "22889f02": [
     "Seja alegre e não dependa dos outros para ter paz. Fique de pé com as próprias pernas, sem que ninguém precise sustentar você.",
     "Marco Aurélio"
+   ],
+   "230d12d2": [
+    "A raridade das distrações dá à menor alegria um sabor desconhecido.",
+    "Émile Souvestre"
    ],
    "230d1be6": [
     "Certos defeitos são necessários à existência do indivíduo. Seria desagradável para nós se velhos amigos abandonassem certas manias.",
@@ -1029,6 +1129,10 @@
    "272b5a70": [
     "O que você tem pode ser tirado de você. O que você já teve, nunca.",
     "Sêneca"
+   ],
+   "2792daca": [
+    "Enquanto queimam fogos de artifício, ninguém olha para o céu estrelado.",
+    "Marie von Ebner-Eschenbach"
    ],
    "27d0d2d2": [
     "Não há vergonha em não chegar lá, desde que você tenha tentado de verdade.",
@@ -1049,6 +1153,10 @@
    "302cbe00": [
     "Para que ficar tanto tempo em vigília, brigando com o mundo? Só o bom humor e o espírito reto trazem, enfim, algum ganho.",
     "Johann Wolfgang von Goethe"
+   ],
+   "3170e8b5": [
+    "Pensar já me deixou triste muitas vezes, meu bem; mas agir, nunca, em toda a minha vida.",
+    "Elizabeth Gaskell"
    ],
    "33e352f5": [
     "Quem não se acha grande coisa é muito mais do que imagina.",
@@ -1102,6 +1210,10 @@
     "Muito do que parece enorme à noite fica pequeno, até engraçado, à luz do dia.",
     "Sêneca"
    ],
+   "5342ff22": [
+    "Nosso caráter é o efeito de uma escolha que se renova sem cessar.",
+    "Henri Bergson"
+   ],
    "58b9a4c2": [
     "De barriga para cima, a tartaruga continua balançando e se esticando até voltar a ficar sobre as patas.",
     "Sêneca"
@@ -1149,6 +1261,10 @@
    "7cbdb6ad": [
     "Faça o que estiver em suas mãos com dignidade simples, afeto, liberdade e justiça.",
     "Marco Aurélio"
+   ],
+   "7daa9a94": [
+    "Por mais vaidade que nos censurem, às vezes precisamos que nos assegurem do nosso mérito.",
+    "Vauvenargues"
    ],
    "7df27f4b": [
     "Veja com clareza neste momento, faça o bem aos outros neste momento, aceite o que vier neste momento. Isso basta.",
@@ -1440,9 +1556,17 @@
    ]
   },
   "fr": {
+   "012676b3": [
+    "Nous nous éloignons sans cesse du moment présent.",
+    "H. G. Wells"
+   ],
    "01935fb5": [
     "Sois une personne dont la compagnie fait plus de bien que n'importe quelle flatterie.",
     "Marc Aurèle"
+   ],
+   "0197c829": [
+    "Beaucoup s'obstinent sur le chemin une fois pris, peu sur le but.",
+    "Friedrich Nietzsche"
    ],
    "01a4817c": [
     "Porte ton attention sur ce qui est devant toi, que ce soit une pensée, un acte ou une parole.",
@@ -1496,6 +1620,10 @@
     "Que les petits coups de la vie soient comme la grêle sur un toit. Elle crépite un moment, ne blesse personne à l'intérieur, puis fond.",
     "Sénèque"
    ],
+   "1b851033": [
+    "La vie est trop courte pour que nous en perdions une part précieuse à nous contrefaire.",
+    "Alfred de Vigny"
+   ],
    "1bcadb7a": [
     "Celui qui t'a fait du bien toute ta vie, ne lui tiens pas rigueur d'une blessure.",
     "Johann Wolfgang von Goethe"
@@ -1507,6 +1635,10 @@
    "22889f02": [
     "Garde ta bonne humeur, et ne compte pas sur les autres pour ta paix. Tiens-toi debout par toi-même, sans appui extérieur.",
     "Marc Aurèle"
+   ],
+   "230d12d2": [
+    "La rareté des distractions donne à la moindre joie une saveur inconnue.",
+    "Émile Souvestre"
    ],
    "230d1be6": [
     "Certains défauts sont nécessaires à l'existence de chacun. Il nous serait désagréable que de vieux amis abandonnent certaines de leurs particularités.",
@@ -1524,9 +1656,21 @@
     "Ce que tu as peut t'être enlevé. Ce que tu as eu, jamais.",
     "Sénèque"
    ],
+   "2792daca": [
+    "Pendant qu'on tire un feu d'artifice, personne ne regarde le ciel étoilé.",
+    "Marie von Ebner-Eschenbach"
+   ],
    "27d0d2d2": [
     "Il n'y a aucune honte à ne pas y arriver, du moment que tu as vraiment essayé.",
     "Sénèque"
+   ],
+   "29f0020f": [
+    "On ne commence pas la pyramide par le faîte.",
+    "Romain Rolland"
+   ],
+   "2b95e421": [
+    "Bien des choses qui étaient quelque chose, en les laissant, sont devenues rien  ; et d'autres qui n'étaient rien, pour en avoir fait cas, sont devenues beaucoup.",
+    "Baltasar Gracián"
    ],
    "2d3ae0e3": [
     "Tiens-toi au moment présent.",
@@ -1564,6 +1708,10 @@
     "Demain est incertain. Aujourd'hui est entre tes mains. Vis maintenant.",
     "Sénèque"
    ],
+   "40253bf4": [
+    "Le fond du courage est peut-être toujours dans la confiance que l'on donne aux petites causes accumulées.",
+    "Alain"
+   ],
    "428606e9": [
     "Assez discuté de ce que doit être une personne de bien. Sois cette personne.",
     "Marc Aurèle"
@@ -1595,6 +1743,14 @@
    "523a6e96": [
     "Tant de choses qui paraissent énormes la nuit semblent petites, et même drôles, à la lumière du jour.",
     "Sénèque"
+   ],
+   "5342ff22": [
+    "Notre caractère est l'effet d'un choix qui se renouvelle sans cesse.",
+    "Henri Bergson"
+   ],
+   "58b20786": [
+    "Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos, dans une chambre.",
+    "Blaise Pascal"
    ],
    "58b9a4c2": [
     "Retournée sur le dos, une tortue continue de se balancer et de tendre les pattes jusqu'à se remettre d'aplomb.",
@@ -1643,6 +1799,10 @@
    "7cbdb6ad": [
     "Fais tout ce qui est entre tes mains avec une dignité simple, de la chaleur, de la liberté et de la justice.",
     "Marc Aurèle"
+   ],
+   "7daa9a94": [
+    "Quelque vanité qu'on nous reproche, nous avons besoin quelquefois qu'on nous assure de notre mérite.",
+    "Vauvenargues"
    ],
    "7df27f4b": [
     "Vois clair en ce moment, fais du bien aux autres en ce moment, accepte ce qui vient en ce moment. Cela suffit.",
@@ -1703,6 +1863,10 @@
    "9864bd73": [
     "Une vie heureuse demande très peu. Garde-le en tête.",
     "Marc Aurèle"
+   ],
+   "99e0dc51": [
+    "La vie contemplative est souvent misérable. Il faut agir davantage, penser moins, et ne pas se regarder vivre.",
+    "Nicolas Chamfort"
    ],
    "9baa124d": [
     "Mais quel est ton devoir  ? L'exigence du jour.",
@@ -1872,6 +2036,10 @@
     "Emploie honnêtement ton temps  ! Si tu veux comprendre quelque chose, ne le cherche pas loin.",
     "Johann Wolfgang von Goethe"
    ],
+   "e16bd8fb": [
+    "Pourquoi ne seriez-vous pas un précieux ami pour vous-même ?",
+    "Alain"
+   ],
    "e466539a": [
     "Laisse aller le passé, fais confiance à l'avenir, et consacre tout ton soin à bien agir dans le présent.",
     "Marc Aurèle"
@@ -1934,9 +2102,17 @@
    ]
   },
   "de": {
+   "012676b3": [
+    "Wir entfernen uns ständig vom gegenwärtigen Augenblick.",
+    "H. G. Wells"
+   ],
    "01935fb5": [
     "Sei ein Mensch, dessen Nähe mehr guttut als jede Schmeichelei.",
     "Mark Aurel"
+   ],
+   "0197c829": [
+    "Viele sind hartnäckig in bezug auf den einmal eingeschlagnen Weg, wenige in bezug auf das Ziel.",
+    "Friedrich Nietzsche"
    ],
    "01a4817c": [
     "Richte deine Aufmerksamkeit auf das, was vor dir liegt, ob Gedanke, Tat oder Wort.",
@@ -1953,6 +2129,10 @@
    "07387388": [
     "Halte jede Stunde in deiner Hand. Pack die Arbeit von heute an, und du bist weniger auf morgen angewiesen.",
     "Seneca"
+   ],
+   "088a2a86": [
+    "Nur heute, heute nur lass dich nicht fangen, So bist du hundertmal entgangen.",
+    "Johann Wolfgang von Goethe"
    ],
    "098d942d": [
     "Gebt mir zu tun, Das sind reiche Gaben! Das Herz kann nicht ruhn, Will zu schaffen haben.",
@@ -1990,6 +2170,10 @@
     "Lass die kleinen Schläge des Lebens sein wie Hagel auf einem Dach. Er prasselt eine Weile, schadet niemandem drinnen und schmilzt.",
     "Seneca"
    ],
+   "1b851033": [
+    "Das Leben ist zu kurz, als dass wir einen kostbaren Teil davon damit verlieren dürften, uns zu verstellen.",
+    "Alfred de Vigny"
+   ],
    "1bcadb7a": [
     "Wer lebenslang dir wohlgetan, Verletzung rechne dem nicht an.",
     "Johann Wolfgang von Goethe"
@@ -2001,6 +2185,10 @@
    "22889f02": [
     "Sei heiter und mach deinen Frieden nicht von anderen abhängig. Steh auf eigenen Füßen, nicht von jemand anderem gehalten.",
     "Mark Aurel"
+   ],
+   "230d12d2": [
+    "Die Seltenheit der Zerstreuungen gibt der kleinsten Freude einen unbekannten Geschmack.",
+    "Émile Souvestre"
    ],
    "230d1be6": [
     "Gewisse Mängel sind notwendig zum Dasein des Einzelnen. Es würde uns unangenehm sein, wenn alte Freunde gewisse Eigenheiten ablegten.",
@@ -2018,9 +2206,21 @@
     "Was du hast, kann man dir nehmen. Was du gehabt hast, niemals.",
     "Seneca"
    ],
+   "2792daca": [
+    "Während ein Feuerwerk abgebrannt wird, sieht niemand nach dem gestirnten Himmel.",
+    "Marie von Ebner-Eschenbach"
+   ],
    "27d0d2d2": [
     "Es ist keine Schande, das Ziel zu verfehlen, solange du es wirklich versucht hast.",
     "Seneca"
+   ],
+   "29f0020f": [
+    "Man beginnt die Pyramide nicht mit der Spitze.",
+    "Romain Rolland"
+   ],
+   "2b95e421": [
+    "Viele Dinge, die etwas waren, wurden zu nichts, weil man sie ruhen ließ; und andere, die nichts waren, wurden zu viel, weil man sie beachtet hat.",
+    "Baltasar Gracián"
    ],
    "2d3ae0e3": [
     "Halte dich an den gegenwärtigen Moment.",
@@ -2037,6 +2237,10 @@
    "302cbe00": [
     "Was willst du lange vigilieren, Dich mit der Welt herumvexieren? Nur Heiterkeit und grader Sinn Verschafft dir endlichen Gewinn.",
     "Johann Wolfgang von Goethe"
+   ],
+   "3170e8b5": [
+    "Nachdenken hat mich schon oft traurig gemacht, Liebes; aber Tun noch nie in meinem ganzen Leben.",
+    "Elizabeth Gaskell"
    ],
    "33e352f5": [
     "Wer sich nicht zuviel dünkt, ist viel mehr, als er glaubt.",
@@ -2057,6 +2261,10 @@
    "3dd0e53d": [
     "Das Morgen ist ungewiss. Das Heute liegt in deiner Hand. Lebe jetzt.",
     "Seneca"
+   ],
+   "40253bf4": [
+    "Im Grunde liegt der Mut vielleicht immer im Vertrauen, das man den kleinen Ursachen schenkt, die sich häufen.",
+    "Alain"
    ],
    "428606e9": [
     "Genug darüber geredet, wie ein guter Mensch sein sollte. Sei es.",
@@ -2089,6 +2297,10 @@
    "523a6e96": [
     "So vieles, was in der Nacht riesig wirkt, sieht bei Tageslicht klein aus, sogar komisch.",
     "Seneca"
+   ],
+   "58b20786": [
+    "Alles Unglück der Menschen kommt von einem Einzigen: dass sie nicht ruhig in einem Zimmer bleiben können.",
+    "Blaise Pascal"
    ],
    "58b9a4c2": [
     "Auf den Rücken gedreht, schaukelt und streckt sich eine Schildkröte so lange, bis sie wieder auf den Füßen steht.",
@@ -2137,6 +2349,10 @@
    "7cbdb6ad": [
     "Tu alles, was in deiner Hand liegt, mit schlichter Würde, Wärme, Freiheit und Gerechtigkeit.",
     "Mark Aurel"
+   ],
+   "7daa9a94": [
+    "Welche Eitelkeit man uns auch vorwirft, wir brauchen manchmal die Versicherung, dass wir etwas wert sind.",
+    "Vauvenargues"
    ],
    "7df27f4b": [
     "Sieh in diesem Moment klar, tu in diesem Moment anderen Gutes, nimm in diesem Moment an, was kommt. Das genügt.",
@@ -2366,6 +2582,10 @@
     "Benutze redlich deine Zeit! Willst was begreifen, such's nicht weit.",
     "Johann Wolfgang von Goethe"
    ],
+   "e16bd8fb": [
+    "Warum solltest du nicht mit dir selbst gut befreundet sein?",
+    "Alain"
+   ],
    "e466539a": [
     "Lass die Vergangenheit los, vertrau der Zukunft und gib deine ganze Sorgfalt dem, was jetzt richtig ist.",
     "Mark Aurel"
@@ -2428,9 +2648,17 @@
    ]
   },
   "ja": {
+   "012676b3": [
+    "私たちは絶えず、今という瞬間から遠ざかっている。",
+    "H・G・ウェルズ"
+   ],
    "01935fb5": [
     "どんなお世辞よりも、一緒にいるほうが心地よいと思われる人であろう。",
     "マルクス・アウレリウス"
+   ],
+   "0197c829": [
+    "一度選んだ道には頑固な人が多い。目標に頑固な人は少ない。",
+    "ニーチェ"
    ],
    "01a4817c": [
     "目の前のことに注意を向けよう。それが考えであれ、行いであれ、言葉であれ。",
@@ -2447,6 +2675,10 @@
    "07387388": [
     "一時間一時間を、その手にしっかり握ろう。今日の仕事をつかめば、明日に頼ることが少なくなる。",
     "セネカ"
+   ],
+   "088a2a86": [
+    "今日だけ、今日だけは捕まらないようにしよう。そうすれば、100回逃れたのと同じだ。",
+    "ゲーテ"
    ],
    "098d942d": [
     "私にすることを与えてほしい。それこそ豊かな贈り物だ！心は休んでいられない。何かを生み出していたいのだ。",
@@ -2484,6 +2716,10 @@
     "人生の小さな打撃は、屋根に降る雹のようなものだと思おう。しばらく音を立てても、中の誰も傷つけず、やがて溶けていく。",
     "セネカ"
    ],
+   "1b851033": [
+    "人生は短い。自分を偽ることで、その貴重な一部を無駄にしている暇はない。",
+    "アルフレッド・ド・ヴィニー"
+   ],
    "1bcadb7a": [
     "一生をかけて良くしてくれた人なら、一度傷つけられても責めずにいよう。",
     "ゲーテ"
@@ -2495,6 +2731,10 @@
    "22889f02": [
     "朗らかであろう。心の平安を人に頼らないこと。人に支えられるのではなく、自分の足で立とう。",
     "マルクス・アウレリウス"
+   ],
+   "230d12d2": [
+    "楽しみが少ないと、ほんの小さな喜びにも、知らなかった味わいが生まれる。",
+    "エミール・スーヴェストル"
    ],
    "230d1be6": [
     "ある種の欠点は、その人がその人であるために欠かせない。古い友人が特有の癖をやめてしまったら、私たちはかえって落ち着かないだろう。",
@@ -2512,9 +2752,21 @@
     "今あるものは奪われることがある。けれど、かつてあったものは決して奪われない。",
     "セネカ"
    ],
+   "2792daca": [
+    "花火が上がっているあいだ、星空を見上げる人はいない。",
+    "マリー・フォン・エーブナー・エッシェンバッハ"
+   ],
    "27d0d2d2": [
     "本気でやってみたのなら、届かなくても恥じることはない。",
     "セネカ"
+   ],
+   "29f0020f": [
+    "ピラミッドを頂上から造り始める者はいない。",
+    "ロマン・ロラン"
+   ],
+   "2b95e421": [
+    "何かであった多くのことが、放っておかれて無になった。何でもなかったことが、気にかけたせいで大ごとになった。",
+    "バルタサル・グラシアン"
    ],
    "2d3ae0e3": [
     "今この瞬間に、自分をとどめておこう。",
@@ -2531,6 +2783,10 @@
    "302cbe00": [
     "いつまでも眠らずに思い悩み、世の中とやり合ってどうする？朗らかさとまっすぐな心だけが、最後に実りをもたらす。",
     "ゲーテ"
+   ],
+   "3170e8b5": [
+    "考えることで悲しくなったことは何度もある。でも、行動して悲しくなったことは、生涯で一度もない。",
+    "エリザベス・ギャスケル"
    ],
    "33e352f5": [
     "うぬぼれすぎない人は、自分で思っているよりずっと大きな存在だ。",
@@ -2551,6 +2807,10 @@
    "3dd0e53d": [
     "明日はわからない。今日はあなたの手の中にある。今を生きよう。",
     "セネカ"
+   ],
+   "40253bf4": [
+    "勇気の根っこは、たぶんいつも、小さな原因が積み重なることへの信頼にある。",
+    "アラン"
    ],
    "428606e9": [
     "善い人とはどうあるべきかを論じるのは、もう十分だ。そういう人になろう。",
@@ -2583,6 +2843,10 @@
    "523a6e96": [
     "夜には大きく迫って見えたことの多くが、昼の光の中では小さく、おかしくさえ見える。",
     "セネカ"
+   ],
+   "58b20786": [
+    "人間の不幸はすべて、ただ一つのことから来る。部屋の中で静かに休んでいられないことだ。",
+    "ブレーズ・パスカル"
    ],
    "58b9a4c2": [
     "ひっくり返されたカメは、また自分の足で立つまで、体を揺らし、脚を伸ばし続ける。",
@@ -2631,6 +2895,10 @@
    "7cbdb6ad": [
     "自分の手の中にあることは何であれ、飾らない品位と温かさ、自由さと公正さをもって行おう。",
     "マルクス・アウレリウス"
+   ],
+   "7daa9a94": [
+    "うぬぼれだと責められようと、私たちはときには、自分に価値があると誰かに保証してもらう必要がある。",
+    "ヴォーヴナルグ"
    ],
    "7df27f4b": [
     "今この瞬間をはっきりと見つめ、今この瞬間に人のために善いことをし、今この瞬間にやって来るものを受け入れる。それで十分だ。",
@@ -2860,6 +3128,10 @@
     "時間を誠実に使おう！何かを理解したいなら、遠くを探さないことだ。",
     "ゲーテ"
    ],
+   "e16bd8fb": [
+    "自分自身にとって、大切な友になってみてはどうだろう。",
+    "アラン"
+   ],
    "e466539a": [
     "過去は手放し、未来を信じ、今この時に正しく生きることに心を尽くそう。",
     "マルクス・アウレリウス"
@@ -2922,9 +3194,17 @@
    ]
   },
   "it": {
+   "012676b3": [
+    "Ci stiamo sempre allontanando dal momento presente.",
+    "H. G. Wells"
+   ],
    "01935fb5": [
     "Sii una persona la cui compagnia fa più bene di qualunque lusinga.",
     "Marco Aurelio"
+   ],
+   "0197c829": [
+    "Molti sono ostinati riguardo alla strada una volta presa, pochi riguardo alla meta.",
+    "Friedrich Nietzsche"
    ],
    "01a4817c": [
     "Dai la tua attenzione a ciò che hai davanti, che sia un pensiero, un'azione o una parola.",
@@ -2941,6 +3221,10 @@
    "07387388": [
     "Tieni in mano ogni ora. Afferra il lavoro di oggi, e dipenderai meno dal domani.",
     "Seneca"
+   ],
+   "088a2a86": [
+    "Solo oggi, oggi soltanto, non lasciarti prendere, e l'avrai scampata cento volte.",
+    "Johann Wolfgang von Goethe"
    ],
    "098d942d": [
     "Dammi qualcosa da fare: è un dono ricco! Il cuore non sa riposare, vuole avere qualcosa da creare.",
@@ -2978,6 +3262,10 @@
     "Lascia che i piccoli colpi della vita siano come la grandine sul tetto. Batte per un po', non fa male a nessuno dentro casa, e si scioglie.",
     "Seneca"
    ],
+   "1b851033": [
+    "La vita è troppo breve per sprecarne una parte preziosa a fingere ciò che non siamo.",
+    "Alfred de Vigny"
+   ],
    "1bcadb7a": [
     "Chi ti ha fatto del bene per tutta la vita, non fargli pesare un'offesa.",
     "Johann Wolfgang von Goethe"
@@ -2989,6 +3277,10 @@
    "22889f02": [
     "Mantieni il buonumore, e non dipendere dagli altri per la tua pace. Reggiti sulle tue gambe, senza che qualcun altro ti sostenga.",
     "Marco Aurelio"
+   ],
+   "230d12d2": [
+    "La rarità delle distrazioni dà alla minima gioia un sapore sconosciuto.",
+    "Émile Souvestre"
    ],
    "230d1be6": [
     "Certi difetti sono necessari all'esistenza di ciascuno. Ci dispiacerebbe se i vecchi amici rinunciassero a certe loro stranezze.",
@@ -3006,9 +3298,21 @@
     "Ciò che hai ti può essere tolto. Ciò che hai avuto, mai.",
     "Seneca"
    ],
+   "2792daca": [
+    "Mentre scoppiano i fuochi d'artificio, nessuno guarda il cielo stellato.",
+    "Marie von Ebner-Eschenbach"
+   ],
    "27d0d2d2": [
     "Non c'è vergogna nel non farcela, purché tu ci abbia provato davvero.",
     "Seneca"
+   ],
+   "29f0020f": [
+    "Non si comincia la piramide dalla cima.",
+    "Romain Rolland"
+   ],
+   "2b95e421": [
+    "Molte cose che erano qualcosa, lasciate stare, divennero nulla; e altre che erano nulla, per averci dato peso, divennero molto.",
+    "Baltasar Gracián"
    ],
    "2d3ae0e3": [
     "Resta nel momento presente.",
@@ -3025,6 +3329,10 @@
    "302cbe00": [
     "A che serve vegliare a lungo, tormentarti con il mondo? Solo la serenità e un animo retto ti procurano alla fine un guadagno.",
     "Johann Wolfgang von Goethe"
+   ],
+   "3170e8b5": [
+    "Pensare, tante volte, mi ha reso triste, tesoro; ma fare, mai in tutta la mia vita.",
+    "Elizabeth Gaskell"
    ],
    "33e352f5": [
     "Chi non si dà troppa importanza è molto più di quanto creda.",
@@ -3045,6 +3353,10 @@
    "3dd0e53d": [
     "Il domani è incerto. L'oggi è nelle tue mani. Vivi adesso.",
     "Seneca"
+   ],
+   "40253bf4": [
+    "In fondo il coraggio sta forse sempre nella fiducia che diamo alle piccole cause che si sommano.",
+    "Alain"
    ],
    "428606e9": [
     "Basta discutere di come dovrebbe essere una persona buona. Sii quella persona.",
@@ -3077,6 +3389,10 @@
    "523a6e96": [
     "Tante cose che di notte sembrano enormi, alla luce del giorno appaiono piccole, perfino buffe.",
     "Seneca"
+   ],
+   "58b20786": [
+    "Tutta l'infelicità degli esseri umani viene da una cosa sola: non saper restare in pace in una stanza.",
+    "Blaise Pascal"
    ],
    "58b9a4c2": [
     "Rovesciata sul dorso, una tartaruga continua a dondolarsi e ad allungare le zampe finché non si rimette in piedi.",
@@ -3125,6 +3441,10 @@
    "7cbdb6ad": [
     "Fai tutto ciò che è nelle tue mani con dignità semplice, calore, libertà e giustizia.",
     "Marco Aurelio"
+   ],
+   "7daa9a94": [
+    "Ci accusino pure di vanità: a volte abbiamo bisogno che qualcuno ci rassicuri sul nostro valore.",
+    "Vauvenargues"
    ],
    "7df27f4b": [
     "Vedi con chiarezza in questo momento, fai del bene agli altri in questo momento, accetta ciò che arriva in questo momento. Basta così.",
@@ -3370,6 +3690,10 @@
     "Ci attira l'altezza, non i gradini; con la vetta negli occhi camminiamo volentieri per la pianura.",
     "Johann Wolfgang von Goethe"
    ],
+   "eb0f3d54": [
+    "Ma sì, sul serio: dico che bisogna volersi un po' bene e trattarsi con bontà.",
+    "Alain"
+   ],
    "ebf7f822": [
     "L'appagamento non guarda né avanti né indietro, e così l'attimo diventa eterno.",
     "Johann Wolfgang von Goethe"
@@ -3416,9 +3740,17 @@
    ]
   },
   "ko": {
+   "012676b3": [
+    "우리는 늘 지금 이 순간에서 달아나고 있다.",
+    "H. G. 웰스"
+   ],
    "01935fb5": [
     "어떤 아첨보다도 함께 있는 것이 더 기분 좋은 사람이 되라.",
     "마르쿠스 아우렐리우스"
+   ],
+   "0197c829": [
+    "한번 들어선 길에 고집스러운 사람은 많지만, 목표에 고집스러운 사람은 드물다.",
+    "프리드리히 니체"
    ],
    "01a4817c": [
     "생각이든 행동이든 말이든, 눈앞에 있는 것에 주의를 기울여라.",
@@ -3435,6 +3767,10 @@
    "07387388": [
     "한 시간 한 시간을 손에 꼭 쥐라. 오늘의 일을 붙잡으면, 내일에 덜 기대게 될 것이다.",
     "세네카"
+   ],
+   "088a2a86": [
+    "오늘만, 딱 오늘만 붙잡히지 마라. 그러면 백 번을 벗어난 것이다.",
+    "괴테"
    ],
    "098d942d": [
     "할 일을 달라. 그것이 넉넉한 선물이다! 마음은 쉴 수 없고, 무언가를 만들고 싶어 한다.",
@@ -3472,6 +3808,10 @@
     "삶의 작은 타격은 지붕에 떨어지는 우박처럼 여기라. 한동안 요란하지만 안에 있는 누구도 다치게 하지 않고, 이내 녹아 사라진다.",
     "세네카"
    ],
+   "1b851033": [
+    "삶은 자신을 꾸미느라 그 소중한 일부를 잃기에는 너무 짧다.",
+    "알프레드 드 비니"
+   ],
    "1bcadb7a": [
     "평생 잘해 준 사람이라면, 한 번의 상처를 탓하지 말라.",
     "괴테"
@@ -3483,6 +3823,10 @@
    "22889f02": [
     "밝은 마음을 지니고, 평온을 남에게 기대지 마라. 남에게 떠받쳐지지 말고 자기 발로 서라.",
     "마르쿠스 아우렐리우스"
+   ],
+   "230d12d2": [
+    "즐길 거리가 드물면 아주 작은 기쁨도 처음 맛보는 풍미를 지닌다.",
+    "에밀 수베스트르"
    ],
    "230d1be6": [
     "어떤 결점은 한 사람이 그 사람으로 존재하는 데 꼭 필요하다. 오랜 친구가 특유의 버릇을 버린다면 우리는 섭섭할 것이다.",
@@ -3500,9 +3844,21 @@
     "지금 가진 것은 빼앗길 수 있다. 하지만 이미 누린 것은 결코 빼앗기지 않는다.",
     "세네카"
    ],
+   "2792daca": [
+    "불꽃놀이가 한창일 때는 아무도 별이 빛나는 하늘을 올려다보지 않는다.",
+    "마리 폰 에브너에셴바흐"
+   ],
    "27d0d2d2": [
     "진심으로 애썼다면, 모자랐다고 부끄러워할 것은 없다.",
     "세네카"
+   ],
+   "29f0020f": [
+    "피라미드를 꼭대기부터 쌓는 사람은 없다.",
+    "로맹 롤랑"
+   ],
+   "2b95e421": [
+    "무언가였던 많은 것이 내버려 두자 아무것도 아니게 되었고, 아무것도 아니던 것이 마음을 쏟자 큰 것이 되었다.",
+    "발타사르 그라시안"
    ],
    "2d3ae0e3": [
     "현재의 순간에 머물러라.",
@@ -3519,6 +3875,10 @@
    "302cbe00": [
     "무엇 하러 오래 밤을 새우며 세상과 씨름하는가? 명랑함과 곧은 마음만이 마침내 얻는 것을 가져다준다.",
     "괴테"
+   ],
+   "3170e8b5": [
+    "생각하는 것은 몇 번이고 나를 슬프게 했지만, 행동하는 것은 평생 한 번도 그러지 않았다.",
+    "엘리자베스 개스켈"
    ],
    "33e352f5": [
     "자신을 대단하게 여기지 않는 사람은 스스로 믿는 것보다 훨씬 더 큰 사람이다.",
@@ -3539,6 +3899,10 @@
    "3dd0e53d": [
     "내일은 알 수 없다. 오늘은 당신 손안에 있다. 지금을 살라.",
     "세네카"
+   ],
+   "40253bf4": [
+    "용기의 바탕은 어쩌면 언제나, 작은 원인들이 쌓여 가는 데 거는 믿음에 있는지도 모른다.",
+    "알랭"
    ],
    "428606e9": [
     "좋은 사람이란 어떠해야 하는지 논하는 것은 그만하라. 그런 사람이 되라.",
@@ -3571,6 +3935,10 @@
    "523a6e96": [
     "밤에는 크게 다가오던 많은 것들이 햇빛 아래서는 작고, 우스워 보이기까지 한다.",
     "세네카"
+   ],
+   "58b20786": [
+    "사람의 모든 불행은 단 하나, 방 안에 조용히 머물 줄 모르는 데서 온다.",
+    "블레즈 파스칼"
    ],
    "58b9a4c2": [
     "뒤집힌 거북은 다시 제 발로 설 때까지 몸을 흔들고 발을 뻗기를 멈추지 않는다.",
@@ -3619,6 +3987,10 @@
    "7cbdb6ad": [
     "손에 쥔 일이 무엇이든 소박한 품위와 따뜻함, 자유로움과 공정함으로 하라.",
     "마르쿠스 아우렐리우스"
+   ],
+   "7daa9a94": [
+    "허영이라고 나무랄지 몰라도, 우리에게는 때로 자신의 가치를 누군가 확인해 주는 일이 필요하다.",
+    "보브나르그"
    ],
    "7df27f4b": [
     "이 순간 분명히 보고, 이 순간 남에게 선을 행하고, 이 순간 오는 것을 받아들이라. 그것으로 충분하다.",
@@ -3848,6 +4220,10 @@
     "시간을 성실하게 써라! 무언가를 이해하고 싶다면, 멀리서 찾지 마라.",
     "괴테"
    ],
+   "e16bd8fb": [
+    "자신에게 소중한 친구가 되지 못할 이유가 어디 있는가?",
+    "알랭"
+   ],
    "e466539a": [
     "과거는 놓아주고, 미래는 믿고, 지금 이 순간 옳은 일을 하는 데 온 마음을 쏟으라.",
     "마르쿠스 아우렐리우스"
@@ -3910,9 +4286,17 @@
    ]
   },
   "zh-hant": {
+   "012676b3": [
+    "我們總是在逃離當下。",
+    "H·G·威爾斯"
+   ],
    "01935fb5": [
     "做這樣一個人：和你相處，比聽任何奉承都舒服。",
     "馬可·奧理略"
+   ],
+   "0197c829": [
+    "許多人對一旦選定的道路固執不改，卻很少有人對目標如此執著。",
+    "弗里德里希·尼采"
    ],
    "01a4817c": [
     "把注意力放在眼前的事上，無論它是一個念頭、一個行動，還是一句話。",
@@ -3929,6 +4313,10 @@
    "07387388": [
     "把每一個小時都握在手裡。抓緊今天的事，你就不必那麼依賴明天。",
     "塞內卡"
+   ],
+   "088a2a86": [
+    "只要今天，只在今天，別讓自己被捉住，你就已經逃脫了一百次。",
+    "歌德"
    ],
    "098d942d": [
     "給我事做吧，這是豐厚的饋贈！心無法安歇，它想要創造。",
@@ -3966,6 +4354,10 @@
     "讓生活中的小打擊，像落在屋頂上的冰雹。劈啪響一陣子，傷不到屋裡的人，然後就融化了。",
     "塞內卡"
    ],
+   "1b851033": [
+    "人生太短，不該把寶貴的一部分浪費在偽裝自己上。",
+    "阿爾弗雷德·德·維尼"
+   ],
    "1bcadb7a": [
     "一輩子都待你好的人，別把一次傷害記在對方帳上。",
     "歌德"
@@ -3977,6 +4369,10 @@
    "22889f02": [
     "保持愉快，別依賴別人給你平靜。用自己的雙腳站著，而不是靠別人撐著。",
     "馬可·奧理略"
+   ],
+   "230d12d2": [
+    "消遣稀少時，最小的快樂也會有一種從未嘗過的滋味。",
+    "埃米爾·蘇韋斯特"
    ],
    "230d1be6": [
     "某些缺點，是一個人之所以存在所必需的。如果老朋友改掉了某些怪癖，我們反而會不舒服。",
@@ -3994,9 +4390,21 @@
     "你擁有的，可能會被奪走。你曾經擁有過的，永遠不會。",
     "塞內卡"
    ],
+   "2792daca": [
+    "煙火燃放的時候，沒有人去看滿天星斗。",
+    "瑪麗·馮·埃布納-埃申巴赫"
+   ],
    "27d0d2d2": [
     "只要你真的努力過，沒能做到也沒什麼好丟臉的。",
     "塞內卡"
+   ],
+   "29f0020f": [
+    "建金字塔，不能從塔頂開始。",
+    "羅曼·羅蘭"
+   ],
+   "2b95e421": [
+    "許多原本有點分量的事，放下不管，便成了無；另一些原本什麼也不是的事，因為被當回事，就成了大事。",
+    "巴爾塔沙·葛拉西安"
    ],
    "2d3ae0e3": [
     "讓自己守在當下這一刻。",
@@ -4013,6 +4421,10 @@
    "302cbe00": [
     "何必長久地熬夜，跟世界糾纏不休？只有開朗和正直的心，才能讓你最終有所收穫。",
     "歌德"
+   ],
+   "3170e8b5": [
+    "親愛的，思考讓我難過過許多次；可行動，這輩子從沒讓我難過。",
+    "伊莉莎白·蓋斯凱爾"
    ],
    "33e352f5": [
     "不自視過高的人，遠比自己以為的更有分量。",
@@ -4033,6 +4445,10 @@
    "3dd0e53d": [
     "明天說不準。今天握在你手裡。現在就好好活著。",
     "塞內卡"
+   ],
+   "40253bf4": [
+    "勇氣的根底，也許始終在於我們對一點一滴積累起來的小因由所抱的信心。",
+    "阿蘭"
    ],
    "428606e9": [
     "別再討論好人應該是什麼樣了。去做那樣的人。",
@@ -4065,6 +4481,10 @@
    "523a6e96": [
     "許多在夜裡顯得龐大的事，到了白天看起來卻很小，甚至有點好笑。",
     "塞內卡"
+   ],
+   "58b20786": [
+    "人的一切不幸都源於一件事：不懂得安安靜靜地待在一個房間裡。",
+    "布萊茲·巴斯卡"
    ],
    "58b9a4c2": [
     "被翻過身的烏龜，會一直搖晃、伸長身子，直到重新用腳站起來。",
@@ -4113,6 +4533,10 @@
    "7cbdb6ad": [
     "無論手頭做什麼，都要帶著樸素的尊嚴、溫暖、自由與公正。",
     "馬可·奧理略"
+   ],
+   "7daa9a94": [
+    "不管別人怎樣指責我們虛榮，我們有時確實需要有人肯定我們的價值。",
+    "沃夫納格"
    ],
    "7df27f4b": [
     "在此刻看清楚，在此刻為他人行善，在此刻接受到來的一切。這就足夠了。",
@@ -4342,6 +4766,10 @@
     "誠實地利用你的時間！想弄懂什麼，不必向遠處尋找。",
     "歌德"
    ],
+   "e16bd8fb": [
+    "你為什麼不做自己珍貴的朋友呢？",
+    "阿蘭"
+   ],
    "e466539a": [
     "放下過去，信任未來，把全部心思放在當下做對的事上。",
     "馬可·奧理略"
@@ -4404,9 +4832,17 @@
    ]
   },
   "nl": {
+   "012676b3": [
+    "We ontsnappen altijd aan het huidige moment.",
+    "H. G. Wells"
+   ],
    "01935fb5": [
     "Wees iemand van wie het gezelschap beter voelt dan elke vleierij.",
     "Marcus Aurelius"
+   ],
+   "0197c829": [
+    "Velen zijn koppig over de weg die ze eenmaal zijn ingeslagen, weinigen over het doel.",
+    "Friedrich Nietzsche"
    ],
    "01a4817c": [
     "Geef je aandacht aan wat voor je ligt, of het nu een gedachte is, een daad of een woord.",
@@ -4423,6 +4859,10 @@
    "07387388": [
     "Houd elk uur in je hand. Pak het werk van vandaag aan, en je leunt minder op morgen.",
     "Seneca"
+   ],
+   "088a2a86": [
+    "Laat je alleen vandaag, vandaag maar niet vangen, dan ben je honderd keer ontsnapt.",
+    "Johann Wolfgang von Goethe"
    ],
    "098d942d": [
     "Geef me iets te doen, dat zijn rijke gaven! Het hart kan niet rusten, het wil iets te scheppen hebben.",
@@ -4460,6 +4900,10 @@
     "Laat de kleine klappen van het leven zijn als hagel op een dak. Het roffelt even, doet niemand binnen kwaad, en smelt weg.",
     "Seneca"
    ],
+   "1b851033": [
+    "Het leven is te kort om een kostbaar deel ervan te verspillen door ons anders voor te doen dan we zijn.",
+    "Alfred de Vigny"
+   ],
    "1bcadb7a": [
     "Wie je een leven lang goed heeft gedaan, reken je een krenking niet aan.",
     "Johann Wolfgang von Goethe"
@@ -4471,6 +4915,10 @@
    "22889f02": [
     "Wees opgewekt en laat je rust niet van anderen afhangen. Sta op eigen benen, niet gestut door iemand anders.",
     "Marcus Aurelius"
+   ],
+   "230d12d2": [
+    "Als afleiding zeldzaam is, krijgt de kleinste vreugde een smaak die je niet kende.",
+    "Émile Souvestre"
    ],
    "230d1be6": [
     "Sommige gebreken horen nu eenmaal bij wie iemand is. We zouden het jammer vinden als oude vrienden bepaalde eigenaardigheden aflegden.",
@@ -4488,9 +4936,21 @@
     "Wat je hebt, kan je worden afgenomen. Wat je hebt gehad, nooit.",
     "Seneca"
    ],
+   "2792daca": [
+    "Terwijl er vuurwerk wordt afgestoken, kijkt niemand naar de sterrenhemel.",
+    "Marie von Ebner-Eschenbach"
+   ],
    "27d0d2d2": [
     "Het is geen schande om tekort te schieten, zolang je het echt geprobeerd hebt.",
     "Seneca"
+   ],
+   "29f0020f": [
+    "Een piramide begin je niet bij de top.",
+    "Romain Rolland"
+   ],
+   "2b95e421": [
+    "Veel dingen die iets waren, werden niets doordat men ze liet rusten; en andere die niets waren, werden veel doordat men er aandacht aan schonk.",
+    "Baltasar Gracián"
    ],
    "2d3ae0e3": [
     "Blijf bij het huidige moment.",
@@ -4507,6 +4967,10 @@
    "302cbe00": [
     "Waarom zou je lang waken en je met de wereld kwellen? Alleen opgewektheid en een recht gemoed leveren je uiteindelijk iets op.",
     "Johann Wolfgang von Goethe"
+   ],
+   "3170e8b5": [
+    "Denken heeft me menigmaal verdrietig gemaakt, lieverd; maar doen nooit, in heel mijn leven niet.",
+    "Elizabeth Gaskell"
    ],
    "33e352f5": [
     "Als je jezelf niet te hoog aanslaat, ben je veel meer dan je denkt.",
@@ -4527,6 +4991,10 @@
    "3dd0e53d": [
     "Morgen is onzeker. Vandaag ligt in jouw handen. Leef nu.",
     "Seneca"
+   ],
+   "40253bf4": [
+    "De kern van moed ligt misschien altijd in het vertrouwen dat we stellen in kleine oorzaken die zich opstapelen.",
+    "Alain"
    ],
    "428606e9": [
     "Genoeg gepraat over hoe een goed mens moet zijn. Wees zo iemand.",
@@ -4559,6 +5027,10 @@
    "523a6e96": [
     "Zoveel wat 's nachts groot lijkt, ziet er bij daglicht klein uit, zelfs grappig.",
     "Seneca"
+   ],
+   "58b20786": [
+    "Al het ongeluk van de mensen komt voort uit één ding: dat ze niet rustig in een kamer kunnen blijven.",
+    "Blaise Pascal"
    ],
    "58b9a4c2": [
     "Een schildpad op zijn rug blijft wiegen en reiken tot hij weer op zijn poten staat.",
@@ -4607,6 +5079,10 @@
    "7cbdb6ad": [
     "Doe wat je in handen hebt met eenvoudige waardigheid, warmte, vrijheid en rechtvaardigheid.",
     "Marcus Aurelius"
+   ],
+   "7daa9a94": [
+    "Noem het ijdelheid als je wilt: we hebben allemaal af en toe nodig dat iemand ons verzekert van onze waarde.",
+    "Vauvenargues"
    ],
    "7df27f4b": [
     "Zie helder in dit moment, doe goed voor anderen in dit moment, aanvaard wat komt in dit moment. Dat is genoeg.",
@@ -4851,6 +5327,10 @@
    "e90d12bc": [
     "De hoogte lokt ons, niet de treden; met de top voor ogen wandelen we graag over de vlakte.",
     "Johann Wolfgang von Goethe"
+   ],
+   "eb0f3d54": [
+    "Ja, echt: ik zeg dat je een beetje van jezelf moet houden en goed voor jezelf moet zijn.",
+    "Alain"
    ],
    "ebf7f822": [
     "Welbehagen kijkt niet vooruit en niet terug, en zo vereeuwigt zich het ogenblik.",
@@ -5392,9 +5872,17 @@
    ]
   },
   "ar": {
+   "012676b3": [
+    "نحن نهرب دائمًا من اللحظة الحاضرة.",
+    "هربرت جورج ويلز"
+   ],
    "01935fb5": [
     "لنكن ممن تطيب صحبتهم أكثر من أي مديح.",
     "ماركوس أوريليوس"
+   ],
+   "0197c829": [
+    "كثيرون يتشبثون بالطريق متى سلكوه، وقليلون يتشبثون بالغاية.",
+    "فريدريش نيتشه"
    ],
    "01a4817c": [
     "ليكن الانتباه لما بين يديك، فكرةً كان أو فعلًا أو كلمة.",
@@ -5411,6 +5899,10 @@
    "07387388": [
     "لنمسك كل ساعة بأيدينا. وإذا أخذنا عمل اليوم بحزم، قلّ اعتمادنا على الغد.",
     "سينيكا"
+   ],
+   "088a2a86": [
+    "اليوم فقط، اليوم وحده، يكفي ألا نقع في الفخ، فنكون قد نجونا مئة مرة.",
+    "يوهان فولفغانغ فون غوته"
    ],
    "098d942d": [
     "عمل أقوم به: تلك هبة سخية! فالقلب لا يستطيع أن يهدأ، ويريد أن ينشغل بالصنع.",
@@ -5448,6 +5940,10 @@
     "لتكن صدمات الحياة الصغيرة كالبَرَد على السطح، يقرقع حينًا، ولا يؤذي أحدًا في الداخل، ثم يذوب.",
     "سينيكا"
    ],
+   "1b851033": [
+    "الحياة أقصر من أن نضيع جزءًا ثمينًا منها في التظاهر بما لسنا عليه.",
+    "ألفريد دو فيني"
+   ],
    "1bcadb7a": [
     "من أحسن إلى المرء طوال حياته، فلا تُحسب عليه إساءة واحدة.",
     "يوهان فولفغانغ فون غوته"
@@ -5459,6 +5955,10 @@
    "22889f02": [
     "لنكن مبتهجين، ولا نتكل على غيرنا في سكينتنا. لنقف على أقدامنا، لا يسندنا أحد.",
     "ماركوس أوريليوس"
+   ],
+   "230d12d2": [
+    "ندرة المُلهيات تمنح أصغر فرحة مذاقًا لم يُعرف من قبل.",
+    "إميل سوفستر"
    ],
    "230d1be6": [
     "بعض العيوب لا غنى عنها في كيان الفرد. وكان سيسوؤنا أن يتخلى الأصدقاء القدامى عن بعض طباعهم المميزة.",
@@ -5476,9 +5976,21 @@
     "ما لديك قد يُؤخذ منك. أما ما كان لك، فلا يُؤخذ أبدًا.",
     "سينيكا"
    ],
+   "2792daca": [
+    "حين تُطلق الألعاب النارية، لا ينظر أحد إلى السماء المرصعة بالنجوم.",
+    "ماري فون إبنر إشنباخ"
+   ],
    "27d0d2d2": [
     "لا عيب في ألا نبلغ الغاية، ما دمنا حاولنا حقًا.",
     "سينيكا"
+   ],
+   "29f0020f": [
+    "لا يُبدأ بناء الهرم من قمته.",
+    "رومان رولان"
+   ],
+   "2b95e421": [
+    "أشياء كثيرة كانت شيئًا، فلما تُركت صارت لا شيء؛ وأخرى كانت لا شيء، فلما اهتممنا بها صارت كثيرًا.",
+    "بالتاسار غراسيان"
    ],
    "2d3ae0e3": [
     "لنبقَ في اللحظة الحاضرة.",
@@ -5495,6 +6007,10 @@
    "302cbe00": [
     "لماذا السهر والقلق، ومشاكسة العالم؟ وحدهما البشاشة والعقل المستقيم يجلبان في النهاية ربحًا.",
     "يوهان فولفغانغ فون غوته"
+   ],
+   "3170e8b5": [
+    "كثيرًا ما أحزنني التفكير؛ أما العمل فلم يحزنني قط طوال حياتي.",
+    "إليزابيث غاسكل"
    ],
    "33e352f5": [
     "من لا يغالي في تقدير نفسه هو أكثر بكثير مما يظن.",
@@ -5515,6 +6031,10 @@
    "3dd0e53d": [
     "الغد غير مضمون، واليوم بين أيدينا. فلنعش الآن.",
     "سينيكا"
+   ],
+   "40253bf4": [
+    "لعل جوهر الشجاعة يكمن دائمًا في الثقة التي نمنحها للأسباب الصغيرة حين تتراكم.",
+    "آلان"
    ],
    "428606e9": [
     "كفى جدلًا فيما ينبغي أن يكون عليه الإنسان الصالح. لنكن ذلك الإنسان.",
@@ -5547,6 +6067,10 @@
    "523a6e96": [
     "كثير مما يبدو ضخمًا في الليل يبدو صغيرًا، بل ومضحكًا، في ضوء النهار.",
     "سينيكا"
+   ],
+   "58b20786": [
+    "كل شقاء البشر يأتي من أمر واحد: أنهم لا يعرفون كيف يمكثون في سكينة داخل غرفة.",
+    "بليز باسكال"
    ],
    "58b9a4c2": [
     "السلحفاة إذا انقلبت على ظهرها تظل تتمايل وتمد أطرافها حتى تقف على قدميها من جديد.",
@@ -5595,6 +6119,10 @@
    "7cbdb6ad": [
     "لنفعل كل ما في أيدينا بوقار بسيط، ودفء، وحرية، وعدل.",
     "ماركوس أوريليوس"
+   ],
+   "7daa9a94": [
+    "مهما عابوا علينا الغرور، نحتاج أحيانًا إلى من يطمئننا إلى قيمتنا.",
+    "فوفنارغ"
    ],
    "7df27f4b": [
     "رؤية صافية في هذه اللحظة، وخير للآخرين في هذه اللحظة، وقبول لما يأتي في هذه اللحظة. وهذا يكفي.",
@@ -5839,6 +6367,10 @@
    "e90d12bc": [
     "القمة تغرينا لا الدرجات؛ وأعيننا على القمة، نمشي مسرورين في السهل.",
     "يوهان فولفغانغ فون غوته"
+   ],
+   "eb0f3d54": [
+    "نعم، بجدية: أقول إن على المرء أن يحب نفسه قليلًا وأن يكون طيبًا معها.",
+    "آلان"
    ],
    "ebf7f822": [
     "الهناء لا ينظر إلى الأمام ولا إلى الوراء، وهكذا تخلد اللحظة.",
