@@ -46,7 +46,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>句子顯示在哪裡</th><th>打造自己的樣子</th><th>特色</th><th>評分，2026年12月11日</th></tr>
             <tr><td><strong>Dailies</strong></td><td>主畫面和鎖定畫面</td><td>照片和會動的效果</td><td>一個可以寄給別人的信封，以及會動的主畫面小工具</td><td>4.8</td></tr>
-            <tr><td><strong>Motivation</strong></td><td>主畫面</td><td>字型、顏色、主題樣式，付費版可用你自己的照片</td><td>規模最大的句子庫，以及 Apple Watch</td><td>4.8（110萬則評分）</td></tr>
+            <tr><td><strong>Motivation</strong></td><td>主畫面和鎖定畫面</td><td>字型、顏色、主題樣式，付費版可用你自己的照片</td><td>規模最大的句子庫，以及 Apple Watch</td><td>4.8（110萬則評分）</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>每日句子小工具</td><td>背景和字型</td><td>數千句名言，可做成全螢幕背景圖片</td><td>4.8（14,700則評分）</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>主畫面和鎖定畫面</td><td>40多種設計、字型、顏色、你自己的照片</td><td>也有時間、日期和電池小工具；33種語言</td><td>4.5（322則評分）</td></tr>
             <tr><td><strong>Motivation Widget and Quotes</strong></td><td>主畫面和鎖定畫面</td><td>可自訂的小工具</td><td>名言、肯定語和斯多葛學派哲學家集於一處</td><td>4.8（176則評分）</td></tr>
@@ -122,7 +122,7 @@ PAGE = dict(
 
       <section id="choose">
         <h2>怎麼選</h2>
-        <p>先想想你想把句子放在哪裡。這裡的每個 App 都支援主畫面；至於鎖定畫面，Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Flint 和兩個 Quote Widget App 都在頁面上描述了鎖定畫面小工具。接著想想上面應該怎麼變換：一天一句、每次看都是新的一句，還是一天當中出現幾句。最後決定你想要誰的話：一個名言庫、你追蹤的人、你挑的主題，或為你寫的句子。</p>
+        <p>先想想你想把句子放在哪裡。這裡的每個 App 都支援主畫面；至於鎖定畫面，Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Flint 和兩個 Quote Widget App 都在頁面上描述了鎖定畫面小工具。Motivation 也有。接著想想上面應該怎麼變換：一天一句、每次看都是新的一句，還是一天當中出現幾句。最後決定你想要誰的話：一個名言庫、你追蹤的人、你挑的主題，或為你寫的句子。</p>
         <p>十個都可以免費試用。把兩個小工具並排放一個星期，留下你還在讀的那一個。</p>
         <p>想找每天送你一句話的 App，請看<a href="/zh-hant/compare/best-daily-motivational-quote-apps/">最好的每日激勵句子 App</a>。如果你想要聖經經文，這份清單上的 Tendr 和 Quote widget+ 都有。</p>
         <p>想把習慣、自我照顧和專注的 App 跟句子 App 放在一起比較，請看<a href="/zh-hant/compare/best-daily-motivational-quote-apps/#more-apps">最好的激勵 App</a>。</p>
@@ -135,7 +135,7 @@ PAGE = dict(
         ('怎麼把一句話放到主畫面上？',
          '安裝一個句子小工具 App，然後按住主畫面上的空白處，直到圖像開始抖動。點一下編輯（較舊的版本是 +），再點一下加入小工具，然後選擇那個 App。左右滑動到你想要的尺寸，再點一下加入小工具。大多數 App 都讓你在 App 裡選擇主題和外觀。我們的<a href="/zh-hant/guides/add-a-widget-to-your-home-screen/">加入小工具教學</a>會一步一步帶你完成。'),
         ('哪些句子小工具 App 可以用在鎖定畫面上？',
-         'Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Paul Rosset 的 Quote Widget、Osawa Shunsuke 的 Quotes Widget 和 Flint，都在 App Store 頁面上描述了鎖定畫面小工具。'),
+         'Dailies、Affirmations &amp; Quote Widget、Motivation Widget and Quotes、Quote widget+、Tendr、Paul Rosset 的 Quote Widget、Osawa Shunsuke 的 Quotes Widget 和 Flint，都在 App Store 頁面上描述了鎖定畫面小工具。Motivation 也有。'),
         ('句子小工具 App 是免費的嗎？',
          '十個都可以免費下載，大多數另有付費方案。Dailies 任何方案都沒有廣告。Motivation、Quotes Daily Inspiration 和 Affirmations &amp; Quote Widget 的免費版本會顯示廣告，Osawa Shunsuke 的 Quotes Widget 則可以一次買斷來移除廣告。'),
         ('有 Android 版的句子小工具 App 嗎？',

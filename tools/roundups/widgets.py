@@ -77,7 +77,7 @@ PAGES = {
           <table>
             <tr><th>App</th><th>Where the quote shows</th><th>Make it yours</th><th>Highlights</th><th>Rating, %(short)s</th></tr>
             <tr><td><strong>Dailies</strong></td><td>Home Screen and Lock Screen</td><td>Photographs, typefaces and effects that move</td><td>An envelope you send to someone, and an animated Home Screen widget</td><td>4.8</td></tr>
-            <tr><td><strong>Motivation</strong></td><td>Home Screen</td><td>Fonts, colors, themes, your own photo with premium</td><td>The biggest library, and Apple Watch</td><td>4.8 from 1.1M ratings</td></tr>
+            <tr><td><strong>Motivation</strong></td><td>Home Screen and Lock Screen</td><td>Fonts, colors, themes, your own photo with premium</td><td>The biggest library, and Apple Watch</td><td>4.8 from 1.1M ratings</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>A daily quotes widget</td><td>Backgrounds and fonts</td><td>Thousands of famous quotes, as full screen wallpapers</td><td>4.8 from 14.7K ratings</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Home Screen and Lock Screen</td><td>40+ designs, fonts, colors, your own photo</td><td>Time, date and battery widgets too; 33 languages</td><td>4.5 from 322 ratings</td></tr>
             <tr><td><strong>Motivation Widget and Quotes</strong></td><td>Home Screen and Lock Screen</td><td>Customizable widgets</td><td>Quotes, affirmations and Stoic philosophers together</td><td>4.8 from 176 ratings</td></tr>
@@ -153,7 +153,7 @@ PAGES = {
 
       <section id="choose">
         <h2>How to choose</h2>
-        <p>Start with where you want the quote. Every app here does the Home Screen; for the Lock Screen, Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint and both Quote Widget apps describe one on their listings. Then ask what should change on it: one quote a day, a new one every time you look, or a few through the day. Last, decide whose words you want: a famous library, people you follow, topics you pick, or lines written for you.</p>
+        <p>Start with where you want the quote. Every app here does the Home Screen; for the Lock Screen, Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint and both Quote Widget apps describe one on their listings. Motivation has one too. Then ask what should change on it: one quote a day, a new one every time you look, or a few through the day. Last, decide whose words you want: a famous library, people you follow, topics you pick, or lines written for you.</p>
         <p>All ten are free to try. Add two widgets side by side for a week and keep the one you still read.</p>
         <p>For apps that send you a quote every day, see <a href="/compare/best-daily-motivational-quote-apps/">the best daily motivational quote apps</a>. For a Bible verse, <a href="/compare/best-bible-verse-widget-apps/">the best Bible verse widget apps</a> covers the apps made for that.</p>
         <p>For habit trackers, self-care and focus apps next to the quote apps, see <a href="/compare/best-motivational-apps/">the best motivational apps</a>.</p>
@@ -166,7 +166,7 @@ PAGES = {
             ("How do I put a quote on my Home Screen?",
              "Install a quote widget app, then touch and hold an empty part of your Home Screen until the icons jiggle. Tap Edit (or + on older versions), then Add Widget, and choose the app. Swipe to the size you want and tap Add Widget. Most apps let you choose the topics and the look from inside the app. Our <a href=\"/guides/add-a-widget-to-your-home-screen/\">guide to adding a widget</a> walks through it."),
             ("Which quote widget apps work on the Lock Screen?",
-             "Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Quote Widget by Paul Rosset, Quotes Widget by Osawa Shunsuke and Flint all describe a Lock Screen widget on their App Store listings."),
+             "Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Quote Widget by Paul Rosset, Quotes Widget by Osawa Shunsuke and Flint all describe a Lock Screen widget on their App Store listings. Motivation has one too."),
             ("Are quote widget apps free?",
              "All ten are free to download, and most add a paid tier. Dailies has no ads at any tier. Motivation, Quotes Daily Inspiration and Affirmations &amp; Quote Widget show ads in their free versions, and Quotes Widget by Osawa Shunsuke removes its ads with a one-time purchase."),
             ("Is there a quote widget app for Android?",

@@ -46,7 +46,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Dónde aparece la frase</th><th>Hazla tuya</th><th>Lo que destaca</th><th>Calificación, 11 de dic. de 2026</th></tr>
             <tr><td><strong>Dailies</strong></td><td>Pantalla de inicio y pantalla de bloqueo</td><td>Fotografías, tipografías y efectos que se mueven</td><td>Un sobre que le mandas a alguien y un widget animado para la pantalla de inicio</td><td>4.8</td></tr>
-            <tr><td><strong>Motivation</strong></td><td>Pantalla de inicio</td><td>Fuentes, colores, temas y tu propia foto con premium</td><td>La biblioteca más grande, y Apple Watch</td><td>4.8 con 1.1 millones de calificaciones</td></tr>
+            <tr><td><strong>Motivation</strong></td><td>Pantalla de inicio y pantalla de bloqueo</td><td>Fuentes, colores, temas y tu propia foto con premium</td><td>La biblioteca más grande, y Apple Watch</td><td>4.8 con 1.1 millones de calificaciones</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Un widget de frases del día</td><td>Fondos y fuentes</td><td>Miles de frases célebres, como fondos de pantalla completa</td><td>4.8 con 14.7 mil calificaciones</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Pantalla de inicio y pantalla de bloqueo</td><td>Más de 40 diseños, fuentes, colores y tu propia foto</td><td>También widgets de hora, fecha y batería; 33 idiomas</td><td>4.5 con 322 calificaciones</td></tr>
             <tr><td><strong>Motivation Widget and Quotes</strong></td><td>Pantalla de inicio y pantalla de bloqueo</td><td>Widgets personalizables</td><td>Frases, afirmaciones y filósofos estoicos juntos</td><td>4.8 con 176 calificaciones</td></tr>
@@ -122,7 +122,7 @@ PAGE = dict(
 
       <section id="choose">
         <h2>Cómo elegir</h2>
-        <p>Empieza por dónde quieres la frase. Todas estas apps funcionan en la pantalla de inicio; para la pantalla de bloqueo, Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint y las dos apps Quote Widget describen un widget en sus fichas. Luego pregúntate qué debería cambiar en él: una frase al día, una nueva cada vez que lo miras o unas cuantas a lo largo del día. Por último, decide de quién quieres las palabras: una biblioteca de frases célebres, personas que sigues, temas que eliges o líneas escritas para ti.</p>
+        <p>Empieza por dónde quieres la frase. Todas estas apps funcionan en la pantalla de inicio; para la pantalla de bloqueo, Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint y las dos apps Quote Widget describen un widget en sus fichas. Motivation también tiene uno. Luego pregúntate qué debería cambiar en él: una frase al día, una nueva cada vez que lo miras o unas cuantas a lo largo del día. Por último, decide de quién quieres las palabras: una biblioteca de frases célebres, personas que sigues, temas que eliges o líneas escritas para ti.</p>
         <p>Las diez se pueden probar gratis. Pon dos widgets lado a lado durante una semana y quédate con el que sigues leyendo.</p>
         <p>Si buscas apps que te manden una frase cada día, mira <a href="/es/comparar/mejores-apps-de-frases-motivadoras-diarias/">las mejores apps de frases motivadoras diarias</a>. Si buscas un versículo de la Biblia, <a href="/es/comparar/mejores-apps-de-versiculos-biblicos/">las mejores apps de versículos bíblicos</a> repasa las apps hechas para eso.</p>
         <p>Si también te interesan las apps de hábitos, autocuidado y concentración, <a href="/es/comparar/mejores-apps-de-motivacion/">las mejores apps de motivación</a> las pone junto a las apps de frases.</p>
@@ -135,7 +135,7 @@ PAGE = dict(
         ('¿Cómo pongo una frase en mi pantalla de inicio?',
          'Instala una app de widgets de frases y luego mantén presionado un espacio vacío de tu pantalla de inicio hasta que los íconos empiecen a moverse. Toca Editar (o + en versiones anteriores), luego Agregar widget, y elige la app. Desliza hasta el tamaño que quieras y toca Agregar widget. La mayoría de las apps te dejan elegir los temas y el aspecto desde dentro de la app. Nuestra <a href="/es/guias/agregar-un-widget-a-la-pantalla-de-inicio/">guía para agregar un widget</a> te lleva paso a paso.'),
         ('¿Qué apps de widgets de frases funcionan en la pantalla de bloqueo?',
-         'Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Quote Widget de Paul Rosset, Quotes Widget de Osawa Shunsuke y Flint describen un widget para la pantalla de bloqueo en sus fichas del App Store.'),
+         'Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Quote Widget de Paul Rosset, Quotes Widget de Osawa Shunsuke y Flint describen un widget para la pantalla de bloqueo en sus fichas del App Store. Motivation también tiene uno.'),
         ('¿Las apps de widgets de frases son gratis?',
          'Las diez se descargan gratis y la mayoría suma un nivel de pago. Dailies no tiene anuncios en ningún nivel. Motivation, Quotes Daily Inspiration y Affirmations &amp; Quote Widget muestran anuncios en sus versiones gratis, y Quotes Widget de Osawa Shunsuke quita sus anuncios con una compra única.'),
         ('¿Hay alguna app de widgets de frases para Android?',

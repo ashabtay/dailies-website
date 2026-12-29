@@ -46,7 +46,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Waar de quote staat</th><th>Zo maak je hem eigen</th><th>Wat opvalt</th><th>Beoordeling, 11 dec. 2026</th></tr>
             <tr><td><strong>Dailies</strong></td><td>Beginscherm en toegangsscherm</td><td>Foto&rsquo;s, lettertypen en bewegende effecten</td><td>Een envelop die je naar iemand stuurt, en een bewegende widget op het beginscherm</td><td>4,8</td></tr>
-            <tr><td><strong>Motivation</strong></td><td>Beginscherm</td><td>Lettertypen, kleuren, thema&rsquo;s, je eigen foto met premium</td><td>De grootste bibliotheek, en Apple Watch</td><td>4,8 op basis van 1,1 mln. beoordelingen</td></tr>
+            <tr><td><strong>Motivation</strong></td><td>Beginscherm en toegangsscherm</td><td>Lettertypen, kleuren, thema&rsquo;s, je eigen foto met premium</td><td>De grootste bibliotheek, en Apple Watch</td><td>4,8 op basis van 1,1 mln. beoordelingen</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>Een widget met dagelijkse quotes</td><td>Achtergronden en lettertypen</td><td>Duizenden beroemde quotes, als achtergrond voor het hele scherm</td><td>4,8 op basis van 14,7K beoordelingen</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>Beginscherm en toegangsscherm</td><td>40+ ontwerpen, lettertypen, kleuren, je eigen foto</td><td>Ook widgets voor tijd, datum en batterij; 33 talen</td><td>4,5 op basis van 322 beoordelingen</td></tr>
             <tr><td><strong>Motivation Widget and Quotes</strong></td><td>Beginscherm en toegangsscherm</td><td>Aanpasbare widgets</td><td>Quotes, affirmaties en stoïcijnse filosofen samen</td><td>4,8 op basis van 176 beoordelingen</td></tr>
@@ -122,7 +122,7 @@ PAGE = dict(
 
       <section id="choose">
         <h2>Zo kies je</h2>
-        <p>Begin bij waar je de quote wilt zien. Elke app hier werkt op het beginscherm; voor het toegangsscherm beschrijven Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint en beide Quote Widget-apps er een op hun App Store-pagina. Vraag je daarna af wat erop moet veranderen: één quote per dag, een nieuwe elke keer dat je kijkt, of een paar door de dag heen. Bepaal tot slot wiens woorden je wilt: een bibliotheek met beroemde quotes, mensen die je volgt, onderwerpen die je kiest, of zinnen die voor je geschreven zijn.</p>
+        <p>Begin bij waar je de quote wilt zien. Elke app hier werkt op het beginscherm; voor het toegangsscherm beschrijven Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint en beide Quote Widget-apps er een op hun App Store-pagina. Motivation heeft er ook een. Vraag je daarna af wat erop moet veranderen: één quote per dag, een nieuwe elke keer dat je kijkt, of een paar door de dag heen. Bepaal tot slot wiens woorden je wilt: een bibliotheek met beroemde quotes, mensen die je volgt, onderwerpen die je kiest, of zinnen die voor je geschreven zijn.</p>
         <p>Alle tien kun je gratis proberen. Zet er twee een week lang naast elkaar en houd de widget die je dan nog leest.</p>
         <p>Zoek je apps die je elke dag een quote sturen, lees dan <a href="/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/">de beste apps met dagelijkse motiverende quotes</a>.</p>
         <p>Voor apps voor gewoontes, zelfzorg en focus naast de quote-apps, lees <a href="/nl/vergelijken/beste-apps-dagelijkse-motiverende-quotes/#more-apps">de beste motivatie-apps</a>.</p>
@@ -135,7 +135,7 @@ PAGE = dict(
         ('Hoe zet ik een quote op mijn beginscherm?',
          'Installeer een app met een quotewidget en houd dan je vinger op een lege plek op je beginscherm tot de symbolen gaan wiebelen. Tik op Wijzig (of + in oudere versies), daarna op Voeg widget toe, en kies de app. Veeg naar het formaat dat je wilt en tik op Voeg widget toe. In de meeste apps kies je de onderwerpen en het uiterlijk in de app zelf. Onze <a href="/nl/handleidingen/widget-toevoegen-aan-beginscherm/">handleiding voor het toevoegen van een widget</a> loopt alle stappen met je door.'),
         ('Welke apps met quotewidgets werken op het toegangsscherm?',
-         'Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Quote Widget van Paul Rosset, Quotes Widget van Osawa Shunsuke en Flint beschrijven allemaal een widget voor het toegangsscherm op hun App Store-pagina.'),
+         'Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Quote Widget van Paul Rosset, Quotes Widget van Osawa Shunsuke en Flint beschrijven allemaal een widget voor het toegangsscherm op hun App Store-pagina. Motivation heeft er ook een.'),
         ('Zijn apps met quotewidgets gratis?',
          'Alle tien zijn gratis te downloaden, en de meeste hebben een betaalde versie. Dailies heeft in geen enkele versie advertenties. Motivation, Quotes Daily Inspiration en Affirmations &amp; Quote Widget tonen advertenties in hun gratis versie, en Quotes Widget van Osawa Shunsuke haalt de advertenties weg met een eenmalige aankoop.'),
         ('Is er een app met een quotewidget voor Android?',
