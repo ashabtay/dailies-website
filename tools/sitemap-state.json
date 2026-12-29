@@ -1,7 +1,7 @@
 {
   "/": {
     "lastmod": "2026-12-29",
-    "sig": "9ecede42cd13efb5ba19db3333d38dcaff77f0f3ed88adbe6b744bd732b486a9"
+    "sig": "ad4484d577139940e365328f1f827ec2376fb04f165fa8024798fa0b4b58f2da"
   },
   "/about/": {
     "lastmod": "2026-12-16",
@@ -9,7 +9,7 @@
   },
   "/ar/": {
     "lastmod": "2026-12-29",
-    "sig": "c49b2a82c31ce6e4ced1e9ea5fe375ca4453afd41a4a76147e75b0df8c71478d"
+    "sig": "43de5402819d3623f566f50662665c24538fcfe33808900fb3894474f3bce458"
   },
   "/ar/about/": {
     "lastmod": "2026-12-29",
@@ -1141,7 +1141,7 @@
   },
   "/it/": {
     "lastmod": "2026-12-29",
-    "sig": "5518398750eb01b3f96f4bb3cbf7ac99410dc773090119e1cef2e14bc1cce5f2"
+    "sig": "92660887c908a047b7b649fccdafc78f87ede650ba004f6f793525c963f9f64a"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-29",
@@ -1365,7 +1365,7 @@
   },
   "/ja/": {
     "lastmod": "2026-12-29",
-    "sig": "dc6be279db4f8dc0054eb6fbcdc140e2bdc289c7d4a8252cc40918f83e39ff48"
+    "sig": "0bf999ab5661b382fcc04303e676e2ce17da08b427265ff6a269a87e7fa75ca0"
   },
   "/ja/about/": {
     "lastmod": "2026-12-29",
@@ -1585,7 +1585,7 @@
   },
   "/ko/": {
     "lastmod": "2026-12-29",
-    "sig": "5646e0b44a85d6e92397ca336b85707eb0b51de17d9a5e55728f65904c562fab"
+    "sig": "f4c1c38cc9279d24cf4d442ef99aaf6ad034ba886f22252e29614a559d86c204"
   },
   "/ko/about/": {
     "lastmod": "2026-12-29",
@@ -1817,7 +1817,7 @@
   },
   "/nl/": {
     "lastmod": "2026-12-29",
-    "sig": "0ea900d09b64c41cccf35e7f5c7e038952319dd8759e4adad20d2183a5bd7946"
+    "sig": "edc9579b164f280f2a767ca8c8f851084f1725d00d63d2988afcbb285ea00519"
   },
   "/nl/bemoedigende-woorden/": {
     "lastmod": "2026-12-25",
@@ -2297,7 +2297,7 @@
   },
   "/zh-hant/": {
     "lastmod": "2026-12-29",
-    "sig": "8dee4bd180ad2e5bea8af83e9d9dd0dfc2d9b7cef5f6411847fc5138c41945b5"
+    "sig": "0c0a708594c3e315b77697ab5b247b47faf8d10d51d67bf1fc70b9760dc5ef26"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-12-29",
