@@ -11,11 +11,13 @@ Run from the root of the repo:
     python3 tools/author_pages.py
     python3 tools/blog_actions.py      # the buttons under each quote
     python3 tools/languages.py         # hreflang and the language menus
+    python3 tools/google_hidden.py     # the tag on pages kept out of Google
     python3 tools/sitemap.py
 
 Inputs, in tools/authors/:
     authors.json      per author: its URL in each language (also in PAGES in
-                      tools/languages.py, which must agree), the photograph,
+                      tools/languages.py, which must agree), the photograph
+                      (cut from an app background the first time, then kept),
                       the sections (an app topic and its quote ids, in order)
                       and the related posts for Keep reading
     copy-<lang>.json  every other word, per language (copy-en.json is the
@@ -26,7 +28,7 @@ app removed the quote, or withdrew that translation, after the page was
 written). A line quotes.db lacks is read from there, so a rerun keeps the
 page as it is, and the run lists them; a line in neither stops the run.
 
-Each page is written from that language's "strength to keep going" post, so
+Each page is written from that language's "quotes for work" post (TEMPLATE), so
 the nav, the footer, the store badges and the scripts stay the blog's own:
 this script replaces the head's text, the header, the photograph, the table
 of contents, the article and the JSON-LD, and leaves the rest. It also puts
@@ -54,7 +56,7 @@ LANGS = [l[0] for l in languages.LANGS]
 # quotes.db's column suffix per language.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
        "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "ar": "Ar"}
-TEMPLATE = "/blog/motivational-quotes-for-hard-times/"
+TEMPLATE = "/blog/motivational-quotes-for-work/"
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 # The hub card's icon, a line drawing like the other cards' (see the blog hub).
 ICON = {
@@ -155,10 +157,18 @@ def images(a):
     img = a["image"]
     if "reuse" in img:
         return img["reuse"]
-    from PIL import Image
     name = img["name"]
     out = os.path.join(ROOT, "img", "blog")
-    src = Image.open(os.path.join(BACKGROUNDS, img["from"])).convert("RGB")
+    # Cut once, then kept: the app may drop the background later. To cut a page's
+    # pictures again, delete its files from img/blog/ first.
+    if all(os.path.exists(os.path.join(out, name + end)) for end in (".jpg", "-thumb.jpg", "-og.jpg", "-quote.jpg")):
+        return name
+    background = os.path.join(BACKGROUNDS, img["from"])
+    if not os.path.exists(background):
+        sys.exit("%s: no pictures in img/blog/, and the app has no %s to cut them from; pick another "
+                 "background in tools/authors/authors.json" % (name, img["from"]))
+    from PIL import Image
+    src = Image.open(background).convert("RGB")
     W, H = src.size
 
     def crop(ratio, y, size, file, q=84):
