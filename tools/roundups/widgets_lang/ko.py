@@ -46,7 +46,7 @@ PAGE = dict(
           <table>
             <tr><th>앱</th><th>명언이 보이는 곳</th><th>나만의 것으로 꾸미기</th><th>돋보이는 점</th><th>평점, 2026년 12월 11일</th></tr>
             <tr><td><strong>Dailies</strong></td><td>홈 화면과 잠금 화면</td><td>사진, 움직이는 효과</td><td>누군가에게 보내는 봉투, 그리고 움직이는 홈 화면 위젯</td><td>4.8</td></tr>
-            <tr><td><strong>Motivation</strong></td><td>홈 화면</td><td>글꼴, 색상, 테마, 프리미엄에서는 내 사진</td><td>가장 큰 라이브러리, 그리고 Apple Watch</td><td>평가 110만 개, 평점 4.8</td></tr>
+            <tr><td><strong>Motivation</strong></td><td>홈 화면과 잠금 화면</td><td>글꼴, 색상, 테마, 프리미엄에서는 내 사진</td><td>가장 큰 라이브러리, 그리고 Apple Watch</td><td>평가 110만 개, 평점 4.8</td></tr>
             <tr><td><strong>Quotes Daily Inspiration</strong></td><td>매일 명언 위젯</td><td>배경과 글꼴</td><td>유명한 명언 수천 개, 전체 화면 배경화면으로</td><td>평가 1.47만 개, 평점 4.8</td></tr>
             <tr><td><strong>Affirmations &amp; Quote Widget</strong></td><td>홈 화면과 잠금 화면</td><td>40개 이상의 디자인, 글꼴, 색상, 내 사진</td><td>시간, 날짜, 배터리 위젯도 있음, 33개 언어</td><td>평가 322개, 평점 4.5</td></tr>
             <tr><td><strong>Motivation Widget and Quotes</strong></td><td>홈 화면과 잠금 화면</td><td>맞춤 설정할 수 있는 위젯</td><td>명언, 확언, 스토아 철학자를 한데</td><td>평가 176개, 평점 4.8</td></tr>
@@ -122,7 +122,7 @@ PAGE = dict(
 
       <section id="choose">
         <h2>고르는 방법</h2>
-        <p>먼저 명언을 어디에 두고 싶은지부터 생각해 보세요. 여기 있는 앱은 모두 홈 화면을 지원해요. 잠금 화면은 Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint, 그리고 두 Quote Widget 앱이 앱 페이지에 위젯을 설명하고 있어요. 다음으로 그 위젯에서 무엇이 바뀌면 좋을지 생각해 보세요. 하루에 명언 하나, 볼 때마다 새 명언, 아니면 하루 동안 몇 개. 마지막으로 누구의 말을 원하는지 정하세요. 유명한 명언 라이브러리, 팔로우하는 사람, 내가 고른 주제, 아니면 나를 위해 쓴 문장.</p>
+        <p>먼저 명언을 어디에 두고 싶은지부터 생각해 보세요. 여기 있는 앱은 모두 홈 화면을 지원해요. 잠금 화면은 Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Flint, 그리고 두 Quote Widget 앱이 앱 페이지에 위젯을 설명하고 있어요. Motivation에도 있어요. 다음으로 그 위젯에서 무엇이 바뀌면 좋을지 생각해 보세요. 하루에 명언 하나, 볼 때마다 새 명언, 아니면 하루 동안 몇 개. 마지막으로 누구의 말을 원하는지 정하세요. 유명한 명언 라이브러리, 팔로우하는 사람, 내가 고른 주제, 아니면 나를 위해 쓴 문장.</p>
         <p>앱 열 개 모두 무료로 써 볼 수 있어요. 위젯 두 개를 일주일 동안 나란히 두고, 그때까지도 읽고 있는 쪽을 남기세요.</p>
         <p>매일 명언을 보내 주는 앱은 <a href="/ko/compare/best-daily-motivational-quote-apps/">매일 동기 부여 글귀를 보내 주는 최고의 앱</a>에서 비교해요. 성경 구절을 원한다면, 이 목록에서는 Tendr와 Quote widget+가 성경 구절을 담고 있어요.</p>
         <p>습관, 자기 돌봄, 집중 앱까지 글귀 앱과 나란히 보려면 <a href="/ko/compare/best-daily-motivational-quote-apps/#more-apps">최고의 동기 부여 앱</a>을 보세요.</p>
@@ -135,7 +135,7 @@ PAGE = dict(
         ('홈 화면에 명언을 두려면 어떻게 하나요?',
          '명언 위젯 앱을 설치한 다음, 아이콘이 흔들리기 시작할 때까지 홈 화면의 빈 곳을 길게 터치하세요. 편집(이전 버전에서는 +)을 탭한 다음 위젯 추가를 탭하고 앱을 고르세요. 옆으로 쓸어서 원하는 크기로 넘기고 위젯 추가를 탭하세요. 대부분의 앱은 주제와 모양을 앱 안에서 고르게 해 줘요. <a href="/ko/guides/add-a-widget-to-your-home-screen/">위젯 추가 가이드</a>에서 단계별로 안내해요.'),
         ('잠금 화면에서 쓸 수 있는 명언 위젯 앱은 어느 것인가요?',
-         'Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Paul Rosset의 Quote Widget, Osawa Shunsuke의 Quotes Widget, Flint 모두 App Store 페이지에 잠금 화면 위젯이 나와 있어요.'),
+         'Dailies, Affirmations &amp; Quote Widget, Motivation Widget and Quotes, Quote widget+, Tendr, Paul Rosset의 Quote Widget, Osawa Shunsuke의 Quotes Widget, Flint 모두 App Store 페이지에 잠금 화면 위젯이 나와 있어요. Motivation에도 있어요.'),
         ('명언 위젯 앱은 무료인가요?',
          '앱 열 개 모두 무료로 내려받을 수 있고, 대부분 유료 요금제가 있어요. Dailies는 어떤 요금제에도 광고가 없어요. Motivation, Quotes Daily Inspiration, Affirmations &amp; Quote Widget은 무료 버전에 광고가 있고, Osawa Shunsuke의 Quotes Widget은 한 번 구매로 광고를 없앨 수 있어요.'),
         ('Android용 명언 위젯 앱이 있나요?',

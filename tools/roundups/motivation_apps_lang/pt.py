@@ -46,7 +46,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Tipo de motivação</th><th>Como chega até você</th><th>Destaques</th><th>Nota em 14 de dezembro de 2026</th></tr>
             <tr><td><strong>Dailies</strong></td><td>Frases</td><td>Notificações num momento diferente a cada dia, widgets da Tela de Início e da Tela Bloqueada</td><td>Um envelope selado que você manda para uma pessoa amiga e um widget animado na Tela de Início</td><td>4,8</td></tr>
-            <tr><td><strong>Motivation</strong></td><td>Frases</td><td>Lembretes ao longo do dia, widgets da Tela de Início</td><td>A maior biblioteca de frases, e Apple Watch</td><td>4,8 com 1,1&#8239;milhão de avaliações</td></tr>
+            <tr><td><strong>Motivation</strong></td><td>Frases</td><td>Lembretes ao longo do dia, widgets da Tela de Início e da Tela Bloqueada</td><td>A maior biblioteca de frases, e Apple Watch</td><td>4,8 com 1,1&#8239;milhão de avaliações</td></tr>
             <tr><td><strong>I am</strong></td><td>Afirmações</td><td>Lembretes ao longo do dia, widgets</td><td>A maior biblioteca de afirmações</td><td>4,8 com 743 mil avaliações</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Afirmações</td><td>Uma sessão diária para ouvir</td><td>Afirmações com a sua própria voz, com música de fundo</td><td>4,7 com 7.500 avaliações</td></tr>
             <tr><td><strong>Fabulous</strong></td><td>Rotinas e hábitos</td><td>Uma série diária de coaching e um planejador de rotinas</td><td>Rotinas matinais, um diário, treinos curtos e desafios</td><td>4,4 com 90 mil avaliações</td></tr>
@@ -68,7 +68,7 @@ PAGE = dict(
 
       <section id="motivation">
         <h2>Motivation</h2>
-        <p>O maior app de frases que existe, feito pela Monkey Taps, com mais de um milhão de avaliações. Ele envia frases como lembretes ao longo do dia, mantém a frase do momento em widgets da Tela de Início, quantos você quiser, e deixa você navegar por categoria. Também roda no Apple Watch e funciona em catorze idiomas. O plano gratuito tem anúncios; o premium tira os anúncios e acrescenta temas e a sua própria foto de fundo.</p>
+        <p>O maior app de frases que existe, feito pela Monkey Taps, com mais de um milhão de avaliações. Ele envia frases como lembretes ao longo do dia, mantém a frase do momento em widgets da Tela de Início e da Tela Bloqueada e deixa você navegar por categoria. Também roda no Apple Watch e funciona em catorze idiomas. O plano gratuito tem anúncios; o premium tira os anúncios e acrescenta temas e a sua própria foto de fundo.</p>
         <p><strong>Melhor para:</strong> quem quer a escolha segura e bem avaliada. <a href="/pt/comparar/melhores-apps-de-frases-motivacionais-diarias/#vs-motivation">Dailies vs Motivation</a> entra nas diferenças.</p>
       </section>
 

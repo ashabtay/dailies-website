@@ -46,7 +46,7 @@ PAGE = dict(
           <table>
             <tr><th>App</th><th>Type de motivation</th><th>Comment elle t’arrive</th><th>Points forts</th><th>Note, 14 déc. 2026</th></tr>
             <tr><td><strong>Dailies</strong></td><td>Citations</td><td>Des notifications à un moment différent chaque jour, des widgets pour l’écran d’accueil et l’écran verrouillé</td><td>Une citation dans une enveloppe à envoyer à une personne amie, et un widget animé pour l’écran d’accueil</td><td>4,8</td></tr>
-            <tr><td><strong>Motivation</strong></td><td>Citations</td><td>Des rappels au fil de la journée, des widgets pour l’écran d’accueil</td><td>La plus grande bibliothèque de citations, et l’Apple Watch</td><td>4,8 avec 1,1&nbsp;million de notes</td></tr>
+            <tr><td><strong>Motivation</strong></td><td>Citations</td><td>Des rappels au fil de la journée, des widgets pour l’écran d’accueil et l’écran verrouillé</td><td>La plus grande bibliothèque de citations, et l’Apple Watch</td><td>4,8 avec 1,1&nbsp;million de notes</td></tr>
             <tr><td><strong>I am</strong></td><td>Affirmations</td><td>Des rappels au fil de la journée, des widgets</td><td>La plus grande bibliothèque d’affirmations</td><td>4,8 avec 743&#8239;000&nbsp;notes</td></tr>
             <tr><td><strong>ThinkUp</strong></td><td>Affirmations</td><td>Une séance quotidienne à écouter</td><td>Des affirmations avec ta propre voix, sur de la musique</td><td>4,7 avec 7&#8239;500&nbsp;notes</td></tr>
             <tr><td><strong>Fabulous</strong></td><td>Routines et habitudes</td><td>Un programme de coaching quotidien et un planificateur de routine</td><td>Des routines du matin, un journal, de courtes séances de sport et des défis</td><td>4,4 avec 90&#8239;000&nbsp;notes</td></tr>
@@ -68,7 +68,7 @@ PAGE = dict(
 
       <section id="motivation">
         <h2>Motivation</h2>
-        <p>La plus grande app de citations qui existe, éditée par Monkey Taps, avec plus d’un million de notes. Elle envoie des citations en rappels au fil de la journée, garde celle du moment sur des widgets pour l’écran d’accueil, autant que tu veux, et te laisse parcourir les citations par catégorie. Elle tourne aussi sur Apple Watch et existe en quatorze langues. Sa formule gratuite contient de la publicité&nbsp;; premium la retire et ajoute des thèmes et ta propre photo en fond.</p>
+        <p>La plus grande app de citations qui existe, éditée par Monkey Taps, avec plus d’un million de notes. Elle envoie des citations en rappels au fil de la journée, garde celle du moment sur des widgets pour l’écran d’accueil et l’écran verrouillé et te laisse parcourir les citations par catégorie. Elle tourne aussi sur Apple Watch et existe en quatorze langues. Sa formule gratuite contient de la publicité&nbsp;; premium la retire et ajoute des thèmes et ta propre photo en fond.</p>
         <p><strong>Idéale pour&nbsp;:</strong> le choix sûr et bien noté. <a href="/fr/comparer/meilleures-applis-de-citations-motivantes-quotidiennes/#vs-motivation">Dailies vs Motivation</a> détaille les différences.</p>
       </section>
 
