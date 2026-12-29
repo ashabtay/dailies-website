@@ -8,11 +8,6 @@
 /es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/
 /es/blog/cartas-abrela-cuando-para-mama/
 /es/blog/cartas-abrela-cuando-san-valentin/
-/es/blog/motivacion-vs-disciplina/
-/es/blog/frases-para-cuando-no-avanzas/
-/es/blog/afirmaciones-diarias/
-/es/blog/frases-para-empezar-de-nuevo-despues-de-perder-el-trabajo/
-/es/blog/frases-de-fuerza-para-seguir-adelante/
 /es/blog/frases-motivadoras-para-el-trabajo/
 /es/blog/frases-de-victor-hugo/
 /es/blog/frases-para-cuando-dudas-de-ti/
@@ -26,12 +21,6 @@
 /fr/blog/lettres-a-ouvrir-quand-meilleure-amie-meilleur-ami/
 /fr/blog/lettres-a-ouvrir-quand-pour-maman/
 /fr/blog/lettres-a-ouvrir-quand-saint-valentin/
-/fr/blog/comment-se-motiver/
-/fr/blog/motivation-ou-discipline/
-/fr/blog/citations-quand-rien-n-avance/
-/fr/blog/affirmations-positives-quotidiennes/
-/fr/blog/citations-pour-rebondir-apres-la-perte-d-un-emploi/
-/fr/blog/citations-sur-la-force-pour-continuer/
 /fr/blog/citations-motivantes-courtes/
 /fr/blog/citations-quand-on-se-sent-dans-une-impasse/
 /fr/blog/citations-de-rumi/
@@ -49,10 +38,6 @@
 /de/blog/oeffne-wenn-briefe-beste-freunde/
 /de/blog/oeffne-wenn-briefe-fuer-mama/
 /de/blog/oeffne-wenn-briefe-valentinstag/
-/de/blog/motivation-oder-disziplin/
-/de/blog/zitate-wenn-nichts-vorangeht/
-/de/blog/taegliche-affirmationen/
-/de/blog/sprueche-fuer-kraft-zum-weitermachen/
 /de/blog/kurze-motivierende-sprueche/
 /de/blog/sprueche-wenn-man-sich-gefangen-fuehlt/
 /de/blog/victor-hugo-zitate/

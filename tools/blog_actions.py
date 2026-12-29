@@ -2,7 +2,7 @@
 """Two small buttons under every quote on the blog and the author pages.
 
     Make it a wallpaper     the wallpaper maker, opened on that quote
-    Send it in an envelope  the envelope composer, opened on that quote
+    Send an Open When letter  the letter composer, opened on that quote
 
 Run from the root of the repo, after editing a post (and after
 tools/author_pages.py, which writes the author pages):
@@ -63,17 +63,17 @@ WALL_MAX = 140   # the maker's own-words limit (wallpaper.js)
 ENV_MAX = 200    # the envelope's (play.js, MAX_OWN)
 
 LABELS = {
-    "en": ("Make it a wallpaper", "Send it in an envelope"),
-    "es": ("Hazla fondo de pantalla", "Envíala en un sobre"),
-    "pt": ("Transformar em papel de parede", "Enviar em um envelope"),
-    "fr": ("En faire un fond d’écran", "L’envoyer dans une enveloppe"),
-    "de": ("Als Hintergrundbild", "Im Umschlag verschicken"),
-    "ja": ("壁紙にする", "封筒で送る"),
-    "it": ("Trasformala in uno sfondo", "Inviala in una busta"),
-    "ko": ("배경화면으로 만들기", "봉투에 담아 보내기"),
-    "zh-hant": ("做成背景圖片", "裝進信封送出"),
-    "nl": ("Maak er een achtergrond van", "Verstuur hem in een envelop"),
-    "ar": ("تحويلها إلى خلفية", "إرسالها في ظرف"),
+    "en": ("Make it a wallpaper", "Send an Open When letter"),
+    "es": ("Hazla fondo de pantalla", "Manda una carta «Ábrela cuando»"),
+    "pt": ("Transformar em papel de parede", "Mande uma carta “Abra quando”"),
+    "fr": ("En faire un fond d’écran", "Envoie une lettre à ouvrir quand…"),
+    "de": ("Als Hintergrundbild", "Schick einen Öffne-wenn-Brief"),
+    "ja": ("壁紙にする", "オープンウェンレターを送る"),
+    "it": ("Trasformala in uno sfondo", "Manda una lettera «Apri quando»"),
+    "ko": ("배경화면으로 만들기", "Open When 편지 보내기"),
+    "zh-hant": ("做成背景圖片", "寄一封 Open When 信"),
+    "nl": ("Maak er een achtergrond van", "Stuur een Open when-brief"),
+    "ar": ("تحويلها إلى خلفية", "إرسال رسالة Open When"),
 }
 
 # On the Open When posts, a line sits in a <section data-w="<moment>">, and
@@ -216,6 +216,8 @@ def main():
     # A page taken off the site leaves its lines behind: a letter already sent
     # on one of them must still open.
     for l, m in json.load(open(RETIRED, encoding="utf-8"))["lines"].items():
+        if l not in lines:  # a language the site no longer has: its file stays as it is
+            continue
         for sid, v in m.items():
             lines[l].setdefault(sid, v)
 

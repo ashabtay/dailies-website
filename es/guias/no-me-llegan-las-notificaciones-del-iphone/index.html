@@ -72,6 +72,8 @@
       <a href="#why">A dónde van las notificaciones</a>
       <a href="#fixes">Las soluciones, en orden</a>
       <a href="#symptoms">Según el síntoma</a>
+      <a href="#turn-on">Cómo activar las notificaciones de una app en el iPhone</a>
+      <a href="#missing">La app no está en la lista</a>
       <a href="#dailies">Las notificaciones de Dailies</a>
       <a href="#faq">Preguntas</a>
     </aside>
@@ -129,6 +131,26 @@
         <p>Abre la app una vez. Las apps que programan sus notificaciones en el teléfono necesitan correr antes de que se vuelva a programar algo, y un iPhone restaurado no siempre conserva esos planes. Luego repasa las tres primeras soluciones, porque una actualización o una restauración también pueden traer consigo un modo de enfoque o un ajuste de resumen.</p>
       </section>
 
+      <section id="turn-on">
+        <h2>Cómo activar las notificaciones de una app en el iPhone</h2>
+        <p>Las notificaciones de todas las apps se activan y desactivan en un solo lugar, la app Configuración:</p>
+        <ol>
+          <li><strong>Abre Configuración y toca Notificaciones.</strong> Está en el mismo grupo que Sonidos y vibración, Enfoque y Tiempo en pantalla.</li>
+          <li><strong>Busca la app.</strong> La lista que está debajo de <strong>Estilo de notificaciones</strong> tiene todas las apps que han pedido mandarte notificaciones, en orden alfabético. Toca la que quieras.</li>
+          <li><strong>Activa Permitir notificaciones.</strong> Es el interruptor de arriba. Todo lo que está debajo solo aparece cuando está activado.</li>
+          <li><strong>Elige dónde aparecen.</strong> Marca <strong>Pantalla bloqueada</strong>, <strong>Centro de notificaciones</strong> y <strong>Tiras</strong>. Deja las tres activadas, a menos que tengas una razón para no hacerlo.</li>
+          <li><strong>Elige un estilo de tira.</strong> Las tiras <strong>temporales</strong> se van solas. Las <strong>persistentes</strong> se quedan arriba de la pantalla hasta que hagas algo con ellas.</li>
+          <li><strong>Ajusta sonidos y contadores.</strong> Activa <strong>Sonidos</strong> si quieres oírlas, y <strong>Contadores</strong> para el número rojo sobre el ícono de la app.</li>
+        </ol>
+        <p>La misma página también está dentro de la entrada de cada app en Configuración: baja por la lista principal de Configuración hasta el nombre de la app, tócalo y luego toca <strong>Notificaciones</strong>. Los dos caminos llevan a los mismos interruptores.</p>
+      </section>
+
+      <section id="missing">
+        <h2>La app no está en la lista</h2>
+        <p>Una app solo aparece en Notificaciones después de pedir permiso. Si no está, es que todavía no lo ha pedido. Abre la app y úsala un momento: la mayoría pregunta la primera vez que la abres, o la primera vez que activas algo que necesita notificaciones, como un recordatorio.</p>
+        <p>Cuando aparezca la pregunta, toca <strong>Permitir</strong>. Si en algún momento tocaste <strong>No permitir</strong>, la app ya no puede volver a preguntar, y la única forma de regresar es el interruptor de Configuración de los pasos de arriba.</p>
+      </section>
+
       <section id="dailies">
         <h2>Las notificaciones de Dailies</h2>
         <p>Si la app que se quedó callada es la nuestra, algunas cosas propias de <a href="/es/">Dailies</a>:</p>
@@ -168,6 +190,16 @@
             <div class="details-body">
               <p>Cuando tu iPhone está bloqueado y tienes el Apple Watch en la muñeca, las notificaciones van al reloj. Desbloquea el iPhone y llegan al teléfono.</p>
             </div></details>
+
+          <details><summary>¿Por qué una app no aparece en la configuración de notificaciones?</summary>
+            <div class="details-body">
+              <p>La app todavía no ha pedido permiso. Ábrela y úsala un momento; la mayoría de las apps preguntan la primera vez que las abres o cuando activas una función que necesita notificaciones. En cuanto pregunta, aparece en la lista.</p>
+            </div></details>
+
+          <details><summary>Toqué No permitir. ¿Puedo cambiar de opinión?</summary>
+            <div class="details-body">
+              <p>Sí. La app no puede preguntar una segunda vez, pero tú puedes activar sus notificaciones en Configuración, Notificaciones, luego la app, con el interruptor Permitir notificaciones.</p>
+            </div></details>
         </div>
       </section>
 
@@ -178,7 +210,6 @@
           <li><a href="/es/comparar/top-10-apps-de-widgets-de-frases/">Top 10 apps de widgets de frases</a></li>
           <li><a href="/es/comparar/mejores-apps-de-motivacion/">Las mejores apps de motivación en 2026</a></li>
           <li><a href="/es/guias/widget-del-iphone-no-se-actualiza/">¿El widget del iPhone no se actualiza? Por qué pasa y cómo arreglarlo</a></li>
-          <li><a href="/es/guias/concentracion-pantalla-de-bloqueo-iphone/">Cómo vincular una pantalla de bloqueo a un modo de enfoque en iPhone</a></li>
           <li><a href="/es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/">Cómo poner frases en la pantalla de bloqueo del iPhone</a></li>
           <li><a href="/es/guias/resumen-de-notificaciones-iphone/">Resumen de notificaciones en el iPhone: qué es el Resumen programado y cómo activarlo o desactivarlo</a></li>
           <li><a href="/es/guias/notificaciones-en-modo-enfoque-iphone/">Notificaciones en un modo de enfoque en el iPhone: quién pasa</a></li>
@@ -235,12 +266,14 @@
 </script>
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"es-MX","mainEntity":[
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"¿Por qué de repente no me llegan notificaciones en el iPhone?","acceptedAnswer":{"@type":"Answer","text":"Lo más común es que se haya activado un modo de enfoque, por horario o desde otro de tus dispositivos Apple. Después de eso, revisa el permiso de la app en Configuración, luego Notificaciones, y si la pasaron al Resumen programado. Una app descompuesta es la causa menos probable."}},
 {"@type":"Question","name":"¿Cómo sé si hay un modo de enfoque activado?","acceptedAnswer":{"@type":"Answer","text":"Un modo de enfoque muestra su ícono en la barra de estado y arriba de la pantalla de bloqueo, como una luna para No molestar o una cama para Dormir. Abre el Centro de control para ver cuál está activado y desactivarlo."}},
 {"@type":"Question","name":"¿Qué son las notificaciones urgentes?","acceptedAnswer":{"@type":"Answer","text":"Notificaciones que una app marca como algo que necesita tu atención ya, como un paquete en la puerta. Si las permites, pasan a través de un modo de enfoque y se saltan el Resumen programado. No todas las apps las usan, y Apple les pide a las apps que las guarden para cosas de verdad urgentes."}},
 {"@type":"Question","name":"¿El modo Ahorrar batería detiene las notificaciones?","acceptedAnswer":{"@type":"Answer","text":"No, pero puede retrasarlas. El modo Ahorrar batería recorta el trabajo en segundo plano, así que las notificaciones que una app tiene que preparar o descargar en segundo plano pueden llegar más tarde de lo normal."}},
-{"@type":"Question","name":"¿Por qué mis notificaciones llegan al Apple Watch y no al iPhone?","acceptedAnswer":{"@type":"Answer","text":"Cuando tu iPhone está bloqueado y tienes el Apple Watch en la muñeca, las notificaciones van al reloj. Desbloquea el iPhone y llegan al teléfono."}}
+{"@type":"Question","name":"¿Por qué mis notificaciones llegan al Apple Watch y no al iPhone?","acceptedAnswer":{"@type":"Answer","text":"Cuando tu iPhone está bloqueado y tienes el Apple Watch en la muñeca, las notificaciones van al reloj. Desbloquea el iPhone y llegan al teléfono."}},
+{"@type":"Question","name":"¿Por qué una app no aparece en la configuración de notificaciones?","acceptedAnswer":{"@type":"Answer","text":"La app todavía no ha pedido permiso. Ábrela y úsala un momento; la mayoría de las apps preguntan la primera vez que las abres o cuando activas una función que necesita notificaciones. En cuanto pregunta, aparece en la lista."}},
+{"@type":"Question","name":"Toqué No permitir. ¿Puedo cambiar de opinión?","acceptedAnswer":{"@type":"Answer","text":"Sí. La app no puede preguntar una segunda vez, pero tú puedes activar sus notificaciones en Configuración, Notificaciones, luego la app, con el interruptor Permitir notificaciones."}}
 ]}
 </script>
 

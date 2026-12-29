@@ -1,7 +1,7 @@
 {
   "/": {
     "lastmod": "2026-12-29",
-    "sig": "a13e7372b620504f0cbd13eee7f95d9ccbf50cf8de13207a3c02ebc39fda7d16"
+    "sig": "9ecede42cd13efb5ba19db3333d38dcaff77f0f3ed88adbe6b744bd732b486a9"
   },
   "/about/": {
     "lastmod": "2026-12-16",
@@ -9,7 +9,7 @@
   },
   "/ar/": {
     "lastmod": "2026-12-29",
-    "sig": "75b02214c94b3650a3e55d18dfda679978a7320c7b06871a94e91b3efc0336bf"
+    "sig": "c49b2a82c31ce6e4ced1e9ea5fe375ca4453afd41a4a76147e75b0df8c71478d"
   },
   "/ar/about/": {
     "lastmod": "2026-12-29",
@@ -17,51 +17,39 @@
   },
   "/ar/blog/": {
     "lastmod": "2026-12-29",
-    "sig": "ceb5ca2ea15cb4feb900dfea09980b7c687cb0f9992815c1d8d983251b993350"
+    "sig": "be02bb65e508faf8ba2a12f9fbd285d2a66675cfd4ea621120e8e6036373a477"
   },
   "/ar/blog/christmas-quotes/": {
-    "lastmod": "2026-12-28",
-    "sig": "84a8b7b9a702efd692b020a718c08ae071a842269300dfae8c902d6f727b7a14"
-  },
-  "/ar/blog/daily-affirmations/": {
-    "lastmod": "2026-12-25",
-    "sig": "6b7c45c7420f83eda083c6a9f7ae4e5a27806a88933cb71eadb32d9911697859"
+    "lastmod": "2026-12-29",
+    "sig": "33f2f5fef8f8e1493da2ec01d0851b37528c51046dbb3eaed2dec04636e29a6a"
   },
   "/ar/blog/discipline-and-consistency-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "91d7c9a16deefbf38408a333eec97ff1c2ea722388e130db469cf650e6dea245"
+    "lastmod": "2026-12-29",
+    "sig": "5a4e954d6a406907476b37111870d09370a4e9cc878434ee2db9e5de876e5b24"
   },
   "/ar/blog/feeling-trapped-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "ba060f42f6c3b6c44d6d8474694b79437da15373c7bfe59821c1f07c368c1637"
-  },
-  "/ar/blog/how-to-motivate-yourself/": {
-    "lastmod": "2026-12-25",
-    "sig": "7b22309ccdbbffaaf53584d347c9051c745e3492ba1a7b346b6055ec34f99369"
+    "lastmod": "2026-12-29",
+    "sig": "423d7618e7011ee9f16d4652835056f456f57677c1a96d4198507a73ae855bb5"
   },
   "/ar/blog/how-to-write-open-when-letters/": {
     "lastmod": "2026-12-29",
     "sig": "6ce7217bb811059eeb4d5f337c57373ba93a060298c480cdaf3e91aefc9cc37a"
   },
   "/ar/blog/morning-motivation-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "156c4d5fc8260f06963c3f823e947bad2ecf503f681c4cd4216b8a73038b5795"
-  },
-  "/ar/blog/motivation-vs-discipline/": {
     "lastmod": "2026-12-29",
-    "sig": "eafb67d470c4963f75255d24bd0679ba94c17225360bbd50b879f505d94db4e3"
+    "sig": "4923c920b338b0024c7abc73874a0ce4d4e1e99a439acecde498869f7e8bb129"
   },
   "/ar/blog/motivational-quotes-for-hard-times/": {
     "lastmod": "2026-12-29",
-    "sig": "e2b8f3fa9a20767bfd677f8dd98b233ce74efc60d42584e8eccb8c73a8907426"
+    "sig": "3004ea935fe1b8fe62b049dfa0e3448c10dc517b107c1cf2b8256129a46957a2"
   },
   "/ar/blog/motivational-quotes-for-work/": {
     "lastmod": "2026-12-25",
     "sig": "65c2bc2b75c8c1141724f1243c4a5381083ef28a15e1e445b7906463ce1335ca"
   },
   "/ar/blog/new-years-resolutions/": {
-    "lastmod": "2026-12-25",
-    "sig": "2214bf366faeed7b1805bd294b02a874c6bd540ae514f0cd00ca73aa97625ba7"
+    "lastmod": "2026-12-29",
+    "sig": "952ab1381c7b82ba679f0c96408367a6a3c5f17659791262be3d9ebb5cd4183b"
   },
   "/ar/blog/open-when-letters-for-best-friend/": {
     "lastmod": "2026-12-29",
@@ -80,36 +68,24 @@
     "sig": "ad7ee5e8177f11a1e5c2175f17c69545c643c2a326266d5f3b27681eb9dc902c"
   },
   "/ar/blog/quotes-about-starting-over/": {
-    "lastmod": "2026-12-25",
-    "sig": "dc6435c6cc2843304f191cf5c97ecae811f56d99e8b24d3b196a0e9c8813cf63"
-  },
-  "/ar/blog/quotes-about-strength-to-keep-going/": {
-    "lastmod": "2026-12-25",
-    "sig": "2a4734076abc328c015328d7747d4589246db19faf214f4a643faf030f129b68"
+    "lastmod": "2026-12-29",
+    "sig": "7d4238a19426d5a615b5b30f860d21d683da2c43f5a6de10150138102bba4537"
   },
   "/ar/blog/quotes-for-anxiety-and-overthinking/": {
     "lastmod": "2026-12-29",
     "sig": "5730a439d734bfb262373bb8695da2029f6c769e35b37eb7e4407305154dc96f"
   },
   "/ar/blog/quotes-for-self-doubt/": {
-    "lastmod": "2026-12-25",
-    "sig": "eaeacf36b0d66f48d201897ee988a7f4d6ecba1d8babe4f847d6daa06b703c70"
-  },
-  "/ar/blog/quotes-for-starting-over-after-losing-your-job/": {
     "lastmod": "2026-12-29",
-    "sig": "c55101630262406a813cc386cb21a40c1b2aeec6dc462467a6fa4dc2aa48656c"
-  },
-  "/ar/blog/quotes-for-when-you-feel-stuck/": {
-    "lastmod": "2026-12-25",
-    "sig": "cc50339351ddadbcc4615f619e8e1b382e07187daa7a648559f24fe7eee41b9a"
+    "sig": "8143c41642b20df129754bda928e84a7bc86f439e95f942874a4aa7f161a4d1f"
   },
   "/ar/blog/rumi-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "78c9c31f43a416a2c992089a7a7605a3f767df529fe0a44c3a858074d3954209"
+    "sig": "8fe5d41e6c712bb6412293d59fbcb248eeea2e9a1059dde6ea0691d8e7b52a1b"
   },
   "/ar/blog/short-motivational-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "8af552c06d02c65b0c26bc1728055c13a48363034f7a3d3505cb29e4422e2f3e"
+    "lastmod": "2026-12-29",
+    "sig": "915deadd13349816e007e0705db428fcfb31a144808b11b2df339a5a30badf4d"
   },
   "/ar/blog/victor-hugo-quotes/": {
     "lastmod": "2026-12-25",
@@ -137,7 +113,7 @@
   },
   "/ar/guides/": {
     "lastmod": "2026-12-29",
-    "sig": "13049ee934315d00ae9bdc0fcd6a662f47250dd760477c1cdd974912eebad1e2"
+    "sig": "984e2efdce5bd71c42340e0e422b5968dcad380f057d6daaa78e9cddd7b5274a"
   },
   "/ar/guides/add-a-widget-on-android/": {
     "lastmod": "2026-12-29",
@@ -155,25 +131,13 @@
     "lastmod": "2026-12-29",
     "sig": "dd221802c88c10f4fed3c8b310625dbbea90c4913cc923162ae0eae416a88b39"
   },
-  "/ar/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-12-29",
-    "sig": "2a4fd2c8effff70eb1ce2bac2f2a0014fb98d6d95fda960b29633292f2af00fb"
-  },
   "/ar/guides/android-notifications-delayed/": {
     "lastmod": "2026-12-29",
     "sig": "4320f0a5619b86308f799f6181472e31ff32e2340efb1eb32a7c7d88f1a21963"
   },
   "/ar/guides/bible-verse-on-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "ec4404bb748b49f29044cfad6069adee3b2465ba548c5226fda502f5f89a6fc8"
-  },
-  "/ar/guides/change-or-delete-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "d03d975f40530f6426e14a16782ba631383d941669281413344ecd2fda9019a9"
-  },
-  "/ar/guides/christmas-lock-screen-ideas/": {
-    "lastmod": "2026-12-29",
-    "sig": "9007ff3d132f74cc7f4184d17c9dfaa02e05fa4308b8281a5f64e864cf5785e9"
+    "sig": "4aa6c1d7e65ebe6213415e349e4c7ac6bc39f3397d1b791341b94e582f28c799"
   },
   "/ar/guides/clear-widgets-iphone/": {
     "lastmod": "2026-12-29",
@@ -181,31 +145,27 @@
   },
   "/ar/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "af2d137d4182c48ac4a10f1f9dbf67ffe32d97e1b23e3fd95e996d5ecec8435c"
-  },
-  "/ar/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "c7b3eef1a69f793a8a0ebaedb8ecddb050e17e494ab083ac8c2821ddad91b97e"
+    "sig": "4f53e4e7aada25fede0862c5ef2b56d8dc30dec3ca69ce25eb4e085653711375"
   },
   "/ar/guides/hide-notification-previews-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "54982797fcb26cc6ea04db81e2dfe3b37766c59983ab9a65c540f95e5b2c64f3"
+    "sig": "facd94d1f366bdcadd77334a4ae7a42f3ac1510400c960e8eee1ce252f9bf0bc"
   },
   "/ar/guides/iphone-focus-notifications/": {
     "lastmod": "2026-12-29",
-    "sig": "4bef69b0a5d16b3db8508e3cb32a35fdc2853aae000b43bdb1cf6c75ead81f93"
+    "sig": "1bc59a836bf28bcac0185ddc65136314335e813ae3398ad62b51e95ff211d27c"
   },
   "/ar/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-12-29",
-    "sig": "c5376f922a0ad25a9f730a816ece5136e25c6a79cd160bc5774b1037a99b2942"
+    "sig": "22e4eff3b6b197bbe1eeffdfa2f366365c3596bd59c55bc4672f69f6e7fc865f"
   },
   "/ar/guides/iphone-notification-banner-style/": {
     "lastmod": "2026-12-29",
-    "sig": "3a4cde92d000054cca589330d299eb87ce7448b20f14b9540d6b3f6999e4a404"
+    "sig": "1db1f5a6e9a3b0d263aca36e279822c2b75384333620d4d802073ec63e60af6f"
   },
   "/ar/guides/iphone-notification-center/": {
     "lastmod": "2026-12-29",
-    "sig": "f29e263e019e0d15730bdb8b5d0962f5faa3ba914e73d158e6bfe7ea6d8fcb5c"
+    "sig": "ebe315ec83c03297755ca7f15adb60a7d6a12fbc6b99a7642afca05ac9d248f8"
   },
   "/ar/guides/iphone-notification-summary/": {
     "lastmod": "2026-12-29",
@@ -213,7 +173,7 @@
   },
   "/ar/guides/iphone-notifications-not-working/": {
     "lastmod": "2026-12-29",
-    "sig": "d448b2b297971faca4ef8be463a47048011229dd55ab8785ad3344d1d075ba6a"
+    "sig": "2c81fb348f15402a5ee364a0f95b6af8058935fa349c9f29fcfe8d6bbfdb84e3"
   },
   "/ar/guides/iphone-standby/": {
     "lastmod": "2026-12-29",
@@ -221,19 +181,15 @@
   },
   "/ar/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-12-29",
-    "sig": "2baa0b54d1da6241640db663e1a0ef8183852c026bffac77fadb2aa3ae489bfd"
+    "sig": "767450575e769a448f0cbddfd94b2784df403ac22b1c638d449b59b034ec1aa4"
   },
   "/ar/guides/motivational-quotes-at-random-times/": {
     "lastmod": "2026-12-29",
-    "sig": "2d6a5bcec6dcfcfa0d34fb909dc851654875ba956376b9fcb7f2a0f335a5db1b"
-  },
-  "/ar/guides/new-iphone-setup/": {
-    "lastmod": "2026-12-29",
-    "sig": "1f8b9eab64893c5f36fc6a1a852a406922006179a35bd44ec34ecb488c4168f4"
+    "sig": "c8cc2a9efd98830eaf536867c3341de5711cc54cba631f00470ad0c7bd54334f"
   },
   "/ar/guides/quote-wallpaper-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "0edd0f34729ce71121fc5b3b429c623b26dbeac79574beaf7f6d6d4a3d9cb695"
+    "sig": "b47f41a94dcbadc2753a90b22191bdf556dedc903b073886592e94ced996febe"
   },
   "/ar/guides/quotes-on-your-android-home-screen/": {
     "lastmod": "2026-12-29",
@@ -241,15 +197,11 @@
   },
   "/ar/guides/quotes-on-your-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "98bc06e80eb9d8128aed11e6c8a5c183e4043d6ac71c09cee32f8ff57b2410cf"
-  },
-  "/ar/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "d839f503da794a3d60473c38d9629d2a9f84c0697b41cd4d74b1aac2f543c6b0"
+    "sig": "fe83587605cbf36b0a018b392de0f2c650f46b314822463382f8a4fb2dec1d64"
   },
   "/ar/help/": {
     "lastmod": "2026-12-29",
-    "sig": "8ab722f0fe5c7ad3c0c9a380d3a10222f47489e5e5c72c20a4c0f7f7add4d222"
+    "sig": "143e79f7cd7292aa913b8d825d4537dd96ebabb11142e56dc94653a0339bf95d"
   },
   "/ar/inspirational-quotes-lock-screen/": {
     "lastmod": "2026-12-29",
@@ -276,60 +228,44 @@
     "sig": "c800ae3d5e04f70227eb91c5ad8797834dd58b3573bf1f432f14435a4abfa90b"
   },
   "/blog/": {
-    "lastmod": "2026-12-24",
-    "sig": "842c47876c9693eae7b808e31ae1b64d5112be59821a36426124f3b4aabc63b5"
+    "lastmod": "2026-12-29",
+    "sig": "49ddcfe6bd0bb0320123d8540090f91a9030dadcf2783e697bf23a5ee754d382"
   },
   "/blog/christmas-quotes/": {
-    "lastmod": "2026-12-28",
-    "sig": "9cb4e085069138f75bcfccd7dfb4217f2c4d2fe15fb26d289bafdc123787beaf"
-  },
-  "/blog/daily-affirmations/": {
-    "lastmod": "2026-12-16",
-    "sig": "16bd08838f2ea256e3f2009be50c1639f84029f0668cc403135efc7488f0f786"
+    "lastmod": "2026-12-29",
+    "sig": "cedfab5a8cd8ca9d886d97dfa38ca27c5ff9ad85fd999704f86d7ca82954e045"
   },
   "/blog/discipline-and-consistency-quotes/": {
-    "lastmod": "2026-12-16",
-    "sig": "ce225efe0390fcc0527f6afae8e50a13718dab2571dd73e33c8da1bfe1ee1d81"
+    "lastmod": "2026-12-29",
+    "sig": "8b03a81e21bca96d0adc9541b7e1d068017dbc25839c327b8747c30091116881"
   },
   "/blog/feeling-trapped-quotes/": {
-    "lastmod": "2026-12-16",
-    "sig": "424b032b9a77471fe8fce580e94efbe47f455dbd87cd63bfe17a51ea2d4fd533"
-  },
-  "/blog/how-to-motivate-yourself/": {
-    "lastmod": "2026-12-16",
-    "sig": "679d3044c0e48e2a4b1a04fee148ed35b2cc0eba3e7dfe8f55f434bfba2d85f9"
+    "lastmod": "2026-12-29",
+    "sig": "327137399071935568c597a4ce2d8eef9e644dab281eccd1e7c7d1eec9c48b43"
   },
   "/blog/how-to-write-open-when-letters/": {
     "lastmod": "2026-12-29",
     "sig": "702a9425d4dc2af33c44f886cf377e3a7fa3b15906b61c09ebfc0662ba4e4859"
   },
-  "/blog/monday-motivation/": {
-    "lastmod": "2026-12-16",
-    "sig": "57f92d6bf768fb376c9d2c2ff5b67142442d8c986830a12a8c144a9a0c7a78dc"
-  },
   "/blog/morning-motivation-quotes/": {
-    "lastmod": "2026-12-16",
-    "sig": "a869e111f2b7ec19179b7a9368b2ae743f48e086782aad6edb3a31fa66772cd7"
-  },
-  "/blog/motivation-vs-discipline/": {
-    "lastmod": "2026-12-11",
-    "sig": "43fe01b7f6418512e6775213f9417f9ea37e4e93120df8e0a518150f0690e09f"
+    "lastmod": "2026-12-29",
+    "sig": "925f8a83bc3a1b9fd1470fdaf42c628a9b07b460ee7e515deafea3ab1aab8787"
   },
   "/blog/motivational-quotes-for-hard-times/": {
-    "lastmod": "2026-12-16",
-    "sig": "d397b02191d68400e1107e7779299ed12a5393016cec9e700e5ccf86d128c4c0"
+    "lastmod": "2026-12-29",
+    "sig": "868ba151c0e7818b7aae8159fa5f92229e7f7c0946eeb4f460f4d3f00f089dbe"
   },
   "/blog/motivational-quotes-for-work/": {
-    "lastmod": "2026-12-24",
-    "sig": "60232ffdfa2f3efa74d0a56500f2be386859af040b7ec6cb5dcf2455aa82674f"
+    "lastmod": "2026-12-29",
+    "sig": "c8ea9f865325b2f4da84a10e8c0c51036a6d7dab9d85f66906b06dcddc5e293e"
   },
   "/blog/new-year-quotes/": {
-    "lastmod": "2026-12-16",
-    "sig": "074dc458f548b49df145dc3bae214c51973412bc5a6998ed5e8c66804d590c8a"
+    "lastmod": "2026-12-29",
+    "sig": "a3cb1869d8592a2814a7c34b59b3196a72ec676a80abb92785b9ed76c9dab3d5"
   },
   "/blog/new-years-resolutions/": {
-    "lastmod": "2026-12-16",
-    "sig": "157753f97379e7319c6bfc45c782909ecdd5d9c52f3c243ed62fcc716ba0dc22"
+    "lastmod": "2026-12-29",
+    "sig": "f2d60a62200275759f5be2a1b82410e7a5e1a12b0cf768344a8a2272a2baef39"
   },
   "/blog/open-when-letters-for-best-friend/": {
     "lastmod": "2026-12-23",
@@ -347,49 +283,33 @@
     "lastmod": "2026-12-23",
     "sig": "38c7d1f297f0c277890d7fa5778012f6f8a5c3f096b209ce38ea14f67faebb33"
   },
-  "/blog/quotes-about-ego/": {
-    "lastmod": "2026-12-24",
-    "sig": "07c5b43b8ea5fd6b41c4feab9ddf9c7f4c78ba239337dac3bae07c6d3f320fc9"
-  },
   "/blog/quotes-about-starting-over/": {
-    "lastmod": "2026-12-16",
-    "sig": "764a421138cba16c363fc77532c51cb68b04705e333f13cf749b34f324f3883d"
-  },
-  "/blog/quotes-about-strength-to-keep-going/": {
-    "lastmod": "2026-12-16",
-    "sig": "0c27a5529cc0d868fede26edaa6f31479399a6727dda3526c544f470c8e3e45b"
+    "lastmod": "2026-12-29",
+    "sig": "1061d58302281738d31d0a0db0d81a4f54a3ea80ba5a9a186f04d551bf4aaf7a"
   },
   "/blog/quotes-for-anxiety-and-overthinking/": {
     "lastmod": "2026-12-16",
     "sig": "9dd786557a0ea35f07e42faa8c4118aaba5dbee50f4d38f9a5e8bbb7b078ef25"
   },
   "/blog/quotes-for-self-doubt/": {
-    "lastmod": "2026-12-16",
-    "sig": "0a7f01961a5da73e0f5f09ed3833d74ed33e38da5d4d4c55b30affbc08cb4622"
-  },
-  "/blog/quotes-for-starting-over-after-losing-your-job/": {
-    "lastmod": "2026-12-16",
-    "sig": "f0dc8167740642aad0a9fd44f0d73922c7cc70402e7c7230427366b815f333ff"
-  },
-  "/blog/quotes-for-when-you-feel-stuck/": {
-    "lastmod": "2026-12-16",
-    "sig": "cdb661dd292df536bbd12333d3426400a7bfff637f24e214c2cb267861dae203"
+    "lastmod": "2026-12-29",
+    "sig": "85ac14b0860ca7b911bcda729d6e60c5493c82a462d78821da29a074e7ce8e88"
   },
   "/blog/rumi-quotes/": {
-    "lastmod": "2026-12-24",
-    "sig": "79fe97377608c00d5c38933cb747ee82ed195ae48607bcc71caa39e4f282f74e"
+    "lastmod": "2026-12-29",
+    "sig": "9d0ef406cd9ad7eea8249e4e8908806ca83a15a10b2044050e3e9e639632e412"
   },
   "/blog/short-motivational-quotes/": {
-    "lastmod": "2026-12-16",
-    "sig": "143cc5187062b40024af49c5160b6ddfc7720c6d57feba38afd29670b48d704e"
+    "lastmod": "2026-12-29",
+    "sig": "8b327eb84dde0eb365244135420e10b223222a8fc69d87fd1fdaf1c94a1071f2"
   },
   "/blog/victor-hugo-quotes/": {
     "lastmod": "2026-12-24",
     "sig": "f950b8ef99a266db3c87ce942421ffb7fb1c7e0940a061143322d4ed9794f332"
   },
   "/blog/winter-quotes/": {
-    "lastmod": "2026-12-28",
-    "sig": "7c7153a0a51d63c81ffdf639c43f2df5551d138cfa6b55fd055bb2041f43289d"
+    "lastmod": "2026-12-29",
+    "sig": "c5066d8ca1b2772bf222b8c9d221cc487a898d143f6fa9d024cd207e2cd4c265"
   },
   "/compare/": {
     "lastmod": "2026-12-29",
@@ -428,80 +348,60 @@
     "sig": "f7d76eecdf14c56d4c214239bf40b2aa162952caf3cd8f589969e9999b93138f"
   },
   "/de/": {
-    "lastmod": "2026-12-24",
-    "sig": "70262b6f0862bdd80973f31ce8ae7e835694a45f831848a48434c0961832be33"
+    "lastmod": "2026-12-29",
+    "sig": "d46a63262acd5a273b0621f70774cf4b6ee48ac5b665c9a978b8607fc0946354"
   },
   "/de/anleitungen/": {
-    "lastmod": "2026-12-16",
-    "sig": "6edee2fd3a3a6aa6f9638466bd665f4016f201cf270ca5788c104cb301b9789f"
+    "lastmod": "2026-12-29",
+    "sig": "ac29447d9b5161bf928c7286cd0217751681cae302a4060242748094f4d5fbae"
   },
   "/de/anleitungen/aesthetic-zitat-widget-iphone/": {
     "lastmod": "2026-12-05",
     "sig": "0a96c209a05e5df7bf09d74cdf8885e1a022436a65f2c4db79fc0e96aa8207ac"
-  },
-  "/de/anleitungen/affirmationen-auf-dem-iphone-sperrbildschirm/": {
-    "lastmod": "2026-12-28",
-    "sig": "17b7caa668cb9b0bf9c9993d2f39860a10c2351c5ca263f3d1ab4f967dc14645"
   },
   "/de/anleitungen/android-benachrichtigungen-kommen-spaet/": {
     "lastmod": "2026-12-28",
     "sig": "8c4c69baf2bdee3adb18346a911510a2489a2ef7c237aadddd82c914aed45586"
   },
   "/de/anleitungen/bannerstil-mitteilungen-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "15929737029f970ff521f4871dcc4b0222493821a9e761e7f3b76f5c65d701e4"
+    "lastmod": "2026-12-29",
+    "sig": "1945fbb9c559b0b1b76b811a99e01385a7dd24f0e86b7fab8e3310d8988d4e08"
   },
   "/de/anleitungen/bibelvers-auf-dem-iphone-sperrbildschirm/": {
-    "lastmod": "2026-12-28",
-    "sig": "7d51b29aea96d18dfd81852a744048671715e9fa299ed4ccb975bdd462bc84c4"
+    "lastmod": "2026-12-29",
+    "sig": "917ccbae6fb94221b3e54c34a367c70ebba437cabd0bdccb873b1e0ea749cab7"
   },
   "/de/anleitungen/fokus-mitteilungen-erlauben-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "0e140b9ffa870c86ab72ec7e226fdb129462812ef7f6a1884ff4076c34054690"
-  },
-  "/de/anleitungen/fokus-sperrbildschirm-iphone/": {
-    "lastmod": "2026-12-03",
-    "sig": "e766a07282b76d1555883777467324c777abd464a32b51722527ae7c72e4f6d5"
+    "lastmod": "2026-12-29",
+    "sig": "fa2746c96684ef903cb06f44abbda07ecae086427a9533d10a4e0d82e1688fe7"
   },
   "/de/anleitungen/geplante-uebersicht-iphone/": {
     "lastmod": "2026-12-22",
     "sig": "6ead1e74829553004d5643566592c6de514e2816d683b24fd953f8929237f4d3"
   },
   "/de/anleitungen/iphone-mitteilungen-kommen-nicht-an/": {
-    "lastmod": "2026-12-28",
-    "sig": "c30fc0f16ad897df8a4bbdbfdc3b6564b25b9163b27af5ce2c162f979e2a8421"
-  },
-  "/de/anleitungen/iphone-sperrbildschirm-aendern-oder-loeschen/": {
-    "lastmod": "2026-11-26",
-    "sig": "49f6b4a63955922dfe1924603ff59bc249f73c2a01390217d31b6fb23f5cc844"
+    "lastmod": "2026-12-29",
+    "sig": "27a9add8464a6706fe66e8456ab61051a20ade743d8798d86aff72517476fb21"
   },
   "/de/anleitungen/iphone-sperrbildschirm-anpassen/": {
-    "lastmod": "2026-11-26",
-    "sig": "6741bc5fbbc97719bf981979d330034bb614fdb7cc5c214df21f65019a66f180"
+    "lastmod": "2026-12-29",
+    "sig": "252d071b263ce4d4cf7bb980ef3721dcdb5fff441832385fdbc0d03dfd375bd1"
   },
   "/de/anleitungen/iphone-sperrbildschirm-ideen/": {
-    "lastmod": "2026-12-03",
-    "sig": "ec4a465316bc3a9f030c0f75bd2aef4379afc577383af0595869a0963c8562a9"
+    "lastmod": "2026-12-29",
+    "sig": "fcb9f3988dc9b6b47ec36c2f5b0638a973e99221d2f7c0362784ffd7ae830f2a"
   },
   "/de/anleitungen/iphone-widget-aktualisiert-nicht/": {
-    "lastmod": "2026-11-26",
-    "sig": "fcf87f6768cf560697bdcd54739dcc91284f3272bc410aab031eae46ff66e6f2"
-  },
-  "/de/anleitungen/mitteilungen-fuer-eine-app-aktivieren-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "c62a965f5f03c78c3fa5a870bd61805089e6b6a8fa17fa79dc6a39bf6b6d9784"
+    "lastmod": "2026-12-29",
+    "sig": "67f4b650c7d5cf8b49d5ebe4a8d8e8cd815e5a2da5e691d9a5ca75c5ec24832e"
   },
   "/de/anleitungen/mitteilungszentrale-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "8118f46d4614a8efa2f7a2c11be8ef18c7ba4bfea335878405bcfe587ddb2496"
+    "lastmod": "2026-12-29",
+    "sig": "74d4828bb55d22785ddc7d24399b3605ddd4f2c4607b40f7eea385eef527a8ac"
   },
   "/de/anleitungen/motivierende-sprueche-zu-zufaelligen-zeiten/": {
-    "lastmod": "2026-12-28",
-    "sig": "18480a9b85fc7498ddae0106189795db496d1867fac0c9e1d77f6ff8ab0edcb9"
-  },
-  "/de/anleitungen/neues-iphone-einrichten/": {
-    "lastmod": "2026-12-03",
-    "sig": "ecc1e2c256d9046a55905dfbbadedec0cb083a122775e555963c163e6bbe2fd2"
+    "lastmod": "2026-12-29",
+    "sig": "001575855c6e4ce5d2b611f8c7045f7aeab88f68828b3d947fcdd7b57f083d73"
   },
   "/de/anleitungen/standby-modus-iphone/": {
     "lastmod": "2026-12-28",
@@ -512,12 +412,8 @@
     "sig": "bf181f05223c39116a9d817f28dc48f60567c8350313d1d1de9bf8333dc5b894"
   },
   "/de/anleitungen/vorschau-sperrbildschirm-ausblenden-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "0ad3cd26e8e3f09e7e8e7cd61e87865d333325a304e1b10fc4658b2325938551"
-  },
-  "/de/anleitungen/weihnachtliche-sperrbildschirm-ideen/": {
-    "lastmod": "2026-12-28",
-    "sig": "d0c8048ab40177336bf4cac7e7edb6786ec765fc1cb70c3a18a2da7a6f4bc7ad"
+    "lastmod": "2026-12-29",
+    "sig": "63720acb2ac559599853a1ba30401ae4ea54b20b690fc0f6ea917d5face6a124"
   },
   "/de/anleitungen/widget-hinzufuegen-android/": {
     "lastmod": "2026-12-28",
@@ -532,48 +428,44 @@
     "sig": "0d5c64b875bd9b8faebf4e59bb532e655e05d34843c29a181ac9451327cf32d2"
   },
   "/de/anleitungen/zitat-hintergrundbild-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "f1e83da2153ee65333314152f625e357c9e40af99b35d746956810ab4a420c54"
+    "lastmod": "2026-12-29",
+    "sig": "b77efcca22e23997a6a83a235d7f41f1a1e704bdb207cb0dd3d272cfa128aafe"
   },
   "/de/anleitungen/zitate-auf-dem-android-startbildschirm/": {
     "lastmod": "2026-12-28",
     "sig": "09bf71315dce04a9839f65c460e9a09e2bc10d3ca13b3984f8cf871c54121b9b"
   },
   "/de/anleitungen/zitate-auf-dem-iphone-sperrbildschirm/": {
-    "lastmod": "2026-12-28",
-    "sig": "a456e36a77d71907cd7b7bdd60c2dd84df8245ffb44b3bb60617fb7aa54a2390"
+    "lastmod": "2026-12-29",
+    "sig": "38a3ee74e3e6a952e5fbdeb016dff218c8075b5071140658992f83532609e071"
   },
   "/de/aufmunternde-worte/": {
     "lastmod": "2026-12-25",
     "sig": "1cabe3c968140975243a2f83b54018163bf85135f4b0bb01f0e09e381e563d00"
   },
   "/de/blog/": {
-    "lastmod": "2026-12-24",
-    "sig": "3d5494dcd046a72634329788b434d46e8e4ab884923156ea8d37495594b3e426"
+    "lastmod": "2026-12-29",
+    "sig": "cca1d9c4409435db9d43bf8f6ca76ec48e5d7ed18308f60ae5c5a17c4f88abb3"
   },
   "/de/blog/gute-vorsaetze-fuer-das-neue-jahr/": {
-    "lastmod": "2026-12-16",
-    "sig": "2eec49e22162d6de9ae2f6c1b43a4979c2c453584f8b1e379221ca40bcd8720b"
+    "lastmod": "2026-12-29",
+    "sig": "f9583634e6b09192b0f616908e219a639f0bcf4a93328760a0d0714a3364da1e"
   },
   "/de/blog/kurze-motivierende-sprueche/": {
-    "lastmod": "2026-12-25",
-    "sig": "f064a2fb9f7b92125d80ba4118f5ba0c35fc37ca1ae9578561077c3f53d2ef1e"
-  },
-  "/de/blog/motivation-oder-disziplin/": {
-    "lastmod": "2026-12-25",
-    "sig": "366e433aaa8a9468bde9bf4e9c4382a50ffa9c59a36b8f7ad08b36af4bbdc184"
+    "lastmod": "2026-12-29",
+    "sig": "c23d0c6480f42b23ee76f5261a7d447514cb28a4996f869a84061ae91353c1c2"
   },
   "/de/blog/motivationszitate-fuer-den-morgen/": {
-    "lastmod": "2026-12-16",
-    "sig": "469054d76aa3bc4fe31c4c15931dd1176051a421de2e1e640745cae2853bb84c"
+    "lastmod": "2026-12-29",
+    "sig": "ab5fb77e8a4d3b1c1843fe667b60dfa0f3a1d54d8c57969f74937de6a5ce96fc"
   },
   "/de/blog/motivierende-sprueche-fuer-die-arbeit/": {
     "lastmod": "2026-12-16",
     "sig": "5284750c088e692c2c9e1446ecb732c04b730065b17e14fb42aa73a16272dc48"
   },
   "/de/blog/motivierende-zitate-fuer-schwere-zeiten/": {
-    "lastmod": "2026-12-16",
-    "sig": "b9654bfdc38b19073c1b8f43e3a3fce501d78842d94378349adfd4fb00360318"
+    "lastmod": "2026-12-29",
+    "sig": "300245f204bba51fcd8159b675494e11ecced3bf984eedf182f3c7fe4b83a812"
   },
   "/de/blog/oeffne-wenn-briefe-beste-freunde/": {
     "lastmod": "2026-12-25",
@@ -596,64 +488,44 @@
     "sig": "100ac3bfcb7d64203d0cea155784092ceb213e03908817f5e59dbe1c0a23d729"
   },
   "/de/blog/rumi-zitate/": {
-    "lastmod": "2026-12-24",
-    "sig": "f061cead6533b62a413ff62eb049dbf35fcc73a0fd4cb914b431afd83683dd30"
-  },
-  "/de/blog/sich-selbst-motivieren/": {
-    "lastmod": "2026-12-16",
-    "sig": "f2921732dcdacf503935313c03366f892a3f859cfa6a4f0e436c99aa98f6fd7f"
-  },
-  "/de/blog/sprueche-fuer-den-neuanfang-nach-jobverlust/": {
-    "lastmod": "2026-12-16",
-    "sig": "b459a315456995a7df95cb25a2a48b3398121f18bf02ae0e6c3f8148cc8d8109"
-  },
-  "/de/blog/sprueche-fuer-kraft-zum-weitermachen/": {
-    "lastmod": "2026-12-25",
-    "sig": "01ae86d40427dea8c882bd706ae2cdd07e27376235d93085dacadef0d096a72c"
+    "lastmod": "2026-12-29",
+    "sig": "e9ecc8872b110362ac95aae01759c83428c817681d6efc4c9afba0151deaac36"
   },
   "/de/blog/sprueche-wenn-man-sich-gefangen-fuehlt/": {
-    "lastmod": "2026-12-25",
-    "sig": "01b85ff04d87a2d473cb03058cdb86901cb2f5570482324bb3660f22a1d8d8fc"
-  },
-  "/de/blog/taegliche-affirmationen/": {
-    "lastmod": "2026-12-25",
-    "sig": "08171bebe05ae65e4332f1dba35bcfb0d59100e27ae6c98dad7ead755b88810a"
+    "lastmod": "2026-12-29",
+    "sig": "45b7e699470c5578c04718eef0d925504b6da7639ee1e526a88ebc5dfbd90651"
   },
   "/de/blog/victor-hugo-zitate/": {
     "lastmod": "2026-12-25",
     "sig": "9be235b895da8bce544853d7adf68eb06b25aaf34497f46e4fbc60e3dd3c9a94"
   },
   "/de/blog/weihnachtssprueche/": {
-    "lastmod": "2026-12-28",
-    "sig": "b1c491b1cf8dd105784dc5e015fcb4f7906d2b710107d8dfa4363cc7e712d964"
+    "lastmod": "2026-12-29",
+    "sig": "27ac06c2d0c7d57ce53884e447a700da674c617d1205691d93e1a2cf55fc7200"
   },
   "/de/blog/zitate-gegen-angst-und-gedankenkarussell/": {
     "lastmod": "2026-12-25",
     "sig": "2657f7b051e0f14b4cd3fe9dcbd418914ab44ca4be395ffcf9a4cee011cb7899"
   },
   "/de/blog/zitate-gegen-selbstzweifel/": {
-    "lastmod": "2026-12-16",
-    "sig": "4eb900497e136e8743bc18b284d1d34e6cc7238ef8dc3dfb4bf2847c13ee40e8"
+    "lastmod": "2026-12-29",
+    "sig": "99bedb9faeba1c11ed7e87f13a24b73b0481c780c40335caeebabbaebd91f31c"
   },
   "/de/blog/zitate-ueber-den-neuanfang/": {
-    "lastmod": "2026-12-25",
-    "sig": "beabb24258825d35388fcc4df8e23667fc231c39ef5b143cb88330e44bfb62f9"
+    "lastmod": "2026-12-29",
+    "sig": "9cdd1ebdeb890a055086955beede27dae510bcc86c4a46295d83c87995010cce"
   },
   "/de/blog/zitate-ueber-disziplin-und-bestaendigkeit/": {
-    "lastmod": "2026-12-25",
-    "sig": "1da540a5a5723b0aef5531eb2919406e9a497b342bb90b9112717982a6d23ff2"
-  },
-  "/de/blog/zitate-wenn-nichts-vorangeht/": {
-    "lastmod": "2026-12-25",
-    "sig": "e696530db785e82172a3c5f172cdf98cbe872088a8ad919f1025222815707584"
+    "lastmod": "2026-12-29",
+    "sig": "2fd3b61fb90b19b1f328c5e221c1584bc819b978f09623f920f4e18bef41f9c2"
   },
   "/de/guten-morgen-sprueche/": {
     "lastmod": "2026-12-25",
     "sig": "df632d75bacca3425d3d1680040e3fbd838aed6000c83e0bfdd681f79def195e"
   },
   "/de/hilfe/": {
-    "lastmod": "2026-12-28",
-    "sig": "3a205290d09924fc6556c44cc04974cb3198bc5f58b11fff49c971cef45e0e53"
+    "lastmod": "2026-12-29",
+    "sig": "975baae4210a689a02424448cc269741c3f26117e32e47116df010251a8d4427"
   },
   "/de/inspirierende-zitate-sperrbildschirm/": {
     "lastmod": "2026-12-16",
@@ -705,23 +577,19 @@
   },
   "/es/": {
     "lastmod": "2026-12-29",
-    "sig": "a0e56c6e7843bf73a76d5595bd47714f8588cbd8321edb1677634f6e324a6027"
+    "sig": "c7b9d78d6b4b0370ac9a26a1294ae14ef07e06cda2fae15565f58c5723b3f378"
   },
   "/es/acerca-de/": {
     "lastmod": "2026-12-16",
     "sig": "33e412b40fd2e3a2890282749ce2e6e793fec551a57584b33f7665aee807c47e"
   },
   "/es/ayuda/": {
-    "lastmod": "2026-12-28",
-    "sig": "4e07fd517c5304267bbab8c98812426beffdba0fb1cabdedd7e7680a8d4f4d58"
+    "lastmod": "2026-12-29",
+    "sig": "b0399b7a64a3e1e4e1d7564548df4d51aa7c2a6832cc277f52b2336d166270d3"
   },
   "/es/blog/": {
-    "lastmod": "2026-12-24",
-    "sig": "ae2181c785c100fb2ad92a8a09208516eff09b8964ca5cdbf8b3c8d2a162b8d8"
-  },
-  "/es/blog/afirmaciones-diarias/": {
-    "lastmod": "2026-12-25",
-    "sig": "534104692bf0745f0d051e4ac1ccf8f1dbccc4277460ccdf0a7170069410952d"
+    "lastmod": "2026-12-29",
+    "sig": "83e79525eb111e7e3aa07d3c250ec6ca812b272772882e94b0c8becb57b18462"
   },
   "/es/blog/cartas-abrela-cuando-para-el/": {
     "lastmod": "2026-12-25",
@@ -743,37 +611,29 @@
     "lastmod": "2026-12-29",
     "sig": "97dbb9abe866c3ebd29f00eac691da4028078443c95558a893566e555fd4e5b0"
   },
-  "/es/blog/como-motivarte/": {
-    "lastmod": "2026-12-29",
-    "sig": "64c810a349eb6d2964441e733ce3d40c6b5699611bce5df00f286acd0305277c"
-  },
   "/es/blog/frases-de-disciplina-y-constancia/": {
-    "lastmod": "2026-12-25",
-    "sig": "270a44fef0c85229f5b9730ffee56a688b41d60562499e765ccfff4b911694f0"
-  },
-  "/es/blog/frases-de-fuerza-para-seguir-adelante/": {
     "lastmod": "2026-12-29",
-    "sig": "710d113f360c4fd30753e27975226614464d8a0011804180d1d1034caf4e9bfe"
+    "sig": "6ac53a88227065090c77b17c573271947a4a3d722212ff9bafbe838952d46224"
   },
   "/es/blog/frases-de-motivacion-para-la-manana/": {
-    "lastmod": "2026-12-16",
-    "sig": "4801062486b245882cbea94dae8de589712412ce5caf5d41e09c8f87a2b91692"
+    "lastmod": "2026-12-29",
+    "sig": "cf3c4f6e49e6db0ad03bbb0c9abd3bb6c48fe150bb0122a7fca64b780171c1bd"
   },
   "/es/blog/frases-de-navidad/": {
-    "lastmod": "2026-12-28",
-    "sig": "b77ec646e06d44ec6799e9a8c24205857c5f743d789bf0ad597d50d30543dc17"
+    "lastmod": "2026-12-29",
+    "sig": "96f3a6ebb7de3ee10badb13a00db1bf91ad73f187f5ebacfdd209cab9b6faf3a"
   },
   "/es/blog/frases-de-rumi/": {
-    "lastmod": "2026-12-24",
-    "sig": "6af2b03a3a28a3690b1b811a389f259f76632db8ae9634f23bd8a350d37c54e0"
+    "lastmod": "2026-12-29",
+    "sig": "fb503a2beeb6c61198b67f7e2d2d8858f62298660ed20f3c95382d86dc53c782"
   },
   "/es/blog/frases-de-victor-hugo/": {
     "lastmod": "2026-12-25",
     "sig": "b42366b652cafdf68fcf4b7a6bebb985a5a555880b5b92028a623f72bc6be131"
   },
   "/es/blog/frases-motivadoras-cortas/": {
-    "lastmod": "2026-12-16",
-    "sig": "80b98166e9b1bdee60bb9fcd45a4c3ecb6373799aa2bf1144b0e19d65e20a10e"
+    "lastmod": "2026-12-29",
+    "sig": "f770106be3830fc33d66b6e9c696726a8fd39345b847d4d6edcf22bf3c9ceebe"
   },
   "/es/blog/frases-motivadoras-para-el-trabajo/": {
     "lastmod": "2026-12-25",
@@ -781,27 +641,19 @@
   },
   "/es/blog/frases-motivadoras-para-tiempos-dificiles/": {
     "lastmod": "2026-12-29",
-    "sig": "7735fa62eb080738ed3c43d787cbf442fcddd1dbd55c9d06f3e1c9f01f6fc831"
+    "sig": "f280d8f065baa332a9f63440a83e16e8a14112ff327b9049643b3883e560375b"
   },
   "/es/blog/frases-para-cuando-dudas-de-ti/": {
-    "lastmod": "2026-12-25",
-    "sig": "e16a9e95ee6a8764f7b70757a9a87f31ae02807aa795b47fedb4b256e2f05fd4"
+    "lastmod": "2026-12-29",
+    "sig": "0cfd23689a11bcda9dd821791c5dbe17172d64c9aac38a46d79d2d077063df99"
   },
   "/es/blog/frases-para-cuando-la-vida-se-siente-estancada/": {
-    "lastmod": "2026-12-16",
-    "sig": "b189504988b08f05373cb3366030d0410457595cab6cf592f8354156e0827625"
-  },
-  "/es/blog/frases-para-cuando-no-avanzas/": {
-    "lastmod": "2026-12-25",
-    "sig": "8f63561bcdf9f3cacb8505eeb83417bf740066e30a1e9610ee37a6ba46d85086"
-  },
-  "/es/blog/frases-para-empezar-de-nuevo-despues-de-perder-el-trabajo/": {
     "lastmod": "2026-12-29",
-    "sig": "d9b4d4db28413342b879da51708589a2d5f99f817c9557ad9c8d9900c4f02a86"
+    "sig": "8d8e0f4e69663a03a732cb236e39321e6328a61efb2543e7c37f3aa0b056b710"
   },
   "/es/blog/frases-para-empezar-de-nuevo/": {
-    "lastmod": "2026-12-16",
-    "sig": "20ba07d0c2e8277c66901cdf29e34e7b746cdf0bbf62385361ddd7e9680f2a41"
+    "lastmod": "2026-12-29",
+    "sig": "9156364c96fa7f842c5b7988b58860fb394e9fd7c1fae588c1167315c2198f03"
   },
   "/es/blog/frases-para-la-ansiedad-y-el-sobrepensamiento/": {
     "lastmod": "2026-12-29",
@@ -809,15 +661,11 @@
   },
   "/es/blog/frases-para-una-semana-dificil/": {
     "lastmod": "2026-12-29",
-    "sig": "5d0be0a6e3dd0b246b6df3bcceab1a5a3ac6c7f76a83e62910d69223a4746ffc"
-  },
-  "/es/blog/motivacion-vs-disciplina/": {
-    "lastmod": "2026-12-25",
-    "sig": "3437dc816212ba42ea255c2693ceb48706324e506e6e011c9fc988086b4866f9"
+    "sig": "075bce34618166054d0b0f84026384514fcde64ca886b142023c138e9ee419c1"
   },
   "/es/blog/propositos-de-ano-nuevo/": {
-    "lastmod": "2026-12-25",
-    "sig": "66835ad214a30a417bae1e89fe390b714cdd24a85a8d0e1923854b683431c39e"
+    "lastmod": "2026-12-29",
+    "sig": "28bd21ba7e0a5d0e349ed41f44b10e4b35ed284efb65617d9a0a1938ef0f5526"
   },
   "/es/comparar/": {
     "lastmod": "2026-12-29",
@@ -876,16 +724,8 @@
     "sig": "8620cef3f3d30b404a55dcd571f10a3955313e891fef5be3f0820332e99e9ebf"
   },
   "/es/guias/": {
-    "lastmod": "2026-12-16",
-    "sig": "be01b822729a152805650c9d9a1b0da921f71322dc77afd583f06f5bc844f668"
-  },
-  "/es/guias/activar-las-notificaciones-de-una-app-en-el-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "2b9351f651fd594548a58d1638f48dbee285b8dd6a8eab61d733ba076ac36848"
-  },
-  "/es/guias/afirmaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "e3defd504dbf06a4b13cdd013a95fbbc019b23bf9706bc48102ff9b5b424a7c3"
+    "lastmod": "2026-12-29",
+    "sig": "2dcaf42bddcf33f2fa773dcdf59b433ba3f5110c1376930b6c2002d7f0b141b5"
   },
   "/es/guias/agregar-un-widget-a-la-pantalla-de-inicio/": {
     "lastmod": "2026-12-28",
@@ -899,185 +739,149 @@
     "lastmod": "2026-12-28",
     "sig": "4cad5c46483c2e1a5e563046cc9c692281393e43b164ae65de28e25799aa2a49"
   },
-  "/es/guias/cambiar-o-borrar-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "5bb139c7be41dd708549de5fccba1a015a981c286c19674954f8fb6bd7f7c46c"
-  },
   "/es/guias/centro-de-notificaciones-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "71c04908207a102ad46d6f727f302dea108b4bfe85045bcc929077146f12a562"
-  },
-  "/es/guias/concentracion-pantalla-de-bloqueo-iphone/": {
-    "lastmod": "2026-12-03",
-    "sig": "fbd888daa0f5fdc409b810f0d5abe3fe87c6308f7b16066ebee97e04bfd24c05"
-  },
-  "/es/guias/configurar-un-iphone-nuevo/": {
-    "lastmod": "2026-11-26",
-    "sig": "14bf9df87a0324caa23e19a064b6765e6a75fe30a4009493b8d8dc34a02eb434"
+    "lastmod": "2026-12-29",
+    "sig": "04d6bab7ffce5679ddadb075763396706a6c11ba40a660de8133031137314897"
   },
   "/es/guias/estilo-de-tira-de-notificaciones-del-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "82ae4e0eb4424046523da6c7bbda91e24e2424a563b7fd22de696020f2afdd92"
+    "lastmod": "2026-12-29",
+    "sig": "51abcd0ea03a117a6e3a91ca200436c11f83f03da131ed0106c7849151087bde"
   },
   "/es/guias/fondo-de-pantalla-con-frases-en-el-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "81151585972e0930e1e442f01e100f7e9d0ce161eaea6a8be8c50cb13e1dde36"
+    "lastmod": "2026-12-29",
+    "sig": "baa2dc138373df7e8e4bad327c60b5eee27654bd6fb4016ab5688cf1b5ea6193"
   },
   "/es/guias/frases-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "cd6f9fbd52c74aacdb9902dc5039e57bfc1c066199a8484a5832b6533ad70336"
+    "lastmod": "2026-12-29",
+    "sig": "71659570b1a3791b10636ce6dd58827c201cebd2ee08aa98a1184e13ac845d7c"
   },
   "/es/guias/frases-en-la-pantalla-de-inicio-de-android/": {
     "lastmod": "2026-12-28",
     "sig": "41fa41b0e19876674481e23c89ef57cea49fc5be634043ecb0925c5e21314293"
   },
   "/es/guias/frases-motivadoras-a-horas-aleatorias/": {
-    "lastmod": "2026-12-28",
-    "sig": "eb56b820d1df41e67d583a96833749e452e51a76660b11e465ba683b17347d3c"
+    "lastmod": "2026-12-29",
+    "sig": "60992a3ce97636af2483c7faf098cd56d355a36a8cced2d2df86355b0e99a52d"
   },
   "/es/guias/iconos-y-widgets-transparentes-iphone/": {
     "lastmod": "2026-12-05",
     "sig": "283f581a44988b5bcf1863a59c1bf3d401ff0927a0243cbcc81fc03ba01f1442"
   },
-  "/es/guias/ideas-de-pantalla-de-bloqueo-navidena/": {
-    "lastmod": "2026-12-28",
-    "sig": "033d77d5c05ffd9a08bee7cf808d88b9bbade58fdc9d8d4c6dda49052832b1c1"
-  },
   "/es/guias/ideas-para-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "2f7f008132fd4761ae3ea48f7f715857ef68c056f20704ac8e1dec70aaf69b38"
+    "lastmod": "2026-12-29",
+    "sig": "1f12c6189b091ccc761a360c55c4defe4f92b8cd39055371f870e34d98fc4f77"
   },
   "/es/guias/modo-en-espera-iphone/": {
     "lastmod": "2026-12-28",
     "sig": "4f36ed5eb1e11cc693e7dc0642506cfe3ddd7d5b47eff17630ca2f506ecbd4ed"
   },
   "/es/guias/no-me-llegan-las-notificaciones-del-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "2c87f6e0e85303307aabeb90a6c10cb7399073d8cdd717ac57f65aab19fbf8ee"
+    "lastmod": "2026-12-29",
+    "sig": "f9a5678fc508cecf5292fe63b17109c21c3bdf5c241047cebfc32f3f35e443e4"
   },
   "/es/guias/notificaciones-de-android-llegan-tarde/": {
     "lastmod": "2026-12-28",
     "sig": "0ebe3d97a34e0741ea8df2c7be1c51f68954a0984056ae3940c8369ac950072f"
   },
   "/es/guias/notificaciones-en-modo-enfoque-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "e46307df58c4815ee22b2e1e8605227cc4e8f83098942dd996b31ad5fe9686b2"
+    "lastmod": "2026-12-29",
+    "sig": "966fc1a0acfa5e7f96e6f5408a4356006af98d03ec178c1232b3e3947586f50b"
   },
   "/es/guias/ocultar-notificaciones-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "ff87f16e9f78812e121695b6f99478a22ad7947e23ed1e55730320bb9c2cdb48"
+    "lastmod": "2026-12-29",
+    "sig": "a477fa419bcb8526b6215eaf2aeea2f32ee72240fccebf8ea13a711b97789c6d"
   },
   "/es/guias/personalizar-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "b0c75366344201f87e103cd345f08a4e7008f26d9044de536e6af4dd629c94c3"
+    "lastmod": "2026-12-29",
+    "sig": "9a5489bad7bcc8d91d5c18a55cbd1e98c89cc5d74e27af3e51ebc3e2d93b2fd0"
   },
   "/es/guias/resumen-de-notificaciones-iphone/": {
     "lastmod": "2026-12-22",
     "sig": "3ee26c732ae80a27ef847c3ee08cea73fdba820944bb9152f7d557432e3ddf45"
   },
   "/es/guias/versiculo-biblico-en-la-pantalla-de-bloqueo-del-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "24045f64a90d4fb238845431d859771577f0f9e9f899d5ac1c211f63ee09e1ee"
+    "lastmod": "2026-12-29",
+    "sig": "bdcb06f40a8dd2643373ea0396af8368624be2d1114cc410fcf685402831965a"
   },
   "/es/guias/widget-de-frases-aesthetic-iphone/": {
     "lastmod": "2026-12-05",
     "sig": "4318b7761140b5ca54030971d4454d55e8fbfe78c02442f6b53dca6e6db45d58"
   },
   "/es/guias/widget-del-iphone-no-se-actualiza/": {
-    "lastmod": "2026-11-26",
-    "sig": "0edda24261809fd8d1f7aca5f092261a0a66d4c54c5a37214f836dc912333b1b"
+    "lastmod": "2026-12-29",
+    "sig": "f076ae0cdcee8048eef8169b551a9f3ce5c038cb76d3ed1d9c1a604e56afa9b0"
   },
   "/es/palabras-de-aliento/": {
     "lastmod": "2026-12-25",
     "sig": "a61a642a196c123f2016c399ae8673d9469e3aba5856d162f6ca516bb7c91e1c"
   },
   "/fr/": {
-    "lastmod": "2026-12-24",
-    "sig": "e15eac883897bd39ccb650cb7dfa6110d0112d1fb2d9a76c28fbafddcf8c2d41"
+    "lastmod": "2026-12-29",
+    "sig": "d77c24fa89906f5179cbb0a16b4e5e7158dc5847a0a210a66069ce1a215351c7"
   },
   "/fr/a-propos/": {
     "lastmod": "2026-12-16",
     "sig": "e176d06b930ecfa885d7ada6754a45b903de5643361391a0d71b63952261548e"
   },
   "/fr/aide/": {
-    "lastmod": "2026-12-28",
-    "sig": "adbfa7880f0c27409dc89375c030f1b58dc56fd66b3f6cb994d99cfad01226f8"
+    "lastmod": "2026-12-29",
+    "sig": "dd7ae60949edb66c056ec556555aae9640b661d7a3868e02c7d8511941abbbac"
   },
   "/fr/blog/": {
-    "lastmod": "2026-12-24",
-    "sig": "e3e6b1974a324276594a08921e637275c5b8e36848dffa8ecc2a96d1939c75ed"
-  },
-  "/fr/blog/affirmations-positives-quotidiennes/": {
-    "lastmod": "2026-12-25",
-    "sig": "0e90e45c95929106a58ce7d77fc41e2732ca720f06123ed77a15a4e8602e6f87"
+    "lastmod": "2026-12-29",
+    "sig": "d2bac80775e5da1a431c344312b0013cd70f71dc11c9c2788dfd7d8af66e0e4d"
   },
   "/fr/blog/citations-contre-l-anxiete-et-la-rumination/": {
     "lastmod": "2026-12-25",
     "sig": "47414e6ab3b25f126097c50dbc36125c51d67d8c138dd79d57b851dae9d8adb1"
   },
   "/fr/blog/citations-contre-le-doute-de-soi/": {
-    "lastmod": "2026-12-25",
-    "sig": "4e76927ce2f1eed041175ea0bf90dccd4ded2a1d428f7acf05445c349bc135ea"
+    "lastmod": "2026-12-29",
+    "sig": "fbbb96af6aaab68dec6f56875fa7f48d36122a69d255aa8c24b339a281b54e42"
   },
   "/fr/blog/citations-de-motivation-du-matin/": {
-    "lastmod": "2026-12-16",
-    "sig": "b439b5943ae34b9ae3ba695a8f9b7308a119895864d650cbdcbabe631a902a83"
+    "lastmod": "2026-12-29",
+    "sig": "2f6f984a7bb9e199c8bccf616c44774db59b8fcdd9f81a382405030adf6392e4"
   },
   "/fr/blog/citations-de-noel/": {
-    "lastmod": "2026-12-28",
-    "sig": "48caf92f3daa25bf2f2f806eb22f43e63a6e2ac18d56de4bdaf2f6da013d9609"
+    "lastmod": "2026-12-29",
+    "sig": "52f774bfc910fba4ef1ecb4adc9adae3afc16b5ab79df8e28a90811f09a61533"
   },
   "/fr/blog/citations-de-rumi/": {
-    "lastmod": "2026-12-25",
-    "sig": "734315b0d0556ee148487a513937c0235c032c270407bbbb3b5bbdb635a00963"
+    "lastmod": "2026-12-29",
+    "sig": "69c3f7b6cfa582a5d583d2ace3710638a361ac341a48b0eec8dfa6ee21c327a1"
   },
   "/fr/blog/citations-de-victor-hugo/": {
     "lastmod": "2026-12-25",
     "sig": "5ce5ecdcc387b4aa4b5f79c65f8b9f491d1abf257cfc89a5267d40396391b461"
   },
   "/fr/blog/citations-motivantes-courtes/": {
-    "lastmod": "2026-12-25",
-    "sig": "75e1ae556e4d484f0245612a99b4c80761ad6312951cca9c069c20ed0022c0fc"
+    "lastmod": "2026-12-29",
+    "sig": "2812899fdfa4682f2397602f4f3e765df2d8862c79ee4b5aeed7535fad415b89"
   },
   "/fr/blog/citations-motivantes-pour-le-travail/": {
     "lastmod": "2026-12-16",
     "sig": "148c26d81ebf529dfefb1d7261d444bf8a47cb6b44a66cd39b7a992318fd809b"
   },
   "/fr/blog/citations-motivantes-pour-les-moments-difficiles/": {
-    "lastmod": "2026-12-16",
-    "sig": "581b7260e0b89f308df8c19c664172b8d6d8a28ded5c83d99699109e36dbecaa"
-  },
-  "/fr/blog/citations-pour-rebondir-apres-la-perte-d-un-emploi/": {
-    "lastmod": "2026-12-25",
-    "sig": "f627b7f60076c40cd2c8fb8443067c6f6792ba86e770bbf84581c0bb6014e682"
+    "lastmod": "2026-12-29",
+    "sig": "6db03bc127d114c292115f2d8a605bc1925c999ee41c68fcb9621eb6587530b3"
   },
   "/fr/blog/citations-pour-recommencer/": {
-    "lastmod": "2026-12-25",
-    "sig": "78d9be6778a88cf527dc4bd027b35d842c184ae5fdc3d1ec9e92de85f253f13b"
+    "lastmod": "2026-12-29",
+    "sig": "63aacb94e7eb9a5a61946d4c36b8f00b5d6b3a68560e21ed40239df025568e1c"
   },
   "/fr/blog/citations-quand-on-se-sent-dans-une-impasse/": {
-    "lastmod": "2026-12-25",
-    "sig": "9e3fef4e86ee1e4230361905449a17e290ff19f4551103e6685d472e943e5b8c"
-  },
-  "/fr/blog/citations-quand-rien-n-avance/": {
-    "lastmod": "2026-12-25",
-    "sig": "0bfb72b45500c71123aeda694ed9c72c496b4896558362cf9f5b00bcad71e6b5"
+    "lastmod": "2026-12-29",
+    "sig": "8f361a5310f13c24e81d9b6e95ba69b6bf13b7a5236ee71605e2bfcacfeab56f"
   },
   "/fr/blog/citations-sur-la-discipline-et-la-constance/": {
-    "lastmod": "2026-12-16",
-    "sig": "1feaec6014354e91529183d90582cfb255775ba8bd919958ee4f4a51bb2c33bc"
-  },
-  "/fr/blog/citations-sur-la-force-pour-continuer/": {
-    "lastmod": "2026-12-25",
-    "sig": "89b28ac4a5f2519cc30a1aeab34336495f680604232d7c78cd8ad50420b37076"
+    "lastmod": "2026-12-29",
+    "sig": "69dcc31c090fd35a8e71ec43477b1c4323b570b7164756a8ba32b89be1e41418"
   },
   "/fr/blog/comment-ecrire-des-lettres-a-ouvrir-quand/": {
     "lastmod": "2026-12-29",
     "sig": "70cbf75ba9c7508f4de95f5e702c3d83f5f7420835266e19a225479049f470a5"
-  },
-  "/fr/blog/comment-se-motiver/": {
-    "lastmod": "2026-12-25",
-    "sig": "aba9c186d892c2b1db6c39ced039ad70f7cef007f24219179351519fb4b125af"
   },
   "/fr/blog/lettres-a-ouvrir-quand-meilleure-amie-meilleur-ami/": {
     "lastmod": "2026-12-25",
@@ -1095,13 +899,9 @@
     "lastmod": "2026-12-25",
     "sig": "55f87bccd25e0483f1672d4c017478a6ea0ac10734a10cfc650061f5fb3d2e6a"
   },
-  "/fr/blog/motivation-ou-discipline/": {
-    "lastmod": "2026-12-25",
-    "sig": "9bac6b9888c4d89fe66e40bf21cc8a2e00e02ed9cc8bae6bcc9522c4860bb0be"
-  },
   "/fr/blog/resolutions-du-nouvel-an/": {
-    "lastmod": "2026-12-25",
-    "sig": "24c215067e37bb81feb168748f4dda83dae14c38f43f2857322c8c34e32c4dfb"
+    "lastmod": "2026-12-29",
+    "sig": "4b64d378746706a57b114b640ea6b893f6f40f244d14a3ac453a96f30c4d4a5f"
   },
   "/fr/citations-d-amour-a-envoyer/": {
     "lastmod": "2026-12-25",
@@ -1144,16 +944,8 @@
     "sig": "6b5fb739d713eaaff3423e5b37da2880b243f45d3f16a55e770d86656170b137"
   },
   "/fr/guides/": {
-    "lastmod": "2026-12-16",
-    "sig": "9038a6a6674fd27e1457fc7a29eb821f605545c5b2dbf1ddfb36391c277850c4"
-  },
-  "/fr/guides/activer-les-notifications-d-une-app-sur-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "3903485b9c815e201500b1ab7b286635f87786e5de61a4d16b818f8339c3f879"
-  },
-  "/fr/guides/affirmations-sur-l-ecran-verrouille-de-l-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "11b346baef490f7b0aa2f63599f6abd0fff0686fa5aa44d970140d3d34bd3cb3"
+    "lastmod": "2026-12-29",
+    "sig": "639edd4022a3b4bbfecffb65d29d8daa21429fb8ffcb8637f7e2f2e688525503"
   },
   "/fr/guides/ajouter-des-widgets-sur-l-ipad/": {
     "lastmod": "2026-12-28",
@@ -1168,52 +960,36 @@
     "sig": "0e58105e2847f0f91c9cc82c86ba33c54adbd98b00c6a12630410db723024428"
   },
   "/fr/guides/centre-de-notifications-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "84913529b8ba35b74cbc675e6b6625d9b5e1a2d8c6e074b5407d0ccc0162e553"
-  },
-  "/fr/guides/changer-ou-supprimer-l-ecran-verrouille-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "01a833778b0b1a642e2e9097104656fd9537b76a94cb860deeeaeb1ca38d28d7"
+    "lastmod": "2026-12-29",
+    "sig": "071a35f97abcdea09a8b71ef05f9ba1e5a0990a09ade174b898049b94abd5a05"
   },
   "/fr/guides/citations-motivantes-a-des-heures-aleatoires/": {
-    "lastmod": "2026-12-28",
-    "sig": "8a7369864569dfb3653dd3ba3f0a48afc6ad4fcb349740b0f83cf01e82198ced"
+    "lastmod": "2026-12-29",
+    "sig": "120292fef3ec3e3a967e20d9885127c86142b657bcfd659633e9e3b94f1b00cc"
   },
   "/fr/guides/citations-sur-l-ecran-d-accueil-android/": {
     "lastmod": "2026-12-28",
     "sig": "7a0a738212f31ec89b7baf695cd033d5c878c0a0873c1ca13d93b9495263f3ea"
   },
   "/fr/guides/citations-sur-l-ecran-verrouille-de-l-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "b6cd7fdfd701afde5188b5ec219b845ebc91ac8cd33f7f72f6563141f3f0400d"
-  },
-  "/fr/guides/concentration-ecran-verrouille-iphone/": {
-    "lastmod": "2026-12-03",
-    "sig": "cd4c6e6d8e01db47d34ffbb1949d1c8148a1869d9a8d02ddfd76b4d2dacb4823"
-  },
-  "/fr/guides/configurer-un-nouvel-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "7caed98dcc23f84487a52335fb95de063cacd2e4016eecbf93a3fdfab3870c4a"
+    "lastmod": "2026-12-29",
+    "sig": "3156581d4d1536e4b2cfaaf2a892be62759365a53a6dd0b3f51a58c3f15261e9"
   },
   "/fr/guides/fond-d-ecran-avec-citation-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "556f336153c1aa2795e8ffe836fbb748b32e922a656cfc952943ceffe56ad8f6"
+    "lastmod": "2026-12-29",
+    "sig": "3a50c5cda8049190a4460e6f5438e897904c6ccf80e470888dfefdebbef1c2d1"
   },
   "/fr/guides/icones-et-widgets-transparents-iphone/": {
     "lastmod": "2026-12-05",
     "sig": "b844127d6ec1efd693ae400bc5b2c116b15cf857d1e674f25d7c0d6cac923704"
   },
-  "/fr/guides/idees-d-ecran-verrouille-de-noel/": {
-    "lastmod": "2026-12-28",
-    "sig": "a1540ba2305a0d1430a977685c5927a558c7b6ad8e89d6bb772042b72eb305fb"
-  },
   "/fr/guides/idees-d-ecran-verrouille-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "f12ee6815701f4b58132304f7c40dcd583a1cd46a14a187aef3c880aba2bd7ca"
+    "lastmod": "2026-12-29",
+    "sig": "62a046fd2e537ebf05d823a6b8de5a1bbc7597ab214c9276a9b0c38041c0bd67"
   },
   "/fr/guides/masquer-l-apercu-des-notifications-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "372f6d212e3fbf1eb92e50c51b16b948620705faa4416736cdc5f508bc6ab6d9"
+    "lastmod": "2026-12-29",
+    "sig": "9fd904fdfcf0cee906d13adb9007ceb6dc33bff17532165d99548972065b7839"
   },
   "/fr/guides/mode-veille-iphone/": {
     "lastmod": "2026-12-28",
@@ -1224,36 +1000,36 @@
     "sig": "824bb018d3845e6f4d0ad70715d98b473e587e8fd97350561751b7a3a845b08d"
   },
   "/fr/guides/notifications-en-mode-concentration-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "4cc0fde5c3f7e8fed344802d15a461319918362a381f12e745955d42c02e6dce"
+    "lastmod": "2026-12-29",
+    "sig": "570f0e7c3080700dafc6dfb7b64a7483ad07a5d225ee4251a0ae87707e73f670"
   },
   "/fr/guides/notifications-iphone-ne-fonctionnent-pas/": {
-    "lastmod": "2026-12-28",
-    "sig": "0ff6910587a497c690c08de064d39d6d255e48a5aff95f696786c5973a11a6dc"
+    "lastmod": "2026-12-29",
+    "sig": "83bd2ddcd0b6803440f2937640a4c145aed6b86b25524217d96f95ad5e5a1d28"
   },
   "/fr/guides/personnaliser-l-ecran-verrouille-de-l-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "09bd4d9eebb2cf49ad625f9522909a553b70c16f1cea0a71a3cdc67e0fa9e99e"
+    "lastmod": "2026-12-29",
+    "sig": "6616be4a8e8d40b879aa1ac9320f2aca23737d775f3750c768e01ee51a38a1f2"
   },
   "/fr/guides/resume-programme-des-notifications-iphone/": {
     "lastmod": "2026-12-22",
     "sig": "b400c31c6ef9e2cbd20e0cbd9415a93b194767e7f456f1776fccaa5a4b4517db"
   },
   "/fr/guides/style-des-bannieres-de-notifications-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "1ac0c58bdf81f9186dd4d56b060113e4c3676c52fa348ca04cf403b1a5062e31"
+    "lastmod": "2026-12-29",
+    "sig": "1c26a193a2cf47e4c88f82710f95cd10ee58c5937c598cff6dc588724137c12e"
   },
   "/fr/guides/verset-biblique-sur-l-ecran-verrouille-de-l-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "74f3821502e918ced69ee36805c985e49b24792a081a30723aa2a641a9236458"
+    "lastmod": "2026-12-29",
+    "sig": "ecfbcaffc2ddbc4ed3ea83776da5e817941de4bd79d84921de57460de92a82ce"
   },
   "/fr/guides/widget-de-citations-esthetique-iphone/": {
     "lastmod": "2026-12-05",
     "sig": "9e44d122f3d3c372da331271caa60beb7ddf118f436f040f6d1a2f063e43ea4e"
   },
   "/fr/guides/widget-iphone-ne-se-met-pas-a-jour/": {
-    "lastmod": "2026-11-26",
-    "sig": "c3b893335a6f2a377f4b37cc484d0b1ed4a8b8c516b28dcfd69287dee30afa4c"
+    "lastmod": "2026-12-29",
+    "sig": "d82d1f91c65ca1aafe033b14e2170769700374e44edc4f849bb9bce50bf45735"
   },
   "/fr/messages-de-bonjour/": {
     "lastmod": "2026-12-25",
@@ -1268,8 +1044,8 @@
     "sig": "2de3734218ff5d637e375c833c129fb37f4ab578607667e6bc3a11cc8fa4589b"
   },
   "/guides/": {
-    "lastmod": "2026-12-16",
-    "sig": "0ade7b4d081fc6b4dc736535b2bcb7d21d2be3daee0362e96b865000cb612c8d"
+    "lastmod": "2026-12-29",
+    "sig": "5910d4353c176315ec68b6f9929b48ff007ae0ff154cc024063470f194460286"
   },
   "/guides/add-a-widget-on-android/": {
     "lastmod": "2026-12-28",
@@ -1287,101 +1063,77 @@
     "lastmod": "2026-12-05",
     "sig": "6740f591d3105bc98e701920012e646c4792eebcae7b7d70aecc3ca6a0f1db91"
   },
-  "/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-12-28",
-    "sig": "d6b7587e9128ebf7d554aa1a92281ff353aedd16a066035a6524dac9020377ae"
-  },
   "/guides/android-notifications-delayed/": {
     "lastmod": "2026-12-28",
     "sig": "c2cf6ce52e2c3907ca72f5d8ff30053d962e7240e391365375f1adec62317017"
   },
   "/guides/bible-verse-on-iphone-lock-screen/": {
-    "lastmod": "2026-12-28",
-    "sig": "41c43c2fa19f6d5f87e8334f903f7ca42c80594369534fea633093520bc624a0"
-  },
-  "/guides/change-or-delete-lock-screen-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "a1b291f975653a3e2c71a85d8c2a2e8eab1ce2ef300335b40a659a0e039dbf02"
-  },
-  "/guides/christmas-lock-screen-ideas/": {
-    "lastmod": "2026-12-28",
-    "sig": "918e8d2c8f8d312f7ce5ce1da74e3a22711d278274c3d1fdeef776d81d028c9a"
+    "lastmod": "2026-12-29",
+    "sig": "ee5f6c327ee34e13a0dc8c407dc2c901f0f5f068adc7d9c9cac4150038da7dd0"
   },
   "/guides/clear-widgets-iphone/": {
     "lastmod": "2026-12-03",
     "sig": "82da321e7716a77f7941d8e4c057f88708f0eb6e2bdcaa1b70669f9771639a6b"
   },
   "/guides/customize-iphone-lock-screen/": {
-    "lastmod": "2026-11-26",
-    "sig": "6bb4d13f9b3a46cfda18c2f7e21a4c505baf9fa1855dd8c81b49a7a993e52da5"
-  },
-  "/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-12-03",
-    "sig": "a8a4f81b34b718050665b52ce5811e91a19d7d04ee245e1440ce038ba038245b"
+    "lastmod": "2026-12-29",
+    "sig": "de52aa91b0d1814282795fffca7743e78cf717be678cc4448618ae11ee577f8c"
   },
   "/guides/hide-notification-previews-iphone/": {
-    "lastmod": "2026-12-22",
-    "sig": "e898ba171fcc2c1273ea8e538353bd600320d5832fb6b17afac99e939920c3ed"
+    "lastmod": "2026-12-29",
+    "sig": "96f9497c09953f7e3522e99fc974daf251a076135f29f2c9196986b651e12193"
   },
   "/guides/iphone-focus-notifications/": {
-    "lastmod": "2026-12-22",
-    "sig": "b4fd793476b5536a2c4fa382e43a3a8b62eb96030566650df986a020a5bfe5c0"
+    "lastmod": "2026-12-29",
+    "sig": "609ba005c170361f4193d003248066f2806b5204332142c3dd60b828f777982e"
   },
   "/guides/iphone-lock-screen-ideas/": {
-    "lastmod": "2026-11-26",
-    "sig": "44fd11d7ffe0afc52f2f6dd5c4ce9121fa815f799abb60e721dd9f5ce3ec988c"
+    "lastmod": "2026-12-29",
+    "sig": "032f985ea8e159dcb92465673ecef1008beb36810c9792c79598f3e8669ef40c"
   },
   "/guides/iphone-notification-banner-style/": {
-    "lastmod": "2026-12-28",
-    "sig": "7984564b6b5f72cddb47e44d2b906774c516b8835a16ec1cee289203fa3e06a4"
+    "lastmod": "2026-12-29",
+    "sig": "f69a5ef2918a366b3abfb46a303588d4a13c7ddee2be57243c8a53833554bb8b"
   },
   "/guides/iphone-notification-center/": {
-    "lastmod": "2026-12-22",
-    "sig": "e60cf4a3005455d05d7d311e3f39abfef9c8314262f27ab6e7356591cb22fc32"
+    "lastmod": "2026-12-29",
+    "sig": "a1d2a2b2f484445b9d881de81363f96e1f786dd01c163e835729932100b48deb"
   },
   "/guides/iphone-notification-summary/": {
     "lastmod": "2026-12-22",
     "sig": "3ddf8c697d7515e5675b5463acc640bc994a521718acd5242c72fc2142ab5869"
   },
   "/guides/iphone-notifications-not-working/": {
-    "lastmod": "2026-12-28",
-    "sig": "fc6b06d56056d43c9071d8bcd82259eebad3c71580419af269b84daa9721e094"
+    "lastmod": "2026-12-29",
+    "sig": "4bb2057441acbafa426011df7ae6b334ef523d18798ff3fba44ff3f0918fa07c"
   },
   "/guides/iphone-standby/": {
     "lastmod": "2026-12-28",
     "sig": "841981b690ad4b40b8261cf782c278d87e1a2750480699c2ef12c6a436e839d3"
   },
   "/guides/iphone-widget-not-updating/": {
-    "lastmod": "2026-11-26",
-    "sig": "405c43fc073b9dcb335d52c61f88826afdafbd349fdaf0cfdb66e0d57d3ea058"
+    "lastmod": "2026-12-29",
+    "sig": "f05c349d4f643d3fbf4de9952625bb4d7f405be6f5121d5c03b3efb2326b3dbf"
   },
   "/guides/motivational-quotes-at-random-times/": {
-    "lastmod": "2026-12-28",
-    "sig": "4892b02945ac4641030dc9af27d79e8b4e1243b26d99705717045c69926601f7"
-  },
-  "/guides/new-iphone-setup/": {
-    "lastmod": "2026-11-26",
-    "sig": "8f4867a971c368c7192afd989f5eacad4ad5f5653769e93cf5ec3d96cb7c1f60"
+    "lastmod": "2026-12-29",
+    "sig": "6b81c561ad1a74f2dbe988fa6886f36c8cd2383a482b3dfb6e6830201c7222c8"
   },
   "/guides/quote-wallpaper-iphone/": {
-    "lastmod": "2026-11-26",
-    "sig": "ee110b550bdf8971d24c11113af31792f360464445c82e38559235da23662865"
+    "lastmod": "2026-12-29",
+    "sig": "1f2b15f23f2d8e8289b9eca9694de9017bddf38b55ab066a49f4e4a9bf5939b6"
   },
   "/guides/quotes-on-your-android-home-screen/": {
     "lastmod": "2026-12-28",
     "sig": "0409ca93a39758d6acc4e4b50009ba2b7a3d2ee6f2a332b14f318a8aa204b8c4"
   },
   "/guides/quotes-on-your-iphone-lock-screen/": {
-    "lastmod": "2026-12-28",
-    "sig": "8ffd2d11f6ea46a3d35bd0c2396faf59ef88d88e64128cb8967b16cc3f28ea36"
-  },
-  "/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-28",
-    "sig": "d74d056c5b1cdc60aec9c73c146dbff71cb07a216b5aa2a6c4e34f74685b882c"
+    "lastmod": "2026-12-29",
+    "sig": "393297c15e05ce3aadab74fef29782cad8ab2995bcd02bdd714b048efb928ce4"
   },
   "/help/": {
-    "lastmod": "2026-12-28",
-    "sig": "12e4160a22973164e87c137b7a30a1b3bc3cc3883680fabd783608c919a94a52"
+    "lastmod": "2026-12-29",
+    "sig": "e72305aea835ccaa642576771996664df7c5e8edaf3e9288f82eaaacba568904"
   },
   "/inspirational-quotes-lock-screen/": {
     "lastmod": "2026-12-16",
@@ -1389,27 +1141,19 @@
   },
   "/it/": {
     "lastmod": "2026-12-29",
-    "sig": "6bded56cb125483755af035d53652e1a42952141335a5c2dfe8908016d916ba4"
+    "sig": "5518398750eb01b3f96f4bb3cbf7ac99410dc773090119e1cef2e14bc1cce5f2"
   },
   "/it/aiuto/": {
     "lastmod": "2026-12-29",
-    "sig": "d297160054e727d7ebd5f2d368f3de771853c6ef1f59b2b25a99e46f01c6d148"
+    "sig": "205026d3cae35b28b204863eaa972877b2bb08d247da50751178f8d2395895cd"
   },
   "/it/blog/": {
     "lastmod": "2026-12-29",
-    "sig": "ade225bf2716075eb47d08266754e0d59c7979b5ac8a0c312e2ae3fd4668b082"
-  },
-  "/it/blog/affermazioni-quotidiane/": {
-    "lastmod": "2026-12-25",
-    "sig": "7464787b280684fcb54bf6114279f34a4b365f27bbe8771f1e9abb92a3a580dc"
+    "sig": "f826704ba54de2f2dca8d6de70336e33730ea2f03de23decf13528de46a96362"
   },
   "/it/blog/buoni-propositi-per-il-nuovo-anno/": {
-    "lastmod": "2026-12-25",
-    "sig": "a900d59ab612a644c86e6724bd298a0c031a74dfff8d4d2efd56a8f53741392f"
-  },
-  "/it/blog/come-motivarsi/": {
-    "lastmod": "2026-12-25",
-    "sig": "2dc1f108cf4212b93b00ef388f2691cf3050b313817e338db676a5eafadd7766"
+    "lastmod": "2026-12-29",
+    "sig": "d8080222be7a1581470575f266a13bb8872c7f4eef1f9ffa76c370b95b7f0ec9"
   },
   "/it/blog/come-scrivere-lettere-apri-quando/": {
     "lastmod": "2026-12-29",
@@ -1420,60 +1164,48 @@
     "sig": "827f9796c7d63b96de83446e2843bee825d4e92b940fc039e2dd5fa2888df89a"
   },
   "/it/blog/frasi-di-natale/": {
-    "lastmod": "2026-12-28",
-    "sig": "21c725dc5358eeaa4d2c133913ce8af423c5860d6c7f7560629ebe63319f75b9"
+    "lastmod": "2026-12-29",
+    "sig": "bbffa9f649d58f63d8a50dbf0638ebef9d166ba59abb74ecd0c4ca8459d51fd9"
   },
   "/it/blog/frasi-di-rumi/": {
     "lastmod": "2026-12-29",
-    "sig": "4cfad0ca189423b61efd4826f781a90f509c6e6a2a50863a5d0bbfbc509989f5"
+    "sig": "97892608741ef00a356d5899d7fa161954e0e9ec995e16c5420acb10e61f151e"
   },
   "/it/blog/frasi-di-victor-hugo/": {
     "lastmod": "2026-12-29",
     "sig": "ab7f75b8a3bf51f10fabddacb3545dcd80aabff3df8f9e03aac97fe76a443f98"
   },
   "/it/blog/frasi-motivazionali-brevi/": {
-    "lastmod": "2026-12-25",
-    "sig": "0dabacf0c98c04779e9847b08883f3d18bdbae647b995be20db751d186d3271e"
+    "lastmod": "2026-12-29",
+    "sig": "41cce6ae7e03de28de23f98a4515b2b908e49e48486e0b6a441caa77c2a913dd"
   },
   "/it/blog/frasi-motivazionali-del-mattino/": {
     "lastmod": "2026-12-29",
-    "sig": "86043f5ab1570ff82a645dc7a5c0998abba7e634ec9ccdc0681d9894bb41d921"
+    "sig": "e965e140d8c908de38addc45ca78a337af0cb1d0a5d5bb4820ff74047ab9ca08"
   },
   "/it/blog/frasi-motivazionali-per-i-momenti-difficili/": {
     "lastmod": "2026-12-29",
-    "sig": "d54196e2223bf76a154383d9f6e8ee7a546a28929456401a94c602795d10d686"
+    "sig": "b4cde838c66519145e9936fdc62d393e48ac1f98845dd8a308586668f2ea7119"
   },
   "/it/blog/frasi-motivazionali-per-il-lavoro/": {
     "lastmod": "2026-12-25",
     "sig": "20f9594221684e69ca19beb3f44356907ef8279c5ba26c2ec6e7a1ca801f6d19"
   },
   "/it/blog/frasi-per-quando-dubiti-di-te/": {
-    "lastmod": "2026-12-25",
-    "sig": "8e6d0725f46e7de0e0bf56930d49ffb53ed5e8f997183e30d15dcd40da950e3e"
-  },
-  "/it/blog/frasi-per-quando-non-vai-avanti/": {
-    "lastmod": "2026-12-25",
-    "sig": "aefd987980d5bc38cd58d86bc380b768a55f27f5f595e9b5623e0a4c8e73df07"
+    "lastmod": "2026-12-29",
+    "sig": "188368c4df0f7e2e76cc9764147a1b1d020b2a89087c43d40c90323242f0998d"
   },
   "/it/blog/frasi-per-quando-ti-senti-in-trappola/": {
-    "lastmod": "2026-12-25",
-    "sig": "b0b2af2d40bd8ff13e0b356238e4b884ff42911a2696ccebaa9801c4353204ec"
-  },
-  "/it/blog/frasi-per-ricominciare-dopo-aver-perso-il-lavoro/": {
     "lastmod": "2026-12-29",
-    "sig": "441372d2131f5c30b0ba4f9af6d6097f76fd8f21c702d92b57bf6f396b268c62"
+    "sig": "296ee16a2e4ef7177d1aa42073248518bfcddfd57fc8aaf36d720b40131c91fe"
   },
   "/it/blog/frasi-per-ricominciare/": {
-    "lastmod": "2026-12-25",
-    "sig": "7b22f210776fe89d8a6c320881e63ab9d98a96b5efed8b92dc6d5df67f480969"
+    "lastmod": "2026-12-29",
+    "sig": "68cb62265df59028976b6ff0382d6a8ac1da9b413c5f7c76ea689fdc56e702c4"
   },
   "/it/blog/frasi-su-disciplina-e-costanza/": {
-    "lastmod": "2026-12-25",
-    "sig": "97643af86875ebace9d5dcb28fbc2490d8ab4924480e56c78826798751c14afe"
-  },
-  "/it/blog/frasi-sulla-forza-per-andare-avanti/": {
-    "lastmod": "2026-12-25",
-    "sig": "b593ae8f121f3d5a37de5349d5c1822a5fbf966aa2447e69c9319682f656fe77"
+    "lastmod": "2026-12-29",
+    "sig": "5adad6bfb9a5062c6b52689f9385a68c907d1b7ca0f4697d6e5b942f14917144"
   },
   "/it/blog/lettere-apri-quando-migliore-amica-o-amico/": {
     "lastmod": "2026-12-25",
@@ -1490,10 +1222,6 @@
   "/it/blog/lettere-apri-quando-san-valentino/": {
     "lastmod": "2026-12-25",
     "sig": "a0902c27a6882e41c98d6da49188bc405ec7c16a3c69d9b868d0bb769c2072c4"
-  },
-  "/it/blog/motivazione-o-disciplina/": {
-    "lastmod": "2026-12-25",
-    "sig": "e85ce468e6383a5661e919bb8ce18c54c1904499a655e7a191f0c47fbee4e7e6"
   },
   "/it/chi-siamo/": {
     "lastmod": "2026-12-29",
@@ -1541,11 +1269,7 @@
   },
   "/it/guide/": {
     "lastmod": "2026-12-29",
-    "sig": "e9610e4a525b6b5b38adb3c6addd5a851c66f587ceabce924db2fdb38bc9d19e"
-  },
-  "/it/guide/affermazioni-sulla-schermata-di-blocco-dell-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "9b38a4f5507af46663e43633b6bea3f62a6d555eb04b43fbe0098b2f55cca62e"
+    "sig": "a32ecf08fa4dee2c45115c840fb61fd92aa49d076e6130fa29bdb62d9426f7f2"
   },
   "/it/guide/aggiungere-un-widget-alla-schermata-home/": {
     "lastmod": "2026-12-29",
@@ -1559,45 +1283,25 @@
     "lastmod": "2026-12-29",
     "sig": "a999163256339eb3ea6a43ef0662fee38faa6414bd6f1dccaa69128b976e3cee"
   },
-  "/it/guide/attivare-le-notifiche-di-un-app-su-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "86aad0ae5d6d908a0074c233c2038c8a981d99a7bd24a2a43a7da985533cb6d7"
-  },
-  "/it/guide/cambiare-o-eliminare-la-schermata-di-blocco-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "7b2939288f9e1c8dafbe012420741c2edbb4f82cef229496f00b95d70a0e3b00"
-  },
   "/it/guide/centro-notifiche-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "e10182bec62dc7e41ab222508e50991f18777fb474bce84644c015faeee83b61"
-  },
-  "/it/guide/configurare-un-nuovo-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "d53b0b2f18a23c575ad8cd86ea89db26c6a9c0bff0942e37750dd32b8dc1f7be"
+    "sig": "ef32d6c24f9ce9c911d90ebf19aa6985296e80760311548eac1803cda8d2dba7"
   },
   "/it/guide/frasi-motivazionali-a-orari-casuali/": {
     "lastmod": "2026-12-29",
-    "sig": "db069020be87facf9b385e9346168551bd14d950596dd8646687383122d3ddcf"
+    "sig": "3723c940c0ecb4e6b0aac22a5a208fe1be46fde64a1b4de21f4196b7f8cfc368"
   },
   "/it/guide/frasi-sulla-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "2561ec245a9edf3f72999d4d38f22f02b5a671ab8be57a437bee5ae7f03fef7b"
+    "sig": "f151667fa4e886579f970c35a8ffdf3c0ce28ebe72b218147eb05af7c0721f6a"
   },
   "/it/guide/frasi-sulla-schermata-home-di-android/": {
     "lastmod": "2026-12-29",
     "sig": "5ae97e84fe98cc76cb6fea4958f2f4f50c73565261495bca40086cba0a281725"
   },
-  "/it/guide/full-immersion-schermata-di-blocco-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "c1f0198839978b2749c44112ee9d3000e8585ad1e23525ab93b48903f1f8e1bf"
-  },
   "/it/guide/idee-per-la-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "7c3cd43983a767dc8dd73b590a958697a305e2fe47f554515b3b1d61ba90cb2d"
-  },
-  "/it/guide/idee-schermata-di-blocco-natalizia/": {
-    "lastmod": "2026-12-29",
-    "sig": "cfc7945e53452683faaa65b92c916f6b8d0a941a875c5b90950d31227c8a5fd9"
+    "sig": "014d67619a2b1a3f0f62e12ad2d484998c0891a0c55ac7acc418ba204e0c4bfa"
   },
   "/it/guide/modalita-standby-iphone/": {
     "lastmod": "2026-12-29",
@@ -1605,7 +1309,7 @@
   },
   "/it/guide/nascondere-anteprime-notifiche-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "77c831c917bc49cff5b613e415e785f7013eff46f73ef0c4a2ed0146753bc23b"
+    "sig": "08795d77856bb09868c913a05fe6f971c12d8f612c7167ff7068b39435a7a59e"
   },
   "/it/guide/notifiche-android-in-ritardo/": {
     "lastmod": "2026-12-29",
@@ -1613,15 +1317,15 @@
   },
   "/it/guide/notifiche-durante-full-immersion-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "ffe2d4fc2628a8a8cce07081c8bbc6a47a8e2c1cbf61a6cd5f4641dd678c61e5"
+    "sig": "d245b05d95d8226d53b6e2fe9655de491b974f4c27ec316ce5fb3462834cf0a6"
   },
   "/it/guide/notifiche-iphone-non-arrivano/": {
     "lastmod": "2026-12-29",
-    "sig": "d30e06eb0008da32df2b75ef55b5a635fba5d919169b0b4e5e8938cd05550a61"
+    "sig": "b8d50289eb0c24d96217e1beb5f6a6a20b821d309355189a6b53cc17cfd955e6"
   },
   "/it/guide/personalizzare-la-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "7c05f9fb6abf140596da407fd59f4083aa79d616d987240c1d7a0f94d2ec393f"
+    "sig": "b15f6b2c32c46e4468c8049bf0be54be9ff1fad7a7533d484e443ea94b4fb542"
   },
   "/it/guide/riepilogo-notifiche-iphone/": {
     "lastmod": "2026-12-29",
@@ -1629,15 +1333,15 @@
   },
   "/it/guide/sfondo-con-frasi-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "0879ea9efb4240e9cff97817825329bc3c3ce0b5dcc420bb577a324bb045251c"
+    "sig": "53e425fcd617e58b4471ff5661f147bad9bc827449ad339f68e7e1e279980591"
   },
   "/it/guide/stile-dei-banner-delle-notifiche-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "dae7e0c6d85ee713d253b3b5b80f8a37e6e5e9c1490eb957cb3a4e5bfcf39e42"
+    "sig": "858622b8c43ac3218a38e3be673542566a983730dbbf19ca2c953a07d60192f9"
   },
   "/it/guide/versetto-biblico-sulla-schermata-di-blocco-dell-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "a4004f443ca3ae4e7a342089f5fffc5aa271f0b8cd33aa59ac2681572517ab01"
+    "sig": "1b12bf908a9ddfaf048c115bb4db15dd55096360bd538f9335d4e5c3b5f42517"
   },
   "/it/guide/widget-di-frasi-aesthetic-iphone/": {
     "lastmod": "2026-12-29",
@@ -1645,7 +1349,7 @@
   },
   "/it/guide/widget-iphone-non-si-aggiorna/": {
     "lastmod": "2026-12-29",
-    "sig": "c6f8adb63eed372f0f5293cf421acdaca24a780832a6b0d2b6f685b4776795f4"
+    "sig": "b7547ff5f6801e7d70e8c589e3084f43ca4aab45a5588259f1abb10cb05982d2"
   },
   "/it/guide/widget-trasparenti-iphone/": {
     "lastmod": "2026-12-29",
@@ -1661,7 +1365,7 @@
   },
   "/ja/": {
     "lastmod": "2026-12-29",
-    "sig": "8d038787dd52d753a5591d19ac6f4de54c951d04d6b2a1c73d85ae711634e0b6"
+    "sig": "dc6be279db4f8dc0054eb6fbcdc140e2bdc289c7d4a8252cc40918f83e39ff48"
   },
   "/ja/about/": {
     "lastmod": "2026-12-29",
@@ -1669,27 +1373,19 @@
   },
   "/ja/blog/": {
     "lastmod": "2026-12-29",
-    "sig": "eb889ba9493d1c3018dea8329599425977be91981452248863ba416eb7cd8c13"
+    "sig": "49052a53fa41b3752557f26a9522c2b6b171acbaf1930341e61564a9cf107e80"
   },
   "/ja/blog/christmas-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "2d35de2d5f914f3a967d3a5e080bdced2a1a27ff0c48b840e5414f51440e0857"
-  },
-  "/ja/blog/daily-affirmations/": {
-    "lastmod": "2026-12-25",
-    "sig": "50ff24436450387b55f6c5649492559e1a990fcadb594fcbf75ce03be9209420"
+    "sig": "7ee80be96aa72cc75be4adb23be03ee2789117a02a182a535a242922ab76f84b"
   },
   "/ja/blog/discipline-and-consistency-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "73a530fa508ed5b73df2e726d29f33d1de792b51368ddda5772370c4faa02e8b"
+    "sig": "8893d32cf432e8cce63cdde5930b3b9ebb0eab346380d10c4a5305453de56f6a"
   },
   "/ja/blog/feeling-trapped-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "a2458a9d593e52c4a4f59e1ecec689e17cdd92ed362969885d8bd9aacefb1d86"
-  },
-  "/ja/blog/how-to-motivate-yourself/": {
-    "lastmod": "2026-12-25",
-    "sig": "ce9b2b90ac33320695652b0a07464a9014ff408decf42b6dfadb57ec4d35938a"
+    "lastmod": "2026-12-29",
+    "sig": "ba76fde9a4f5a6f1edb2c828ef4e9d5b6bed97e460844f01f324edbedc68c16b"
   },
   "/ja/blog/how-to-write-open-when-letters/": {
     "lastmod": "2026-12-29",
@@ -1697,23 +1393,19 @@
   },
   "/ja/blog/morning-motivation-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "b6f06486b3e542b9cced182eb039914369396baa4e2e174d8fd4b27b1a57c388"
-  },
-  "/ja/blog/motivation-vs-discipline/": {
-    "lastmod": "2026-12-29",
-    "sig": "86996544572b84839079f00d34ff1281b0267ee3c54b39e16d93f6061677eb2b"
+    "sig": "63ca62d5d143e24b6db9f664f1a8562556f030fb749f0622746af031a2fe039e"
   },
   "/ja/blog/motivational-quotes-for-hard-times/": {
     "lastmod": "2026-12-29",
-    "sig": "fdc5e73b7d8cde79e37013004c1240c45f7462322b4554881e1b49225ba822d0"
+    "sig": "4a02f4a9fc1c27853aef7234c719b2339e18e1c88baf7c5f08465911c80d7328"
   },
   "/ja/blog/motivational-quotes-for-work/": {
     "lastmod": "2026-12-29",
     "sig": "42ebf96e9e767ad3093bd2aa7d943b85eeb735737e0d102a7a05e30c4b71bd6a"
   },
   "/ja/blog/new-years-resolutions/": {
-    "lastmod": "2026-12-25",
-    "sig": "c17b2c6b03602150ea1944a29c6357aee46246a993f26ca730dc2cc66be5558c"
+    "lastmod": "2026-12-29",
+    "sig": "adc40b62f86bcd8b4f1fb50f5e3869fbd00cd5d5f8601d3d178ea9f6f014fb5e"
   },
   "/ja/blog/open-when-letters-for-best-friend/": {
     "lastmod": "2026-12-25",
@@ -1733,11 +1425,7 @@
   },
   "/ja/blog/quotes-about-starting-over/": {
     "lastmod": "2026-12-29",
-    "sig": "9c19bd2d600ff8c11b0d4e2afe461d10664c8308e6c4266af654f9a48f74490e"
-  },
-  "/ja/blog/quotes-about-strength-to-keep-going/": {
-    "lastmod": "2026-12-29",
-    "sig": "212d08cb96ac0200111a4d085f2cc2439e8614d9f3dc1eede6fc6fe72968f1c4"
+    "sig": "7d5418b439f58e280a4c2d15db18c86f080fead85506f69fe30df299c96031c4"
   },
   "/ja/blog/quotes-for-anxiety-and-overthinking/": {
     "lastmod": "2026-12-29",
@@ -1745,23 +1433,15 @@
   },
   "/ja/blog/quotes-for-self-doubt/": {
     "lastmod": "2026-12-29",
-    "sig": "bfdbf8485c3595fa6d30f3e0872a45db5de15f785fc89fc9d536272294991eff"
-  },
-  "/ja/blog/quotes-for-starting-over-after-losing-your-job/": {
-    "lastmod": "2026-12-25",
-    "sig": "5d87ef63e35ff601cc245cca244592fc165792c15bda3cee5894fcdc2ab9230d"
-  },
-  "/ja/blog/quotes-for-when-you-feel-stuck/": {
-    "lastmod": "2026-12-29",
-    "sig": "e3bc15c87dc9087966599bc4161f665fd0d48ece1688633428bf430c153e623d"
+    "sig": "8d311a43dcfe7c5f5c45eb0b519b6b2da85c1408ce616b25348bfbec56e7d838"
   },
   "/ja/blog/rumi-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "980822320e824081b5839d8b82f578add009f08a821aab9ff07c5a65fdbf18e4"
+    "sig": "48186cefef282154065d0877a3143b018fe5da65ebcd94108acf98cdbc47af6a"
   },
   "/ja/blog/short-motivational-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "84848525cdc6c421a93f5bb4a7e9b8bcd1cb2e2a59e2dba8c90c9de02b375472"
+    "sig": "6ed6209a5fb5f15bcecd95193ad59e499340aaf351defc549a644e28b177844e"
   },
   "/ja/blog/victor-hugo-quotes/": {
     "lastmod": "2026-12-29",
@@ -1789,7 +1469,7 @@
   },
   "/ja/guides/": {
     "lastmod": "2026-12-29",
-    "sig": "f40ad62f2ed0d8af1ebac075db97f219336993664eba2b0b038b4ce07c6ebb3f"
+    "sig": "54e2b3a62477fa1a83c374cec6ab155cef4786e8a0e072cfc2daa3b5b4b93ca9"
   },
   "/ja/guides/add-a-widget-on-android/": {
     "lastmod": "2026-12-29",
@@ -1807,25 +1487,13 @@
     "lastmod": "2026-12-29",
     "sig": "9efb8dffb577e435df02e47d200728b6b0b5c6ee8fc5a72c40ff70a6b8b1cdce"
   },
-  "/ja/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-12-29",
-    "sig": "dc4c7d121061484d3258dd3eae1f83a2b16ff02d4a082eaf5144a5adda810c82"
-  },
   "/ja/guides/android-notifications-delayed/": {
     "lastmod": "2026-12-29",
     "sig": "ee84e838baaf21f6fa83fc53e02b4852d0e4031644dc09178f23525adf5f4657"
   },
   "/ja/guides/bible-verse-on-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "13acc8a2bc832ac9e2dc36e1508d87764c81856739536af59483e0f1eda0dd9d"
-  },
-  "/ja/guides/change-or-delete-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "431d71f32387852dd7d87d05854223127083d2c3ea4eafc6987061160b2957ce"
-  },
-  "/ja/guides/christmas-lock-screen-ideas/": {
-    "lastmod": "2026-12-29",
-    "sig": "eb2bbf027829fe99aecac543340561f9b9a60bd376d5fd704e989d3584179540"
+    "sig": "073f787e6053378dc52c78cb83f93913a39a5b3824145c46213854593033d20a"
   },
   "/ja/guides/clear-widgets-iphone/": {
     "lastmod": "2026-12-29",
@@ -1833,31 +1501,27 @@
   },
   "/ja/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "83529b5fa527eba220f46064aa71740efab46e0f76a52a38c5f88496a7b1def5"
-  },
-  "/ja/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "ab186b9d367edc4a0cd5a43d23219254873684d315d2c355ccb33c5e717f47ea"
+    "sig": "2a069f6ba16c870a87fe8649dd130c47e86784ace0fee056bb2368f709e366c4"
   },
   "/ja/guides/hide-notification-previews-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "db06c6f6357adff6e4e8889fb2bf8cbddda5d7552e96379657bc1fffcf44514a"
+    "sig": "a8a294d163534928b400054da02f3406984eecdc87920ad7a5268b521d049848"
   },
   "/ja/guides/iphone-focus-notifications/": {
     "lastmod": "2026-12-29",
-    "sig": "67f418d041de9fc4ec9a8de2f04ecaa86dc17f8a1e070c5a1f317c5d7bc0606d"
+    "sig": "8f7a410bec1d8f5ed27f331e26874d0e48395d6f91cb49314b8b0f40e9f9de96"
   },
   "/ja/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-12-29",
-    "sig": "66512a560d61b0b1144a94625f0e52d0d5f3c4b5d8a722ecc2698fbee1359467"
+    "sig": "5eec6b0860a5825d04ebb24c85a869bb972ba95fd668456d44838ec7d9a407f3"
   },
   "/ja/guides/iphone-notification-banner-style/": {
     "lastmod": "2026-12-29",
-    "sig": "3bbe8b4a838a2a6045cd982ff02e470e1fb54e00861a1272c68bce2a49eb6d32"
+    "sig": "17f3a6f00582d7eed63c6e765161ca46ca99492d529cede3cca92566a0a7b7d9"
   },
   "/ja/guides/iphone-notification-center/": {
     "lastmod": "2026-12-29",
-    "sig": "e7e2a1da7e53b3ccae3cdd76e83ab1b5225778b85cacc9c96afc49fb65136250"
+    "sig": "9b454fb365e3b0a62699a6f26fafe8a2e80d41a17ab7bb6a2af88d046b977dad"
   },
   "/ja/guides/iphone-notification-summary/": {
     "lastmod": "2026-12-29",
@@ -1865,7 +1529,7 @@
   },
   "/ja/guides/iphone-notifications-not-working/": {
     "lastmod": "2026-12-29",
-    "sig": "e2a807e30095f143557257df6f7ab691c0cf05e735834c0b3572a4ce6583b7c4"
+    "sig": "e55d5b8580a37cf3d21b652f515fe960a436205284a63b441545e007b83a9c63"
   },
   "/ja/guides/iphone-standby/": {
     "lastmod": "2026-12-29",
@@ -1873,19 +1537,15 @@
   },
   "/ja/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-12-29",
-    "sig": "c21a950b965fce261507a8ae159855e4c4077f609e9c2339f35360e4d2481be7"
+    "sig": "fd62c297a3977fbde66064a9f02a3952e3945879cf03c707fc98feb7116f7d23"
   },
   "/ja/guides/motivational-quotes-at-random-times/": {
     "lastmod": "2026-12-29",
-    "sig": "98ec280d053a2620bab7a59e71dc2db2e3be6cbaa0d7020a26fb905359e92880"
-  },
-  "/ja/guides/new-iphone-setup/": {
-    "lastmod": "2026-12-29",
-    "sig": "ec0da29592a6153903a8e4ba66a9e95a773aa7eb5a92411fbfbbb009e81025cf"
+    "sig": "afbaff866d998c1b93234b10aaf26dc265878da103689f3827c392497e9d7030"
   },
   "/ja/guides/quote-wallpaper-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "8f609cd9799fb61a129daccc9964dc8615636b4ef7a064aa98e19b7decde728f"
+    "sig": "ae8418d6beb5caaa946c0fba541207e9889a985d12dcc4b09f3a5a59f9e0667f"
   },
   "/ja/guides/quotes-on-your-android-home-screen/": {
     "lastmod": "2026-12-29",
@@ -1893,15 +1553,11 @@
   },
   "/ja/guides/quotes-on-your-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "4bdd7fde8898ad0d9d77f6b030c8ccb145af6c8663de7245be6ac206eae7bd41"
-  },
-  "/ja/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "5d23f7fc5411118e755ff192b17955cb8c2506398aef5d61ab88c56a7e3355b6"
+    "sig": "7d0f40a1ebf81be262d1d99433df808f32b90f2f671c40e4f76e26d09b342df3"
   },
   "/ja/help/": {
     "lastmod": "2026-12-29",
-    "sig": "0bd8b196697e7615be694859b2eb91675fdc23867f2db9fbb66c9af6408b978d"
+    "sig": "bff1e42892d22b21220492474dc6c7f9a8a1f48bbdd8fd9255e0c8c47bde292a"
   },
   "/ja/inspirational-quotes-lock-screen/": {
     "lastmod": "2026-12-29",
@@ -1929,7 +1585,7 @@
   },
   "/ko/": {
     "lastmod": "2026-12-29",
-    "sig": "f579f1f806c461132f416273bf87cffc1a14ab8e37fd254a2d35b62dee117363"
+    "sig": "5646e0b44a85d6e92397ca336b85707eb0b51de17d9a5e55728f65904c562fab"
   },
   "/ko/about/": {
     "lastmod": "2026-12-29",
@@ -1937,43 +1593,31 @@
   },
   "/ko/blog/": {
     "lastmod": "2026-12-29",
-    "sig": "e5329f838569dcf00a1e45ebe5a2eacac97845c00d4beaaf7bcbe682f5d6edad"
+    "sig": "006a5b36b099f211188efef04e1bce5860036e584dbc85e062a627d422bfb7fd"
   },
   "/ko/blog/christmas-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "8c0c905800cabdbef005885edb3ebd2d3a7a6b674a94f8ce1b8d308e86cd9f94"
-  },
-  "/ko/blog/daily-affirmations/": {
-    "lastmod": "2026-12-25",
-    "sig": "a52d8c06829c655b00eaae5fb5e6609f534f102078e58ab256bbf881d2ed531e"
+    "sig": "f41d59b59e720b4091960b53930327a1a062f37c7306165907c2afc17e12ed69"
   },
   "/ko/blog/discipline-and-consistency-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "a88721e308abdf12caaf2b08f4b37a1a9cd46311647373b07d4d04056df77193"
+    "sig": "17a399e1ba1bdbd98426d01f9fdbada039adbf189351d596bd553e12f95ace89"
   },
   "/ko/blog/feeling-trapped-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "2970aa9860849cc867677ac9049048e4d8ddf9473192c5c6018cd73904335294"
-  },
-  "/ko/blog/how-to-motivate-yourself/": {
-    "lastmod": "2026-12-25",
-    "sig": "e445042e14ab64698fd54ff0f9932de5f0fc9f6d72dd11b2109c5da7886ebd2a"
+    "sig": "fef8ee21c907644602eba88aecfcd487055639192cca4e0c26e82cd3813cf6d7"
   },
   "/ko/blog/how-to-write-open-when-letters/": {
     "lastmod": "2026-12-29",
     "sig": "360e6d74dbdb3c74f86d3b0e806fd3eb97c87c314f7584f20a1008e4b6fe5d48"
   },
   "/ko/blog/morning-motivation-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "aa7eea66540d8b35f60e3d973f240ecf95eca608a10d65e09e191f71df6aa3cd"
-  },
-  "/ko/blog/motivation-vs-discipline/": {
-    "lastmod": "2026-12-25",
-    "sig": "5a4b6c2779f9bf0dcef559561788090bbe936665a3134bf66b87571fbd5f9a95"
+    "lastmod": "2026-12-29",
+    "sig": "ae3aea8df4113b8e99a0b9d9121e2a7f42ce8b8d73dd6cbed34e1404d4011f97"
   },
   "/ko/blog/motivational-quotes-for-hard-times/": {
-    "lastmod": "2026-12-25",
-    "sig": "b1f48d64220a55f4bf279bb96d278cb78ead9ce0890d365cce84195a66275cb9"
+    "lastmod": "2026-12-29",
+    "sig": "1948de427df0cb506577d08b9c7a798217b20fc6e88a5e15442387f2efca76e8"
   },
   "/ko/blog/motivational-quotes-for-work/": {
     "lastmod": "2026-12-25",
@@ -1981,7 +1625,7 @@
   },
   "/ko/blog/new-years-resolutions/": {
     "lastmod": "2026-12-29",
-    "sig": "10fe1b8c51161544f859835e38b68f7bb9de116978b23d0d621c091d8a079fc3"
+    "sig": "820a05ee95db4ab689521df2d6b46b6b1195d718628f41a5c567c7eea6d47ff8"
   },
   "/ko/blog/open-when-letters-for-best-friend/": {
     "lastmod": "2026-12-29",
@@ -2000,36 +1644,24 @@
     "sig": "c9e7113c8141077e1620dbc65b2788c390ba991e47c6322d5e0e52bd6d7ecc3f"
   },
   "/ko/blog/quotes-about-starting-over/": {
-    "lastmod": "2026-12-25",
-    "sig": "c42974f8ebf08fe933be9a162ed49c78d862a0e32cb9c524cd79020065ef3053"
-  },
-  "/ko/blog/quotes-about-strength-to-keep-going/": {
-    "lastmod": "2026-12-25",
-    "sig": "032fcfd7cad3bde54fa195a97f807e882267503c0eef929f3974db3a138c3c49"
+    "lastmod": "2026-12-29",
+    "sig": "19d52e293f6c6a17664d3216f658a588e52999988ef4ab1b63846cb974ee1677"
   },
   "/ko/blog/quotes-for-anxiety-and-overthinking/": {
     "lastmod": "2026-12-25",
     "sig": "62c469760bbae54419cf6819ae4ec01442c1d861bfbff0be799d74e109b582ee"
   },
   "/ko/blog/quotes-for-self-doubt/": {
-    "lastmod": "2026-12-25",
-    "sig": "4920e47d7e43a021675c522ec51742a5f6afd7005c2d6fcec71669f665ae564c"
-  },
-  "/ko/blog/quotes-for-starting-over-after-losing-your-job/": {
-    "lastmod": "2026-12-25",
-    "sig": "7f9c6b59f6835b2d60764d618b70b64be28a933f55a76240cbe99ad8b1992cdd"
-  },
-  "/ko/blog/quotes-for-when-you-feel-stuck/": {
-    "lastmod": "2026-12-25",
-    "sig": "dd16a313153265db369efc9a54b5eb0e2c62eba880616e58148c3dfb2cb42a4f"
+    "lastmod": "2026-12-29",
+    "sig": "24ff6847907408bf3f59a2be807704cb94f2ff5bd4d5842e5460cd113ae3732d"
   },
   "/ko/blog/rumi-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "74c11baee004337a925efae986c06a273fc048fd856877af149d677c2a3df649"
+    "lastmod": "2026-12-29",
+    "sig": "44748885fbe102e7f2463f3c2b3cd46b726b46a8144b43bc5d28912c11ca015d"
   },
   "/ko/blog/short-motivational-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "e69d2db6e55eb8f1e4a775c31315431617a9f7cec614126af9d9bdd17ded9e87"
+    "sig": "30b68bf797276ac26a1473cdf512e5fa45e07efaa08b5bc4c42d49adb290b6a9"
   },
   "/ko/blog/victor-hugo-quotes/": {
     "lastmod": "2026-12-29",
@@ -2057,7 +1689,7 @@
   },
   "/ko/guides/": {
     "lastmod": "2026-12-29",
-    "sig": "113b651e193045f82ccbe998433ce27a0bb649bb524cc6a0b1f62e623e95609f"
+    "sig": "7fc1292305c5d265336fed9be93a16add45d5a53b7750f666ca3765311988635"
   },
   "/ko/guides/add-a-widget-on-android/": {
     "lastmod": "2026-12-29",
@@ -2075,25 +1707,13 @@
     "lastmod": "2026-12-29",
     "sig": "d1a961844876d6d9b9117e0a652c6496960ea9e974af63c257007b371bd47442"
   },
-  "/ko/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-12-29",
-    "sig": "addc3b56004d0af6615317175c534de3c0cc1bf489bd4774aac96304066c1335"
-  },
   "/ko/guides/android-notifications-delayed/": {
     "lastmod": "2026-12-29",
     "sig": "16d8d0694539f167e95c2b8999d701fba1aea16cc6c0a6346ba7b426da13909b"
   },
   "/ko/guides/bible-verse-on-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "a38afb266e53ea687ee0ebb1b047fa041f94dede71f4e9fae95d56f637a3b102"
-  },
-  "/ko/guides/change-or-delete-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "92d044f83aab54ab93458a67df750846f8f558d37284370c2a82d4167c8ebd90"
-  },
-  "/ko/guides/christmas-lock-screen-ideas/": {
-    "lastmod": "2026-12-29",
-    "sig": "dd1b3a427ba0199499ef91308e6d91617d6abae3e6a63bd85ac8d765092ff10a"
+    "sig": "60286858d33257de6dcec372b6649c7c91b6778b73237faa0cd7ca3c526e7bb4"
   },
   "/ko/guides/clear-widgets-iphone/": {
     "lastmod": "2026-12-29",
@@ -2101,31 +1721,27 @@
   },
   "/ko/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "9f76a03c5c823a847774b1d9ffa2ac7a78284adff4dd8af1e8ee4ca98b25f770"
-  },
-  "/ko/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "470084077df5b49a4fe207a26529b39de07b26b45c7d32c1cce8d676e09802ff"
+    "sig": "ada8b22d36aaf06e7645f58411712cee46a2ce629c0a059dcd9abb0589e1b170"
   },
   "/ko/guides/hide-notification-previews-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "0503d54fef4922e12b03ea297b937a26d8cc055c318212b54e2e56ac5e700130"
+    "sig": "ece239de42826f0811c2c1beee89f72fc2e06e4fb48714b735eb0d45986ce116"
   },
   "/ko/guides/iphone-focus-notifications/": {
     "lastmod": "2026-12-29",
-    "sig": "0eee13ddf1e59374e0632a5c03c648337181685bf1e8957d67e2cb08d1f22601"
+    "sig": "1d932febcd5fe0729a3fdd507bf862f61b6d78427f8154e100e9d7bcd382281f"
   },
   "/ko/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-12-29",
-    "sig": "b15a5489393aa708fcc817bcd493aa4fe00779e6cb3e66d2d16ef19d965f637d"
+    "sig": "c3065f4d280374287d2f5dfcee82412d593e6b7e84c6a3c5d34d1dd3a703b396"
   },
   "/ko/guides/iphone-notification-banner-style/": {
     "lastmod": "2026-12-29",
-    "sig": "d94b0708c30c0d42a5e934c0cca3e86a52e3e46f0c491b430df2f2d5531e4d09"
+    "sig": "df687f5064d291309732f2a9c154053eaaf201f64a0f21e01516ea24886968f2"
   },
   "/ko/guides/iphone-notification-center/": {
     "lastmod": "2026-12-29",
-    "sig": "205f2c4dbe831717528fe0477be950bf5ba1752e78140d1f10b6be72c9e26f25"
+    "sig": "e3e8f1b2f127e92b711808b4aa57fb9b3e6c95df4c2095dddd9af9cd37d30999"
   },
   "/ko/guides/iphone-notification-summary/": {
     "lastmod": "2026-12-29",
@@ -2133,7 +1749,7 @@
   },
   "/ko/guides/iphone-notifications-not-working/": {
     "lastmod": "2026-12-29",
-    "sig": "d4d78c74e99824d8f4de5c41630ef1bebb5479ef379abea13e2750de12ede2eb"
+    "sig": "45f35a2f5bdd0670e264ff5abf3b7f8dca547a20ab9e437bf52caf120df5179c"
   },
   "/ko/guides/iphone-standby/": {
     "lastmod": "2026-12-29",
@@ -2141,19 +1757,15 @@
   },
   "/ko/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-12-29",
-    "sig": "b9773c5a81510789f62a059ca66e9692837c282004440e6089738c7a67f4ddca"
+    "sig": "b1163319ae50139823f19e825845a86321a69da5d01da31f4fce97ba28ad18e4"
   },
   "/ko/guides/motivational-quotes-at-random-times/": {
     "lastmod": "2026-12-29",
-    "sig": "4f5d42d8eb1fb4f289049bf891496f6f01013580bd96054784cba8fb7f95797d"
-  },
-  "/ko/guides/new-iphone-setup/": {
-    "lastmod": "2026-12-29",
-    "sig": "5cb39b1583b68fcbdd819e46babe2852a386dbd043a806126a2aa898c68c3010"
+    "sig": "0fe0eeed35d099e6fc3db5d5a4031f72d8ca5371224f7dc932703b01dca2d6cf"
   },
   "/ko/guides/quote-wallpaper-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "ed1633ec8a942ec1ed31d6ca3f93a869b3878629c8c1a06eaff09850f339d455"
+    "sig": "6f06cb64d6f2e5e8c75c2f84f98de4bc9d534542f9c43a8b181a5e8ee2a15909"
   },
   "/ko/guides/quotes-on-your-android-home-screen/": {
     "lastmod": "2026-12-29",
@@ -2161,15 +1773,11 @@
   },
   "/ko/guides/quotes-on-your-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "849f594e1208401c81210751decb164d274f3e6dfe79e31b0655a2b4a65bef41"
-  },
-  "/ko/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "f8d989a0f9e883a5f51a7a3c4d18efe9b080a6729388608fd0814fc7855143c3"
+    "sig": "fad1bf7e78b142b37fa1687a5922660aa75b22aa4b6b9f00a5672a6303f52656"
   },
   "/ko/help/": {
     "lastmod": "2026-12-29",
-    "sig": "4d23f954057101538336d2f7ad2024d8a60d617c00c32534a5a363b289883837"
+    "sig": "70536512f07cfc784255a3c02ab7de07c7308928a3bdd07258378c3166c446a5"
   },
   "/ko/inspirational-quotes-lock-screen/": {
     "lastmod": "2026-12-29",
@@ -2209,7 +1817,7 @@
   },
   "/nl/": {
     "lastmod": "2026-12-29",
-    "sig": "817103e4c52ccb7320ea5338593251d9544b9fda082204acc4282cfe2700aca3"
+    "sig": "0ea900d09b64c41cccf35e7f5c7e038952319dd8759e4adad20d2183a5bd7946"
   },
   "/nl/bemoedigende-woorden/": {
     "lastmod": "2026-12-25",
@@ -2217,39 +1825,27 @@
   },
   "/nl/blog/": {
     "lastmod": "2026-12-29",
-    "sig": "115fbfa5f1e21031d270971bc7757cd767791c546e2b50f0b47491efd74230a0"
-  },
-  "/nl/blog/dagelijkse-affirmaties/": {
-    "lastmod": "2026-12-25",
-    "sig": "a5dcce5c8b9634f32043e7a56c75c60dfc3b1f84f5aff39b559e3c7360a8f40c"
+    "sig": "cd26a90f8a5de6b004d5572672c02085a3908cb0358d1905b5f09e3e81f81f9b"
   },
   "/nl/blog/goede-voornemens-voor-het-nieuwe-jaar/": {
-    "lastmod": "2026-12-25",
-    "sig": "00b2132110ad10999736d96ab8e27e6d7ccf6d6dfef6d96d735eb70394d624fb"
-  },
-  "/nl/blog/jezelf-motiveren/": {
-    "lastmod": "2026-12-25",
-    "sig": "333185d78df09f28bad133f0fcb16d0f63aae59b1b5ccbf69322416e349966b5"
+    "lastmod": "2026-12-29",
+    "sig": "894070b1aa13a3b17ac0bf75e56e468ce920b266398b6d07786d0ca080e0b9cd"
   },
   "/nl/blog/kerstspreuken/": {
-    "lastmod": "2026-12-28",
-    "sig": "82bb0021a432124932afc8a5973a9dad5e30f7beee50c2a2bb7ea3bcb90a3c31"
+    "lastmod": "2026-12-29",
+    "sig": "4b4f7d02d23d724ba4b057eecdaa4b80189ddd6709dab7bbd97a27e69fa880a5"
   },
   "/nl/blog/korte-motiverende-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "7f9facbd1ca97a87ee8737945c421bf0d1b29a460e7c226dc04fa2ada1af1b35"
-  },
-  "/nl/blog/motivatie-of-discipline/": {
-    "lastmod": "2026-12-25",
-    "sig": "437faf532e918f6a8f098c5eecc1e2a406aa190b29283a9d5c68d9b9fdf8c916"
+    "lastmod": "2026-12-29",
+    "sig": "6516013f4324a9edcc30a092f5b09a7a50165b6fd9b09f39bfa571a006af02e7"
   },
   "/nl/blog/motiverende-quotes-voor-de-ochtend/": {
     "lastmod": "2026-12-29",
-    "sig": "c3c3b0afc83e54e162fef9bcb1e3a1de7a356b6691d22a4d21d64761dd0d693d"
+    "sig": "ceacdbe38d62dc8e14b0445e84a31addf2023b5b4f7844f5eb66e1598b59e3d6"
   },
   "/nl/blog/motiverende-quotes-voor-moeilijke-tijden/": {
     "lastmod": "2026-12-29",
-    "sig": "58176232718688dad664db20cdab935408b082005fcf7f6b98af85eb14a1c6c7"
+    "sig": "9fa9de4c0cd71b5cf772c19c6d6959cab912fbaa60194f5a41d34b2eacde3701"
   },
   "/nl/blog/motiverende-quotes-voor-werk/": {
     "lastmod": "2026-12-25",
@@ -2276,40 +1872,28 @@
     "sig": "db7961183a3e426875bc87b1191a295298e94d7294d3e204201d562b5d3e49f0"
   },
   "/nl/blog/quotes-als-je-je-gevangen-voelt/": {
-    "lastmod": "2026-12-25",
-    "sig": "22f2493edd469bb1e1597192c6b9b788794433a1229161ebac9b05a411616056"
-  },
-  "/nl/blog/quotes-als-je-vastzit/": {
-    "lastmod": "2026-12-25",
-    "sig": "528911c4897ad7b245d74448a4ab885fb0d23b503ff010f64ac0c299abf5e2ef"
+    "lastmod": "2026-12-29",
+    "sig": "b9a08f7ea7e5b16107b02eefc3ef3046e2585b1a0e69ee7e3cc6565273d63a6c"
   },
   "/nl/blog/quotes-over-discipline-en-volharding/": {
-    "lastmod": "2026-12-25",
-    "sig": "be805478bb4dc697df64af98a528927d0f91a494c3c201fe51c991ea7f0871b1"
-  },
-  "/nl/blog/quotes-over-kracht-om-door-te-gaan/": {
-    "lastmod": "2026-12-25",
-    "sig": "510ae37d7bb3f7ee68e32a447e79e3fe23ff5b71d2604031175710712a221c1c"
+    "lastmod": "2026-12-29",
+    "sig": "3d609a1c041912c904ac09af56a0b3382ae0380f5008f4f4668a7db1e22827e9"
   },
   "/nl/blog/quotes-over-opnieuw-beginnen/": {
     "lastmod": "2026-12-29",
-    "sig": "337fddb9c8ac6558cce8c37151d550747963d9fb78b8fd8fe7f16de3ab4d8fc4"
+    "sig": "35cf4b9a22b46b0b0c5dfa44070c88ee9e37ea1137081faaf13e72a7b0e70891"
   },
   "/nl/blog/quotes-over-zelftwijfel/": {
-    "lastmod": "2026-12-25",
-    "sig": "221c7f97106a931f53177c7513bdd3261192f1c97cfad4717e13849d34a106de"
+    "lastmod": "2026-12-29",
+    "sig": "abfa26c3073052127c420b028b897f950eb612739e8da18f004622b2ab388aa2"
   },
   "/nl/blog/quotes-tegen-angst-en-piekeren/": {
     "lastmod": "2026-12-25",
     "sig": "508de0f8bdc313c08904ecd626e6cb6f6c6a13e86c23d1e32b75337a6f20b9ba"
   },
-  "/nl/blog/quotes-voor-een-nieuwe-start-na-baanverlies/": {
-    "lastmod": "2026-12-25",
-    "sig": "21453ea018d673b7f7f84217b1e8c9db8820daf220d80ec777b45c428b172202"
-  },
   "/nl/blog/rumi-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "ee79267be8e831738e938f01cc289b468e031e9820442b72564889da6924061b"
+    "sig": "e0620d2cb1a86495d831948a3ff0073ce20ee475a8e677473cf0ce81e1bc53b9"
   },
   "/nl/blog/victor-hugo-quotes/": {
     "lastmod": "2026-12-25",
@@ -2321,19 +1905,15 @@
   },
   "/nl/handleidingen/": {
     "lastmod": "2026-12-29",
-    "sig": "6ebc822daa72d731b7bc0859ab876dbdfc617394cff2c0fdcba292f77f20bc6d"
+    "sig": "e01d53f6c36ed4c632d4a07dc95c05f74d9dce05a8a6bcc0bc9192aff3087d9a"
   },
   "/nl/handleidingen/achtergrond-met-quote-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "cc0021d8652675fc429957b7328b39559eeee1fa948179d82e48a1d47ca27c85"
+    "sig": "18ecfc2c0c950d1d4ffdab5bf8dfea05713eaefd9f5213f70ee3882f8d491671"
   },
   "/nl/handleidingen/aesthetic-quote-widget-iphone/": {
     "lastmod": "2026-12-29",
     "sig": "089e6cdc12ef20207fd886adcc4864877f6003688e9a3bf7a9dbb583135721a5"
-  },
-  "/nl/handleidingen/affirmaties-op-je-iphone-vergrendelscherm/": {
-    "lastmod": "2026-12-29",
-    "sig": "8008fc08f230818b9d4e5b8ff2cf23b49b05c70a9ead54ca8268ddd56014caa1"
   },
   "/nl/handleidingen/android-meldingen-komen-te-laat/": {
     "lastmod": "2026-12-29",
@@ -2341,19 +1921,15 @@
   },
   "/nl/handleidingen/bannerstijl-meldingen-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "aa5e3a2d14657a2a774c21c181575b03bf5c022c6a71727dd07bc5354639f5ff"
+    "sig": "76221115638965eab21aa6ef1938f9e70a94fe87de910c358da972d1457971aa"
   },
   "/nl/handleidingen/bijbeltekst-op-iphone-vergrendelscherm/": {
     "lastmod": "2026-12-29",
-    "sig": "ae29c7df1eaa66ec1c37b48193032164edf2246df69448d2f2f5eeddbb87452c"
+    "sig": "3dde85a0be5868bb7ea0cbb7c2fcd15f500ac1ef9e67f3e0c803cdcfaf4aa721"
   },
   "/nl/handleidingen/doorzichtige-widgets-iphone/": {
     "lastmod": "2026-12-29",
     "sig": "70e6856b572601aa031efaa849fea56d9a90dee773b1821241eda72abc16c272"
-  },
-  "/nl/handleidingen/focus-vergrendelscherm-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "e60dd6fcd15b1f7c5bfa2bb92f365e67ef2709fa1a9430d5fcdb80a23cab614b"
   },
   "/nl/handleidingen/gepland-overzicht-meldingen-iphone/": {
     "lastmod": "2026-12-29",
@@ -2361,51 +1937,35 @@
   },
   "/nl/handleidingen/iphone-meldingen-komen-niet-binnen/": {
     "lastmod": "2026-12-29",
-    "sig": "4410bf19365c583f543e737d2d54de5184cb0111e6bec9dae06a699ca831c5e3"
+    "sig": "189144213e028797db91b6b354eea0259b3a62f51d17817903fe08fc3598e5aa"
   },
   "/nl/handleidingen/iphone-vergrendelscherm-aanpassen/": {
     "lastmod": "2026-12-29",
-    "sig": "53ec4ec27ddc7db560d761c2611e92c44c900faa354c728290e74f991c07baf2"
+    "sig": "65346afad713d486a0033f3cf3c0166f26241bb7557696fa92f575e85b626e90"
   },
   "/nl/handleidingen/iphone-vergrendelscherm-ideeen/": {
     "lastmod": "2026-12-29",
-    "sig": "871703630fb006d30259dcfecc8a1a1ecfaf9418086fe8c76f3570bdc78c4ace"
-  },
-  "/nl/handleidingen/iphone-vergrendelscherm-wijzigen-of-verwijderen/": {
-    "lastmod": "2026-12-29",
-    "sig": "189dc16163f14e58b32d0ff29206f993a17a9232790f12c2ab19c1dc55021295"
+    "sig": "0d62777777e07b5f5e44a46714f1afa4793dfc9cefa273426bf2b10114d401ca"
   },
   "/nl/handleidingen/iphone-widget-wordt-niet-bijgewerkt/": {
     "lastmod": "2026-12-29",
-    "sig": "08bc69cd2da486e0a3ec72fa3d7115ad7187397e591df7259264aa45e8ff4a92"
-  },
-  "/nl/handleidingen/kerst-vergrendelscherm-ideeen/": {
-    "lastmod": "2026-12-29",
-    "sig": "cd374ff7422ab62c5045f21702d9df4da339a4b5dda26e2649d5f175a2d9162b"
-  },
-  "/nl/handleidingen/meldingen-aanzetten-voor-een-app-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "283f77d3eb5d06563b2c95a7939cc48926e6497b6872cd3047f8143b2fba8b04"
+    "sig": "62715cfce509d4f5c6965c83dd6f3c740a05a47b704b0d6fff62bbdf3fb32923"
   },
   "/nl/handleidingen/meldingen-toestaan-tijdens-focus-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "088deb2c2178bc1c783300608f9b5db999aaa90e94d3ea3f25bbf7fe37062342"
+    "sig": "7e4479521840612cea77f69ddf9dd95b0c63e12605a834b521e4d8c957317c3f"
   },
   "/nl/handleidingen/meldingen-verbergen-vergrendelscherm-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "9c9bc846196afaf99dad4b9999a6fe15bfa19a63e0233dd5e3e898d74b531c27"
+    "sig": "45c708c427f0720e7e8fbafbb2fedf1e25fc2901219cc111f09b0b2f6eb30bd3"
   },
   "/nl/handleidingen/meldingencentrum-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "ff53d79cf38c5c90ada05df08441851157dca5edda0a4136306a1a08f291c1ff"
+    "sig": "9e90b09c2cacf6b44e9295d44c26e5014bf54d4e3a32e40b7a9fa4900486e5e3"
   },
   "/nl/handleidingen/motiverende-quotes-op-willekeurige-momenten/": {
     "lastmod": "2026-12-29",
-    "sig": "de71c82c34c8ed0cf68aeb0aa469c91b87dfe533d3e63bfdc0be24116c59a205"
-  },
-  "/nl/handleidingen/nieuwe-iphone-instellen/": {
-    "lastmod": "2026-12-29",
-    "sig": "ed01b97de7a73f9ea9323a0480ad4c98c92ecdf4756dff8389cf37b2d1969623"
+    "sig": "647ed6d279e73f0b3a0e2c5593af06a84d074c7a32a7111bd8c599424168661c"
   },
   "/nl/handleidingen/quotes-op-je-android-startscherm/": {
     "lastmod": "2026-12-29",
@@ -2413,7 +1973,7 @@
   },
   "/nl/handleidingen/quotes-op-je-iphone-vergrendelscherm/": {
     "lastmod": "2026-12-29",
-    "sig": "be71a425da34ec18acab4f1ae78b3a77c2de420b12dda74bd6f3604a9171f273"
+    "sig": "7ec560cefc6db18cc274ecf53f730457f6bcd1c87d8bb0f9d211cf9268e4f2d0"
   },
   "/nl/handleidingen/stand-by-modus-iphone/": {
     "lastmod": "2026-12-29",
@@ -2433,7 +1993,7 @@
   },
   "/nl/help/": {
     "lastmod": "2026-12-29",
-    "sig": "98621320f1c9ead8ca561bc21dcad036477a14f46c2006e8c0058c0a23b2945e"
+    "sig": "3ecde29c72d36959b51442484c22afc0544735a4b077a5f4a3c286edf9290bb6"
   },
   "/nl/inspirerende-quotes-vergrendelscherm/": {
     "lastmod": "2026-12-25",
@@ -2493,19 +2053,15 @@
   },
   "/pt/": {
     "lastmod": "2026-12-29",
-    "sig": "ecdecef928a4e30d65eb61feb1a0e01fd5735603987e684376498332bdfbaf94"
+    "sig": "07bfa7184d25546354022ab265302de59fcd188ee65eebbcb14ecd691825d25e"
   },
   "/pt/ajuda/": {
     "lastmod": "2026-12-29",
-    "sig": "caab16ea06a96bf701a279a5f6a68162eba2de4a4aa10a97a6982e81d37d028c"
+    "sig": "96eb583fa2e7267ba7b48679cd08494863d4c9f852a588a71a8d8412a214a7e3"
   },
   "/pt/blog/": {
     "lastmod": "2026-12-29",
-    "sig": "87590f3783c38cb5a033b052fcfd25b701e78c58d287e6036f1b95b00e3aaa06"
-  },
-  "/pt/blog/afirmacoes-diarias/": {
-    "lastmod": "2026-12-25",
-    "sig": "0e4ef3dd799e7ef61328909c2e1357c99a697295cce0e8c5ed2a6666b90673e2"
+    "sig": "09b0ea37f6a8ab700153b39d5986965c4ca3e60e8ecd86062774a608343f3ebe"
   },
   "/pt/blog/cartas-abra-quando-para-ele/": {
     "lastmod": "2026-12-29",
@@ -2527,41 +2083,33 @@
     "lastmod": "2026-12-29",
     "sig": "fb08698e386164c8ebcb253e6f2970a68213fff964b4323206bfdfe0f7a9cc3d"
   },
-  "/pt/blog/como-se-motivar/": {
-    "lastmod": "2026-12-25",
-    "sig": "c645f9c503476d1c3ff2b894b3c367d7db2190a99e17d68e026709b5c18baaf8"
-  },
   "/pt/blog/falta-de-motivacao/": {
-    "lastmod": "2026-12-25",
-    "sig": "ffde9c7b910bdb42ad781dd57238498dd9d95e7ff67c44e6345166a5971ccae4"
+    "lastmod": "2026-12-29",
+    "sig": "936cd54e5e2ba30c63aff5fdd9a27ef24fac7bfaa7ed1db7ff854071ef646d0b"
   },
   "/pt/blog/frases-de-disciplina-e-constancia/": {
-    "lastmod": "2026-12-25",
-    "sig": "4f3022384b3c9f90f0855f2990d605ed81788cadf67a4fac4efbe3c4153530ca"
-  },
-  "/pt/blog/frases-de-forca-para-seguir-em-frente/": {
-    "lastmod": "2026-12-25",
-    "sig": "fbb5a82e16b7dc0952ae7d19646d641e74ffb17adb4d2a1031d77e6fdbd56912"
+    "lastmod": "2026-12-29",
+    "sig": "b2f4df716ac33538a38f0e21a4333aefeeb3f249fe1e1380a01a3d374dd7dd4e"
   },
   "/pt/blog/frases-de-motivacao-para-a-manha/": {
     "lastmod": "2026-12-29",
-    "sig": "272f4525642cd6657709a33e53b191666a7c6fbd8c38eba2af0d2a1acf7668f4"
+    "sig": "3c66172d04432c2579ff4446e027328f69b244904cf9475a3eebdfc246bc4519"
   },
   "/pt/blog/frases-de-natal/": {
     "lastmod": "2026-12-29",
-    "sig": "069f56705e900e5f21adab5883800d796e9d68e2d424d2453462f717686e4d0a"
+    "sig": "8cfbe79c2ee491fbd53fee71556454292a25d8a9d2f7c26fdbf6f0f209f986a7"
   },
   "/pt/blog/frases-de-rumi/": {
     "lastmod": "2026-12-29",
-    "sig": "4c7798c1de5a94360b565de33efa8a6572f49e163b15bc023bf3424bf28165c5"
+    "sig": "b307098a6f41be8eade6182cfce198ae93fe387b7f426d0354716dcdf20ee963"
   },
   "/pt/blog/frases-de-victor-hugo/": {
     "lastmod": "2026-12-25",
     "sig": "83649a922d2fae185595d2780882f5a78cbe0a80b9bf4f9f430bf6a6663f5acf"
   },
   "/pt/blog/frases-motivacionais-curtas/": {
-    "lastmod": "2026-12-25",
-    "sig": "fab46c1642c2a5b3c7393b276a19e8a4af6537c80832916313605b745f203ca5"
+    "lastmod": "2026-12-29",
+    "sig": "201aa592eba0b7659600196e4c161d704a26c4ada9fa87d194f22289c94bb92d"
   },
   "/pt/blog/frases-motivacionais-para-o-trabalho/": {
     "lastmod": "2026-12-25",
@@ -2569,39 +2117,27 @@
   },
   "/pt/blog/frases-motivacionais-para-tempos-dificeis/": {
     "lastmod": "2026-12-29",
-    "sig": "f3c189498cca0b00bd8b7897ec1dcab283d818bc86e71e7b8d5111d6d4d6f561"
+    "sig": "9906dcd4a2d2e5d15c5df691b815890138a200531ac466e9b1da3ae9fba3f784"
   },
   "/pt/blog/frases-para-ansiedade-e-pensar-demais/": {
     "lastmod": "2026-12-25",
     "sig": "8fc38fcb3800c77ea5f2422112a824b89f474596a5a44bad42ffbec54b3ae0b6"
   },
   "/pt/blog/frases-para-quando-a-vida-parece-sem-saida/": {
-    "lastmod": "2026-12-25",
-    "sig": "667eb7a8bb2772e37f21ddebfa6dc8cefac40085890db6d05b35148a99e0aca0"
-  },
-  "/pt/blog/frases-para-quando-nada-anda/": {
-    "lastmod": "2026-12-25",
-    "sig": "7b6a37fca12e969f3f9d69b1ace94ae08dc858a88799724e85d8b069619fec24"
+    "lastmod": "2026-12-29",
+    "sig": "a25ddfbe2bc1b31ba64cc2aa177f3e58117903556beccb774df88b7a423f56ba"
   },
   "/pt/blog/frases-para-quando-voce-duvida-de-si/": {
-    "lastmod": "2026-12-25",
-    "sig": "0f1ed366d75e70279463f03fb639f31f24e211c7ce409f8d16593e680c6c227d"
-  },
-  "/pt/blog/frases-para-recomecar-depois-de-perder-o-emprego/": {
     "lastmod": "2026-12-29",
-    "sig": "13e7188dd5fbb7db18463ca8fb89ca745803519ca56cf03034b487ecc8e38255"
+    "sig": "904e53c1cd4f6f071f6917de628ceb5ed453a2fdae69115d6f081c8439448eb5"
   },
   "/pt/blog/frases-para-recomecar/": {
-    "lastmod": "2026-12-25",
-    "sig": "e4ffbd544589cdf3bef370eb6ee1f8371ae181a6a1350bf67eb8fb7d8abff3f3"
-  },
-  "/pt/blog/motivacao-vs-disciplina/": {
-    "lastmod": "2026-12-25",
-    "sig": "bbbf3c7c8a12c97b9316fa63ce4bd22067cf4c3135dad2dac110529dd29185a1"
+    "lastmod": "2026-12-29",
+    "sig": "24a4464c26ac1cf9849ed1d032e92c76d5649b4978ba01706e61c2cf6cc9b244"
   },
   "/pt/blog/resolucoes-de-ano-novo/": {
-    "lastmod": "2026-12-25",
-    "sig": "b91bd4fb4292f155d743f0ed41b5d1efdddd7560975db20796d1ac58aa83a9bc"
+    "lastmod": "2026-12-29",
+    "sig": "a1ffa7b6339d03a068eca11634440d3594c72ce92b246c12733dfb9e49ca29a2"
   },
   "/pt/comparar/": {
     "lastmod": "2026-12-29",
@@ -2653,7 +2189,7 @@
   },
   "/pt/guias/": {
     "lastmod": "2026-12-29",
-    "sig": "6d757076f0d9cefb65dc7af273035e4c6eb97aff18e15314fea15d7b80e3177b"
+    "sig": "ac8106adbe2d9897ed1b34f1eab03b2f0b35520a8601edf45c973da87ccd6b5b"
   },
   "/pt/guias/adicionar-um-widget-na-tela-de-inicio/": {
     "lastmod": "2026-12-29",
@@ -2667,37 +2203,21 @@
     "lastmod": "2026-12-29",
     "sig": "88826c37d3980ea941f02ebdd59b3e0d5fa1ab26b8aee933768b3be6ee92ca3e"
   },
-  "/pt/guias/afirmacoes-na-tela-bloqueada-do-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "3be0ff180bbcad57f015c429a8cbc306f8ee83a6e1d151cf3b030d8385d51f09"
-  },
-  "/pt/guias/ativar-notificacoes-de-um-app-no-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "073d4a2ca7774ae97595065ef64d75aea63bf2d021328720b8c5d63845f5dd05"
-  },
   "/pt/guias/central-de-notificacoes-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "398537d82333e27c76043f760419dcdc5db661399476fdc38cd0223ade89ae6f"
-  },
-  "/pt/guias/configurar-um-iphone-novo/": {
-    "lastmod": "2026-12-29",
-    "sig": "5751565753e76847f63d62f22644103bdecdad13bf3d5d17cbc67d1a9a1d7f41"
+    "sig": "8d4fae3e47368597d7ac7c96b5a930ca2f8f8fe3b068a5a4ac16df1e6a6375e2"
   },
   "/pt/guias/estilo-do-banner-de-notificacoes-do-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "8cda3b9b42d3f283e92f670f558af48232d1a4a14d33c5dceb1f93b5cd08525d"
-  },
-  "/pt/guias/foco-tela-bloqueada-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "be07ec1626eed7abacc6b1e19179cf6227ce1c0a9e926eedad35df6b5693378f"
+    "sig": "e06f5910c25e92ea0ec77036dafa866481f961ef83df79674a6db10d0c9062a6"
   },
   "/pt/guias/frases-motivacionais-em-horarios-aleatorios/": {
     "lastmod": "2026-12-29",
-    "sig": "3804d10930596abbe03f76c3069041cb921da9abc0581b2522858ded2e4fcf41"
+    "sig": "e0c4e643a9d70eaedfc674a8fd6fb66e7a067e1c5d0cd4914b39fea9d196eaf1"
   },
   "/pt/guias/frases-na-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "1f3270b99c794e391bc6dc18bb2f0d5fd74691b266787745de1b190c9f3e02a6"
+    "sig": "76cab8bf03155451325676945431379d33793431ff4a4ac450b280648744d2f1"
   },
   "/pt/guias/frases-na-tela-inicial-do-android/": {
     "lastmod": "2026-12-29",
@@ -2707,21 +2227,13 @@
     "lastmod": "2026-12-29",
     "sig": "329437299e0a45fa3e0ec29acdf8e305f5857d90701cb3a4b6e9ceb9fbed7b16"
   },
-  "/pt/guias/ideias-de-tela-bloqueada-de-natal/": {
-    "lastmod": "2026-12-29",
-    "sig": "0a67372d01c8c94a194de2248cba7244d033960d999b65af7c9302980bb96a63"
-  },
   "/pt/guias/ideias-para-a-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "bd7c6653dab13f47610a8f29e04bfec71b7a9d32fe043c911384a430e8b73a91"
+    "sig": "694099405403488e20a1a42fe867f2f3d7facb2a2a9e2db7569e4ba4fc03df39"
   },
   "/pt/guias/modo-em-espera-iphone/": {
     "lastmod": "2026-12-29",
     "sig": "2444e2319a9d88d31b468a95aedc059c713f354036da46680c73f2c76cd45acf"
-  },
-  "/pt/guias/mudar-ou-apagar-a-tela-bloqueada-do-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "3b2467d6dc5b80c923a4b3d5c4d8985dbe61609cced40c9b1018735e77f8f8c0"
   },
   "/pt/guias/notificacoes-do-android-atrasadas/": {
     "lastmod": "2026-12-29",
@@ -2729,23 +2241,23 @@
   },
   "/pt/guias/notificacoes-do-iphone-nao-chegam/": {
     "lastmod": "2026-12-29",
-    "sig": "1aa551d512593254c45ee56454412ef1c5ebe8d02264367faf7a4a15935dd1e1"
+    "sig": "2f5a9f23176d72db3373e494e624afdc458be766bc542395e2a845e42e93fc0d"
   },
   "/pt/guias/notificacoes-no-modo-foco-do-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "fa18e4f42c07bf4cea7fddf3de7fa30eb8808e5364905ff943b10d33f1a2c2e8"
+    "sig": "487e2c43b75e128393c841d4f4076f3fef9c14c297a5c1c80c61603007226a1a"
   },
   "/pt/guias/ocultar-conteudo-das-notificacoes-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "7cef542c8f3aea858e9f5faae52156b5e0627a8087a5a9e7c9d6512f2ebed32b"
+    "sig": "7de2b2aa19afcad3dcff3d35b18f3a4bc36d6839ffd004382743e8aa168b3fb4"
   },
   "/pt/guias/papel-de-parede-com-frases-no-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "04a66251f30edc26a5bc822552ed59736308a1862e4484a088bd9a5bace79326"
+    "sig": "eab9e20ad0c381e9cbd45ea1f98810c19afd107c37099aa1efd24f8c48cba93d"
   },
   "/pt/guias/personalizar-a-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "5dab14918213abc6a39e958cd738edf23f02c8a67226beb640abab6fd0a40e6b"
+    "sig": "9acb94f47763711727f60370f354d39d3a7ae0f3bbe90f47931d7886aa008492"
   },
   "/pt/guias/resumo-de-notificacoes-do-iphone/": {
     "lastmod": "2026-12-29",
@@ -2753,7 +2265,7 @@
   },
   "/pt/guias/versiculo-biblico-na-tela-bloqueada-do-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "aafd9a93015244bccf0d06d13ca1697db9b74a91f846aa81b4314a7c205159f6"
+    "sig": "d8631938c9fe1415fab7c60fc0f19aa40818f1230b8a07a109995b810d2de2b0"
   },
   "/pt/guias/widget-de-frases-aesthetic-iphone/": {
     "lastmod": "2026-12-29",
@@ -2761,7 +2273,7 @@
   },
   "/pt/guias/widget-do-iphone-nao-atualiza/": {
     "lastmod": "2026-12-29",
-    "sig": "fc820fbd4505356e8685f1459bd105852581a3a518cac99c6278f0a6a5bae0ac"
+    "sig": "c73176559fee8e24e680e6cc028c4fe084aaf49378ace0d3d06b3e8997a7f530"
   },
   "/pt/palavras-de-incentivo/": {
     "lastmod": "2026-12-25",
@@ -2785,7 +2297,7 @@
   },
   "/zh-hant/": {
     "lastmod": "2026-12-29",
-    "sig": "02a30f61b808c2f2aa242d656ccd6cf7e27bf6a691601de018992395318fb445"
+    "sig": "8dee4bd180ad2e5bea8af83e9d9dd0dfc2d9b7cef5f6411847fc5138c41945b5"
   },
   "/zh-hant/about/": {
     "lastmod": "2026-12-29",
@@ -2793,27 +2305,19 @@
   },
   "/zh-hant/blog/": {
     "lastmod": "2026-12-29",
-    "sig": "adfd4692fa84741a1a4fe9b78477a2b57f5e226e47a8057765f4742a9159cb7f"
+    "sig": "23cc3f40c24caec60e20ca4f440bf00d1d5af36a80d992741ada8650644473ee"
   },
   "/zh-hant/blog/christmas-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "f7d0e8c7e6d518197bb4e0055d45b6f6c4005f3883f584d5bf5c575d5cdaf015"
-  },
-  "/zh-hant/blog/daily-affirmations/": {
-    "lastmod": "2026-12-25",
-    "sig": "bc6cd7081207513ed17da3df83d6abfe55bab3a02266c50cf35f6c728f2a4399"
+    "sig": "530b0c9bc59b58911c94a46c479975aae7eacb166266ad4a088a4298217d9ed9"
   },
   "/zh-hant/blog/discipline-and-consistency-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "05d3694c9810f15eacefbb98ac800a2c4a969f1bb34ec3cb0303ca9ff8c89903"
+    "sig": "99e9781c635183eaee5be23a3a12666a38e899d0238c0507a43795cc2c3fedad"
   },
   "/zh-hant/blog/feeling-trapped-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "f568f7f4623214c28e9805b1581969f93b64c04b9d08fd678b9bbc72831d8aae"
-  },
-  "/zh-hant/blog/how-to-motivate-yourself/": {
-    "lastmod": "2026-12-25",
-    "sig": "53ca7ba875d869b8d65e15881f4b89165ac9e9b607c4423b43be4165c54ccefb"
+    "sig": "6cb93915525d153081fa3a43a13a7e3fa1e9ef2106575346d5cdb7cb4428ba11"
   },
   "/zh-hant/blog/how-to-write-open-when-letters/": {
     "lastmod": "2026-12-29",
@@ -2821,15 +2325,11 @@
   },
   "/zh-hant/blog/morning-motivation-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "6007245e87fbcfad86e2fb49fa4d8afc3d8dd53ae0d8c328f57bdf44a087906c"
-  },
-  "/zh-hant/blog/motivation-vs-discipline/": {
-    "lastmod": "2026-12-29",
-    "sig": "8200dfeb794396a76036e246d1fdd8e93e8edf9d6c2c4204c44aaea453baced0"
+    "sig": "cf66f1fafd61ad8d433649282d5a81edac33e8ed4f5d08b7f96f25e87c396574"
   },
   "/zh-hant/blog/motivational-quotes-for-hard-times/": {
     "lastmod": "2026-12-29",
-    "sig": "c8cd577b203c7a40d07a56429f95282d88cc213c6881594cef569fb356d402c9"
+    "sig": "c0aa4054ed26f09770a2729e9c897cb3fabf3c2bfd32f168d53ad38be2bea0e9"
   },
   "/zh-hant/blog/motivational-quotes-for-work/": {
     "lastmod": "2026-12-29",
@@ -2837,7 +2337,7 @@
   },
   "/zh-hant/blog/new-years-resolutions/": {
     "lastmod": "2026-12-29",
-    "sig": "b27ea15da55b0c0a3677819a4cc8d312b028cddefad3701045e343473233b25b"
+    "sig": "fd13fe7e7693d0b8707619546f934c546733e72c69c8d6e827553e593399493c"
   },
   "/zh-hant/blog/open-when-letters-for-best-friend/": {
     "lastmod": "2026-12-25",
@@ -2857,11 +2357,7 @@
   },
   "/zh-hant/blog/quotes-about-starting-over/": {
     "lastmod": "2026-12-29",
-    "sig": "b14cbbca5e3322a3d8a5a05c27ace30ed80eb3b0a20e87b7267966c807beff0a"
-  },
-  "/zh-hant/blog/quotes-about-strength-to-keep-going/": {
-    "lastmod": "2026-12-25",
-    "sig": "a9b5d359ef9ed280eae3325343534984d5d13a82e2548a81162c53ed575bc15f"
+    "sig": "6cc929733d2ade15cf1d4495796a30fb79152a0383fee5b24facea7bdfe0ed45"
   },
   "/zh-hant/blog/quotes-for-anxiety-and-overthinking/": {
     "lastmod": "2026-12-29",
@@ -2869,23 +2365,15 @@
   },
   "/zh-hant/blog/quotes-for-self-doubt/": {
     "lastmod": "2026-12-29",
-    "sig": "595a6af4673f8a93fcea3c8e128d723ae1e2cdff82c66cd7c0d017eb699b8f9c"
-  },
-  "/zh-hant/blog/quotes-for-starting-over-after-losing-your-job/": {
-    "lastmod": "2026-12-25",
-    "sig": "5c144f78f3e5a5335d631dafb1c52b61fd658dab4f5b95537899316d27f40a4a"
-  },
-  "/zh-hant/blog/quotes-for-when-you-feel-stuck/": {
-    "lastmod": "2026-12-25",
-    "sig": "d287a3eaad18e7acee2f5345171195d202175912059d7e14ffc98c5acd2bd9c7"
+    "sig": "76a26b7e663ad482b0841612c4b83d75eb0d0cdc8ba6855d2b53ee43816c73d3"
   },
   "/zh-hant/blog/rumi-quotes/": {
     "lastmod": "2026-12-29",
-    "sig": "1a00643ef22056edb0f4ebe1dd6cf0456475470acb793764986c569557fc615c"
+    "sig": "15cfe1e2cdb70df2bee07375d65cd69c9315100213f8b2b5a95df1366086bba5"
   },
   "/zh-hant/blog/short-motivational-quotes/": {
-    "lastmod": "2026-12-25",
-    "sig": "a28cd85161f609a1c357424470d4c10faf41ec49d96a685bb56325d60a0871e7"
+    "lastmod": "2026-12-29",
+    "sig": "7ac70093fbb6544009e652b419cb5564ab197540318c76e24cc7e9d010e388dd"
   },
   "/zh-hant/blog/victor-hugo-quotes/": {
     "lastmod": "2026-12-29",
@@ -2913,7 +2401,7 @@
   },
   "/zh-hant/guides/": {
     "lastmod": "2026-12-29",
-    "sig": "3c240dbd19a3b5eb9c5c6da91a56645b348721f8c119c54608b9f327ec04041c"
+    "sig": "888642fcaee74554433e6f278f345d16a83cb7873d5e0cc1608d849949263aec"
   },
   "/zh-hant/guides/add-a-widget-on-android/": {
     "lastmod": "2026-12-29",
@@ -2931,25 +2419,13 @@
     "lastmod": "2026-12-29",
     "sig": "38bdea5f0687b643f6042e9ad76111a034912d341ef3db812aa4c8e7df60860c"
   },
-  "/zh-hant/guides/affirmations-on-iphone-lock-screen/": {
-    "lastmod": "2026-12-29",
-    "sig": "ef98372b895cec1f3a957fbe708f31b9c4c94f701464e15c2a62f5f794bc5ba5"
-  },
   "/zh-hant/guides/android-notifications-delayed/": {
     "lastmod": "2026-12-29",
     "sig": "74afaddd9c61a933824022004d8c3caa27f16bfe0aaf0f03c321bc8a92f36728"
   },
   "/zh-hant/guides/bible-verse-on-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "779f3166aa0daba52a9dd8e01db88829f0a5f3ade130d2e9d9470d90b9430eef"
-  },
-  "/zh-hant/guides/change-or-delete-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "f1a1e4c4adefa5b6e5d45d1faa0aae7954ff087781614802e854294fb7c76aad"
-  },
-  "/zh-hant/guides/christmas-lock-screen-ideas/": {
-    "lastmod": "2026-12-29",
-    "sig": "31a99e6796c60d04b1e0a08cb641aaf529c79da9e1ebe1ae8cbb40cba7ccb2e8"
+    "sig": "6049617c9ecba9be9f323fc4ed5c40fcc5ca2ceaff1c2daebce090bb01d4de4e"
   },
   "/zh-hant/guides/clear-widgets-iphone/": {
     "lastmod": "2026-12-29",
@@ -2957,31 +2433,27 @@
   },
   "/zh-hant/guides/customize-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "6587b36ef1c6ef77ba56c448d1dddd57100f34edbdcdec98560c55bb3d2bcad6"
-  },
-  "/zh-hant/guides/focus-lock-screen-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "56163d44727dfad6d3176600dbce996748ebef6f3bfd6a497bbefc6af3e15535"
+    "sig": "3bac881421f7ceed6a94b8ce6ed0b41306b2e5420417a36d83150bfa264bef56"
   },
   "/zh-hant/guides/hide-notification-previews-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "41231775a36dc116df19dd66fc83283e66d211fa6482c7eae6e13e61e450ae22"
+    "sig": "91afc6eba197929ec5e42e39ba913aae5fc19b980719c599af87f3f2684c6bbb"
   },
   "/zh-hant/guides/iphone-focus-notifications/": {
     "lastmod": "2026-12-29",
-    "sig": "c391d8a6265584f6949028469e95e2aea8782bb237df40b86533c5d221514848"
+    "sig": "f1cbf0350dab79f3d38bb4030a284bfa067e7baa652f12d012508539aa921e2c"
   },
   "/zh-hant/guides/iphone-lock-screen-ideas/": {
     "lastmod": "2026-12-29",
-    "sig": "f2911d55be3b7be1619888a2bb22d384f8dafee05a23afa08761b2b83543fce7"
+    "sig": "7811e8b594b2acf2d022955bdaf32403820e388b7a3aae7aeb358d730fcc7f35"
   },
   "/zh-hant/guides/iphone-notification-banner-style/": {
     "lastmod": "2026-12-29",
-    "sig": "bb9814523d1198363ead96f4336f2c3ff94b9873289fa1b44ae89943c1b2539e"
+    "sig": "a2ec056dbea78f7bd324a70d6db4876f663553c8f434032a1756ec894f09caef"
   },
   "/zh-hant/guides/iphone-notification-center/": {
     "lastmod": "2026-12-29",
-    "sig": "735b79700912e6c726ddbc9e3889a515c38aa5bc8fb8d6b650ca8bebf385d9a5"
+    "sig": "71e4ebfde5a21bbf8cb6d6fffc5203c9b368a342f2dfe53889fe063960115486"
   },
   "/zh-hant/guides/iphone-notification-summary/": {
     "lastmod": "2026-12-29",
@@ -2989,7 +2461,7 @@
   },
   "/zh-hant/guides/iphone-notifications-not-working/": {
     "lastmod": "2026-12-29",
-    "sig": "5f5ffc0b2fa7dc69708b8c45abc2a1360bcc3217322f0f5a3eca44ffcedfddba"
+    "sig": "19416aabdc3f1c96f37731346951f3dbe466fc60b15423bf6be6220fabffeb46"
   },
   "/zh-hant/guides/iphone-standby/": {
     "lastmod": "2026-12-29",
@@ -2997,19 +2469,15 @@
   },
   "/zh-hant/guides/iphone-widget-not-updating/": {
     "lastmod": "2026-12-29",
-    "sig": "6c2ce8ca01488a130e40b7f55302a35463a2c4d63eddc004aa677de63beb540c"
+    "sig": "ec5d164f081032232e42e95bf8abf7b068f5591e4aa8c16b274786cfe698f694"
   },
   "/zh-hant/guides/motivational-quotes-at-random-times/": {
     "lastmod": "2026-12-29",
-    "sig": "ec0ab56dce36c542d5e14e32708ef95cbb3189e80fa5721932b793f83b9bb8aa"
-  },
-  "/zh-hant/guides/new-iphone-setup/": {
-    "lastmod": "2026-12-29",
-    "sig": "86c33a6a4c386fe93db7004b444fead1ff2ab7a499f35a7f20839ee2d5a3e034"
+    "sig": "6c811d6c7593b50190076f06c455115ed598dd79d0f63caf432aab143aea2bab"
   },
   "/zh-hant/guides/quote-wallpaper-iphone/": {
     "lastmod": "2026-12-29",
-    "sig": "5c22472b797f97a98438aa75f0e5c9fb7018e1aa89ca422c85d6fc69b94f807a"
+    "sig": "8e6e8eaca6e66a344d6781b777be624bc14b3b56c1e1ffde255c148a63a1d170"
   },
   "/zh-hant/guides/quotes-on-your-android-home-screen/": {
     "lastmod": "2026-12-29",
@@ -3017,15 +2485,11 @@
   },
   "/zh-hant/guides/quotes-on-your-iphone-lock-screen/": {
     "lastmod": "2026-12-29",
-    "sig": "83310af88b0c96d3c93f53caef85483dc1a5570789f06ea093d3c8f89d5a88b1"
-  },
-  "/zh-hant/guides/turn-on-notifications-iphone/": {
-    "lastmod": "2026-12-29",
-    "sig": "a17414405481cab7cc5f7658a804e79bb3ab82905bf71b4fd25969a9838550d9"
+    "sig": "98d1e34b902d22e53145f46974171c40af701e9c6d77f84d079092f4b7643930"
   },
   "/zh-hant/help/": {
     "lastmod": "2026-12-29",
-    "sig": "d33b15384bda73567138fb571876dff69ae95d480918e0dec919e2ee9e92256f"
+    "sig": "933f534b941188242b38da4b13406fabd02728cf0c8aa4c507ee2f207a1c1917"
   },
   "/zh-hant/inspirational-quotes-lock-screen/": {
     "lastmod": "2026-12-25",
