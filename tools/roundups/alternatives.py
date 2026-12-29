@@ -177,7 +177,7 @@ import importlib  # noqa: E402
 import os  # noqa: E402
 
 _HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "alternatives_lang")
-for _code in ("es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "ar", "es-es"):
+for _code in ("es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "ar"):
     if not os.path.exists(os.path.join(_HERE, _code.replace("-", "_") + ".py")):
         continue
     _page = dict(importlib.import_module("roundups.alternatives_lang." + _code.replace("-", "_")).PAGE)

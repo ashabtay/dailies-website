@@ -11,7 +11,6 @@ system's own wording in each language.
 `{guide}` and `{other}` in a string are links, filled in by play_pages.py.
 """
 
-# Spain Spanish ("es-es") joins at the end of the file, built from the Mexican.
 LANGS = ["en", "es", "pt", "fr", "de", "ja", "it", "ko", "zh-hant", "nl", "ar"]
 
 # The two pages' URLs, and the wallpaper guide each language links to.
@@ -1458,8 +1457,8 @@ RELATED = {"en": "More free things to make and send", "es": "Más para crear y e
 
 # The Open When posts a send page points to, by its English URL, in the
 # languages that have the posts: a sentence above the cross link.
-OPEN_WHEN_LEAD = {"en": "Send it as an Open When letter. Ideas, already written:", "zh-hant": "用 Open When 信寄出。點子，內容已經幫你寫好：", "ja": "オープンウェンレターで送ろう。名言つきのアイデア：", "it": "Mandala in una lettera Apri quando… Idee già scritte:", "nl": "Verstuur hem als Open when-brief. Kant-en-klare ideeën:", "pt": "Mande numa carta Abra quando… Ideias com textos prontos:", "fr": "Envoie-la dans une lettre à ouvrir quand… Des idées, déjà écrites :", "ko": "Open When 편지로 보내 보세요. 미리 써 둔 아이디어:", "de": "Schick es als Öffne-wenn-Brief. Ideen, schon fertig geschrieben:", "ar": "الإرسال في رسالة Open When. أفكار مكتوبة سلفًا:", "es": "Mándala como carta «Ábrela cuando». Ideas ya escritas:", "es-es": "Mándala como carta «Ábrela cuando». Ideas ya escritas:"}
-OPEN_WHEN_AND = {"en": " and ", "zh-hant": "和", "ja": "と", "it": " e ", "nl": " en ", "pt": " e ", "fr": " et ", "ko": ", ", "de": " und ", "ar": " و", "es": " y ", "es-es": " y "}
+OPEN_WHEN_LEAD = {"en": "Send it as an Open When letter. Ideas, already written:", "zh-hant": "用 Open When 信寄出。點子，內容已經幫你寫好：", "ja": "オープンウェンレターで送ろう。名言つきのアイデア：", "it": "Mandala in una lettera Apri quando… Idee già scritte:", "nl": "Verstuur hem als Open when-brief. Kant-en-klare ideeën:", "pt": "Mande numa carta Abra quando… Ideias com textos prontos:", "fr": "Envoie-la dans une lettre à ouvrir quand… Des idées, déjà écrites :", "ko": "Open When 편지로 보내 보세요. 미리 써 둔 아이디어:", "de": "Schick es als Öffne-wenn-Brief. Ideen, schon fertig geschrieben:", "ar": "الإرسال في رسالة Open When. أفكار مكتوبة سلفًا:", "es": "Mándala como carta «Ábrela cuando». Ideas ya escritas:"}
+OPEN_WHEN_AND = {"en": " and ", "zh-hant": "和", "ja": "と", "it": " e ", "nl": " en ", "pt": " e ", "fr": " et ", "ko": ", ", "de": " und ", "ar": " و", "es": " y "}
 OPEN_WHEN_POSTS = {
     "/love-quotes-for-your-partner/": {"en": [("/blog/open-when-letters-for-him/", "for him"),
                                               ("/blog/open-when-letters-valentines-day/", "for Valentine's Day")],
@@ -1472,8 +1471,7 @@ OPEN_WHEN_POSTS = {
                                      "ko": [("/ko/blog/open-when-letters-for-him/", "남자친구·남편에게"), ("/ko/blog/open-when-letters-valentines-day/", "밸런타인데이에")],
                                      "de": [("/de/blog/oeffne-wenn-briefe-fuer-ihn/", "für ihn"), ("/de/blog/oeffne-wenn-briefe-valentinstag/", "zum Valentinstag")],
                                      "ar": [("/ar/blog/open-when-letters-for-him/", "للحبيب"), ("/ar/blog/open-when-letters-valentines-day/", "لعيد الحب")],
-                                     "es": [("/es/blog/cartas-abrela-cuando-para-el/", "para él"), ("/es/blog/cartas-abrela-cuando-san-valentin/", "para San Valentín")],
-                                     "es-es": [("/es-es/blog/cartas-abrela-cuando-para-el/", "para él"), ("/es-es/blog/cartas-abrela-cuando-san-valentin/", "para San Valentín")]},
+                                     "es": [("/es/blog/cartas-abrela-cuando-para-el/", "para él"), ("/es/blog/cartas-abrela-cuando-san-valentin/", "para San Valentín")]},
     "/motivational-quotes-for-a-friend/": {"en": [("/blog/open-when-letters-for-best-friend/", "for a best friend"),
                                                   ("/blog/open-when-letters-for-mom/", "for Mom")],
                                          "zh-hant": [("/zh-hant/blog/open-when-letters-for-best-friend/", "給最好的朋友"), ("/zh-hant/blog/open-when-letters-for-mom/", "給媽媽")],
@@ -1485,8 +1483,7 @@ OPEN_WHEN_POSTS = {
                                          "ko": [("/ko/blog/open-when-letters-for-best-friend/", "가장 친한 친구에게"), ("/ko/blog/open-when-letters-for-mom/", "엄마에게")],
                                          "de": [("/de/blog/oeffne-wenn-briefe-beste-freunde/", "für die beste Freundin oder den besten Freund"), ("/de/blog/oeffne-wenn-briefe-fuer-mama/", "für Mama")],
                                          "ar": [("/ar/blog/open-when-letters-for-best-friend/", "لأعز الأصدقاء"), ("/ar/blog/open-when-letters-for-mom/", "للأم")],
-                                         "es": [("/es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/", "para tu mejor amigo o amiga"), ("/es/blog/cartas-abrela-cuando-para-mama/", "para mamá")],
-                                         "es-es": [("/es-es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/", "para tu mejor amigo o amiga"), ("/es-es/blog/cartas-abrela-cuando-para-mama/", "para mamá")]},
+                                         "es": [("/es/blog/cartas-abrela-cuando-para-tu-mejor-amigo/", "para tu mejor amigo o amiga"), ("/es/blog/cartas-abrela-cuando-para-mama/", "para mamá")]},
     "/words-of-encouragement/": {"en": [("/blog/how-to-write-open-when-letters/", "how to write them"),
                                         ("/blog/open-when-letters-for-mom/", "for Mom")],
                                "zh-hant": [("/zh-hant/blog/how-to-write-open-when-letters/", "怎麼寫"), ("/zh-hant/blog/open-when-letters-for-mom/", "給媽媽")],
@@ -1498,8 +1495,7 @@ OPEN_WHEN_POSTS = {
                                "ko": [("/ko/blog/how-to-write-open-when-letters/", "쓰는 법"), ("/ko/blog/open-when-letters-for-mom/", "엄마에게")],
                                "de": [("/de/blog/oeffne-wenn-briefe-schreiben/", "wie du sie schreibst"), ("/de/blog/oeffne-wenn-briefe-fuer-mama/", "für Mama")],
                                "ar": [("/ar/blog/how-to-write-open-when-letters/", "طريقة كتابتها"), ("/ar/blog/open-when-letters-for-mom/", "للأم")],
-                               "es": [("/es/blog/como-escribir-cartas-abrela-cuando/", "cómo escribirlas"), ("/es/blog/cartas-abrela-cuando-para-mama/", "para mamá")],
-                               "es-es": [("/es-es/blog/como-escribir-cartas-abrela-cuando/", "cómo escribirlas"), ("/es-es/blog/cartas-abrela-cuando-para-mama/", "para mamá")]},
+                               "es": [("/es/blog/como-escribir-cartas-abrela-cuando/", "cómo escribirlas"), ("/es/blog/cartas-abrela-cuando-para-mama/", "para mamá")]},
 }
 
 def _wp(lang, **kw):
@@ -2131,87 +2127,6 @@ for _l in LANGS:
                       "it": "Altre parole di incoraggiamento", "ko": "격려의 말 더 보기", "zh-hant": "更多鼓勵的話",
                       "nl": "Meer bemoedigende woorden", "ar": "المزيد من كلمات التشجيع"}[_l]
 
-
-# =========================================================== Spain Spanish
-# Added 1 Dec 2026. /es-es/ is the Mexican copy with Spain's words, the same
-# way the app's StringsEsEs extends StringsEs: añadir for agregar, móvil for
-# celular, ordenador for computadora, "Mantén pulsado" and Ajustes as a Spain
-# iPhone prints them, "ve a por ello", "te echo de menos", and the present
-# perfect for what has just happened. Every other string is the Mexican one.
-# Each key of _ES_ES is a whole Mexican string; the build stops if one no
-# longer matches anything, so a rewritten Mexican line is never left with a
-# stale Spain twin.
-
-_ES_ES = {
-    "Fondos de pantalla motivadores gratis, con una frase. Elige una frase y un fondo, guárdalo en tu celular y ponlo en tu pantalla de bloqueo en un minuto. Sin registro.":
-        "Fondos de pantalla motivadores gratis, con una frase. Elige una frase y un fondo, guárdalo en tu móvil y ponlo en tu pantalla de bloqueo en un minuto. Sin registro.",
-    "Tres fondos de pantalla para celular, cada uno con una frase motivadora sobre una foto de paisaje":
-        "Tres fondos de pantalla para móvil, cada uno con una frase motivadora sobre una foto de paisaje",
-    "Abre <strong>Configuración &rarr; Fondo de pantalla</strong> y toca <strong>Agregar fondo de pantalla nuevo</strong>.":
-        "Abre <strong>Ajustes &rarr; Fondo de pantalla</strong> y toca <strong>Añadir nuevo fondo de pantalla</strong>.",
-    "Toca <strong>Agregar</strong> y luego <strong>Usar como par de fondos</strong>, o <strong>Personalizar pantalla de inicio</strong> para tener algo más tranquilo detrás de tus apps.":
-        "Toca <strong>Añadir</strong> y luego <strong>Definir como pareja de fondos</strong>, o <strong>Personalizar pantalla de inicio</strong> para tener algo más tranquilo detrás de tus apps.",
-    "1080 por 2340 píxeles, la forma alargada de la pantalla de un celular actual. Tu celular ajusta la imagen, y las palabras quedan lejos del reloj.":
-        "1080 por 2340 píxeles, la forma alargada de la pantalla de un móvil actual. Tu móvil ajusta la imagen, y las palabras quedan lejos del reloj.",
-    "No. Las palabras están en la mitad de abajo de la imagen, debajo del reloj y de la fila de widgets de la pantalla de bloqueo. Si agrandaste mucho el reloj, hazlo más pequeño mientras personalizas la pantalla de bloqueo.":
-        "No. Las palabras están en la mitad de abajo de la imagen, debajo del reloj y de la fila de widgets de la pantalla de bloqueo. Si has agrandado mucho el reloj, hazlo más pequeño mientras personalizas la pantalla de bloqueo.",
-    "Está en tus Descargas. Mándalo a tu celular por AirDrop, en un mensaje o en un correo para ti, y sigue los pasos de tu celular.":
-        "Está en tus Descargas. Mándalo a tu móvil por AirDrop, en un mensaje o en un correo para ti, y sigue los pasos de tu móvil.",
-    "No funcionó. Mantén presionada la imagen para guardarla.":
-        "No ha funcionado. Mantén pulsada la imagen para guardarla.",
-    "Mantén presionado para guardar":
-        "Mantén pulsado para guardar",
-    "Mantén presionada la imagen y toca Guardar en Fotos. Se guarda en tu carrete.":
-        "Mantén pulsada la imagen y toca Guardar en Fotos. Se guarda en tu carrete.",
-    "Para un trabajo nuevo, una ciudad nueva o volver a empezar después de que algo terminó.":
-        "Para un trabajo nuevo, una ciudad nueva o volver a empezar después de que algo haya terminado.",
-    "No. El sobre se abre en cualquier navegador, en un celular o en una computadora.":
-        "No. El sobre se abre en cualquier navegador, en un móvil o en un ordenador.",
-    "Sí. Después de sellarlo, mándalo por mensaje, WhatsApp o correo, o con el botón de compartir de tu celular.":
-        "Sí. Después de sellarlo, mándalo por mensaje, WhatsApp o correo, o con el botón de compartir de tu móvil.",
-    "Sí. Elige Escribe la tuya y escríbelo. Va dentro del sobre tal como lo escribiste.":
-        "Sí. Elige Escribe la tuya y escríbelo. Va dentro del sobre tal como lo has escrito.",
-    "Frases motivadoras para alguien que necesita un empujón: sigue adelante, cree en ti, ve por ello. Elige una o escribe la tuya, pon su nombre y mándala. Gratis.":
-        "Frases motivadoras para alguien que necesita un empujón: sigue adelante, cree en ti, ve a por ello. Elige una o escribe la tuya, pon su nombre y mándala. Gratis.",
-    "Ve por ello": "Ve a por ello",
-    "Frases motivadoras para ir por algo grande": "Frases motivadoras para ir a por algo grande",
-    "Frases de amor para tu pareja: te quiero, te extraño, gracias, siempre. Elige una o escribe la tuya, pon su nombre y mándala en un sobre. Gratis.":
-        "Frases de amor para tu pareja: te quiero, te echo de menos, gracias, siempre. Elige una o escribe la tuya, pon su nombre y mándala en un sobre. Gratis.",
-    "Te extraño": "Te echo de menos",
-    "La guía completa, con consejos para que el reloj no tape las palabras y para rotar varios con Combinación de fotos: {guide}.":
-        "La guía completa, con consejos para que el reloj no tape las palabras y para ir alternando varios con Fotos aleatorias: {guide}.",
-    "Listo. Ahora ponlo.": "Hecho. Ahora ponlo.",
-    "¿Necesita la app?": "¿Hace falta la app?",
-    "¿Guardan los nombres?": "¿Se guardan los nombres?",
-    "Para quien casi nunca lo escucha.": "Para quien casi nunca lo oye.",
-}
-
-
-def _spain(x, used):
-    if isinstance(x, str):
-        if x in _ES_ES:
-            used.add(x)
-            return _ES_ES[x]
-        return x
-    if isinstance(x, dict):
-        return {k: _spain(v, used) for k, v in x.items()}
-    if isinstance(x, list):
-        return [_spain(v, used) for v in x]
-    if isinstance(x, tuple):
-        return tuple(_spain(v, used) for v in x)
-    return x
-
-
-_used = set()
-for _copy in (WP, INSP, POS, EN, FRIEND, LOVE, MORNING):
-    _copy["es-es"] = _spain(_copy["es"], _used)
-assert _used == set(_ES_ES), "Mexican strings no longer in the copy: %r" % sorted(set(_ES_ES) - _used)
-RELATED["es-es"] = RELATED["es"]
-# The pages' addresses: the Mexican slugs, none of which has a word Spain
-# does not use (tools/languages.py has the rule and the exceptions).
-for _urls in (WALL, ENC, GUIDE, INSP_URL, POS_URL, FRIEND_URL, LOVE_URL, MORNING_URL):
-    _urls["es-es"] = "/es-es/" + _urls["es"][len("/es/"):]
-LANGS.append("es-es")
 
 # Every page, in the order the sitemap and the related links list them.
 # kind wall = the wallpaper maker; enc = the envelope composer.

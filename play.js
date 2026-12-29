@@ -7,7 +7,7 @@
    their name on it opens to the line. From there they can send one back,
    pass it on, make it a wallpaper, or read more lines like it, and every one
    of those ends on the App Store badge (campaign token web-envelope, with
-   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -ar, -es-es), so App Store Connect shows what envelopes send.
+   -es, -pt, -fr, -de, -ja, -it, -ko, -zh-hant, -nl, -ar), so App Store Connect shows what envelopes send.
 
    The lines live in play-lines.js (window.DailiesLines), written by
    tools/play_pages.py from the app's own quotes.db. This file needs it.
@@ -29,7 +29,8 @@
          back and the More link lead back to the same kind of lines
      to  the friend's name, 0-40 characters (needed for a line with {name})
      f   the sender's name, 0-40 characters
-     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl ar es-es
+     l   the language it was sealed in: en es pt fr de ja it ko zh-hant nl ar
+         (es-es, from when Spain had its own pages, reads as es)
          (sv, no or pl on an envelope from when the site had those languages:
          the line keeps its language, the page around it speaks English)
      k   which background the card wears (an index into DailiesLines.bg)
@@ -51,14 +52,10 @@
 
   var D = window.DailiesLines;
   if (!D) return;
-  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'ar', 'es-es'];
+  var LANGS = ['en', 'es', 'pt', 'fr', 'de', 'ja', 'it', 'ko', 'zh-hant', 'nl', 'ar'];
   /* Languages the site no longer has. An envelope sealed in one still opens to
      its own line (env.tl), on an English page. */
   var RETIRED = ['sv', 'no', 'pl'];
-  /* Spain Spanish shows the Mexican lines (quotes.db's Spanish), the Spanish
-     Google Play badge, Apple's Spain badge and the Mexican words wherever
-     Spain's are the same. */
-  var SAME_AS = { 'es-es': 'es' };
   /* A language listed here shows the English badges until Apple's and
      Google's artwork in it is added (tools/play_pages.py does the same). */
   var BADGE_ART = {};
@@ -347,27 +344,13 @@
       badgeAlt: 'تنزيل من App Store', privacy: 'الخصوصية', cookies: 'إعدادات ملفات تعريف الارتباط'
     }
   };
-  /* Spain: the Mexican words with Spain's (Mantén pulsado, the present
-     perfect for what has just happened, as the app's StringsEsEs). */
-  STRINGS['es-es'] = Object.assign({}, STRINGS.es, {
-    badgeAlt: 'Consíguelo en el App Store',
-    holdToSeal: 'Mantén pulsado para sellar', sealHint: 'Mantén pulsada la cera para sellarlo.',
-    msgRead: '{to}, he pensado en ti al leer esto.', msgReadNone: 'He pensado en ti al leer esto.', msgOwn: '{to}, he escrito algo para ti.', msgOwnNone: 'He escrito algo para ti.', subject: 'He pensado en ti',
-    wrote: '{from} ha escrito esto para ti.', wroteNoName: 'Alguien ha escrito esto para ti.',
-    picked: '{from} ha elegido esta frase para ti.', pickedNoName: 'Alguien ha elegido esta frase para ti.',
-    badTitle: 'Esta carta no ha llegado completa.',
-    badBody: 'Al enlace le falta algo. Pídele a quien te lo ha mandado que lo envíe de nuevo.'
-  });
   var lang = pickLang(document.documentElement.getAttribute('lang'));
   /* A language tag (zh-Hant-TW, it-IT, ko) to one of LANGS. Chinese is
      Traditional only when the tag says so (Hant, or Taiwan, Hong Kong or
-     Macau): the site has no Simplified pages, so Simplified falls to English.
-     Spanish is Spain's only when the tag says Spain (es-ES), and Mexico's
-     for every other Spanish, as the app does. */
+     Macau): the site has no Simplified pages, so Simplified falls to English. */
   function pickLang(tag) {
     var t = String(tag || '').toLowerCase(), c = t.slice(0, 2);
     if (c === 'zh') return /hant|-tw|-hk|-mo/.test(t) ? 'zh-hant' : 'en';
-    if (t.indexOf('es-es') === 0) return 'es-es';
     return LANGS.indexOf(c) === -1 ? 'en' : c;
   }
   function S() { return STRINGS[lang] || STRINGS.en; }
@@ -382,7 +365,10 @@
      quotes.db, word for word, and fetched only when an address names one.
      ready() runs a page's script once they are in, or straight away. */
   var BLOG_ID = /^b-[0-9a-f]{8}$/;
-  function textLang(l) { return LANGS.indexOf(l) === -1 && RETIRED.indexOf(l) === -1 ? 'en' : l; }
+  function textLang(l) {
+    if (l === 'es-es') return 'es';
+    return LANGS.indexOf(l) === -1 && RETIRED.indexOf(l) === -1 ? 'en' : l;
+  }
   function blogLang() {
     var raw = location.hash.slice(1);
     if (!raw) return null;
@@ -421,12 +407,12 @@
   function lineText(q, l, name) {
     var o = line(q);
     if (!o) return '';
-    var t = o.t[l] || o.t[SAME_AS[l]] || o.t.en || o.t[Object.keys(o.t)[0]] || '';
+    var t = o.t[l] || o.t.en || o.t[Object.keys(o.t)[0]] || '';
     return o.n ? t.replace('{name}', name || '') : t;
   }
   function lineAuthor(q, l) {
     var o = line(q);
-    return o && o.a ? (o.a[l] || o.a[SAME_AS[l]] || o.a.en || o.a[Object.keys(o.a)[0]] || '') : '';
+    return o && o.a ? (o.a[l] || o.a.en || o.a[Object.keys(o.a)[0]] || '') : '';
   }
 
   /* ------------------------------------------------------------- helpers */
@@ -466,11 +452,10 @@
 
   function ct(base) { return lang === 'en' ? base : base + '-' + lang; }
 
-  /* The App Store storefront: Spain's pages open Spain's store and the
-     Japanese pages Japan's,
+  /* The App Store storefront: the Japanese pages open Japan's,
      every other language the US one
      (tools/play_pages.py STOREFRONT). */
-  var STOREFRONT = { 'es-es': 'es', ja: 'jp' };
+  var STOREFRONT = { ja: 'jp' };
   function storeUrl(base) {
     return 'https://apps.apple.com/' + (STOREFRONT[lang] || 'us') +
       '/app/dailies-motivational-quotes/id6804210416?pt=129347926&ct=' +
@@ -482,7 +467,7 @@
      utm_* out of. The campaign is the same token the App Store link carries.
      hl= asks Play's web page for the page's language (play_pages.py PLAY_HL). */
   var PLAY_HL = {
-    en: 'en', es: 'es-419', 'es-es': 'es', pt: 'pt-BR', fr: 'fr', de: 'de', ja: 'ja',
+    en: 'en', es: 'es-419', pt: 'pt-BR', fr: 'fr', de: 'de', ja: 'ja',
     it: 'it', ko: 'ko', 'zh-hant': 'zh-TW', nl: 'nl', ar: 'ar'
   };
   function playUrl(base) {
@@ -495,8 +480,7 @@
     en: 'Get it on Google Play', es: 'Disponible en Google Play', pt: 'Disponível no Google Play',
     fr: 'Disponible sur Google Play', de: 'Jetzt bei Google Play', ja: 'Google Play で手に入れよう',
     it: 'Disponibile su Google Play', ko: 'Google Play에서 다운로드', 'zh-hant': 'Google Play 立即下載',
-    nl: 'Ontdek het op Google Play', ar: 'احصل عليه من Google Play',
-    'es-es': 'Disponible en Google Play'
+    nl: 'Ontdek het op Google Play', ar: 'احصل عليه من Google Play'
   };
 
   /* Both stores' badges in the page's language, the same artwork and sizes
@@ -505,9 +489,8 @@
      which analytics.js reports as download_clicked. */
   function badge(base, where) {
     var wrap = h('span', 'store-badges');
-    var art = BADGE_ART[lang] || SAME_AS[lang] || lang, sfx = art === 'en' ? '' : '-' + art;
-    var appleSfx = lang === 'es-es' ? '-es-es' : sfx;
-    [['apple-badge', storeUrl(base), '/img/app-store-badge' + appleSfx + '.svg', S().badgeAlt,
+    var art = BADGE_ART[lang] || lang, sfx = art === 'en' ? '' : '-' + art;
+    [['apple-badge', storeUrl(base), '/img/app-store-badge' + sfx + '.svg', S().badgeAlt,
        { fr: 164, ja: 142, ko: 169, 'zh-hant': 142 }[art] || 156],
      ['play-badge', playUrl(base), '/img/google-play-badge' + sfx + '.png', PLAY_ALT[lang] || PLAY_ALT.en, 175]
     ].forEach(function (b) {
@@ -585,7 +568,7 @@
     if (q && isNamed(q) && !to) return { reason: 'field' };
     var k = (typeof o.k === 'number' && o.k >= 0 && o.k < D.bg.length) ? Math.floor(o.k) : 0;
     return {
-      env: { q: own ? '' : q, t: own, to: to, f: clean(o.f, MAX_NAME), l: LANGS.indexOf(o.l) === -1 ? 'en' : o.l, tl: textLang(o.l), k: k,
+      env: { q: own ? '' : q, t: own, to: to, f: clean(o.f, MAX_NAME), l: pickLang(o.l), tl: textLang(o.l), k: k,
         p: typeof o.p === 'string' && D.sets[o.p] && D.sets[o.p].kind === 'enc' ? o.p : 'encouragement',
         w: typeof o.w === 'string' && WHEN.indexOf(o.w) !== -1 ? o.w : '',
         x: typeof o.x === 'string' ? words(o.x) : '' }
@@ -845,7 +828,7 @@
     var mode = o.mode || 'page';
     // The composer has its own words in every language; these are the
     // ones this page already says its way.
-    var mine = lang === 'en' || lang === 'es' || lang === 'es-es' ? {} : {
+    var mine = lang === 'en' || lang === 'es' ? {} : {
       holdToSeal: s.holdToSeal, sealHint: s.sealHint, sealedTitle: s.sealed, share: s.share,
       messages: s.message, close: s.close, getApp: s.getApp, forName: s.forName
     };

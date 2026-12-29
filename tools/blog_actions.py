@@ -55,11 +55,9 @@ DB = os.environ.get("DAILIES_DB") or os.path.join(ROOT, "..", "dailies", "assets
 KEPT = os.path.join(ROOT, "tools", "kept-lines.json")
 RETIRED = os.path.join(ROOT, "tools", "retired-lines.json")
 
-# The site's languages, and each one's column suffix in quotes.db. Spain
-# Spanish quotes the same Spanish columns as Mexico (the app has one Spanish
-# corpus), so lines/blog-es-es.json is the Spanish file under Spain's name.
+# The site's languages, and each one's column suffix in quotes.db.
 COL = {"en": "", "es": "Es", "pt": "Pt", "fr": "Fr", "de": "De", "ja": "Ja", "it": "It",
-       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "ar": "Ar", "es-es": "Es"}
+       "ko": "Ko", "zh-hant": "Hant", "nl": "Nl", "ar": "Ar"}
 
 WALL_MAX = 140   # the maker's own-words limit (wallpaper.js)
 ENV_MAX = 200    # the envelope's (play.js, MAX_OWN)
@@ -76,14 +74,13 @@ LABELS = {
     "zh-hant": ("做成背景圖片", "裝進信封送出"),
     "nl": ("Maak er een achtergrond van", "Verstuur hem in een envelop"),
     "ar": ("تحويلها إلى خلفية", "إرسالها في ظرف"),
-    "es-es": ("Hazla fondo de pantalla", "Envíala en un sobre"),
 }
 
 # On the Open When posts, a line sits in a <section data-w="<moment>">, and
 # its envelope button opens the Open When composer in place on that line at
 # that moment (data-write, /write-letter.js), in the languages that have the
 # posts. Without the script it is the usual link to the envelope page.
-OW_LABEL = {"en": "Put it in an Open When letter", "zh-hant": "把它放進一封 Open When 信", "ja": "オープンウェンレターに入れる", "it": "Mettila in una lettera Apri quando…", "nl": "Zet hem in een Open when-brief", "pt": "Coloque numa carta Abra quando…", "fr": "Mets-la dans une lettre à ouvrir quand…", "ko": "Open When 편지에 담아 보세요", "de": "Steck es in einen Öffne-wenn-Brief", "ar": "وضعه في رسالة Open When", "es": "Ponla en una carta «Ábrela cuando»", "es-es": "Ponla en una carta «Ábrela cuando»"}
+OW_LABEL = {"en": "Put it in an Open When letter", "zh-hant": "把它放進一封 Open When 信", "ja": "オープンウェンレターに入れる", "it": "Mettila in una lettera Apri quando…", "nl": "Zet hem in een Open when-brief", "pt": "Coloque numa carta Abra quando…", "fr": "Mets-la dans une lettre à ouvrir quand…", "ko": "Open When 편지에 담아 보세요", "de": "Steck es in einen Öffne-wenn-Brief", "ar": "وضعه في رسالة Open When", "es": "Ponla en una carta «Ábrela cuando»"}
 WHEN_AT = re.compile(r'<section [^>]*data-w="([a-z_]+)"')
 
 # Pages that carry quotes, besides the blog posts. tools/author_pages.py
@@ -137,12 +134,11 @@ def lookup(db):
 
 
 def kept():
-    """{lang: {text: (quoteId, source, author)}} from tools/kept-lines.json.
-    Spain reads the Spanish lines, as it reads the Spanish columns."""
+    """{lang: {text: (quoteId, source, author)}} from tools/kept-lines.json."""
     lines = json.load(open(KEPT, encoding="utf-8"))["lines"]
     out = {l: {} for l in COL}
     for l in COL:
-        for qid, k in lines.get("es" if l == "es-es" else l, {}).items():
+        for qid, k in lines.get(l, {}).items():
             out[l][k["text"]] = (qid, k["sourceDbId"], k["author"])
     return out
 

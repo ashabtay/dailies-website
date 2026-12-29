@@ -541,35 +541,3 @@ _page(c, dict(
             u(c, "/compare/best-daily-motivational-quote-apps/"), u(c, "/compare/")),
         "In questa categoria i prezzi su App Store cambiano spesso e vengono testati di frequente. Controlla la scheda prima di acquistare."),
 ))
-
-
-# Spanish (Spain): the Mexican page with Spain's words.
-SPAIN = [
-    ("/es/", "/es-es/"), ("Calificaciones leídas", "Valoraciones leídas"), ("Calificación,", "Valoración,"),
-    ("calificaciones", "valoraciones"), ("calificación", "valoración"), ("mantén presionada", "mantén pulsada"),
-    ("agrega el widget", "añade el widget"), ("cambian seguido", "cambian a menudo"), ("audífonos", "auriculares"),
-    ("videos", "vídeos"), ("video", "vídeo"), ("celular", "móvil"), ("calificada", "valorada"),
-    ("van a hacerse unos minutos", "van a sacar unos minutos"), ("armar colecciones", "crear colecciones"),
-    ("Arma listas", "Crea listas"), ("de preferencia con", "preferiblemente con"),
-    ("es el promedio del App Store", "es la media del App Store"),
-]
-
-
-def spain(d):
-    def fix(s):
-        for a, b in SPAIN:
-            s = s.replace(a, b)
-        # Spain writes decimals with a comma: 4,9 con 134 mil.
-        return __import__("re").sub(r"(\d)\.(\d)( con|</td>)", r"\1,\2\3", s)
-    out = {}
-    for k, v in d.items():
-        if isinstance(v, str):
-            out[k] = fix(v)
-        elif k in ("faq", "toc"):
-            out[k] = [(fix(a), fix(b)) for a, b in v]
-        else:
-            out[k] = v
-    return out
-
-
-PAGES["es-es"] = spain(PAGES["es"])
