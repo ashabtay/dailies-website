@@ -74,16 +74,16 @@
       // Then composed again, so the kana keep their voicing marks (が stays が).
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC')
       // Norwegian o-slash and ae have no accent to take off, so they are
-      // spelled out the way the /no/ slugs spell them (kjope, kjaere), and
+      // spelled out (kjope, kjaere; the locket page speaks Norwegian), and
       // a word is not split in two at them. The a-ring went with the accents.
       .replace(/\u00f8/g, 'o').replace(/\u00e6/g, 'ae')
-      // Polish l-stroke has no accent to take off either: it is spelled l,
-      // as the /pl/ slugs spell it (milosc). The ogonek and the kreska went
+      // Polish l-stroke has no accent to take off either: it is spelled l
+      // (milosc). The ogonek and the kreska went
       // with the accents.
       .replace(/\u0142/g, 'l')
       // Kana, hanzi/kanji, Hangul and Arabic letters are kept: a /ja/,
       // /zh-hant/, /ko/ or /ar/ question has no Latin letters, and without
-      // them every one of them would be `unnamed`. (Dutch and Swedish lose
+      // them every one of them would be `unnamed`. (Dutch and the rest lose
       // only their accents, like the other Latin languages: ä to a.)
       .replace(/[^a-z0-9\u0621-\u0669\u066e-\u06d3\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]+/g, '_')
       .replace(/^_+|_+$/g, '');

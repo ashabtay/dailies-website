@@ -19,11 +19,8 @@
    "ko": "/ko/blog/rumi-quotes/",
    "zh-hant": "/zh-hant/blog/rumi-quotes/",
    "nl": "/nl/blog/rumi-quotes/",
-   "sv": "/sv/blog/rumi-citat/",
    "ar": "/ar/blog/rumi-quotes/",
-   "es-es": "/es-es/blog/frases-de-rumi/",
-   "no": "/no/blog/rumi-sitater/",
-   "pl": "/pl/blog/rumi-cytaty/"
+   "es-es": "/es-es/blog/frases-de-rumi/"
   },
   "related": [
    "/blog/quotes-for-anxiety-and-overthinking/",
@@ -47,11 +44,7 @@
      "0cdb3d4b-79aa-4ad0-af7f-2ca553e06a15",
      "068439ad-ed85-46e4-bb4c-9aab7a463f99"
     ],
-    "swap": {
-     "pl": {
-      "d974bd0d-3329-430c-a9bd-674bbdd0ed83": "2ef5b938-ec39-4a0d-b104-44bb453fbfce"
-     }
-    }
+    "swap": {}
    },
    {
     "topic": "something-bigger-than-this",
@@ -63,11 +56,7 @@
      "888a707b-8c72-4909-9dba-892a6468df25",
      "6f8b9d58-57cc-40cd-9710-69dc2a1d09fa"
     ],
-    "swap": {
-     "pl": {
-      "888a707b-8c72-4909-9dba-892a6468df25": "6b8512a7-7eac-4cd2-94bb-974256a71a0a"
-     }
-    }
+    "swap": {}
    },
    {
     "topic": "youve-done-harder-things",
@@ -146,11 +135,8 @@
    "ko": "/ko/blog/victor-hugo-quotes/",
    "zh-hant": "/zh-hant/blog/victor-hugo-quotes/",
    "nl": "/nl/blog/victor-hugo-quotes/",
-   "sv": "/sv/blog/victor-hugo-citat/",
    "ar": "/ar/blog/victor-hugo-quotes/",
-   "es-es": "/es-es/blog/frases-de-victor-hugo/",
-   "no": "/no/blog/victor-hugo-sitater/",
-   "pl": "/pl/blog/victor-hugo-cytaty/"
+   "es-es": "/es-es/blog/frases-de-victor-hugo/"
   },
   "related": [
    "/blog/rumi-quotes/",
@@ -229,11 +215,7 @@
      "16250199-54b1-4b75-a2df-713f8a37e049",
      "f274d822-be4e-48b3-9d02-55d0cbf982b5"
     ],
-    "swap": {
-     "pl": {
-      "76a9aff8-ad6b-4ee1-a003-539a9e22ff90": "7f959fef-1524-41b1-9313-95bfc9c5da02"
-     }
-    }
+    "swap": {}
    },
    {
     "topic": "the-long-view",
