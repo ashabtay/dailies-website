@@ -355,6 +355,11 @@ footer .social svg{width:16px; height:16px; fill:currentColor}
    a computer, or anything the script cannot place, shows both. */
 .store-badges{display:inline-flex; flex-wrap:wrap; align-items:center; gap:12px}
 .is-ios .play-badge, .is-android .apple-badge{display:none}
+/* The same badges inside an article: at the end of the Dailies entry of a
+   comparison. */
+.prose .entry-badges{margin-top:20px}
+.prose .entry-badges .store-badge{text-decoration:none}
+.entry-badges .store-badge img{height:46px}
 
 /* ============ BLOG ============ */
 .post-hero{margin:clamp(26px,3vw,40px) 0 0; border-radius:22px; overflow:hidden; background:var(--panel); aspect-ratio:21/9}
