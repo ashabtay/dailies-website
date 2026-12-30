@@ -58,13 +58,14 @@
 
   // ---- the ideas
   var RELS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'other'];
-  var all = function (rel, need) { return C.ideasFor(rel, need, 'Amit'); };
-  eq('more than one page of them for everything anybody can be asked', RELS.every(function (r) { return C.needsOf(r).every(function (n) { return all(r, [n]).length > 4; }); }), true);
-  eq('no love from a friend or someone else', ['friend', 'other'].map(function (r) { return C.needsOf(r).indexOf('love') === -1 && !/love you/i.test(all(r, []).join(' ')); }), [true, true]);
-  eq('nothing is offered twice', RELS.every(function (r) { return C.needsOf(r).every(function (n) { var l = all(r, [n]); return new Set(l).size === l.length; }); }), true);
-  eq('a child does not call a parent by name', /Amit/.test(all('child', []).join(' ')), false);
-  eq('no name leaves no hole', RELS.concat('any').some(function (r) { return C.needsOf('partner').some(function (n) { return /\{| ,|,\.|^,|^[a-z]/.test(C.ideasFor(r, [n], '').join('|')); }); }), false);
-  eq('both things asked for from the start', all('friend', ['calm', 'smile']).slice(0, 2), ["Breathe, Amit. I'm only a phone call away.", 'Amit, life is a lot more fun with you in it.']);
+  var MOMENTS = Object.keys(C.words().ideas);
+  var every = function (rel, reader) { return MOMENTS.reduce(function (a, m) { return a.concat(C.ideasFor(rel, m, reader)); }, []); };
+  eq('something to swipe through for everybody, whatever the moment', RELS.filter(function (r) { return MOMENTS.some(function (m) { return C.ideasFor(r, m, 'Amit').length < 3; }); }), []);
+  eq('no love from a friend or someone else', ['friend', 'other'].map(function (r) { return /love you/i.test(every(r, 'Amit').join(' ')); }), [false, false]);
+  eq('nothing is offered twice', RELS.every(function (r) { var l = every(r, 'Amit'); return new Set(l).size === l.length; }), true);
+  eq('a child does not call a parent by name', /Amit/.test(every('child', 'Amit').join(' ')), false);
+  eq('no name leaves no hole', RELS.filter(function (r) { return /\{| ,|,\.|^,/.test(every(r, '').join('|')); }), []);
+  eq('their own come first', C.ideasFor('parent', 'memory', 'Amit')[0], 'Amit, when you were little, you used to...');
 
   // ---- the languages
   eq('the language comes with the invitation', ['de', 'zh-hans', 'constructor', 5].map(function (l) { return C.validInvite({ v: 1, from: 'A', to: 'B', l: l }).l; }), ['de', 'zh-hans', '', '']);
@@ -78,10 +79,10 @@
     var w = C.words();
     if (lang !== 'en') {
       var skip = ['askedSub'];
-      eq(lang + ' has every line, with the names in it', Object.keys(english.s).filter(function (k) { return skip.indexOf(k) === -1 && (places(w.s[k]) !== places(english.s[k]) || (w.s[k] === english.s[k] && !/^(Stop|Stopp|Cookies|Privacy|Record)$/.test(w.s[k]))); }), []);
-      eq(lang + ' has every idea', Object.keys(english.ideas).filter(function (n) { return Object.keys(english.ideas[n]).some(function (r) { return !w.ideas[n][r] || w.ideas[n][r].length !== english.ideas[n][r].length; }); }), []);
+      eq(lang + ' has every line, with the names in it', Object.keys(english.s).filter(function (k) { return skip.indexOf(k) === -1 && (places(w.s[k]) !== places(english.s[k]) || (w.s[k] === english.s[k] && k !== 'from' && !/^(Stop|Stopp|Cookies|Privacy|Record)$/.test(w.s[k]))); }), []);
+      eq(lang + ' has every idea', Object.keys(english.ideas).filter(function (n) { return Object.keys(english.ideas[n]).some(function (r) { return !w.ideas[n] || !w.ideas[n][r] || w.ideas[n][r].length !== english.ideas[n][r].length; }); }), []);
     }
-    var said = RELS.map(function (r) { return C.ideasFor(r, [], '').concat(C.ideasFor(r, [], 'Noa')); });
+    var said = RELS.map(function (r) { return every(r, '').concat(every(r, 'Noa')); });
     eq(lang + ' ideas read whole', said.reduce(function (a, l) { return a.concat(l.filter(function (t) { return /[{}]|^[\s,\uFF0C\u3001\u060C]|[,\uFF0C\u3001\u060C]\s*[.\u3002!?,\uFF0C\u3001\u060C]/.test(t); })); }, []), []);
   }
   await C.speak('en');

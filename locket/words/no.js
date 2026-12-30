@@ -3,7 +3,7 @@
 window.DailiesCircleWords = {
  "s": {
   "readHead": "Hei, {n}. {r} vil så gjerne høre stemmen din.",
-  "ownSub": "Spill inn noe kort, med dine egne ord. Det havner i Stemmemedaljongen til {r}, for å kunne høre stemmen din når som helst.",
+  "ownSub": "Noen få ord er nok. De havner i Stemmemedaljongen til {r}, for å kunne høre stemmen din når som helst.",
   "readSub": "Les dette høyt, eller bruk det som en start.",
   "own": "Bruk mine egne ord",
   "ideas": "Trenger du en idé?",
@@ -23,7 +23,7 @@ window.DailiesCircleWords = {
   "denied": "Nettleseren trenger mikrofonen for å spille inn. Tillat den for denne siden i nettleserens innstillinger, og trykk så på spill inn igjen.",
   "noMic": "Fant ingen mikrofon. Prøv å åpne lenken på telefonen.",
   "reviewHead": "Hør på det",
-  "reviewSub": "Fornøyd med det? Send det til {r}.",
+  "reviewSub": "Dette er det {r} får høre.",
   "send": "Send til {r}",
   "sending": "Sender",
   "sendFailed": "Det ble ikke sendt. Opptaket ligger fortsatt her: sjekk tilkoblingen og prøv igjen.",
@@ -53,269 +53,244 @@ window.DailiesCircleWords = {
   "cookies": "Informasjonskapsler",
   "loading": "Laster inn",
   "copied": "Kopiert",
-  "copyLink": "Kopier lenke"
+  "copyLink": "Kopier lenke",
+  "startSub": "Start med dette, og avslutt på din måte.",
+  "ideasHead": "Hva ville {r} likt å høre?",
+  "ideasSub": "Velg en å lese opp, eller la den hjelpe deg i gang.",
+  "just": "Bare fordi",
+  "proud": "Jeg er stolt av deg",
+  "bigday": "Før en stor dag",
+  "morning": "God morgen",
+  "thanks": "Takk",
+  "memory": "Et minne",
+  "finish": "Du avslutter",
+  "other": "Velg en annen idé",
+  "from": "Fra {n}",
+  "locket": "Stemmemedaljong",
+  "locketSub": "Ha stemmene du er glad i, nær deg",
+  "fresh": "Ny"
  },
  "ideas": {
-  "encouragement": {
-   "any": [
-    "{name}, jeg har tro på deg.",
-    "Fortsett sånn, {name}. Du er nærmere enn du tror.",
-    "{name}, dette klarer du.",
-    "{name}, jeg heier på deg i dag.",
-    "Det går bedre med deg enn du tror, {name}.",
-    "{name}, hvert steg du tar, teller.",
-    "{name}, det er så fint å se deg gå etter det du vil.",
-    "{name}, uansett hva du jobber med, står jeg bak deg."
-   ],
+  "just": {
    "partner": [
-    "Uansett hva dagen bringer, {name}, er vi i det sammen."
-   ],
-   "parent": [
-    "Jeg er så stolt av deg, {name}. Fortsett sånn."
-   ],
-   "child": [
-    "Du heier alltid på meg. I dag heier jeg på deg."
-   ],
-   "sibling": [
-    "{name}, jeg har vært på din side siden dag én, og det er jeg fortsatt."
-   ],
-   "friend": [
-    "{name}, jeg er på din side, alltid."
-   ],
-   "family": [
-    "{name}, hele familien står bak deg."
-   ]
-  },
-  "confidence": {
-   "any": [
-    "{name}, jeg har sett hva du kan. Gå og gjør det.",
-    "{name}, du er klar for dette.",
-    "{name}, jeg har aldri tvilt på deg, ikke et sekund.",
-    "{name}, stol på deg selv. Det gjør jeg.",
-    "Du kan mer enn du selv tror, {name}.",
-    "{name}, gå inn som om du hører til der, for det gjør du.",
-    "{name}, du har gjort store ting før, og du gjorde dem godt.",
-    "{name}, hvis noen kan klare det, er det du."
-   ],
-   "partner": [
-    "{name}, jeg kjenner ingen som er modigere enn deg."
-   ],
-   "parent": [
-    "{name}, jeg har fått se deg bli et helt fantastisk menneske."
-   ],
-   "child": [
-    "Du lærte meg å være modig. Du er det modigste mennesket jeg vet om."
-   ],
-   "sibling": [
-    "{name}, jeg har sett opp til deg lenger enn jeg har innrømmet."
-   ],
-   "friend": [
-    "{name}, jeg ville satset på deg hver eneste gang."
-   ],
-   "family": [
-    "{name}, du har alltid hatt det i deg. Vi ser det alle sammen."
-   ]
-  },
-  "push": {
-   "any": [
-    "{name}, i dag er en god dag å begynne på.",
-    "Kom igjen, {name}. Ett steg, så er du i gang.",
-    "{name}, gå og vis dem.",
-    "{name}, dette er øyeblikket ditt. Grip det.",
-    "Klar, {name}? Tre, to, en, kjør.",
-    "{name}, begynn i det små, men begynn nå.",
-    "{name}, det er det første steget som teller. Ta det i dag.",
-    "{name}, jeg gleder meg til å høre hvordan det går."
-   ],
-   "partner": [
-    "Kjør på, {name}. Jeg gleder meg til å feire med deg."
-   ],
-   "parent": [
-    "Av sted med deg, {name}. Dette er som skapt for deg."
-   ],
-   "child": [
-    "Du sier alltid at jeg skal prøve. Nå er det din tur!"
-   ],
-   "sibling": [
-    "Opp med deg, {name}. Jeg vil skryte av deg etterpå."
-   ],
-   "friend": [
-    "Kom igjen, {name}. Gjør det, og ring meg etterpå og fortell alt."
-   ],
-   "family": [
-    "Stå på, {name}. Du har en hel familie som heier."
-   ]
-  },
-  "calm": {
-   "any": [
-    "Trekk pusten rolig, {name}. Du gjør det så bra.",
-    "{name}, det haster ikke. Én ting om gangen.",
-    "Du har tid, {name}. All den tiden du trenger.",
-    "{name}, senk skuldrene og pust sammen med meg.",
-    "La dagen være enkel, {name}.",
-    "{name}, du er akkurat der du skal være.",
-    "{name}, len deg tilbake litt. Verden kan vente.",
-    "Ett pust inn, ett pust ut, {name}. Det er nok akkurat nå."
-   ],
-   "partner": [
-    "Trekk pusten, {name}. Jeg er her."
-   ],
-   "parent": [
-    "Ta det litt roligere, {name}. Du gjør det så fint."
-   ],
-   "child": [
-    "Trekk pusten dypt sammen med meg. Inn, og ut."
-   ],
-   "sibling": [
-    "Rolig nå, {name}. Vi finner alltid ut av det."
-   ],
-   "friend": [
-    "Pust, {name}. Jeg er bare en telefon unna."
-   ],
-   "family": [
-    "{name}, trekk pusten. Vi er her alle sammen."
-   ]
-  },
-  "comfort": {
-   "any": [
-    "{name}, jeg tenker på deg.",
-    "{name}, du betyr mer for folk enn du vet.",
-    "{name}, jeg er så glad for at du finnes.",
-    "{name}, ring meg når som helst. Jeg mener det.",
-    "{name}, her får du en klem fra meg.",
-    "{name}, du er et ordentlig godt menneske.",
-    "{name}, jeg håper du kjenner hvor viktig du er.",
-    "{name}, jeg er ved din side."
-   ],
-   "partner": [
-    "{name}, her er en klem til vi ses."
-   ],
-   "parent": [
-    "{name}, hos meg har du alltid et hjem."
-   ],
-   "child": [
-    "Jeg sender deg den største klemmen."
-   ],
-   "sibling": [
-    "{name}, uansett hvor du er, har du meg."
-   ],
-   "friend": [
-    "{name}, jeg er her for deg, dag og natt."
-   ],
-   "family": [
-    "{name}, det er alltid en plass til deg ved bordet vårt."
-   ]
-  },
-  "love": {
-   "partner": [
-    "Jeg elsker deg, {name}. Hver eneste dag.",
-    "{name}, du er favorittmennesket mitt.",
-    "Du er det beste ved dagen min, {name}.",
-    "{name}, jeg ville valgt deg igjen i dag.",
-    "{name}, hjemme er der du er.",
-    "{name}, jeg blir litt mer forelsket i deg for hver dag.",
-    "Jeg elsker livet vi har sammen, {name}.",
-    "{name}, jeg elsker deg akkurat som du er."
+    "{name}, du er det beste ved hver dag. Jeg elsker deg.",
+    "Jeg ville valgt deg igjen. Hver eneste dag."
    ],
    "parent": [
     "Jeg er glad i deg, {name}. Det har jeg alltid vært, og det kommer jeg alltid til å være.",
-    "{name}, det beste i livet mitt er at du finnes.",
-    "Jeg er glad i deg akkurat som du er, {name}.",
-    "{name}, jeg elsker deg til månen og tilbake.",
-    "{name}, du gjør meg så stolt, hver eneste dag.",
-    "{name}, hjertet mitt er fullt på grunn av deg.",
-    "{name}, du vil alltid være babyen min, uansett hvor høy du blir.",
-    "Jeg er så glad i den du har blitt, {name}."
+    "Uansett hvor du er, er du alltid i hjertet mitt."
    ],
    "child": [
-    "Jeg er så glad i deg.",
-    "Så heldig jeg er som har deg.",
-    "Du er favorittmennesket mitt i hele verden.",
-    "Jeg er glad i deg til månen og tilbake.",
-    "Takk for alt du gjør for meg.",
-    "Du gir de beste klemmene i verden.",
-    "Jeg elsker å være sammen med deg.",
-    "Hjertet mitt blir glad når jeg er sammen med deg."
+    "Jeg er så glad i deg. Jeg ville bare at du skulle høre meg si det.",
+    "Å være barnet ditt er noe av det beste i livet mitt.",
+    "Med deg føles hvert sted som hjemme."
    ],
    "sibling": [
-    "Jeg er glad i deg, {name}. Jeg burde si det oftere.",
-    "{name}, jeg er så glad for at jeg fikk akkurat deg.",
-    "Av alle jeg kunne ha vokst opp med, {name}, ville jeg valgt deg.",
-    "{name}, livet er bedre med deg på laget.",
-    "Jeg er så glad for at vi alltid har hverandre, {name}.",
-    "{name}, du vil alltid være favoritten min.",
-    "{name}, ingen kjenner meg som du gjør, og det elsker jeg.",
-    "{name}, du var min første venn, og du er fortsatt den beste."
-   ],
-   "family": [
-    "Vi er glad i deg, {name}.",
-    "{name}, jeg er så stolt av at du er familie.",
-    "{name}, du er noe av det beste ved denne familien.",
-    "{name}, vi er glad i deg alle sammen.",
-    "{name}, denne familien er bedre fordi du er med i den.",
-    "{name}, det er så mye kjærlighet til deg her.",
-    "{name}, så heldige vi er som har deg.",
-    "{name}, jeg er glad i deg, og det er godt å få sagt det."
-   ]
-  },
-  "smile": {
-   "any": [
-    "{name}, du gjør folk rundt deg godt.",
-    "{name}, det blir lysere i rommet når du kommer inn.",
-    "Jeg håper noe fint skjer med deg i dag, {name}.",
-    "{name}, latteren din er en av favorittlydene mine.",
-    "{name}, dette er tegnet ditt på å gjøre noe gøy i dag.",
-    "{name}, jeg ville valgt deg til laget mitt hver gang.",
-    "{name}, takk for at du er akkurat den du er.",
-    "{name}, noen smiler på grunn av deg akkurat nå. Det er meg."
-   ],
-   "partner": [
-    "{name}, jeg smiler bare jeg tenker på deg."
-   ],
-   "parent": [
-    "{name}, du har fått meg til å smile siden dagen vi møttes."
-   ],
-   "child": [
-    "Du får meg til å le mer enn noen andre."
-   ],
-   "sibling": [
-    "{name}, ingen får meg til å le som du gjør."
+    "{name}, jeg er så glad for at jeg fikk akkurat deg. Jeg kunne ikke valgt bedre.",
+    "Vennskapet vårt var mitt første, og det er fortsatt et av de beste."
    ],
    "friend": [
-    "{name}, livet er mye morsommere med deg."
+    "{name}, livet mitt er bedre med deg i det.",
+    "Noen venner føles som familie. Du er en av dem."
    ],
    "family": [
-    "{name}, hvert familietreff er bedre når du er der."
+    "{name}, jeg er så glad for at vi er familie.",
+    "Hver sammenkomst er hyggeligere når du er der."
+   ],
+   "any": [
+    "{name}, jeg tenkte på deg i dag, og det fikk meg til å smile.",
+    "Menneskene rundt deg er heldige. Jeg er en av dem.",
+    "{name}, du er viktig for meg. Jeg ville at du skulle høre det med min egen stemme.",
+    "Jeg er så glad for at du er i livet mitt.",
+    "Du får folk til å ha det bra bare ved å være der.",
+    "{name}, jeg gleder meg alltid til å se deg.",
+    "Jeg kunne snakket med deg i timevis.",
+    "Det finnes virkelig ingen som deg."
+   ]
+  },
+  "proud": {
+   "partner": [
+    "{name}, jeg er så stolt av å stå ved siden av deg.",
+    "Jeg ser på deg og tenker: Det der er mitt menneske."
+   ],
+   "parent": [
+    "{name}, jeg er så stolt av den du har blitt.",
+    "Du gjør meg stolt bare ved å være deg."
+   ],
+   "child": [
+    "Jeg forteller alle om deg, fordi jeg er så stolt av deg.",
+    "Så mye av det jeg liker ved meg selv, kommer fra deg.",
+    "Jeg er så stolt av at du er min."
+   ],
+   "sibling": [
+    "{name}, hver gang jeg snakker om deg, høres jeg stolt ut. Fordi jeg er det.",
+    "Jeg elsker å fortelle folk at vi er i slekt."
+   ],
+   "friend": [
+    "{name}, jeg har sett hvor mye du legger i dette. Jeg er så stolt av deg.",
+    "Jeg elsker å se deg vinne."
+   ],
+   "family": [
+    "{name}, hele familien er stolt av deg. Jeg ville være den som fikk si det.",
+    "Vi snakker om deg hele tiden, og alltid med et smil."
+   ],
+   "any": [
+    "{name}, se hvor langt du har kommet. Jeg er stolt av deg.",
+    "Jeg beundrer deg, og jeg vil at du skal vite det.",
+    "{name}, jeg ser alt du gjør, og det er virkelig noe helt spesielt.",
+    "Jeg har lært så mye bare av å se på deg.",
+    "Det der gjorde du. Alt sammen. Jeg er så stolt.",
+    "{name}, du har bygget noe å være stolt av.",
+    "Jeg elsker å se deg gjøre det du er god til.",
+    "Du får vanskelige ting til å se lette ut."
+   ]
+  },
+  "bigday": {
+   "partner": [
+    "{name}, jeg har mer tro på deg enn noen andre i verden.",
+    "Jeg tenker på deg hele dagen. Dette kommer til å gå strålende."
+   ],
+   "parent": [
+    "{name}, jeg har hatt tro på deg siden dagen du ble født.",
+    "Jeg er glad i deg, og jeg gleder meg til å se hva du får til i dag."
+   ],
+   "child": [
+    "Du har alltid hatt tro på meg. I dag har jeg tro på deg.",
+    "Jeg er med deg i dag, hele veien.",
+    "Du er det sterkeste mennesket jeg kjenner."
+   ],
+   "sibling": [
+    "{name}, jeg har kjent deg hele livet, og jeg vet at du klarer dette.",
+    "Du klarer dette, og jeg er med deg."
+   ],
+   "friend": [
+    "{name}, jeg ville satset på deg hver eneste gang.",
+    "Når du er ferdig, er det jeg som jubler først."
+   ],
+   "family": [
+    "{name}, vi står alle bak deg i dag.",
+    "Alle her heier på deg."
+   ],
+   "any": [
+    "{name}, nå er det din tur. Det tror jeg virkelig.",
+    "Du har gjort jobben. I dag får du vise det.",
+    "{name}, jeg tenker på deg i dag, og jeg er på din side.",
+    "Uansett hva som skjer i dag, er jeg allerede stolt av deg.",
+    "Du har gjort store ting før. Dette er en til.",
+    "{name}, hvis noen kan klare dette, er det deg.",
+    "De er heldige som har deg der i dag.",
+    "Jeg gleder meg til å høre alt om det."
+   ]
+  },
+  "morning": {
+   "partner": [
+    "God morgen, {name}. Jeg elsker deg, og jeg elsker livet vårt sammen.",
+    "God morgen, elskling. Du var min første tanke i dag."
+   ],
+   "parent": [
+    "God morgen, {name}. Jeg er glad i deg. Ha en nydelig dag.",
+    "God morgen, vennen min. Du gjør hver dag lysere."
+   ],
+   "child": [
+    "God morgen! Jeg er glad i deg. Ha en kjempefin dag.",
+    "God morgen! Jeg tenker på deg i dag.",
+    "God morgen! Du er best."
+   ],
+   "sibling": [
+    "God morgen, {name}. Jeg er på din side, i dag og alle dager.",
+    "God morgen. Jeg er så glad for at du er familien min."
+   ],
+   "friend": [
+    "God morgen, {name}. Jeg håper noe skikkelig bra skjer med deg i dag.",
+    "God morgen. Jeg er så glad for at vi er venner."
+   ],
+   "family": [
+    "God morgen, {name}. Vi tenker på deg i dag, alle sammen.",
+    "God morgen. Masse kjærlighet fra oss alle."
+   ],
+   "any": [
+    "God morgen, {name}. Dagen er din.",
+    "God morgen. Jeg håper dette er det første fine du hører i dag.",
+    "God morgen, {name}. Verden er bedre med deg i den.",
+    "God morgen. Noe bra venter på deg i dag.",
+    "God morgen. Jeg sender deg litt solskinn.",
+    "God morgen, {name}. Jeg smiler bare av å si det.",
+    "God morgen. Dette blir en skikkelig god dag.",
+    "God morgen, {name}. En helt ny dag, og den er bare din."
+   ]
+  },
+  "thanks": {
+   "partner": [
+    "{name}, takk for at du elsker meg slik du gjør.",
+    "Takk for alle de små tingene du gjør. Jeg legger merke til hver eneste en."
+   ],
+   "parent": [
+    "{name}, å ha deg er livets store glede for meg. Takk.",
+    "Takk for alt du har lært meg."
+   ],
+   "child": [
+    "Takk for alt du gjør for meg. Jeg ser det.",
+    "Det beste du noen gang har lært meg, er...",
+    "Takk for at du alltid har tro på meg."
+   ],
+   "sibling": [
+    "{name}, takk for at du alltid er på min side.",
+    "Takk for at jeg fikk vokse opp med deg. Jeg ville gjort alt om igjen."
+   ],
+   "friend": [
+    "{name}, takk for at du var der hver gang jeg ringte.",
+    "Takk for et vennskap alle burde hatt."
+   ],
+   "family": [
+    "{name}, takk for alt du gjør for denne familien.",
+    "Du samler oss alle. Takk."
+   ],
+   "any": [
+    "{name}, du var der da jeg trengte deg. Det kommer jeg alltid til å huske.",
+    "Takk for...",
+    "{name}, jeg har aldri fortalt deg hvor mye det betydde for meg da du...",
+    "Takk for at du alltid tar deg tid til meg.",
+    "Du lytter på ordentlig. Takk for det.",
+    "{name}, du har gjort mer for meg enn du vet.",
+    "Livet mitt er bedre på grunn av noe du gjorde. Det var...",
+    "Noe jeg har lært av deg, er..."
    ]
   },
   "memory": {
-   "any": [
-    "{name}, jeg smiler fortsatt når jeg tenker på den gangen vi...",
-    "{name}, et av favorittøyeblikkene mine med deg var...",
-    "{name}, jeg glemmer aldri den dagen vi...",
-    "{name}, husker du den gangen vi ikke klarte å slutte å le?",
-    "{name}, en dag med deg som jeg gjerne ville opplevd igjen, er...",
-    "{name}, jeg skjønte at du var spesiell da du...",
-    "{name}, historien jeg alltid forteller om oss, er...",
-    "{name}, takk for den gangen du..."
-   ],
    "partner": [
-    "{name}, jeg tenker fortsatt på dagen vi møttes."
+    "{name}, jeg visste at jeg elsket deg da...",
+    "Den dagen vi møttes..."
    ],
    "parent": [
-    "{name}, da du var liten, pleide du å..."
+    "{name}, da du var liten, pleide du å...",
+    "En av de stolteste dagene i livet mitt var da du..."
    ],
    "child": [
-    "Det jeg liker best å gjøre sammen med deg, er..."
+    "Det morsomste vi noen gang har gjort sammen, var...",
+    "Jeg husker fortsatt da du lærte meg å...",
+    "Jeg elsker når vi..."
    ],
    "sibling": [
-    "{name}, husker du da vi var små og..."
+    "{name}, husker du da vi var små og...",
+    "Det morsomste med å vokse opp sammen var..."
    ],
    "friend": [
-    "{name}, husker du den gangen vi..."
+    "{name}, en av favorittdagene mine med deg var da...",
+    "Første gang vi møttes..."
    ],
    "family": [
-    "{name}, en av favorittdagene mine med deg og familien var..."
+    "{name}, det beste familieminnet mitt med deg er...",
+    "Jeg smiler alltid når jeg husker oss alle..."
+   ],
+   "any": [
+    "{name}, jeg smiler fortsatt når jeg tenker på den gangen vi...",
+    "Jeg kommer alltid til å huske den dagen du...",
+    "{name}, hvis jeg kunne levd én dag med deg om igjen, ville det vært...",
+    "Historien jeg alltid forteller om deg, er...",
+    "Noe du sa som har blitt med meg, er...",
+    "{name}, jeg visste at du var spesiell da...",
+    "En sang som alltid får meg til å tenke på deg, er...",
+    "Det beste måltidet vi har hatt sammen, var..."
    ]
   }
  }

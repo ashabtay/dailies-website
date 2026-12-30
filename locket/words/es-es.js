@@ -3,7 +3,7 @@
 window.DailiesCircleWords = {
  "s": {
   "readHead": "Hola, {n}. A {r} le encantaría escuchar tu voz.",
-  "ownSub": "Graba algo corto, con tus propias palabras. Se guarda en el Relicario de voces de {r}, para escucharlo cada vez que necesite oír tu voz.",
+  "ownSub": "Unas pocas palabras bastan. Se guardan en el Relicario de voces de {r}, para escucharlas cada vez que necesite oír tu voz.",
   "readSub": "Léelo en voz alta o úsalo para empezar.",
   "own": "Usar mis propias palabras",
   "ideas": "¿Te doy una idea?",
@@ -23,7 +23,7 @@ window.DailiesCircleWords = {
   "denied": "Tu navegador necesita el micrófono para grabar. Permítelo para esta página en los ajustes del navegador y pulsa grabar otra vez.",
   "noMic": "No se ha encontrado ningún micrófono. Prueba a abrir este enlace en tu teléfono.",
   "reviewHead": "Escúchalo",
-  "reviewSub": "¿Te gusta cómo ha quedado? Envíaselo a {r}.",
+  "reviewSub": "Esto es lo que va a escuchar {r}.",
   "send": "Enviar a {r}",
   "sending": "Enviando",
   "sendFailed": "No se ha enviado. Tu grabación sigue aquí: comprueba tu conexión e inténtalo otra vez.",
@@ -53,269 +53,244 @@ window.DailiesCircleWords = {
   "cookies": "Cookies",
   "loading": "Cargando",
   "copied": "Copiado",
-  "copyLink": "Copiar enlace"
+  "copyLink": "Copiar enlace",
+  "startSub": "Empieza con esto y termínalo a tu manera.",
+  "ideasHead": "¿Qué le encantaría escuchar a {r}?",
+  "ideasSub": "Elige una para leerla o deja que te dé el primer empujón.",
+  "just": "Porque sí",
+  "proud": "Qué orgullo me das",
+  "bigday": "Antes de un gran día",
+  "morning": "Buenos días",
+  "thanks": "Gracias",
+  "memory": "Un recuerdo",
+  "finish": "Tú la terminas",
+  "other": "Elegir otra idea",
+  "from": "De {n}",
+  "locket": "Relicario de voces",
+  "locketSub": "Guarda cerca las voces que quieres",
+  "fresh": "Nueva"
  },
  "ideas": {
-  "encouragement": {
-   "any": [
-    "{name}, creo en ti.",
-    "Sigue adelante, {name}. Estás más cerca de lo que crees.",
-    "{name}, tú puedes con esto.",
-    "{name}, hoy te animo con todo.",
-    "Lo estás haciendo mejor de lo que crees, {name}.",
-    "{name}, cada paso que das cuenta.",
-    "{name}, qué alegría ver cómo vas por lo que quieres.",
-    "{name}, sea cual sea tu proyecto, tienes mi apoyo."
-   ],
+  "just": {
    "partner": [
-    "Traiga lo que traiga el día, {name}, tú y yo somos un equipo."
-   ],
-   "parent": [
-    "Qué orgullo me das, {name}. Sigue así."
-   ],
-   "child": [
-    "Tú siempre me animas. Hoy me toca animarte a ti."
-   ],
-   "sibling": [
-    "{name}, estoy de tu lado desde el primer día, y ahí sigo."
-   ],
-   "friend": [
-    "{name}, siempre vas a tenerme de tu lado."
-   ],
-   "family": [
-    "{name}, toda la familia te apoya."
-   ]
-  },
-  "confidence": {
-   "any": [
-    "{name}, he visto de lo que eres capaz. Ve por ello.",
-    "{name}, ya tienes todo para lograrlo.",
-    "{name}, nunca dudé de ti ni un segundo.",
-    "{name}, confía en ti. Yo confío.",
-    "Sabes más de lo que te reconoces, {name}.",
-    "{name}, entra como si fuera tu lugar, porque lo es.",
-    "{name}, ya has hecho cosas grandes, y las hiciste muy bien.",
-    "{name}, si alguien puede hacerlo, eres tú."
-   ],
-   "partner": [
-    "{name}, no conozco a nadie con más valor que tú."
-   ],
-   "parent": [
-    "{name}, te he visto convertirte en una persona extraordinaria."
-   ],
-   "child": [
-    "Tú me enseñaste a ser valiente. Eres la persona más valiente que conozco."
-   ],
-   "sibling": [
-    "{name}, te admiro desde hace más tiempo del que te he contado."
-   ],
-   "friend": [
-    "{name}, apostaría por ti todas las veces."
-   ],
-   "family": [
-    "{name}, siempre lo has llevado dentro. Todos lo vemos."
-   ]
-  },
-  "push": {
-   "any": [
-    "{name}, hoy es un buen día para empezar.",
-    "Vamos, {name}. Un paso y ya estás en marcha.",
-    "{name}, ve y demuéstralo.",
-    "{name}, este es tu momento. Aprovéchalo.",
-    "¿Todo listo, {name}? Tres, dos, uno, ya.",
-    "{name}, empieza con algo pequeño, pero empieza ahora.",
-    "{name}, el primer paso es el que cuenta. Dalo hoy.",
-    "{name}, ya quiero que me cuentes cómo te ha ido."
-   ],
-   "partner": [
-    "Ve por ello, {name}. Ya quiero celebrarlo contigo."
-   ],
-   "parent": [
-    "Adelante, {name}. Naciste para esto."
-   ],
-   "child": [
-    "Siempre me dices que lo intente. ¡Ahora te toca a ti!"
-   ],
-   "sibling": [
-    "Arriba, {name}. Luego quiero fardar de ti."
-   ],
-   "friend": [
-    "Vamos, {name}. Hazlo, y luego llámame y cuéntame todo."
-   ],
-   "family": [
-    "Con todo, {name}. Tienes a una familia entera animándote."
-   ]
-  },
-  "calm": {
-   "any": [
-    "Respira despacio, {name}. Lo estás haciendo muy bien.",
-    "{name}, no hay prisa. Una cosa a la vez.",
-    "Tienes tiempo, {name}. Todo el que necesites.",
-    "{name}, relaja los hombros y respira conmigo.",
-    "Deja que hoy sea un día sencillo, {name}.",
-    "{name}, estás justo donde tienes que estar.",
-    "{name}, siéntate un minuto. El mundo puede esperar.",
-    "Inhala, exhala, {name}. Por ahora, con eso basta."
-   ],
-   "partner": [
-    "Respira, {name}. Aquí estoy."
-   ],
-   "parent": [
-    "Más despacio, {name}. Lo estás haciendo de maravilla."
-   ],
-   "child": [
-    "Respira hondo conmigo. Inhala y exhala."
-   ],
-   "sibling": [
-    "Con calma, {name}. Siempre encontramos la manera."
-   ],
-   "friend": [
-    "Respira, {name}. Me tienes a una llamada de distancia."
-   ],
-   "family": [
-    "{name}, respira. Aquí estamos todos."
-   ]
-  },
-  "comfort": {
-   "any": [
-    "{name}, estoy pensando en ti.",
-    "{name}, significas para la gente más de lo que imaginas.",
-    "{name}, qué bien que existas.",
-    "{name}, llámame a cualquier hora. En serio.",
-    "{name}, te mando un abrazo desde aquí.",
-    "{name}, eres de las personas que valen la pena.",
-    "{name}, ojalá sientas lo mucho que importas.",
-    "{name}, estoy a tu lado."
-   ],
-   "partner": [
-    "{name}, aquí va un abrazo hasta que te vea."
-   ],
-   "parent": [
-    "{name}, conmigo siempre tienes un hogar."
-   ],
-   "child": [
-    "Te mando el abrazo más grande."
-   ],
-   "sibling": [
-    "{name}, estés donde estés, me tienes a mí."
-   ],
-   "friend": [
-    "{name}, cuentas conmigo, de día o de noche."
-   ],
-   "family": [
-    "{name}, en nuestra mesa siempre hay un lugar para ti."
-   ]
-  },
-  "love": {
-   "partner": [
-    "Te quiero, {name}. Todos los días.",
-    "{name}, eres mi persona favorita.",
-    "Eres lo mejor de mi día, {name}.",
-    "{name}, hoy te volvería a elegir.",
-    "{name}, mi hogar está donde estés tú.",
-    "{name}, cada día me enamoro un poco más de ti.",
-    "Me encanta la vida que estamos construyendo, {name}.",
-    "{name}, te quiero tal como eres."
+    "{name}, eres mi parte favorita de cada día. Te quiero.",
+    "Te volvería a elegir. Todos y cada uno de los días."
    ],
    "parent": [
     "Te quiero, {name}. Siempre te he querido y siempre te querré.",
-    "{name}, tenerte es lo mejor que me ha pasado en la vida.",
-    "Te quiero exactamente como eres, {name}.",
-    "{name}, te quiero hasta la luna y vuelta.",
-    "{name}, qué orgullo me das, cada día.",
-    "{name}, tengo el corazón lleno gracias a ti.",
-    "{name}, siempre vas a ser mi bebé, por más que crezcas.",
-    "Me encanta la persona en la que te has convertido, {name}."
+    "Estés donde estés, siempre vas en mi corazón."
    ],
    "child": [
-    "Te quiero muchísimo.",
-    "Qué suerte tengo de tenerte.",
-    "Eres mi persona favorita en todo el mundo.",
-    "Te quiero hasta la luna y vuelta.",
-    "Gracias por todo lo que haces por mí.",
-    "Das los mejores abrazos del mundo.",
-    "Me encanta pasar tiempo contigo.",
-    "Mi corazón se alegra cuando estoy contigo."
+    "Te quiero. Solo quería que me lo oyeras decir.",
+    "Que seas mi familia es de lo mejor de mi vida.",
+    "Contigo, cualquier lugar se siente como mi casa."
    ],
    "sibling": [
-    "Te quiero, {name}. Debería decírtelo más a menudo.",
-    "{name}, qué suerte que me tocaste tú.",
-    "De todas las personas con las que pude crecer, {name}, te elegiría a ti.",
-    "{name}, la vida es mejor contigo en mi equipo.",
-    "Me encanta saber que siempre nos vamos a tener, {name}.",
-    "{name}, siempre vas a ser mi persona favorita.",
-    "{name}, nadie me conoce como tú, y eso me encanta.",
-    "{name}, fuiste mi primera amistad, y sigues siendo la mejor."
-   ],
-   "family": [
-    "Te queremos, {name}.",
-    "{name}, qué orgullo que seas de mi familia.",
-    "{name}, eres de lo mejor que tiene esta familia.",
-    "{name}, aquí te queremos todos.",
-    "{name}, esta familia es mejor porque tú estás en ella.",
-    "{name}, aquí hay muchísimo cariño para ti.",
-    "{name}, qué suerte tenemos de que seas parte de nosotros.",
-    "{name}, te quiero, y me alegra poder decírtelo."
-   ]
-  },
-  "smile": {
-   "any": [
-    "{name}, haces mejor a la gente que te rodea.",
-    "{name}, todo se ilumina cuando llegas.",
-    "Ojalá hoy te encuentre algo bonito, {name}.",
-    "{name}, tu risa es uno de mis sonidos favoritos.",
-    "{name}, esta es tu señal para hacer algo divertido hoy.",
-    "{name}, siempre te elegiría para mi equipo.",
-    "{name}, gracias por ser justo como eres.",
-    "{name}, alguien sonríe ahora mismo gracias a ti. Soy yo."
-   ],
-   "partner": [
-    "{name}, sonrío con solo pensar en ti."
-   ],
-   "parent": [
-    "{name}, me haces sonreír desde el día en que te conocí."
-   ],
-   "child": [
-    "Me haces reír más que nadie."
-   ],
-   "sibling": [
-    "{name}, nadie me hace reír como tú."
+    "{name}, qué suerte que me hayas tocado tú. No podría haber elegido mejor.",
+    "Fuiste mi primera amistad, y sigues siendo de las mejores."
    ],
    "friend": [
-    "{name}, la vida es mucho más divertida contigo."
+    "{name}, mi vida es mejor contigo en ella.",
+    "Hay amistades que se sienten como familia. La tuya es una de ellas."
    ],
    "family": [
-    "{name}, las reuniones de la familia son mejores cuando estás tú."
+    "{name}, qué alegría que seamos familia.",
+    "Todas las reuniones son mejores cuando estás tú."
+   ],
+   "any": [
+    "{name}, hoy he pensado en ti y me ha hecho sonreír.",
+    "La gente que te rodea tiene suerte. Yo también la tengo.",
+    "{name}, me importas mucho. Quería que lo oyeras con mi propia voz.",
+    "Qué feliz me hace que estés en mi vida.",
+    "Haces sentir bien a la gente con solo estar ahí.",
+    "{name}, siempre tengo ganas de verte.",
+    "Podría hablar contigo durante horas.",
+    "No hay nadie como tú."
+   ]
+  },
+  "proud": {
+   "partner": [
+    "{name}, qué orgullo estar a tu lado.",
+    "Te miro y pienso: es mi persona."
+   ],
+   "parent": [
+    "{name}, qué orgullo me da la persona en la que te has convertido.",
+    "Me llenas de orgullo solo por ser como eres."
+   ],
+   "child": [
+    "Le hablo de ti a todo el mundo, de tanto orgullo que me das.",
+    "Mucho de lo que me gusta de mí viene de ti.",
+    "Qué orgullo tenerte en mi vida."
+   ],
+   "sibling": [
+    "{name}, cada vez que hablo de ti se me nota el orgullo. Y es que lo siento.",
+    "Me encanta contarle a la gente que somos familia."
+   ],
+   "friend": [
+    "{name}, he visto todo lo que le pones a esto. Qué orgullo me das.",
+    "Me encanta verte ganar."
+   ],
+   "family": [
+    "{name}, toda la familia siente orgullo por ti. Quería decírtelo yo.",
+    "Hablamos de ti todo el tiempo, y siempre con una sonrisa."
+   ],
+   "any": [
+    "{name}, mira hasta dónde has llegado. Qué orgullo me das.",
+    "Te admiro, y quiero que lo sepas.",
+    "{name}, veo todo lo que haces, y es algo muy grande.",
+    "He aprendido mucho solo con verte.",
+    "Eso lo hiciste tú. Todo. Qué orgullo me das.",
+    "{name}, has construido algo de lo que sentir orgullo.",
+    "Me encanta verte hacer lo que se te da bien.",
+    "Haces que lo difícil parezca fácil."
+   ]
+  },
+  "bigday": {
+   "partner": [
+    "{name}, creo en ti más que nadie en el mundo.",
+    "Voy a pensar en ti todo el día. Te va a salir de maravilla."
+   ],
+   "parent": [
+    "{name}, creo en ti desde el día en que naciste.",
+    "Te quiero, y qué ganas tengo de ver lo que haces hoy."
+   ],
+   "child": [
+    "Siempre creíste en mí. Hoy yo creo en ti.",
+    "Hoy estoy contigo, de principio a fin.",
+    "Eres la persona más fuerte que conozco."
+   ],
+   "sibling": [
+    "{name}, te conozco de toda la vida, y sé que puedes con esto.",
+    "Tú puedes con esto, y yo estoy contigo."
+   ],
+   "friend": [
+    "{name}, apostaría por ti todas las veces.",
+    "Cuando termines, mi aplauso será el primero."
+   ],
+   "family": [
+    "{name}, hoy toda la familia está contigo.",
+    "Aquí todo el mundo te está animando."
+   ],
+   "any": [
+    "{name}, ya es tu momento. Lo creo de verdad.",
+    "Has hecho el trabajo. Hoy te toca mostrarlo.",
+    "{name}, hoy pienso en ti, y estoy de tu lado.",
+    "Pase lo que pase hoy, ya siento orgullo por ti.",
+    "Ya has hecho cosas grandes. Esta es una más.",
+    "{name}, si alguien puede con esto, eres tú.",
+    "Qué suerte tienen de contar contigo hoy.",
+    "Qué ganas tengo de que me lo cuentes todo."
+   ]
+  },
+  "morning": {
+   "partner": [
+    "Buenos días, {name}. Te quiero, y me encanta nuestra vida en común.",
+    "Buenos días, mi amor. Hoy has sido lo primero en lo que he pensado."
+   ],
+   "parent": [
+    "Buenos días, {name}. Te quiero. Que tengas un día precioso.",
+    "Buenos días, cariño. Haces más bonito cada día."
+   ],
+   "child": [
+    "¡Buenos días! Te quiero. Que tengas un gran día.",
+    "¡Buenos días! Hoy estoy pensando en ti.",
+    "¡Buenos días! Eres lo máximo."
+   ],
+   "sibling": [
+    "Buenos días, {name}. Estoy de tu lado, hoy y todos los días.",
+    "Buenos días. Qué alegría que seas mi familia."
+   ],
+   "friend": [
+    "Buenos días, {name}. Ojalá hoy te pase algo muy bueno.",
+    "Buenos días. Qué alegría tener tu amistad."
+   ],
+   "family": [
+    "Buenos días, {name}. Hoy toda la familia piensa en ti.",
+    "Buenos días. Te mandamos todo nuestro cariño."
+   ],
+   "any": [
+    "Buenos días, {name}. Hoy es tu día.",
+    "Buenos días. Ojalá esto sea lo primero bonito que escuches hoy.",
+    "Buenos días, {name}. El mundo es mejor contigo en él.",
+    "Buenos días. Hoy te espera algo bueno.",
+    "Buenos días. Te mando un poco de sol.",
+    "Buenos días, {name}. Sonrío solo de decirlo.",
+    "Buenos días. Que sea un día buenísimo.",
+    "Buenos días, {name}. Tienes todo un día por delante, y es para ti."
+   ]
+  },
+  "thanks": {
+   "partner": [
+    "{name}, gracias por quererme como me quieres.",
+    "Gracias por todos los pequeños detalles. Los noto todos."
+   ],
+   "parent": [
+    "{name}, tenerte es la alegría de mi vida. Gracias.",
+    "Gracias por todo lo que me has enseñado."
+   ],
+   "child": [
+    "Gracias por todo lo que haces por mí. Lo veo.",
+    "Lo mejor que me has enseñado es...",
+    "Gracias por creer siempre en mí."
+   ],
+   "sibling": [
+    "{name}, gracias por estar siempre de mi lado.",
+    "Gracias por crecer conmigo. Lo repetiría todo."
+   ],
+   "friend": [
+    "{name}, gracias por estar ahí cada vez que llamé.",
+    "Gracias por ser la clase de amistad que todo el mundo debería tener."
+   ],
+   "family": [
+    "{name}, gracias por todo lo que haces por esta familia.",
+    "Tú nos unes. Gracias."
+   ],
+   "any": [
+    "{name}, estuviste ahí cuando te necesité. Siempre lo voy a recordar.",
+    "Gracias por...",
+    "{name}, nunca te dije cuánto significó para mí cuando...",
+    "Gracias por encontrar siempre tiempo para mí.",
+    "Tú sí que sabes escuchar. Gracias por eso.",
+    "{name}, has hecho por mí más de lo que imaginas.",
+    "Mi vida es mejor gracias a algo que hiciste. Fue...",
+    "Algo que aprendí de ti es..."
    ]
   },
   "memory": {
-   "any": [
-    "{name}, todavía sonrío cuando pienso en la vez que...",
-    "{name}, uno de mis momentos favoritos contigo fue...",
-    "{name}, nunca voy a olvidar el día que...",
-    "{name}, ¿te acuerdas de aquella vez que no podíamos parar de reír?",
-    "{name}, un día contigo que volvería a vivir es...",
-    "{name}, supe que eras especial cuando...",
-    "{name}, la historia que siempre cuento de nosotros es...",
-    "{name}, gracias por la vez que..."
-   ],
    "partner": [
-    "{name}, todavía pienso en el día en que nos conocimos."
+    "{name}, supe que te quería cuando...",
+    "El día en que nos conocimos, yo..."
    ],
    "parent": [
-    "{name}, lo que más recuerdo de tu infancia es..."
+    "{name}, lo que más recuerdo de tu infancia es...",
+    "Uno de los días de más orgullo de mi vida fue cuando..."
    ],
    "child": [
-    "Lo que más me gusta hacer contigo es..."
+    "Lo que más me ha gustado hacer contigo fue...",
+    "Todavía recuerdo cuando me enseñaste a...",
+    "Me encanta cuando..."
    ],
    "sibling": [
-    "{name}, de nuestra infancia siempre me acuerdo de..."
+    "{name}, me acuerdo de cuando éramos peques y...",
+    "Lo más divertido de crecer contigo fue..."
    ],
    "friend": [
-    "{name}, ¿te acuerdas de la vez que...?"
+    "{name}, uno de mis días favoritos contigo fue cuando...",
+    "Cuando nos conocimos, yo..."
    ],
    "family": [
-    "{name}, uno de mis días favoritos en familia contigo fue..."
+    "{name}, mi recuerdo de familia favorito contigo es...",
+    "Siempre sonrío cuando recuerdo a toda la familia..."
+   ],
+   "any": [
+    "{name}, todavía sonrío cuando pienso en la vez que...",
+    "Siempre voy a recordar el día en que...",
+    "{name}, si pudiera revivir un día contigo, sería...",
+    "La historia que siempre cuento de ti es...",
+    "Algo que dijiste y se quedó conmigo es...",
+    "{name}, supe que eras especial cuando...",
+    "Una canción que siempre me recuerda a ti es...",
+    "La mejor comida que hemos compartido fue..."
    ]
   }
  }

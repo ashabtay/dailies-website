@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -18,12 +18,12 @@
 <meta property="og:image:alt" content="A microphone, and the words: Your voice would mean a lot">
 <meta property="og:site_name" content="Dailies">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#191c1d">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#f5ead8">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Yeseva+One&family=Figtree:wght@400;500;600;700&display=swap">
 <!--
   Where somebody records something for a Dailies reader's Voice Locket. Opened
   from a link the reader sent: /locket/#<id>.<key>. circle.js runs it (the
@@ -31,104 +31,133 @@
   /locket/test.html.
 -->
 <style>
+/* The app's own cream, orange and cards. The names from --panel on are the
+   ones consent.js dresses its question in. */
 :root{
-  --ground:#191c1d; --ground-deep:#101314; --panel:#202523;
-  --rule:rgba(240,230,210,.13);
-  --text:#f0e6d2; --text-dim:#aeaa9c; --text-faint:#959a8d;
-  --accent:#9db081; --accent-dim:#7d8f63; --live:#e0806a;
-  --f-display:Fraunces,Georgia,"Times New Roman",serif;
+  --panel:#fffaf2; --ground:#f5ead8; --text:#201e1d; --text-dim:#5f574b; --rule:rgba(32,30,29,.16); --rule-soft:rgba(32,30,29,.09);
+  --accent:#8c491a; --accent-dim:#b98a5f; --chip-on:rgba(192,99,43,.1);
+  --card:#fffaf2; --line:rgba(32,30,29,.13); --btn:#b85a24; --orange:#c67139;
+  --f-display:Caprasimo,"Yeseva One",Georgia,"Times New Roman",serif;
   --f-body:Figtree,ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:dark;
+  color-scheme:light;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0; background:var(--ground); color:var(--text); font-family:var(--f-body); font-size:16.5px; line-height:1.55;
-  -webkit-font-smoothing:antialiased; min-height:100vh;
-  background-image:radial-gradient(120% 70% at 50% 38%, #22282a 0%, var(--ground) 58%, var(--ground-deep) 100%); background-attachment:fixed}
+html{-webkit-text-size-adjust:100%; background:var(--ground)}
+body{margin:0; color:var(--text); font-family:var(--f-body); font-size:16.5px; line-height:1.5; -webkit-font-smoothing:antialiased; overflow-x:hidden}
 a{color:inherit}
-button{font:inherit; color:inherit}
+button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:transparent}
 [hidden]{display:none !important}
-h1,p{margin:0}
-.nm{unicode-bidi:isolate}
-:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+h1,p,ul{margin:0; padding:0}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--accent); outline-offset:3px}
 /* Focus goes to a page's heading for screen readers. It is not something to press. */
 h1:focus{outline:none}
 
-.page{min-height:100vh; min-height:100svh; display:flex; flex-direction:column; padding:env(safe-area-inset-top) 20px 0}
-.top{width:min(100%,1100px); margin-inline:auto; padding:13px 0 2px}
-.brand{display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-weight:600; font-size:16px; letter-spacing:-.02em; color:var(--text-dim)}
+.page{min-height:100vh; min-height:100svh; display:flex; flex-direction:column; padding:env(safe-area-inset-top) 22px 0;
+  background:radial-gradient(90% 46% at 50% 0,#fffaf0,transparent),radial-gradient(70% 40% at 100% 100%,#ffd9bd,transparent)}
+.top{width:min(100%,440px); margin-inline:auto; padding:14px 0 0}
+.brand{display:inline-flex; align-items:center; gap:9px; text-decoration:none; font-weight:700; font-size:15.5px; letter-spacing:-.01em}
 .brand img{width:27px; height:27px; border-radius:7px}
-
 .stage{flex:1; display:flex; flex-direction:column; width:min(100%,440px); margin-inline:auto}
-.stage > section{flex:1; display:flex; flex-direction:column; padding:26px 0 8px}
-@media (min-width:700px){ .stage > section{flex:0 1 auto; margin-block:auto; padding:20px 0} }
-h1{font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; font-size:clamp(28px,7.8vw,35px); line-height:1.14; letter-spacing:-.014em; text-wrap:balance}
+.stage > section{flex:1; display:flex; flex-direction:column; padding:24px 0 10px; animation:in .45s cubic-bezier(.2,.8,.3,1) both}
+@keyframes in{from{opacity:0; transform:translateY(12px)}}
+
+h1{font-family:var(--f-display); font-weight:400; font-size:clamp(29px,8.1vw,36px); line-height:1.1; letter-spacing:-.012em; text-wrap:balance; overflow-wrap:anywhere}
 .sub{margin-top:11px; color:var(--text-dim); text-wrap:pretty}
+.picked h1{font-size:25px}
 
-/* The line on offer. Large enough to read off a phone held for talking. */
-.line{margin:24px 0 0; min-height:164px; display:grid; place-items:center; padding:26px 24px; text-align:center;
-  background:rgba(157,176,129,.1); border:1px solid rgba(157,176,129,.26); border-radius:24px}
-.line p{font-family:var(--f-display); font-optical-sizing:auto; font-size:clamp(23px,6.6vw,28px); line-height:1.26; letter-spacing:-.01em; text-wrap:balance}
-.pills{display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-top:14px; transition:opacity .16s}
-.pill{display:inline-flex; align-items:center; gap:7px; min-height:44px; padding:0 17px; border-radius:99px; cursor:pointer;
-  background:rgba(240,230,210,.05); border:1px solid var(--rule); font-size:14.5px; font-weight:600; color:#c9d5b6}
-.pill svg{width:18px; height:18px}
-.recording .pills,.recording .ideas{opacity:.35; pointer-events:none}
+/* The card their voice goes on. */
+.card{margin-top:26px; padding:20px; border-radius:28px; background:var(--card); border:1px solid var(--line); box-shadow:0 1px 0 #fff inset,0 22px 40px -26px rgba(140,73,26,.5); transition:background .3s,border-color .3s}
+.recording .card{background:#fff2eb; border-color:#d67f48}
+.words{font-family:var(--f-display); font-size:clamp(23px,6.5vw,27px); line-height:1.2; text-wrap:balance; overflow-wrap:anywhere; margin-bottom:16px}
+.name{display:flex; align-items:center; justify-content:space-between; margin-top:14px; font-weight:700; font-size:15px; overflow-wrap:anywhere}
+.heart{flex:none; width:24px; height:24px; color:var(--orange)}
+.bars{display:flex; align-items:center; justify-content:space-between; height:86px; color:#e3b18d; transition:color .3s}
+.bars i{display:block; flex:none; width:5px; height:5px; border-radius:9px; background:currentColor; transition:height .12s linear}
+.recording .bars,#sentShape{color:var(--orange)}
+.picked .bars,.words + .bars{height:44px}
+.words[hidden] + .bars{height:86px}
 
-/* Somewhere to start, for whoever asks: their own words come first. */
-.ideas{margin-top:22px; transition:opacity .16s}
-.ideas ul{margin:8px 0 0; padding:0; list-style:none; display:grid; gap:8px}
-.idea{display:block; width:100%; min-height:46px; padding:11px 17px; border-radius:16px; cursor:pointer; text-align:start;
-  background:rgba(240,230,210,.05); border:1px solid var(--rule); font-size:15.5px; line-height:1.4}
-.idea:hover{background:rgba(240,230,210,.09)}
-.ideas .textlink{display:block; margin:4px auto 0}
+.pills{display:flex; justify-content:center; margin-top:16px}
+.pill{display:inline-flex; align-items:center; gap:8px; min-height:46px; padding:0 19px; border-radius:99px; border:1px solid var(--line); background:var(--card); font-size:15px; font-weight:700; color:var(--accent)}
+.pill svg{width:19px; height:19px}
+.textlink{background:none; border:0; min-height:46px; padding:10px 14px; border-radius:99px; font-size:15px; font-weight:700; color:var(--accent); text-decoration:none}
+.recording .pills{visibility:hidden}
+.problem{padding:13px 17px; border-radius:18px; background:rgba(192,99,43,.13); font-size:15px; line-height:1.45; text-align:center; margin-top:16px}
 
 /* The microphone, low on the page where the thumb is. */
-.foot-act{margin-top:auto; padding-top:26px; display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center}
-.mic{position:relative; width:132px; height:132px; padding:0; border:0; background:none; cursor:pointer; display:grid; place-items:center;
-  -webkit-tap-highlight-color:transparent; border-radius:50%}
-.mic .halo{position:absolute; left:16px; top:16px; width:100px; height:100px; border-radius:50%; background:var(--accent); opacity:.17; transition:transform .11s linear}
-.mic .disc{position:relative; width:82px; height:82px; border-radius:50%; background:var(--accent); display:grid; place-items:center; color:#191c1d}
+.foot-act{margin-top:auto; padding-top:22px; display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center}
+.mic{position:relative; width:128px; height:128px; padding:0; border:0; background:none; display:grid; place-items:center; border-radius:50%}
+.mic .halo{position:absolute; inset:14px; border-radius:50%; background:var(--orange); opacity:.2; transition:transform .11s linear}
+.mic .disc{position:relative; width:84px; height:84px; border-radius:50%; background:var(--orange); color:#fff; display:grid; place-items:center}
 .mic svg{width:38px; height:38px}
-.mic .i-stop{display:none}
-.recording .mic .halo,.recording .mic .disc{background:var(--live)}
-.recording .mic .halo{opacity:.26}
-.recording .mic .i-mic{display:none}
+.mic .i-stop,.recording .mic .i-mic{display:none}
 .recording .mic .i-stop{display:block}
-.mic:disabled{opacity:.5; cursor:default}
-.hint{font-size:15px; font-weight:600; color:var(--text-dim); font-variant-numeric:tabular-nums}
-.recording .hint{color:var(--live)}
-.promise{margin-top:10px; font-size:13.5px; color:var(--text-faint)}
-.problem{margin-top:20px; padding:13px 17px; border-radius:16px; background:rgba(224,128,106,.12); border:1px solid rgba(224,128,106,.3); font-size:15px; line-height:1.45}
+.hint{font-size:15.5px; font-weight:700; font-variant-numeric:tabular-nums}
+.promise{margin-top:3px; font-size:13.5px; color:var(--text-dim)}
 
-/* The take, to listen back to. */
-.take{margin:26px 0 0; display:flex; align-items:center; gap:16px; padding:18px; border-radius:24px;
-  background:rgba(157,176,129,.1); border:1px solid rgba(157,176,129,.26)}
-.play{flex:none; width:58px; height:58px; border:0; border-radius:50%; background:var(--accent); color:#191c1d; cursor:pointer; display:grid; place-items:center}
-.play svg{width:28px; height:28px}
+/* Somewhere to start, for whoever asks. */
+.chips{display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; margin:20px -22px 0; padding:4px 22px 6px; scroll-padding:22px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none; min-height:44px; padding:0 17px; border-radius:99px; border:1px solid var(--line); background:var(--card); font-size:15px; font-weight:700; color:var(--accent); white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--btn); color:#fff; border-color:transparent}
+.ideaList{display:grid; gap:10px; margin-top:12px}
+.idea{display:block; width:100%; text-align:start; padding:17px 19px; border:1px solid var(--line); border-radius:20px; background:var(--card); box-shadow:0 14px 26px -22px rgba(140,73,26,.7);
+  font-family:var(--f-display); font-size:18.5px; line-height:1.27; letter-spacing:-.005em; text-wrap:pretty; overflow-wrap:anywhere; transition:transform .15s}
+.idea small{display:block; margin-top:7px; font:600 13px/1.3 var(--f-body); letter-spacing:0; color:var(--accent)}
+
+/* The reader's own page in the app, with this take on it. */
+.phone{margin:24px auto 0; width:min(100%,350px); flex:1 1 300px; max-height:480px; min-height:290px; border-radius:42px 42px 0 0; padding:10px 10px 0; background:#fffdf8; box-shadow:0 0 0 1px rgba(32,30,29,.1),0 -14px 50px -12px rgba(198,113,57,.35); -webkit-mask:linear-gradient(#000 78%,transparent); mask:linear-gradient(#000 78%,transparent); overflow:hidden}
+.screen{height:100%; border-radius:33px 33px 0 0; background:#f5ead8; padding:24px 14px 0}
+.screen .t{font:400 23px/1.1 var(--f-display)}
+.screen .s{font-size:13.5px; color:var(--text-dim); margin:4px 0 14px}
+.said{padding:18px 18px 15px; border-radius:24px; background:#fff2eb; border:1.5px solid #d67f48; animation:land .7s .15s cubic-bezier(.2,1.3,.4,1) both}
+@keyframes land{from{opacity:0; transform:translateY(-34px) scale(.95)}}
+.play{position:relative; flex:none; width:58px; height:58px; padding:0; border:0; border-radius:50%; display:grid; place-items:center; color:#fff; background:conic-gradient(var(--orange) calc(var(--at,0)*360deg),#ffd3b6 0)}
+.play::before{content:""; position:absolute; inset:4px; border-radius:50%; background:var(--orange)}
+.play svg{position:relative; width:29px; height:29px}
 .play .i-stop,.playing .play .i-play{display:none}
 .playing .play .i-stop{display:block}
-.bar{flex:1; height:5px; border-radius:3px; background:rgba(240,230,210,.14); overflow:hidden}
-.bar i{display:block; height:100%; width:100%; background:var(--accent); transform:scaleX(0); transform-origin:0 50%}
-[dir=rtl] .bar i{transform-origin:100% 50%}
-.secs{flex:none; font-size:14px; color:var(--text-dim); font-variant-numeric:tabular-nums}
+.said .words{font-size:21px; line-height:1.22; margin-bottom:14px}
+.voice{display:flex; align-items:center; gap:14px}
+.voice .bars{flex:1; min-width:0; height:44px; color:#e3a67f; cursor:pointer}
+.voice .bars i{width:4px; height:4px}
+.voice .bars i.on{background:#b2622d}
+.said .name{justify-content:flex-start; gap:8px; margin-top:12px}
+.new{padding:2px 10px; border-radius:99px; background:#ae5420; color:#fff; font-size:12px; white-space:nowrap}
+.said .heart{margin-inline-start:auto; width:22px; height:22px}
+.ghost{height:84px; margin-top:11px; border-radius:24px; background:#f9f4ed; border:1px solid var(--line); padding:18px 16px 0; padding-inline-start:86px; position:relative}
+.ghost::before{content:""; position:absolute; inset-inline-start:16px; top:16px; width:50px; height:50px; border-radius:50%; background:#efe3d0}
+.ghost i{display:block; height:11px; width:82%; border-radius:9px; background:#e9dcc7}
+.ghost i + i{width:44%; margin-top:10px}
+#review .foot-act{margin-top:0; padding-top:4px}
 
-.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; width:100%; min-height:56px; padding:13px 24px; border-radius:99px;
-  border:1px solid transparent; background:var(--text); color:var(--ground); font-size:16.5px; font-weight:700; text-decoration:none; cursor:pointer}
-.btn:disabled{opacity:.6; cursor:default}
-.btn .spin{width:18px; height:18px; border-radius:50%; border:2.5px solid rgba(25,28,29,.25); border-top-color:var(--ground); animation:spin .8s linear infinite}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; width:100%; min-height:58px; padding:13px 24px; border:0; border-radius:99px;
+  background:var(--btn); color:#fff; font-size:17px; font-weight:700; text-decoration:none; transition:transform .15s}
+.btn:active,.mic:active,.idea:active{transform:scale(.975)}
+.btn:disabled{opacity:.7; cursor:default}
+.btn .spin{width:18px; height:18px; border-radius:50%; border:2.5px solid rgba(255,255,255,.35); border-top-color:#fff; animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.textlink{background:none; border:0; min-height:46px; padding:8px 12px; cursor:pointer; font-size:15px; font-weight:600; color:var(--text-dim); text-decoration:none}
-.textlink:hover{color:var(--text)}
-.stack{display:flex; flex-direction:column; align-items:center; gap:6px; width:100%}
+#sendProblem{width:100%; margin:0 0 12px}
 
-.done-mark{width:74px; height:74px; border-radius:50%; background:rgba(157,176,129,.16); color:var(--accent); display:grid; place-items:center; margin:6px 0 24px}
-.done-mark svg{width:36px; height:36px}
-.foot{display:flex; justify-content:center; gap:22px; padding:14px 0 calc(16px + env(safe-area-inset-bottom)); font-size:13px; color:var(--text-faint)}
+.foot{display:flex; justify-content:center; gap:22px; padding:8px 0 calc(14px + env(safe-area-inset-bottom)); font-size:13px; color:var(--text-dim)}
 .foot a{text-decoration:none}
-.nojs{margin:30vh auto 0; text-align:center; color:var(--text-dim)}
-.loading{margin:auto; width:26px; height:26px; border-radius:50%; border:3px solid var(--rule); border-top-color:var(--accent); animation:spin .9s linear infinite}
-@media (prefers-reduced-motion:reduce){ .mic .halo{transition:none} .loading,.btn .spin{animation-duration:2.4s} }
+.nojs{margin:30vh auto 0; text-align:center}
+.loading{margin:auto; width:28px; height:28px; border-radius:50%; border:3px solid rgba(140,73,26,.2); border-top-color:var(--accent); animation:spin .9s linear infinite}
+@media (max-height:700px){
+  .stage > section{padding-top:16px}
+  h1{font-size:28px} .sub{margin-top:8px}
+  .picked h1{display:none}
+  .card{margin-top:16px; padding:16px}
+  .card .words{font-size:22px; margin-bottom:10px}
+  .card .bars,.card .words[hidden] + .bars{height:52px}
+  .picked .card .bars{height:44px}
+  .pills{margin-top:8px}
+  .foot-act{padding-top:4px}
+  .mic{width:104px; height:104px} .mic .halo{inset:4px}
+  .phone{min-height:236px; margin-top:14px} .screen{padding-top:16px}
+}
+@media (prefers-reduced-motion:reduce){ .stage > section,.said{animation:none} .mic .halo,.bars i,.btn{transition:none} .loading,.btn .spin{animation-duration:2.4s} }
 </style>
 </head>
 <body data-consent="deferred" data-analytics="private">
@@ -142,11 +171,20 @@ h1{font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; font
     <section id="read" hidden>
       <h1 id="readHead" tabindex="-1"></h1>
       <p class="sub" id="readSub"></p>
-      <div id="picked" hidden>
-        <div class="line"><p id="line" dir="auto" aria-live="polite"></p></div>
-        <div class="pills"><button class="pill" id="own" type="button" data-s="own"></button></div>
+      <p class="sub" id="lineSub" hidden></p>
+      <div class="card">
+        <p class="words" id="line" aria-live="polite" hidden></p>
+        <div class="bars" id="voice" data-n="34" aria-hidden="true"></div>
+        <p class="name" id="from" dir="auto"></p>
       </div>
       <p class="problem" id="problem" role="alert" hidden></p>
+      <div class="pills">
+        <button class="pill" id="askIdeas" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.2 1.1 2V16h5v-.2c0-.8.4-1.4 1.1-2A6 6 0 0 0 12 3Z"/></svg>
+          <span data-s="ideas"></span>
+        </button>
+        <button class="textlink" id="other" type="button" data-s="other" hidden></button>
+      </div>
       <div class="foot-act">
         <button class="mic" id="mic" type="button">
           <span class="halo" id="halo"></span>
@@ -158,38 +196,53 @@ h1{font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; font
         <p class="hint" id="hint" aria-hidden="true"></p>
         <p class="promise" id="promise"></p>
       </div>
-      <div class="ideas" id="ideas">
-        <button class="textlink" id="askIdeas" type="button" aria-expanded="false" aria-controls="ideaBox" data-s="ideas"></button>
-        <div id="ideaBox" hidden>
-          <ul id="ideaList"></ul>
-          <button class="textlink" id="moreIdeas" type="button" data-s="moreIdeas"></button>
-        </div>
-      </div>
+    </section>
+
+    <section id="ideas" hidden>
+      <h1 id="ideasHead" tabindex="-1"></h1>
+      <p class="sub" data-s="ideasSub"></p>
+      <div class="chips" id="chips" role="group" aria-labelledby="ideasHead"></div>
+      <ul class="ideaList" id="ideaList"></ul>
+      <div class="pills"><button class="pill" id="moreIdeas" type="button" data-s="moreIdeas"></button></div>
+      <div class="foot-act"><button class="textlink" id="own" type="button" data-s="own"></button></div>
     </section>
 
     <section id="review" hidden>
       <h1 id="reviewHead" tabindex="-1" data-s="reviewHead"></h1>
       <p class="sub" id="reviewSub"></p>
-      <div class="take" id="take">
-        <button class="play" id="play" type="button">
-          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.2 5.3v13.4c0 .8.9 1.3 1.6.9l10.4-6.7c.6-.4.6-1.3 0-1.7L9.8 4.4c-.7-.4-1.6.1-1.6.9Z"/></svg>
-          <svg class="i-stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.4"/></svg>
-        </button>
-        <span class="bar" aria-hidden="true"><i id="fill"></i></span>
-        <span class="secs" id="secs"></span>
-      </div>
-      <p class="problem" id="sendProblem" role="alert" hidden></p>
-      <div class="foot-act stack">
+      <div class="phone"><div class="screen">
+        <p class="t" data-s="locket"></p>
+        <p class="s" data-s="locketSub"></p>
+        <div class="said" id="take">
+          <p class="words" id="said"></p>
+          <div class="voice">
+            <button class="play" id="play" type="button">
+              <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.2 5.3v13.4c0 .8.9 1.3 1.6.9l10.4-6.7c.6-.4.6-1.3 0-1.7L9.8 4.4c-.7-.4-1.6.1-1.6.9Z"/></svg>
+              <svg class="i-stop" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.4"/></svg>
+            </button>
+            <div class="bars" id="shape" data-n="36" aria-hidden="true"></div>
+          </div>
+          <p class="name"><span id="takeFrom" dir="auto"></span><span class="new" data-s="fresh"></span><svg class="heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.6 4.6 13.4a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.4.5.4-.5a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></p>
+        </div>
+        <div class="ghost" aria-hidden="true"><i></i><i></i></div>
+        <div class="ghost" aria-hidden="true"><i></i><i></i></div>
+      </div></div>
+      <div class="foot-act">
+        <p class="problem" id="sendProblem" role="alert" hidden></p>
         <button class="btn" id="send" type="button"><span class="spin" id="sendSpin" hidden></span><span id="sendLabel"></span></button>
         <button class="textlink" id="again" type="button" data-s="again"></button>
       </div>
     </section>
 
     <section id="sent" hidden>
-      <div class="done-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.8 4.6 4.6L19.2 7.6"/></svg></div>
       <h1 id="sentHead" tabindex="-1"></h1>
       <p class="sub" id="sentSub"></p>
-      <div class="foot-act stack">
+      <div class="card">
+        <p class="words" id="sentSaid"></p>
+        <div class="bars" id="sentShape" data-n="34" aria-hidden="true"></div>
+        <p class="name"><span id="sentFrom" dir="auto"></span><svg class="heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.6 4.6 13.4a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.4.5.4-.5a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></p>
+      </div>
+      <div class="foot-act">
         <a class="btn" id="tell" href="#" role="button"></a>
         <button class="textlink" id="otherWay" type="button" data-s="otherWay"></button>
         <button class="textlink" id="more" type="button" data-s="more"></button>
@@ -200,7 +253,7 @@ h1{font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; font
     <section id="stop" hidden>
       <h1 id="stopHead" tabindex="-1"></h1>
       <p class="sub" id="stopSub"></p>
-      <div class="foot-act stack"><button class="btn" id="stopBtn" type="button" hidden></button></div>
+      <div class="foot-act"><button class="btn" id="stopBtn" type="button" hidden></button></div>
     </section>
 
     <noscript><p class="nojs">Recording here needs JavaScript.</p></noscript>
@@ -214,7 +267,7 @@ h1{font-family:var(--f-display); font-optical-sizing:auto; font-weight:400; font
 
 <script src="/analytics.js"></script>
 <script src="/circle-audio.js"></script>
-<script src="/circle.js"></script>
+<script src="/circle.js?v=2"></script>
 <script src="/consent.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 window.DailiesCircleWords = {
  "s": {
   "readHead": "Ciao {n}. A {r} piacerebbe tanto sentire la tua voce.",
-  "ownSub": "Registra qualcosa di breve, con parole tue. Finisce nel Medaglione di voci di {r}, da ascoltare ogni volta che ha bisogno di sentire la tua voce.",
+  "ownSub": "Bastano poche parole. Finiscono nel Medaglione di voci di {r}, da ascoltare ogni volta che ha bisogno di sentire la tua voce.",
   "readSub": "Leggila ad alta voce, o usala come spunto.",
   "own": "Usa parole mie",
   "ideas": "Ti serve un’idea?",
@@ -23,7 +23,7 @@ window.DailiesCircleWords = {
   "denied": "Il browser ha bisogno del microfono per registrare. Consentilo per questa pagina nelle impostazioni del browser, poi tocca di nuovo registra.",
   "noMic": "Nessun microfono trovato. Prova ad aprire questo link sul telefono.",
   "reviewHead": "Riascoltala",
-  "reviewSub": "Ti piace? Inviala a {r}.",
+  "reviewSub": "Ecco cosa sentirà {r}.",
   "send": "Invia a {r}",
   "sending": "Invio in corso",
   "sendFailed": "Non è partita. La tua registrazione è ancora qui: controlla la connessione e riprova.",
@@ -53,269 +53,244 @@ window.DailiesCircleWords = {
   "cookies": "Cookie",
   "loading": "Caricamento",
   "copied": "Copiato",
-  "copyLink": "Copia link"
+  "copyLink": "Copia link",
+  "startSub": "Comincia da qui, poi finisci a modo tuo.",
+  "ideasHead": "Cosa piacerebbe sentire a {r}?",
+  "ideasSub": "Scegline una da leggere, o usala per cominciare.",
+  "just": "Così, senza motivo",
+  "proud": "Che orgoglio",
+  "bigday": "Prima di un gran giorno",
+  "morning": "Buongiorno",
+  "thanks": "Grazie",
+  "memory": "Un ricordo",
+  "finish": "Finisci tu",
+  "other": "Scegli un’altra idea",
+  "from": "Da {n}",
+  "locket": "Medaglione di voci",
+  "locketSub": "Tieni vicine le voci che ami",
+  "fresh": "Nuova"
  },
  "ideas": {
-  "encouragement": {
-   "any": [
-    "{name}, io credo in te.",
-    "Continua così, {name}. Il traguardo è più vicino di quanto pensi.",
-    "{name}, ce la fai.",
-    "{name}, oggi faccio il tifo per te.",
-    "Stai andando meglio di quanto pensi, {name}.",
-    "{name}, ogni passo che fai conta.",
-    "{name}, che gioia vederti andare verso quello che vuoi.",
-    "{name}, qualunque sia il tuo progetto, hai il mio sostegno."
-   ],
+  "just": {
    "partner": [
-    "Qualunque cosa porti la giornata, {name}, la viviamo insieme."
-   ],
-   "parent": [
-    "Che orgoglio sei per me, {name}. Continua così."
-   ],
-   "child": [
-    "Tu fai sempre il tifo per me. Oggi lo faccio io per te."
-   ],
-   "sibling": [
-    "{name}, sono dalla tua parte dal primo giorno, e lo sono ancora."
-   ],
-   "friend": [
-    "{name}, sono dalla tua parte, sempre."
-   ],
-   "family": [
-    "{name}, tutta la famiglia è con te."
-   ]
-  },
-  "confidence": {
-   "any": [
-    "{name}, ho visto cosa sai fare. Vai e fallo.",
-    "{name}, hai tutto quello che serve.",
-    "{name}, non ho mai dubitato di te, neanche per un secondo.",
-    "{name}, fidati di te. Io mi fido.",
-    "Sai più di quanto ti riconosci, {name}.",
-    "{name}, entra come chi è al suo posto, perché lo è.",
-    "{name}, hai già fatto cose grandi, e le hai fatte bene.",
-    "{name}, se qualcuno può farcela, quella persona sei tu."
-   ],
-   "partner": [
-    "{name}, non conosco nessuno con più coraggio di te."
-   ],
-   "parent": [
-    "{name}, che persona straordinaria sei, e ho visto tutto dal primo giorno."
-   ],
-   "child": [
-    "Mi hai insegnato il coraggio. Nessuno ne ha più di te."
-   ],
-   "sibling": [
-    "{name}, ti ammiro da molto più tempo di quanto ti abbia mai detto."
-   ],
-   "friend": [
-    "{name}, scommetterei su di te ogni singola volta."
-   ],
-   "family": [
-    "{name}, l’hai sempre avuto dentro. Lo vediamo tutti."
-   ]
-  },
-  "push": {
-   "any": [
-    "{name}, oggi è un buon giorno per cominciare.",
-    "Dai, {name}. Un passo e sei in movimento.",
-    "{name}, vai e fatti valere.",
-    "{name}, questo è il tuo momento. Prendilo.",
-    "Tutto pronto, {name}? Tre, due, uno, via.",
-    "{name}, comincia in piccolo, ma comincia adesso.",
-    "{name}, è il primo passo quello che conta. Fallo oggi.",
-    "{name}, non vedo l’ora di sapere com’è andata."
-   ],
-   "partner": [
-    "Vai, {name}. Non vedo l’ora di festeggiare con te."
-   ],
-   "parent": [
-    "Forza, {name}. È proprio la cosa per te."
-   ],
-   "child": [
-    "Mi dici sempre di provarci. Ora tocca a te!"
-   ],
-   "sibling": [
-    "In piedi, {name}. Dopo voglio vantarmi di te."
-   ],
-   "friend": [
-    "Dai, {name}. Fallo, poi chiamami e raccontami tutto."
-   ],
-   "family": [
-    "Buttati, {name}. Hai un’intera famiglia che fa il tifo."
-   ]
-  },
-  "calm": {
-   "any": [
-    "Respira piano, {name}. Stai andando benissimo.",
-    "{name}, non c’è fretta. Una cosa alla volta.",
-    "Hai tempo, {name}. Tutto quello che ti serve.",
-    "{name}, rilassa le spalle e respira con me.",
-    "Lascia che oggi sia semplice, {name}.",
-    "{name}, sei esattamente dove devi essere.",
-    "{name}, siediti un minuto. Il mondo può aspettare.",
-    "Inspira, espira, {name}. Per ora basta questo."
-   ],
-   "partner": [
-    "Respira, {name}. Sono qui."
-   ],
-   "parent": [
-    "Rallenta un attimo, {name}. Stai andando a meraviglia."
-   ],
-   "child": [
-    "Fai un bel respiro con me. Dentro, e fuori."
-   ],
-   "sibling": [
-    "Con calma, {name}. Un modo lo troviamo sempre."
-   ],
-   "friend": [
-    "Respira, {name}. Basta una telefonata e ci sono."
-   ],
-   "family": [
-    "{name}, respira. Siamo tutti qui."
-   ]
-  },
-  "comfort": {
-   "any": [
-    "{name}, ti sto pensando.",
-    "{name}, per gli altri conti più di quanto immagini.",
-    "{name}, che bello che ci sei.",
-    "{name}, chiamami a qualsiasi ora. Dico sul serio.",
-    "{name}, ti abbraccio forte da qui.",
-    "{name}, sei una bella persona, di quelle vere.",
-    "{name}, spero che tu senta quanto conti.",
-    "{name}, sono al tuo fianco."
-   ],
-   "partner": [
-    "{name}, ecco un abbraccio finché non ti vedo."
-   ],
-   "parent": [
-    "{name}, da me avrai sempre una casa."
-   ],
-   "child": [
-    "Ti mando l’abbraccio più grande del mondo."
-   ],
-   "sibling": [
-    "{name}, ovunque tu sia, hai me."
-   ],
-   "friend": [
-    "{name}, per te ci sono, giorno e notte."
-   ],
-   "family": [
-    "{name}, alla nostra tavola c’è sempre un posto per te."
-   ]
-  },
-  "love": {
-   "partner": [
-    "Ti amo, {name}. Ogni singolo giorno.",
-    "{name}, sei la mia persona preferita.",
-    "Sei la parte più bella della mia giornata, {name}.",
-    "{name}, oggi ti sceglierei di nuovo.",
-    "{name}, casa è dove sei tu.",
-    "{name}, ogni giorno ti amo un po’ di più.",
-    "Amo la vita che stiamo costruendo, {name}.",
-    "{name}, ti amo così come sei."
+    "{name}, sei la parte più bella di ogni mia giornata. Ti amo.",
+    "Ti sceglierei ancora. Ogni singolo giorno."
    ],
    "parent": [
     "Ti voglio bene, {name}. Da sempre e per sempre.",
-    "{name}, averti è la cosa più bella della mia vita.",
-    "Ti voglio bene esattamente come sei, {name}.",
-    "{name}, ti voglio bene fino alla luna e ritorno.",
-    "{name}, sei il mio orgoglio, ogni singolo giorno.",
-    "{name}, ho il cuore pieno grazie a te.",
-    "{name}, sarai sempre la mia gioia più grande, anche quando mi supererai in altezza.",
-    "Adoro la persona che sei, {name}."
+    "Ovunque tu sia, sei sempre nel mio cuore."
    ],
    "child": [
-    "Ti voglio tanto bene.",
-    "Che fortuna ho ad averti.",
-    "Sei la mia persona preferita al mondo.",
-    "Ti voglio bene fino alla luna e ritorno.",
-    "Grazie per tutto quello che fai per me.",
-    "Dai gli abbracci più belli del mondo.",
-    "Adoro passare il tempo con te.",
-    "Il mio cuore è felice quando sono con te."
+    "Ti voglio bene. Volevo solo che me lo sentissi dire.",
+    "Avere te in famiglia è una delle cose più belle della mia vita.",
+    "Con te mi sento a casa ovunque."
    ],
    "sibling": [
-    "Ti voglio bene, {name}. Dovrei dirtelo più spesso.",
-    "{name}, che fortuna che mi sia capitata una persona come te.",
-    "Fra tutti quelli con cui potevo crescere, {name}, sceglierei te.",
-    "{name}, la vita è migliore con te in squadra.",
-    "Adoro sapere che io ci sarò sempre per te, e tu per me, {name}.",
-    "{name}, sarai sempre la mia persona preferita.",
-    "{name}, nessuno mi conosce come te, e questo lo adoro.",
-    "{name}, la tua è stata la mia prima amicizia, ed è ancora la più bella."
-   ],
-   "family": [
-    "Ti vogliamo bene, {name}.",
-    "{name}, che orgoglio averti in famiglia.",
-    "{name}, sei una delle parti più belle di questa famiglia.",
-    "{name}, qui ti vogliamo bene tutti.",
-    "{name}, questa famiglia è migliore perché ci sei tu.",
-    "{name}, qui c’è tantissimo amore per te.",
-    "{name}, che fortuna abbiamo ad averti.",
-    "{name}, ti voglio bene, e sono felice di potertelo dire."
-   ]
-  },
-  "smile": {
-   "any": [
-    "{name}, fai stare meglio chi ti sta intorno.",
-    "{name}, tutto si illumina quando arrivi.",
-    "Spero che oggi ti capiti qualcosa di bello, {name}.",
-    "{name}, la tua risata è uno dei miei suoni preferiti.",
-    "{name}, questo è il segno: oggi fai qualcosa di divertente.",
-    "{name}, ti sceglierei sempre per la mia squadra.",
-    "{name}, grazie di essere esattamente come sei.",
-    "{name}, in questo momento qualcuno sorride grazie a te. Quel qualcuno sono io."
-   ],
-   "partner": [
-    "{name}, sorrido solo a pensarti."
-   ],
-   "parent": [
-    "{name}, mi fai sorridere dal primo giorno."
-   ],
-   "child": [
-    "Mi fai ridere più di chiunque altro."
-   ],
-   "sibling": [
-    "{name}, nessuno mi fa ridere come te."
+    "{name}, che fortuna che mi sia capitata una persona come te. Non potevo scegliere meglio.",
+    "La nostra è stata la mia prima amicizia, ed è ancora una delle più belle."
    ],
    "friend": [
-    "{name}, la vita è molto più divertente con te."
+    "{name}, la mia vita è più bella con te.",
+    "Certe amicizie sanno di famiglia. La tua è una di quelle."
    ],
    "family": [
-    "{name}, ogni riunione di famiglia è più bella quando ci sei tu."
+    "{name}, che gioia essere della stessa famiglia.",
+    "Ogni volta che ci riuniamo è più bello se ci sei tu."
+   ],
+   "any": [
+    "{name}, oggi ti ho pensato e mi è venuto da sorridere.",
+    "Chi ti sta intorno ha una bella fortuna. E io ce l’ho.",
+    "{name}, conti molto per me. Volevo che lo sentissi dalla mia voce.",
+    "Che felicità averti nella mia vita.",
+    "Fai stare bene le persone solo con la tua presenza.",
+    "{name}, non vedo mai l’ora di vederti.",
+    "Potrei parlare con te per ore.",
+    "Non c’è nessuno come te."
+   ]
+  },
+  "proud": {
+   "partner": [
+    "{name}, che orgoglio stare al tuo fianco.",
+    "Ti guardo e penso: è la mia persona."
+   ],
+   "parent": [
+    "{name}, che orgoglio vedere la persona che sei oggi.",
+    "Mi riempi di orgoglio anche solo per come sei."
+   ],
+   "child": [
+    "Parlo di te a tutti, tanto è l’orgoglio che provo.",
+    "Tante cose che mi piacciono di me vengono da te.",
+    "Che orgoglio averti nella mia vita."
+   ],
+   "sibling": [
+    "{name}, ogni volta che parlo di te si sente l’orgoglio. Perché lo provo davvero.",
+    "Mi piace un sacco dire a tutti che siamo parenti."
+   ],
+   "friend": [
+    "{name}, ho visto quanto ci metti. Che orgoglio sei per me.",
+    "Adoro vederti vincere."
+   ],
+   "family": [
+    "{name}, sei l’orgoglio di tutta la famiglia. Volevo dirtelo io.",
+    "Parliamo di te di continuo, e sempre con il sorriso."
+   ],
+   "any": [
+    "{name}, guarda quanta strada hai fatto. Che orgoglio sei per me.",
+    "Ti ammiro, e voglio che tu lo sappia.",
+    "{name}, vedo tutto quello che fai, ed è davvero tanto.",
+    "Ho imparato molto anche solo guardandoti.",
+    "L’hai fatto tu. Dall’inizio alla fine. Che orgoglio.",
+    "{name}, hai costruito qualcosa di cui andare fieri.",
+    "Adoro vederti fare quello che ti riesce bene.",
+    "Con te anche le cose difficili sembrano facili."
+   ]
+  },
+  "bigday": {
+   "partner": [
+    "{name}, credo in te più di chiunque altro al mondo.",
+    "Ti penserò tutto il giorno. Sarà una meraviglia."
+   ],
+   "parent": [
+    "{name}, credo in te dal giorno della tua nascita.",
+    "Ti voglio bene, e non vedo l’ora di vedere cosa farai oggi."
+   ],
+   "child": [
+    "Hai sempre creduto in me. Oggi io credo in te.",
+    "Oggi sono con te, dall’inizio alla fine.",
+    "Sei la persona più forte che conosco."
+   ],
+   "sibling": [
+    "{name}, ti conosco da una vita, e so che puoi farcela.",
+    "Ce la fai, e io sono con te."
+   ],
+   "friend": [
+    "{name}, scommetterei su di te ogni singola volta.",
+    "Quando avrai finito, il primo applauso sarà il mio."
+   ],
+   "family": [
+    "{name}, oggi facciamo tutti il tifo per te.",
+    "Qui sono tutti dalla tua parte."
+   ],
+   "any": [
+    "{name}, è il tuo momento. Ci credo davvero.",
+    "Ci hai messo tanto impegno, e oggi puoi mostrarlo.",
+    "{name}, oggi ti penso, e sono dalla tua parte.",
+    "Comunque vada oggi, il mio orgoglio ce l’hai già.",
+    "Hai già fatto grandi cose. Questa è una in più.",
+    "{name}, se c’è qualcuno che può farcela, sei tu.",
+    "Che fortuna per loro averti lì oggi.",
+    "Non vedo l’ora che mi racconti tutto."
+   ]
+  },
+  "morning": {
+   "partner": [
+    "Buongiorno, {name}. Ti amo, e amo la nostra vita insieme.",
+    "Buongiorno, amore mio. Il mio primo pensiero di oggi sei tu."
+   ],
+   "parent": [
+    "Buongiorno, {name}. Ti voglio bene. Ti auguro una giornata bellissima.",
+    "Buongiorno, tesoro. Rendi più luminoso ogni giorno."
+   ],
+   "child": [
+    "Buongiorno! Ti voglio bene. Passa una splendida giornata.",
+    "Buongiorno! Oggi ti penso.",
+    "Buongiorno! Sei il massimo."
+   ],
+   "sibling": [
+    "Buongiorno, {name}. Sono dalla tua parte, oggi e ogni giorno.",
+    "Buongiorno. Che gioia averti in famiglia."
+   ],
+   "friend": [
+    "Buongiorno, {name}. Spero che oggi ti succeda qualcosa di molto bello.",
+    "Buongiorno. Che gioia la nostra amicizia."
+   ],
+   "family": [
+    "Buongiorno, {name}. Oggi ti pensiamo tutti.",
+    "Buongiorno. Un abbraccio pieno d’affetto da tutti noi."
+   ],
+   "any": [
+    "Buongiorno, {name}. Oggi è il tuo giorno.",
+    "Buongiorno. Spero sia la prima cosa bella che senti oggi.",
+    "Buongiorno, {name}. Il mondo è più bello con te.",
+    "Buongiorno. Oggi ti aspetta qualcosa di bello.",
+    "Buongiorno. Ti mando un po’ di sole.",
+    "Buongiorno, {name}. Sorrido solo a dirlo.",
+    "Buongiorno. Che sia una giornata davvero bella.",
+    "Buongiorno, {name}. È un giorno nuovo di zecca, ed è tutto tuo."
+   ]
+  },
+  "thanks": {
+   "partner": [
+    "{name}, grazie perché mi ami come sai fare tu.",
+    "Grazie per tutte le piccole cose che fai. Le noto tutte."
+   ],
+   "parent": [
+    "{name}, averti è la gioia della mia vita. Grazie.",
+    "Grazie per tutto quello che mi hai insegnato."
+   ],
+   "child": [
+    "Grazie per tutto quello che fai per me. Lo vedo.",
+    "La cosa più bella che mi hai insegnato è...",
+    "Grazie perché credi sempre in me."
+   ],
+   "sibling": [
+    "{name}, grazie perché stai sempre dalla mia parte.",
+    "Grazie per l’infanzia passata insieme. Rifarei tutto."
+   ],
+   "friend": [
+    "{name}, grazie perché ci sei a ogni mia chiamata.",
+    "Grazie per un’amicizia che tutti dovrebbero avere."
+   ],
+   "family": [
+    "{name}, grazie per tutto quello che fai per questa famiglia.",
+    "Sei tu che ci tieni uniti. Grazie."
+   ],
+   "any": [
+    "{name}, c’eri quando avevo bisogno di te. Lo ricorderò sempre.",
+    "Grazie per...",
+    "{name}, non ti ho mai detto quanto ha significato per me quando...",
+    "Grazie perché trovi sempre tempo per me.",
+    "Tu sai ascoltare davvero. Grazie per questo.",
+    "{name}, hai fatto per me più di quanto immagini.",
+    "La mia vita è più bella grazie a una cosa che hai fatto. È stata...",
+    "Una cosa che ho imparato da te è..."
    ]
   },
   "memory": {
-   "any": [
-    "{name}, sorrido ancora quando penso a quella volta che...",
-    "{name}, uno dei miei momenti preferiti con te è stato...",
-    "{name}, non dimenticherò mai il giorno in cui...",
-    "{name}, ti ricordi quella volta che non riuscivamo a smettere di ridere?",
-    "{name}, un giorno con te che rivivrei volentieri è...",
-    "{name}, ho capito quanto sei speciale quando...",
-    "{name}, la storia che racconto sempre su di noi è...",
-    "{name}, grazie per quella volta che..."
-   ],
    "partner": [
-    "{name}, penso ancora al giorno in cui ci siamo conosciuti."
+    "{name}, ho capito di amarti quando...",
+    "Il giorno in cui ci siamo conosciuti, io..."
    ],
    "parent": [
-    "{name}, durante la tua infanzia..."
+    "{name}, durante la tua infanzia...",
+    "Uno dei giorni di maggiore orgoglio della mia vita è stato quando..."
    ],
    "child": [
-    "La cosa che preferisco fare con te è..."
+    "La cosa più bella che abbiamo fatto insieme è stata...",
+    "Ricordo ancora quando mi hai insegnato a...",
+    "Adoro quando noi..."
    ],
    "sibling": [
-    "{name}, ti ricordi quando da bambini..."
+    "{name}, ti ricordi quando eravamo piccoli e...",
+    "Il divertimento più grande della nostra infanzia è stato..."
    ],
    "friend": [
-    "{name}, ti ricordi la volta che..."
+    "{name}, uno dei miei giorni preferiti con te è stato quando...",
+    "La prima volta che ci siamo visti, io..."
    ],
    "family": [
-    "{name}, uno dei miei giorni preferiti in famiglia con te è stato..."
+    "{name}, il mio ricordo di famiglia preferito con te è...",
+    "Sorrido sempre quando ripenso a tutti noi..."
+   ],
+   "any": [
+    "{name}, sorrido ancora quando penso a quella volta che...",
+    "Ricorderò sempre il giorno in cui...",
+    "{name}, se potessi rivivere un giorno con te, sarebbe...",
+    "La storia che racconto sempre su di te è...",
+    "Una cosa che hai detto e che mi è rimasta dentro è...",
+    "{name}, ho capito che eri una persona speciale quando...",
+    "Una canzone che mi fa sempre pensare a te è...",
+    "Il pranzo più bello che abbiamo fatto insieme è stato..."
    ]
   }
  }

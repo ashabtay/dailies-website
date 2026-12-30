@@ -28,189 +28,235 @@
   var MAX_BYTES = 600 * 1024;               // MAX_RECORDING in the Worker
   var LINK_RE = /^([A-Za-z0-9_-]{10})\.([A-Za-z0-9_-]{22})$/;
 
-  /* Something to start from, for whoever wants it: by what it gives the
-     reader, then by who this person is to them. `any` is fine from anybody. The
-     same as the app's (CircleCopy.ideas in lib/l10n/circle_copy.dart), and so
-     are the other languages' (circle_<xx>.dart there, locket/words/ here). A
-     child does not call a parent by name, so those have none. */
+  /* Something to start from, for whoever wants it: by the moment the reader
+     would play it, then by who this person is to them. `any` is fine from
+     anybody, and a line that ends in three dots is one to finish in your own
+     words. The same as the app's (CircleCopy.ideas in
+     lib/l10n/circle_copy.dart), and so are the other languages'
+     (circle_<xx>.dart there, locket/words/ here). A child does not call a
+     parent by name, so those have none. */
   var IDEAS = {
-    encouragement: {
-      any: [
-        '{name}, I believe in you.',
-        "Keep going, {name}. You're closer than you think.",
-        "{name}, you've got this.",
-        "{name}, I'm cheering for you today.",
-        "You're doing better than you think, {name}.",
-        '{name}, every step you take counts.',
-        "{name}, it's a joy to watch you go after what you want.",
-        "{name}, whatever you're working on, I'm behind you."
-      ],
-      partner: ["Whatever today brings, {name}, we're in it together."],
-      parent: ["I'm so proud of you, {name}. Keep going."],
-      child: ["You always cheer for me. Today I'm cheering for you."],
-      sibling: ["{name}, I've been on your side since day one, and I still am."],
-      friend: ["{name}, I'm in your corner, always."],
-      family: ['{name}, the whole family is behind you.']
-    },
-    confidence: {
-      any: [
-        "{name}, I've seen what you can do. Go do it.",
-        "{name}, you're ready for this.",
-        '{name}, I never doubted you for a second.',
-        '{name}, trust yourself. I do.',
-        'You know more than you give yourself credit for, {name}.',
-        '{name}, walk in like you belong there, because you do.',
-        "{name}, you've done big things before, and you did them well.",
-        '{name}, if anyone can do it, you can.'
-      ],
-      partner: ['{name}, nobody I know is braver than you.'],
-      parent: ["{name}, I've watched you become someone remarkable."],
-      child: ["You taught me to be brave. You're the bravest person I know."],
-      sibling: ["{name}, I've looked up to you for longer than I've admitted."],
-      friend: ["{name}, I'd bet on you every single time."],
-      family: ["{name}, you've always had it in you. We all see it."]
-    },
-    push: {
-      any: [
-        '{name}, today is a good day to start.',
-        "Go on, {name}. One step and you're moving.",
-        '{name}, go show them.',
-        '{name}, this is your moment. Take it.',
-        'Ready, {name}? Three, two, one, go.',
-        '{name}, start small, but start now.',
-        '{name}, the first step is the one that counts. Take it today.',
-        "{name}, I can't wait to hear how it goes."
-      ],
-      partner: ["Go get it, {name}. I can't wait to celebrate with you."],
-      parent: ['Off you go, {name}. You were made for this.'],
-      child: ["You always tell me to try. Now it's your turn!"],
-      sibling: ['Up you get, {name}. I want to brag about you later.'],
-      friend: ['Come on, {name}. Go do it, then call me and tell me everything.'],
-      family: ['Go for it, {name}. You have a whole family cheering.']
-    },
-    calm: {
-      any: [
-        "Take a slow breath, {name}. You're doing great.",
-        "{name}, there's no rush. One thing at a time.",
-        "You've got time, {name}. All the time you need.",
-        '{name}, drop your shoulders and breathe with me.',
-        'Let today be simple, {name}.',
-        "{name}, you're exactly where you need to be.",
-        '{name}, sit back for a minute. The world can wait.',
-        "One breath in, one breath out, {name}. That's all for now."
-      ],
-      partner: ["Take a breath, {name}. I'm right here."],
-      parent: ["Slow down a moment, {name}. You're doing beautifully."],
-      child: ['Take a big breath with me. In, and out.'],
-      sibling: ['Easy, {name}. We always figure it out.'],
-      friend: ["Breathe, {name}. I'm only a phone call away."],
-      family: ["{name}, take a breath. We're all right here."]
-    },
-    comfort: {
-      any: [
-        "{name}, I'm thinking of you.",
-        '{name}, you mean more to people than you know.',
-        "{name}, I'm so glad you're here.",
-        '{name}, call me any time. I mean it.',
-        '{name}, this is me giving you a hug from here.',
-        "{name}, you're one of the good ones.",
-        '{name}, I hope you feel how much you matter.',
-        "{name}, I'm right beside you."
-      ],
-      partner: ["{name}, here's a hug until I see you."],
-      parent: ['{name}, you always have a home with me.'],
-      child: ["I'm sending you the biggest hug."],
-      sibling: ["{name}, wherever you are, you've got me."],
-      friend: ["{name}, I'm here for you, day or night."],
-      family: ["{name}, there's always a seat for you at our table."]
-    },
-    love: {
+    just: {
       partner: [
-        'I love you, {name}. Every single day.',
-        "{name}, you're my favorite person.",
-        "You're the best part of my day, {name}.",
-        "{name}, I'd choose you again today.",
-        '{name}, home is wherever you are.',
-        '{name}, I fall for you a little more every day.',
-        "I love the life we're making, {name}.",
-        '{name}, I love you just the way you are.'
+        "{name}, you're my favorite part of every day. I love you.",
+        "I'd choose you again. Every single day."
       ],
       parent: [
-        'I love you, {name}. Always have, always will.',
-        "{name}, being your parent is the best thing I've ever done.",
-        'I love you exactly as you are, {name}.',
-        '{name}, I love you to the moon and back.',
-        '{name}, you make me so proud, every single day.',
-        '{name}, my heart is full because of you.',
-        "{name}, you'll always be my baby, however tall you get.",
-        "I love the person you've become, {name}."
+        'I love you, {name}. I always have, and I always will.',
+        "Wherever you are, you're always in my heart."
       ],
       child: [
-        'I love you so much.',
-        "I'm so lucky you're mine.",
-        "You're my favorite person in the whole world.",
-        'I love you to the moon and back.',
-        'Thank you for everything you do for me.',
-        'You give the best hugs in the world.',
-        'I love spending time with you.',
-        "My heart is happy when I'm with you."
+        'I love you. I just wanted you to hear me say it.',
+        'Being your kid is one of the best things in my life.',
+        'You make anywhere feel like home.'
       ],
       sibling: [
-        'I love you, {name}. I should say it more often.',
-        "{name}, I'm so glad I got you.",
-        "Of everyone I could have grown up with, {name}, I'd pick you.",
-        '{name}, life is better with you as my teammate.',
-        "I love that we'll always have each other, {name}.",
-        "{name}, you'll always be my favorite.",
-        '{name}, nobody knows me like you do, and I love that.',
-        "{name}, you were my first friend, and you're still the best one."
+        "{name}, I'm so glad I got you. I couldn't have picked better.",
+        "You were my first friend, and you're still one of my best."
+      ],
+      friend: [
+        '{name}, my life is better with you in it.',
+        "Some friends feel like family. You're one of them."
       ],
       family: [
-        'We love you, {name}.',
-        "{name}, I'm so proud you're family.",
-        "{name}, you're one of the best parts of this family.",
-        "{name}, you're loved by every one of us.",
-        "{name}, this family is better because you're in it.",
-        "{name}, there's so much love here for you.",
-        "{name}, we're so lucky you're ours.",
-        "{name}, I love you, and I'm glad I get to say it."
+        "{name}, I'm so glad we're family.",
+        "Every get-together is better when you're there."
+      ],
+      any: [
+        '{name}, I thought of you today, and it made me smile.',
+        "The people around you are lucky. I'm one of them.",
+        '{name}, you matter to me. I wanted you to hear it in my own voice.',
+        "I'm so happy you're in my life.",
+        'You make people feel good just by being there.',
+        '{name}, I always look forward to seeing you.',
+        'I could talk to you for hours.',
+        "There's nobody quite like you."
       ]
     },
-    smile: {
-      any: [
-        '{name}, you make the people around you better.',
-        '{name}, the room gets brighter when you walk in.',
-        'I hope something lovely finds you today, {name}.',
-        '{name}, your laugh is one of my favorite sounds.',
-        '{name}, this is your sign to do something fun today.',
-        "{name}, I'd pick you for my team every time.",
-        '{name}, thanks for being exactly who you are.',
-        "{name}, somebody is smiling because of you right now. It's me."
+    proud: {
+      partner: [
+        "{name}, I'm so proud to be by your side.",
+        "I look at you and think: that's my person."
       ],
-      partner: ["{name}, I'm smiling just thinking about you."],
-      parent: ["{name}, you've made me smile since the day I met you."],
-      child: ['You make me laugh more than anyone.'],
-      sibling: ['{name}, nobody makes me laugh like you do.'],
-      friend: ['{name}, life is a lot more fun with you in it.'],
-      family: ['{name}, every family get-together is better with you there.']
+      parent: [
+        "{name}, I'm so proud of the person you've become.",
+        'You make me proud just by being you.'
+      ],
+      child: [
+        "I tell people about you all the time, because I'm proud of you.",
+        'So much of what I like about myself comes from you.',
+        "I'm so proud that you're mine."
+      ],
+      sibling: [
+        '{name}, every time I talk about you, I sound proud. Because I am.',
+        "I love telling people we're related."
+      ],
+      friend: [
+        "{name}, I've seen how much you put into this. I'm so proud of you.",
+        'I love watching you win.'
+      ],
+      family: [
+        '{name}, the whole family is proud of you. I wanted to be the one to tell you.',
+        'We talk about you all the time, and always with a smile.'
+      ],
+      any: [
+        "{name}, look how far you've come. I'm proud of you.",
+        'I admire you, and I want you to know it.',
+        "{name}, I see everything you're doing, and it's really something.",
+        "I've learned a lot just from watching you.",
+        "You did that. All of it. I'm so proud.",
+        "{name}, you've built something to be proud of.",
+        "I love seeing you do what you're good at.",
+        'You make hard things look easy.'
+      ]
+    },
+    bigday: {
+      partner: [
+        '{name}, I believe in you more than anyone in the world.',
+        "I'll be thinking of you all day. You're going to be wonderful."
+      ],
+      parent: [
+        "{name}, I've believed in you since the day you were born.",
+        "I love you, and I can't wait to see what you do today."
+      ],
+      child: [
+        'You always believed in me. Today I believe in you.',
+        "I'm with you today, the whole way.",
+        "You're the strongest person I know."
+      ],
+      sibling: [
+        "{name}, I've known you all my life, and I know you can do this.",
+        "You've got this, and I've got you."
+      ],
+      friend: [
+        "{name}, I'd bet on you every single time.",
+        "I'll be the first one cheering when you're done."
+      ],
+      family: [
+        '{name}, all of us are behind you today.',
+        'Everyone here is cheering for you.'
+      ],
+      any: [
+        "{name}, you're ready. I really believe that.",
+        "You've put in the work. Today you get to show it.",
+        "{name}, I'm thinking of you today, and I'm on your side.",
+        "Whatever happens today, I'm already proud of you.",
+        "You've done big things before. This is one more.",
+        "{name}, if anyone can do this, it's you.",
+        "They're lucky to have you there today.",
+        "I can't wait to hear all about it."
+      ]
+    },
+    morning: {
+      partner: [
+        'Good morning, {name}. I love you, and I love our life together.',
+        'Good morning, my love. You were my first thought today.'
+      ],
+      parent: [
+        'Good morning, {name}. I love you. Have a beautiful day.',
+        'Good morning, sweetheart. You make every day brighter.'
+      ],
+      child: [
+        'Good morning! I love you. Have a great day.',
+        "Good morning! I'm thinking of you today.",
+        "Good morning! You're the best."
+      ],
+      sibling: [
+        "Good morning, {name}. I'm in your corner, today and every day.",
+        "Good morning. I'm so glad you're my family."
+      ],
+      friend: [
+        'Good morning, {name}. I hope something really good happens to you today.',
+        "Good morning. I'm so glad we're friends."
+      ],
+      family: [
+        "Good morning, {name}. We're all thinking of you today.",
+        'Good morning. Sending you love from all of us.'
+      ],
+      any: [
+        'Good morning, {name}. Today is yours.',
+        'Good morning. I hope this is the first nice thing you hear today.',
+        'Good morning, {name}. The world is better with you in it.',
+        'Good morning. Something good is waiting for you today.',
+        "Good morning. I'm sending you some sunshine.",
+        "Good morning, {name}. I'm smiling just saying that.",
+        "Good morning. Here's to a really good day.",
+        "Good morning, {name}. It's a brand new day, and it's all yours."
+      ]
+    },
+    thanks: {
+      partner: [
+        '{name}, thank you for loving me the way you do.',
+        'Thank you for all the little things you do. I notice every one.'
+      ],
+      parent: [
+        '{name}, being your parent is the joy of my life. Thank you.',
+        "Thank you for everything you've taught me."
+      ],
+      child: [
+        'Thank you for everything you do for me. I see it.',
+        'The best thing you ever taught me is...',
+        'Thank you for always believing in me.'
+      ],
+      sibling: [
+        '{name}, thank you for always being on my side.',
+        "Thank you for growing up with me. I'd do it all again."
+      ],
+      friend: [
+        '{name}, thank you for being there every time I called.',
+        'Thank you for being the kind of friend everyone should have.'
+      ],
+      family: [
+        '{name}, thank you for everything you do for this family.',
+        'You bring us all together. Thank you.'
+      ],
+      any: [
+        "{name}, you were there when I needed you. I'll always remember that.",
+        'Thank you for...',
+        '{name}, I never told you how much it meant to me when you...',
+        'Thank you for always making time for me.',
+        'You really listen. Thank you for that.',
+        "{name}, you've done more for me than you know.",
+        'My life is better because of something you did. It was...',
+        'Something I learned from you is...'
+      ]
     },
     memory: {
+      partner: [
+        '{name}, I knew I loved you when...',
+        'The day we met, I...'
+      ],
+      parent: [
+        '{name}, when you were little, you used to...',
+        'One of the proudest days of my life was when you...'
+      ],
+      child: [
+        'My favorite thing we ever did together was...',
+        'I still remember when you taught me to...',
+        'I love it when we...'
+      ],
+      sibling: [
+        '{name}, remember when we were kids and we...',
+        'The most fun we ever had growing up was...'
+      ],
+      friend: [
+        '{name}, one of my favorite days with you was when...',
+        'When we first met, I...'
+      ],
+      family: [
+        '{name}, my favorite family memory with you is...',
+        'I always smile when I remember us all...'
+      ],
       any: [
         '{name}, I still smile when I think about the time we...',
-        '{name}, one of my favorite moments with you was...',
-        "{name}, I'll never forget the day we...",
-        "{name}, do you remember that time we couldn't stop laughing?",
-        "{name}, a day with you I'd happily live again is...",
-        '{name}, I knew you were special when you...',
-        '{name}, the story I always tell about us is...',
-        '{name}, thank you for the time you...'
-      ],
-      partner: ['{name}, I still think about the day we met.'],
-      parent: ['{name}, when you were little, you used to...'],
-      child: ['My favorite thing we do together is...'],
-      sibling: ['{name}, remember when we were kids and...'],
-      friend: ['{name}, remember the time we...'],
-      family: ['{name}, one of my favorite family days with you was...']
+        "I'll always remember the day you...",
+        '{name}, if I could live one day with you again, it would be...',
+        'The story I always tell about you is...',
+        'One thing you said that stayed with me is...',
+        '{name}, I knew you were special when...',
+        'A song that always makes me think of you is...',
+        'The best meal we ever had together was...'
+      ]
     }
   };
   var RELATIONS = ['partner', 'parent', 'child', 'sibling', 'friend', 'family', 'other'];
@@ -229,18 +275,28 @@
     smile: 'a smile',
     memory: 'a favorite memory of you two'
   };
-  var IDEAS_SHOWN = 4;
   var APP_LINK = 'https://mydailies.app/locket/open/';
 
   /* {r} is the reader who asked, {n} the person recording. */
   var S = {
     readHead: 'Hi {n}. {r} would love to hear your voice.',
     askedSub: '{r} is hoping for {w}. Say it in your own words. A few seconds is plenty.',
-    ownSub: 'Record something short, in your own words. It goes in {r}\u2019s Voice Locket, to play whenever {r} needs to hear your voice.',
-    readSub: 'Read this out loud, or use it as a start.',
+    ownSub: 'A few words is plenty. It goes in {r}\u2019s Voice Locket, to play whenever {r} needs to hear your voice.',
+    readSub: 'Read this out loud, or say it your own way.',
+    startSub: 'Start with this, then finish it your way.',
     own: 'Use my own words',
     ideas: 'Need an idea?',
+    ideasHead: 'What would {r} love to hear?',
+    ideasSub: 'Pick one to read, or let it start you off.',
+    just: 'Just because',
+    proud: 'I\u2019m proud of you',
+    bigday: 'Before a big day',
+    morning: 'Good morning',
+    thanks: 'Thank you',
+    memory: 'A memory',
+    finish: 'You finish it',
     moreIdeas: 'More ideas',
+    other: 'Pick another idea',
     tap: 'Tap to record',
     tapDone: 'Tap when you are done',
     record: 'Record',
@@ -252,7 +308,11 @@
     denied: 'Your browser needs the microphone to record. Allow it for this page in your browser settings, then tap record again.',
     noMic: 'No microphone was found. Try opening this link on your phone.',
     reviewHead: 'Have a listen',
-    reviewSub: 'Happy with it? Send it to {r}.',
+    reviewSub: 'This is what {r} will hear.',
+    locket: 'Voice Locket',
+    locketSub: 'Keep the voices you love close',
+    fresh: 'New',
+    from: 'From {n}',
     play: 'Play',
     stop: 'Stop',
     send: 'Send to {r}',
@@ -320,23 +380,20 @@
   }
   function nameless(template) { return template.replace(/^\{name\}[,，、،]\s*/, '').replace(/[,，、،]\s*\{name\}/, ''); }
   function needsOf(rel) {
-    return Object.keys(IDEAS).filter(function (n) { return n !== 'love' || CLOSE.indexOf(rel) !== -1; });
+    return Object.keys(WANTED).filter(function (n) { return n !== 'love' || CLOSE.indexOf(rel) !== -1; });
   }
-  /* What this person is offered to say, closest first: written for the two of
-     them, then fine from anybody. As ideasFor in the app: a Korean child only
-     gets their own, since the rest speak as one speaks to a friend, and a line
-     that says the name in the middle needs a name. */
-  function ideasFor(rel, need, reader) {
-    var out = [], wanted = need.length ? need : needsOf(rel), child = rel === 'child';
+  /* What this person is offered to say for one moment, closest first: written
+     for the two of them, then fine from anybody. As ideasFor in the app: a
+     Korean child only gets their own, since the rest speak as one speaks to a
+     friend, and a line that says the name in the middle needs a name. */
+  function ideasFor(rel, moment, reader) {
+    var child = rel === 'child', lists = IDEAS[moment];
     if (child) reader = '';
-    (child && LANG === 'ko' ? [rel] : [rel, 'any']).forEach(function (who) {
-      var lists = wanted.map(function (n) { return IDEAS[n][who] || []; });
-      for (var i = 0; lists.some(function (l) { return i < l.length; }); i++) {
-        lists.forEach(function (l) { if (i < l.length && (reader || nameless(l[i]).indexOf('{name}') === -1)) out.push(line(l[i], reader)); });
-      }
-    });
-    return out;
+    return (lists[rel] || []).concat(child && LANG === 'ko' ? [] : lists.any)
+      .filter(function (l) { return reader || nameless(l).indexOf('{name}') === -1; })
+      .map(function (l) { return line(l, reader); });
   }
+  function unfinished(text) { return /(\.\.\.|\u2026)$/.test(text); }
   function wanted(need) { return need.map(function (n) { return WANTED[n]; }).join(' and '); }
 
   function fromB64(s) {
@@ -431,7 +488,7 @@
       var el = document.createElement('script'), t = setTimeout(done, 8000);
       el.onload = function () { if (window.DailiesCircleWords) words[l] = window.DailiesCircleWords; window.DailiesCircleWords = null; clearTimeout(t); done(); };
       el.onerror = function () { clearTimeout(t); done(); };
-      el.src = '/locket/words/' + l + '.js';
+      el.src = '/locket/words/' + l + '.js?v=2';
       document.head.appendChild(el);
     }).then(use);
   }
@@ -463,7 +520,8 @@
 
   var names = { r: 'them', n: '', rel: 'other', need: [], w: '' };
   var id, key, format;
-  var ideas = [], at = 0, idea = '';        // the idea they go with, '' for their own words
+  var AT_A_TIME = 4, offered = AT_A_TIME;   // how many ideas are out
+  var moment = 'just', idea = '';           // the idea they go with, '' for their own words
   var take = null;                          // {ms, blob, line, kind, bytes}, not sent yet
   var sentCount = 0, left = 0;
 
@@ -473,7 +531,8 @@
 
   function show(which) {
     $('loading').hidden = true;
-    ['read', 'review', 'sent', 'stop'].forEach(function (s) { $(s).hidden = s !== which; });
+    ['read', 'ideas', 'review', 'sent', 'stop'].forEach(function (s) { $(s).hidden = s !== which; });
+    document.body.setAttribute('data-view', which);
     window.scrollTo(0, 0);
     var head = $(which + 'Head');
     if (head) head.focus({ preventScroll: true });
@@ -519,7 +578,6 @@
       }).then(function (invite) {
         names = invite;
         left = j.left;
-        ideas = ideasFor(names.rel, names.need, names.r);
         document.title = fill(S.title, names);
         format = window.MediaRecorder && MediaRecorder.isTypeSupported && navigator.mediaDevices && navigator.mediaDevices.getUserMedia
           ? CircleAudio.pick(function (t) { return MediaRecorder.isTypeSupported(t); }) : null;
@@ -544,24 +602,52 @@
 
   function drawRead() {
     $('readHead').textContent = fill(S.readHead, names);
-    $('readSub').textContent = fill(idea ? S.readSub : names.need.length && LANG === 'en' ? S.askedSub : S.ownSub, names);
+    $('readSub').textContent = fill(names.need.length && LANG === 'en' ? S.askedSub : S.ownSub, names);
+    $('lineSub').textContent = unfinished(idea) ? S.startSub : S.readSub;
     $('promise').textContent = fill(S.promise, names);
     $('line').textContent = idea;
-    $('picked').hidden = !idea;
-    $('ideas').hidden = !!idea;
-    drawIdeas();
+    $('from').textContent = fill(S.from, names);
+    $('line').hidden = $('lineSub').hidden = $('other').hidden = !idea;
+    $('readSub').hidden = $('askIdeas').hidden = !!idea;
+    $('read').classList.toggle('picked', !!idea);
     drawMic(false);
   }
   function drawIdeas() {
-    var list = $('ideaList');
-    list.textContent = '';
-    ideas.slice(0, IDEAS_SHOWN).forEach(function (_, i) {
-      var text = ideas[(at + i) % ideas.length], li = document.createElement('li'), b = document.createElement('button');
+    $('ideasHead').textContent = fill(S.ideasHead, names);
+    var chips = $('chips'), list = $('ideaList');
+    chips.textContent = list.textContent = '';
+    Object.keys(IDEAS).forEach(function (m) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip';
+      b.textContent = fill(S[m], names);
+      b.setAttribute('aria-pressed', m === moment);
+      b.onclick = function () {
+        var x = chips.scrollLeft;
+        moment = m;
+        offered = AT_A_TIME;
+        drawIdeas();
+        chips.scrollLeft = x;
+        var now = chips.querySelector('[aria-pressed=true]');
+        now.focus({ preventScroll: true });
+        now.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      };
+      chips.appendChild(b);
+    });
+    var all = ideasFor(names.rel, moment, names.r);
+    $('moreIdeas').hidden = all.length <= offered;
+    all.slice(0, offered).forEach(function (text) {
+      var li = document.createElement('li'), b = document.createElement('button'), words = document.createElement('span');
       b.type = 'button';
       b.className = 'idea';
-      b.dir = 'auto';
-      b.textContent = text;
-      b.onclick = function () { idea = text; drawRead(); window.scrollTo(0, 0); $('mic').focus({ preventScroll: true }); };
+      words.textContent = text;
+      b.appendChild(words);
+      if (unfinished(text)) {
+        var small = document.createElement('small');
+        small.textContent = S.finish;
+        b.appendChild(small);
+      }
+      b.onclick = function () { idea = text; drawRead(); show('read'); $('mic').focus({ preventScroll: true }); };
       li.appendChild(b);
       list.appendChild(li);
     });
@@ -571,17 +657,67 @@
     $('mic').setAttribute('aria-label', on ? S.stopRec : S.record);
     $('hint').textContent = on ? S.tapDone + '  0:00' : S.tap;
     $('halo').style.transform = '';
+    drawBars($('voice'), on ? [] : IDLE);
   }
 
   // Out of sight until somebody asks for them.
-  $('askIdeas').onclick = function () {
-    var open = $('ideaBox').hidden;
-    $('ideaBox').hidden = !open;
-    $('askIdeas').setAttribute('aria-expanded', open);
-    if (open) $('ideaBox').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  $('askIdeas').onclick = $('other').onclick = function () { problem($('problem'), null); drawIdeas(); show('ideas'); };
+  $('moreIdeas').onclick = function () {
+    var next = offered;
+    offered += AT_A_TIME;
+    drawIdeas();
+    $('ideaList').children[next].firstChild.focus({ preventScroll: true });
   };
-  $('moreIdeas').onclick = function () { at = (at + IDEAS_SHOWN) % ideas.length; drawIdeas(); };
-  $('own').onclick = function () { idea = ''; drawRead(); };
+  $('own').onclick = function () { idea = ''; drawRead(); show('read'); };
+
+  /* ------------------------------------------------------- the voice, drawn */
+
+  // Before anybody speaks: a voice, at rest.
+  var IDLE = [6, 9, 15, 10, 19, 28, 17, 9, 6, 13, 23, 31, 20, 13, 24, 17, 9, 6, 11, 19, 26, 18, 22, 12, 6, 9, 15, 10, 19, 28, 17, 9, 6, 13].map(function (n) { return n / 100; });
+  /* One bar for each of the levels, 0 to 1, stretched over as many as the
+     page has room for (data-n). A take being made comes in from the end, the newest last. */
+  function drawBars(el, levels, live) {
+    while (el.children.length < +el.dataset.n) el.appendChild(document.createElement('i'));
+    var n = el.children.length;
+    for (var i = 0; i < n; i++) {
+      var h = live ? levels[levels.length - n + i] : levels[Math.floor(i / n * levels.length)];
+      el.children[i].style.height = 'max(' + (el === $('shape') ? '4px' : '5px') + ',' + Math.round((h || 0) * 100) + '%)';
+    }
+  }
+  function drawPlayed(at) {
+    var bars = $('shape').children;
+    $('play').style.setProperty('--at', at);
+    for (var i = 0; i < bars.length; i++) bars[i].classList.toggle('on', at > 0 && i / bars.length <= at);
+  }
+  /* How loud each stretch of the take is, without the silence at its ends, as
+     VoiceShape does in the app. A browser that cannot open its own recording
+     here still has the levels heard while it was made. */
+  function shapeOf(blob, heard) {
+    var C = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+    return blob.arrayBuffer().then(function (buf) {
+      return new Promise(function (yes, no) { new C(1, 44100, 44100).decodeAudioData(buf, yes, no); });
+    }).then(function (sound) {
+      var d = sound.getChannelData(0), n = 200, step = Math.floor(d.length / n), out = [], i, j;
+      for (i = 0; i < n; i++) {
+        var sum = 0;
+        for (j = i * step; j < (i + 1) * step; j += 4) sum += d[j] * d[j];
+        out.push(Math.sqrt(sum / (step / 4)));
+      }
+      return out;
+    }).catch(function () { return heard; }).then(function (all) {
+      var top = Math.max.apply(null, all), from = 0, to = all.length - 1, out = [];
+      if (!(top > 0)) return [0.1];
+      while (all[from] < top * 0.06) from++;
+      while (all[to] < top * 0.06) to--;
+      all = all.slice(from, to + 1);
+      for (var i = 0; i < 40; i++) {
+        var a = Math.floor(i * all.length / 40), part = all.slice(a, Math.max(a + 1, Math.floor((i + 1) * all.length / 40)));
+        out.push(part.reduce(function (x, y) { return x + y; }, 0) / part.length);
+      }
+      top = Math.max.apply(null, out);
+      return out.map(function (x) { return Math.pow(x / top, 1.15); });
+    });
+  }
 
   /* -------------------------------------------------------- recording */
 
@@ -603,7 +739,7 @@
       audio: { channelCount: 1, echoCancellation: false, noiseSuppression: true, autoGainControl: true }
     }).then(function (stream) {
       var r = new MediaRecorder(stream, { mimeType: format.mime, audioBitsPerSecond: format.bits });
-      var mine = { r: r, stream: stream, ctx: ctx, chunks: [], ended: false };
+      var mine = { r: r, stream: stream, ctx: ctx, chunks: [], heard: [], ended: false };
       r.ondataavailable = function (e) { if (e.data && e.data.size) mine.chunks.push(e.data); };
       r.onstop = function () { made(mine); };
       r.onerror = function () { finish(); };
@@ -626,7 +762,7 @@
     });
   }
 
-  /* The ring that moves with the voice, the time, and the end of it. */
+  /* The ring and the bars that move with the voice, the time, and the end of it. */
   function watch(mine) {
     var level = null, data;
     try {
@@ -645,6 +781,8 @@
       for (var i = 0; i < data.length; i++) sum += (data[i] - 128) * (data[i] - 128);
       var loud = Math.min(1, Math.sqrt(sum / data.length) / 26);
       $('halo').style.transform = 'scale(' + (0.92 + 0.4 * loud).toFixed(3) + ')';
+      mine.heard.push(loud);
+      drawBars($('voice'), mine.heard, true);
     }, 90);
   }
 
@@ -671,7 +809,10 @@
       if (CircleAudio.silent(done, mine.ms)) throw new Error('silent');
       if (done.bytes.length > MAX_BYTES - 2048) throw new Error('size');
       take = { ms: mine.ms, blob: blob, line: idea, kind: done.kind, bytes: done.bytes };
-      report('recorded', { seconds: Math.round(mine.ms / 1000), kind: done.kind, kb: Math.round(done.bytes.length / 1024), own: !idea });
+      return shapeOf(blob, mine.heard);
+    }).then(function (shape) {
+      take.shape = shape;
+      report('recorded', { seconds: Math.round(mine.ms / 1000), kind: take.kind, kb: Math.round(take.bytes.length / 1024), own: !idea });
       drawReview();
       show('review');
     }).catch(function (e) {
@@ -695,7 +836,13 @@
     quiet();
     $('reviewSub').textContent = fill(S.reviewSub, names);
     $('sendLabel').textContent = fill(S.send, names);
-    $('secs').textContent = clock(Math.max(1000, take.ms));
+    // What was read is known word for word. What they finished themselves is not.
+    var said = take.line && !unfinished(take.line) ? take.line : '';
+    $('said').textContent = $('sentSaid').textContent = said;
+    $('said').hidden = $('sentSaid').hidden = !said;
+    $('takeFrom').textContent = $('sentFrom').textContent = fill(S.from, names);
+    drawBars($('shape'), take.shape);
+    drawBars($('sentShape'), take.shape);
     problem($('sendProblem'), null);
   }
   function quiet() {
@@ -704,13 +851,20 @@
     cancelAnimationFrame(raf);
     $('take').classList.remove('playing');
     $('play').setAttribute('aria-label', S.play);
-    $('fill').style.transform = 'scaleX(0)';
+    drawPlayed(0);
   }
-  $('play').onclick = function () {
-    if (player) return quiet();
+  $('play').onclick = function () { player ? quiet() : listen(0); };
+  // A tap on the voice plays from there.
+  $('shape').onclick = function (e) {
+    var b = $('shape').getBoundingClientRect(), x = (e.clientX - b.left) / b.width;
+    quiet();
+    listen(Math.max(0, Math.min(0.97, document.documentElement.dir === 'rtl' ? 1 - x : x)));
+  };
+  function listen(from) {
     playUrl = URL.createObjectURL(take.blob);
     player = new Audio(playUrl);
     player.onended = player.onerror = quiet;
+    if (from) player.onloadedmetadata = function () { this.currentTime = from * take.ms / 1000; };
     $('take').classList.add('playing');
     $('play').setAttribute('aria-label', S.stop);
     var p = player.play();
@@ -718,10 +872,10 @@
     var ms = take.ms;
     (function draw() {
       if (!player) return;
-      $('fill').style.transform = 'scaleX(' + Math.min(1, player.currentTime * 1000 / ms) + ')';
+      drawPlayed(Math.max(0.001, Math.min(1, player.currentTime * 1000 / ms)));
       raf = requestAnimationFrame(draw);
     })();
-  };
+  }
   $('again').onclick = function () { quiet(); take = null; drawRead(); show('read'); };
 
   function busy(on) {

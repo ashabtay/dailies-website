@@ -3,7 +3,7 @@
 window.DailiesCircleWords = {
  "s": {
   "readHead": "Hoi {n}. {r} zou zo graag je stem horen.",
-  "ownSub": "Neem iets korts op, in je eigen woorden. Het komt in het Stemmenmedaillon van {r}, om je stem te horen wanneer dat fijn is.",
+  "ownSub": "Een paar woorden is genoeg. Ze komen in het Stemmenmedaillon van {r}, om je stem te horen wanneer dat fijn is.",
   "readSub": "Lees dit hardop voor, of gebruik het als begin.",
   "own": "Gebruik mijn eigen woorden",
   "ideas": "Een idee nodig?",
@@ -23,7 +23,7 @@ window.DailiesCircleWords = {
   "denied": "Je browser heeft de microfoon nodig om op te nemen. Sta die voor deze pagina toe in je browserinstellingen en tik dan opnieuw op de opnameknop.",
   "noMic": "Er is geen microfoon gevonden. Open deze link eens op je telefoon.",
   "reviewHead": "Luister even terug",
-  "reviewSub": "Tevreden? Stuur het naar {r}.",
+  "reviewSub": "Dit is wat {r} gaat horen.",
   "send": "Stuur naar {r}",
   "sending": "Bezig met sturen",
   "sendFailed": "Het sturen lukte niet. Je opname staat er nog: controleer je verbinding en probeer het opnieuw.",
@@ -53,269 +53,244 @@ window.DailiesCircleWords = {
   "cookies": "Cookies",
   "loading": "Laden",
   "copied": "Gekopieerd",
-  "copyLink": "Kopieer link"
+  "copyLink": "Kopieer link",
+  "startSub": "Begin hiermee en maak het op jouw manier af.",
+  "ideasHead": "Wat zou {r} graag horen?",
+  "ideasSub": "Kies er een om voor te lezen, of gebruik hem als begin.",
+  "just": "Zomaar",
+  "proud": "Ik ben trots op je",
+  "bigday": "Voor een grote dag",
+  "morning": "Goedemorgen",
+  "thanks": "Bedankt",
+  "memory": "Een herinnering",
+  "finish": "Jij maakt het af",
+  "other": "Kies een ander idee",
+  "from": "Van {n}",
+  "locket": "Stemmenmedaillon",
+  "locketSub": "Houd de stemmen van wie je liefhebt dichtbij",
+  "fresh": "Nieuw"
  },
  "ideas": {
-  "encouragement": {
-   "any": [
-    "{name}, ik geloof in je.",
-    "Ga zo door, {name}. Je bent dichterbij dan je denkt.",
-    "{name}, jij kunt dit.",
-    "{name}, ik moedig je vandaag aan.",
-    "Je doet het beter dan je denkt, {name}.",
-    "{name}, elke stap die je zet telt.",
-    "{name}, het is zo mooi om je te zien gaan voor wat je wilt.",
-    "{name}, waar je ook aan werkt, ik sta achter je."
-   ],
+  "just": {
    "partner": [
-    "Wat vandaag ook brengt, {name}, we doen het samen."
-   ],
-   "parent": [
-    "Ik ben zo trots op je, {name}. Ga zo door."
-   ],
-   "child": [
-    "Jij moedigt mij altijd aan. Vandaag moedig ik jou aan."
-   ],
-   "sibling": [
-    "{name}, ik sta al sinds dag één aan je kant, en dat blijft zo."
-   ],
-   "friend": [
-    "{name}, ik sta aan je kant, altijd."
-   ],
-   "family": [
-    "{name}, de hele familie staat achter je."
-   ]
-  },
-  "confidence": {
-   "any": [
-    "{name}, ik heb gezien wat je kunt. Ga ervoor.",
-    "{name}, je bent hier klaar voor.",
-    "{name}, ik heb geen seconde aan je getwijfeld.",
-    "{name}, vertrouw op jezelf. Ik doe het ook.",
-    "Je weet meer dan je zelf denkt, {name}.",
-    "{name}, loop naar binnen alsof je er hoort, want dat is zo.",
-    "{name}, je hebt al eerder grote dingen gedaan, en goed ook.",
-    "{name}, als iemand het kan, ben jij het."
-   ],
-   "partner": [
-    "{name}, ik ken niemand die moediger is dan jij."
-   ],
-   "parent": [
-    "{name}, ik heb gezien hoe je een bijzonder mens werd."
-   ],
-   "child": [
-    "Jij hebt me geleerd om moedig te zijn. Je bent de moedigste persoon die ik ken."
-   ],
-   "sibling": [
-    "{name}, ik kijk al langer tegen je op dan ik ooit heb toegegeven."
-   ],
-   "friend": [
-    "{name}, ik zou elke keer op jou inzetten."
-   ],
-   "family": [
-    "{name}, je hebt het altijd al in je gehad. We zien het allemaal."
-   ]
-  },
-  "push": {
-   "any": [
-    "{name}, vandaag is een goede dag om te beginnen.",
-    "Toe maar, {name}. Eén stap en je bent onderweg.",
-    "{name}, ga het ze laten zien.",
-    "{name}, dit is jouw moment. Pak het.",
-    "Klaar, {name}? Drie, twee, een, start.",
-    "{name}, begin klein, maar begin nu.",
-    "{name}, de eerste stap is de stap die telt. Zet hem vandaag.",
-    "{name}, ik ben zo benieuwd hoe het gaat."
-   ],
-   "partner": [
-    "Ga ervoor, {name}. Ik kan niet wachten om het met je te vieren."
-   ],
-   "parent": [
-    "Daar ga je, {name}. Dit is echt iets voor jou."
-   ],
-   "child": [
-    "Jij zegt altijd dat ik het moet proberen. Nu ben jij aan de beurt!"
-   ],
-   "sibling": [
-    "Kom op, {name}. Ik wil straks over je opscheppen."
-   ],
-   "friend": [
-    "Kom op, {name}. Doe het, en bel me daarna om alles te vertellen."
-   ],
-   "family": [
-    "Zet hem op, {name}. Een hele familie moedigt je aan."
-   ]
-  },
-  "calm": {
-   "any": [
-    "Haal rustig adem, {name}. Je doet het heel goed.",
-    "{name}, er is geen haast. Eén ding tegelijk.",
-    "Je hebt de tijd, {name}. Zo veel als je nodig hebt.",
-    "{name}, laat je schouders zakken en adem met me mee.",
-    "Laat vandaag gewoon eenvoudig zijn, {name}.",
-    "{name}, je bent precies waar je moet zijn.",
-    "{name}, leun even achterover. De wereld kan wachten.",
-    "Eén keer in, één keer uit, {name}. Meer hoeft nu niet."
-   ],
-   "partner": [
-    "Haal even adem, {name}. Ik ben bij je."
-   ],
-   "parent": [
-    "Doe het even rustig aan, {name}. Je doet het prachtig."
-   ],
-   "child": [
-    "Haal samen met mij heel diep adem. In, en uit."
-   ],
-   "sibling": [
-    "Rustig maar, {name}. We komen er altijd uit."
-   ],
-   "friend": [
-    "Adem, {name}. Ik ben maar één telefoontje ver."
-   ],
-   "family": [
-    "{name}, haal even adem. We zijn er allemaal."
-   ]
-  },
-  "comfort": {
-   "any": [
-    "{name}, ik denk aan je.",
-    "{name}, je betekent meer voor mensen dan je weet.",
-    "{name}, ik ben zo blij dat je er bent.",
-    "{name}, bel me wanneer je wilt. Echt.",
-    "{name}, hierbij een knuffel van hieruit.",
-    "{name}, je bent een goed mens.",
-    "{name}, ik hoop dat je voelt hoe belangrijk je bent.",
-    "{name}, ik sta naast je."
-   ],
-   "partner": [
-    "{name}, hier is een knuffel tot ik je zie."
-   ],
-   "parent": [
-    "{name}, bij mij heb je altijd een thuis."
-   ],
-   "child": [
-    "Ik stuur je de allergrootste knuffel."
-   ],
-   "sibling": [
-    "{name}, waar je ook bent, je hebt mij."
-   ],
-   "friend": [
-    "{name}, ik ben er voor je, dag en nacht."
-   ],
-   "family": [
-    "{name}, er is altijd een plek voor je aan onze tafel."
-   ]
-  },
-  "love": {
-   "partner": [
-    "Ik hou van je, {name}. Elke dag weer.",
-    "{name}, jij bent mijn favoriete mens.",
-    "Jij bent het mooiste van mijn dag, {name}.",
-    "{name}, ik zou vandaag weer voor jou kiezen.",
-    "{name}, thuis is waar jij bent.",
-    "{name}, ik word elke dag een beetje meer verliefd op je.",
-    "Ik hou van ons leven samen, {name}.",
-    "{name}, ik hou van je zoals je bent."
+    "{name}, jij bent het mooiste van elke dag. Ik hou van je.",
+    "Ik zou je weer kiezen. Elke dag opnieuw."
    ],
    "parent": [
     "Ik hou van je, {name}. Altijd al, en voor altijd.",
-    "{name}, dat jij er bent, is het mooiste in mijn leven.",
-    "Ik hou van je precies zoals je bent, {name}.",
-    "{name}, ik hou van je tot de maan en terug.",
-    "{name}, je maakt me zo trots, elke dag weer.",
-    "{name}, mijn hart is vol dankzij jou.",
-    "{name}, je blijft altijd mijn baby, hoe groot je ook wordt.",
-    "Ik hou van wie je bent geworden, {name}."
+    "Waar je ook bent, je zit altijd in mijn hart."
    ],
    "child": [
-    "Ik hou heel veel van je.",
-    "Wat heb ik toch een geluk met jou.",
-    "Jij bent mijn favoriete mens van de hele wereld.",
-    "Ik hou van je tot de maan en terug.",
-    "Dank je wel voor alles wat je voor me doet.",
-    "Jij geeft de beste knuffels van de wereld.",
-    "Ik vind het heerlijk om bij je te zijn.",
-    "Mijn hart is blij als ik bij jou ben."
+    "Ik hou van je. Ik wilde gewoon dat je het mij hoorde zeggen.",
+    "Jouw kind zijn is een van de mooiste dingen in mijn leven.",
+    "Met jou voelt elke plek als thuis."
    ],
    "sibling": [
-    "Ik hou van je, {name}. Dat zou ik vaker moeten zeggen.",
-    "{name}, ik ben zo blij dat ik jou heb.",
-    "Van iedereen met wie ik had kunnen opgroeien, {name}, zou ik jou kiezen.",
-    "{name}, het leven is mooier met jou in mijn team.",
-    "Wat fijn dat we elkaar altijd zullen hebben, {name}.",
-    "{name}, jij blijft altijd mijn favoriet.",
-    "{name}, niemand kent me zoals jij, en dat vind ik heerlijk.",
-    "{name}, onze vriendschap was mijn eerste, en het is nog steeds de beste."
-   ],
-   "family": [
-    "We houden van je, {name}.",
-    "{name}, ik ben zo trots dat je familie bent.",
-    "{name}, jij bent een van de mooiste dingen aan deze familie.",
-    "{name}, we houden allemaal van je.",
-    "{name}, deze familie is beter omdat jij erbij hoort.",
-    "{name}, er is hier zo veel liefde voor je.",
-    "{name}, wat hebben we een geluk met jou.",
-    "{name}, ik hou van je, en ik ben blij dat ik het mag zeggen."
-   ]
-  },
-  "smile": {
-   "any": [
-    "{name}, jij doet de mensen om je heen goed.",
-    "{name}, het wordt lichter in de kamer als jij binnenkomt.",
-    "Ik hoop dat je vandaag iets moois overkomt, {name}.",
-    "{name}, jouw lach is een van mijn favoriete geluiden.",
-    "{name}, dit is je teken om vandaag iets leuks te doen.",
-    "{name}, ik zou je elke keer voor mijn team kiezen.",
-    "{name}, dank je dat je precies bent wie je bent.",
-    "{name}, er lacht nu iemand dankzij jou. Dat ben ik."
-   ],
-   "partner": [
-    "{name}, ik lach al als ik alleen maar aan je denk."
-   ],
-   "parent": [
-    "{name}, je laat me al lachen sinds de dag dat ik je leerde kennen."
-   ],
-   "child": [
-    "Jij maakt me meer aan het lachen dan wie dan ook."
-   ],
-   "sibling": [
-    "{name}, niemand maakt me zo aan het lachen als jij."
+    "{name}, ik ben zo blij dat ik jou heb. Beter had ik niet kunnen kiezen.",
+    "Onze vriendschap was mijn eerste, en is nog steeds een van de beste."
    ],
    "friend": [
-    "{name}, het leven is een stuk leuker met jou erbij."
+    "{name}, mijn leven is mooier met jou erin.",
+    "Sommige vriendschappen voelen als familie. Die van ons ook."
    ],
    "family": [
-    "{name}, elk familiefeest is leuker als jij er bent."
+    "{name}, ik ben zo blij dat we familie zijn.",
+    "Elke keer dat we samenkomen is het leuker als jij er bent."
+   ],
+   "any": [
+    "{name}, ik dacht vandaag aan je en moest glimlachen.",
+    "De mensen om je heen hebben geluk. Ik ben een van hen.",
+    "{name}, je bent belangrijk voor me. Ik wilde dat je dat in mijn eigen stem hoorde.",
+    "Ik ben zo blij dat jij in mijn leven bent.",
+    "Mensen voelen zich goed, gewoon doordat jij er bent.",
+    "{name}, ik kijk er altijd naar uit om je te zien.",
+    "Ik zou uren met je kunnen praten.",
+    "Er is echt niemand zoals jij."
+   ]
+  },
+  "proud": {
+   "partner": [
+    "{name}, ik ben zo trots dat ik naast je mag staan.",
+    "Ik kijk naar je en denk: dat is mijn mens."
+   ],
+   "parent": [
+    "{name}, ik ben zo trots op wie je bent geworden.",
+    "Je maakt me trots, gewoon door jezelf te zijn."
+   ],
+   "child": [
+    "Ik vertel iedereen over je, omdat ik zo trots op je ben.",
+    "Zoveel van wat ik fijn vind aan mezelf, komt van jou.",
+    "Ik ben zo trots dat je bij mij hoort."
+   ],
+   "sibling": [
+    "{name}, elke keer dat ik over je praat, klink ik trots. Omdat ik dat ben.",
+    "Ik vertel mensen zo graag dat we familie zijn."
+   ],
+   "friend": [
+    "{name}, ik heb gezien hoeveel je hierin steekt. Ik ben zo trots op je.",
+    "Ik vind het geweldig om je te zien winnen."
+   ],
+   "family": [
+    "{name}, de hele familie is trots op je. Ik wilde het je zelf vertellen.",
+    "We hebben het de hele tijd over je, en altijd met een glimlach."
+   ],
+   "any": [
+    "{name}, kijk eens hoe ver je bent gekomen. Ik ben trots op je.",
+    "Ik bewonder je, en ik wil dat je dat weet.",
+    "{name}, ik zie alles wat je doet, en het is echt bijzonder.",
+    "Ik heb zoveel geleerd, alleen al door naar jou te kijken.",
+    "Dat heb jij gedaan. Alles. Ik ben zo trots.",
+    "{name}, je hebt iets opgebouwd om trots op te zijn.",
+    "Ik zie je zo graag doen waar je goed in bent.",
+    "Bij jou lijkt zelfs iets moeilijks makkelijk."
+   ]
+  },
+  "bigday": {
+   "partner": [
+    "{name}, ik geloof in jou, meer dan wie ook ter wereld.",
+    "Ik denk de hele dag aan je. Je gaat het prachtig doen."
+   ],
+   "parent": [
+    "{name}, ik geloof al in je sinds de dag dat je geboren werd.",
+    "Ik hou van je, en ik ben zo benieuwd naar je dag."
+   ],
+   "child": [
+    "Jij geloofde altijd in mij. Vandaag geloof ik in jou.",
+    "Ik ben vandaag bij je, van begin tot eind.",
+    "Jij bent de sterkste persoon die ik ken."
+   ],
+   "sibling": [
+    "{name}, ik ken je al mijn hele leven, en ik weet dat je dit kunt.",
+    "Jij kunt dit, en ik ben er voor jou."
+   ],
+   "friend": [
+    "{name}, ik zou elke keer op jou inzetten.",
+    "Als je klaar bent, juich ik als allereerste."
+   ],
+   "family": [
+    "{name}, we staan vandaag allemaal achter je.",
+    "Iedereen hier juicht voor je."
+   ],
+   "any": [
+    "{name}, je bent er klaar voor. Dat geloof ik echt.",
+    "Je hebt ervoor gewerkt. Vandaag mag je het laten zien.",
+    "{name}, ik denk vandaag aan je, en ik sta aan jouw kant.",
+    "Wat er vandaag ook gebeurt, ik ben nu al trots op je.",
+    "Je hebt al eerder grote dingen gedaan. Dit is er nog een.",
+    "{name}, als iemand dit kan, ben jij het.",
+    "Ze boffen maar dat jij er vandaag bij bent.",
+    "Ik kan niet wachten tot je me alles vertelt."
+   ]
+  },
+  "morning": {
+   "partner": [
+    "Goedemorgen, {name}. Ik hou van je, en van ons leven samen.",
+    "Goedemorgen, mijn liefste. Mijn eerste gedachte vandaag was jij."
+   ],
+   "parent": [
+    "Goedemorgen, {name}. Ik hou van je. Heb een prachtige dag.",
+    "Goedemorgen, lieverd. Jij maakt elke dag mooier."
+   ],
+   "child": [
+    "Goedemorgen! Ik hou van je. Heb een geweldige dag.",
+    "Goedemorgen! Ik denk vandaag aan je.",
+    "Goedemorgen! Je bent de beste."
+   ],
+   "sibling": [
+    "Goedemorgen, {name}. Ik sta aan jouw kant, vandaag en elke dag.",
+    "Goedemorgen. Ik ben zo blij dat jij mijn familie bent."
+   ],
+   "friend": [
+    "Goedemorgen, {name}. Ik hoop dat er vandaag iets heel moois met je gebeurt.",
+    "Goedemorgen. Ik ben zo blij met onze vriendschap."
+   ],
+   "family": [
+    "Goedemorgen, {name}. We denken vandaag allemaal aan je.",
+    "Goedemorgen. Veel liefs van ons allemaal."
+   ],
+   "any": [
+    "Goedemorgen, {name}. Vandaag is van jou.",
+    "Goedemorgen. Ik hoop dat dit het eerste leuke is wat je vandaag hoort.",
+    "Goedemorgen, {name}. De wereld is mooier met jou erin.",
+    "Goedemorgen. Er wacht vandaag iets goeds op je.",
+    "Goedemorgen. Ik stuur je wat zonneschijn.",
+    "Goedemorgen, {name}. Ik glimlach al terwijl ik het zeg.",
+    "Goedemorgen. Op een heel goede dag.",
+    "Goedemorgen, {name}. Een gloednieuwe dag, en hij is helemaal van jou."
+   ]
+  },
+  "thanks": {
+   "partner": [
+    "{name}, dank je dat je van me houdt zoals jij dat doet.",
+    "Dank je voor al die kleine dingen. Ik zie ze allemaal."
+   ],
+   "parent": [
+    "{name}, jou hebben is de vreugde van mijn leven. Dank je.",
+    "Dank je voor alles wat je me hebt geleerd."
+   ],
+   "child": [
+    "Dank je voor alles wat je voor me doet. Ik zie het.",
+    "Het mooiste wat je me ooit hebt geleerd is...",
+    "Dank je dat je altijd in me gelooft."
+   ],
+   "sibling": [
+    "{name}, dank je dat je altijd aan mijn kant staat.",
+    "Dank je dat ik met jou mocht opgroeien. Ik zou het zo weer overdoen."
+   ],
+   "friend": [
+    "{name}, dank je dat je er was, elke keer dat ik belde.",
+    "Dank je voor een vriendschap die iedereen zou moeten hebben."
+   ],
+   "family": [
+    "{name}, dank je voor alles wat je voor deze familie doet.",
+    "Jij brengt ons allemaal samen. Dank je."
+   ],
+   "any": [
+    "{name}, je was er toen ik je nodig had. Dat blijft me altijd bij.",
+    "Dank je voor...",
+    "{name}, ik heb je nooit verteld hoeveel het voor me betekende toen je...",
+    "Dank je dat je altijd tijd voor me maakt.",
+    "Jij luistert echt. Dank je daarvoor.",
+    "{name}, je hebt meer voor me gedaan dan je weet.",
+    "Mijn leven is mooier door iets wat jij hebt gedaan. Het was...",
+    "Iets wat ik van jou heb geleerd is..."
    ]
   },
   "memory": {
-   "any": [
-    "{name}, ik lach nog steeds als ik denk aan die keer dat we...",
-    "{name}, een van mijn mooiste momenten met jou was...",
-    "{name}, ik vergeet nooit de dag dat we...",
-    "{name}, weet je nog die keer dat we niet konden stoppen met lachen?",
-    "{name}, een dag met jou die ik zo weer zou willen beleven is...",
-    "{name}, ik wist dat je bijzonder was toen je...",
-    "{name}, het verhaal dat ik altijd over ons vertel is...",
-    "{name}, dank je wel voor die keer dat je..."
-   ],
    "partner": [
-    "{name}, ik denk nog steeds aan de dag dat we elkaar leerden kennen."
+    "{name}, ik wist dat ik van je hield toen...",
+    "Op de dag dat we elkaar ontmoetten..."
    ],
    "parent": [
-    "{name}, toen je klein was, deed je altijd..."
+    "{name}, toen je klein was, deed je altijd...",
+    "Een van de dagen waar ik het meest trots op ben, was toen je..."
    ],
    "child": [
-    "Wat ik het liefst samen met jou doe, is..."
+    "Het leukste wat we ooit samen hebben gedaan was...",
+    "Ik weet nog goed dat je me leerde...",
+    "Ik vind het heerlijk als we..."
    ],
    "sibling": [
-    "{name}, weet je nog dat we als kinderen..."
+    "{name}, weet je nog, toen we klein waren en...",
+    "De meeste lol toen we opgroeiden hadden we met..."
    ],
    "friend": [
-    "{name}, weet je nog die keer dat we..."
+    "{name}, een van mijn favoriete dagen met jou was toen...",
+    "De eerste keer dat ik je zag..."
    ],
    "family": [
-    "{name}, een van mijn mooiste familiedagen met jou was..."
+    "{name}, mijn mooiste familieherinnering met jou is...",
+    "Ik glimlach altijd als ik terugdenk aan ons allemaal..."
+   ],
+   "any": [
+    "{name}, ik lach nog steeds als ik denk aan die keer dat we...",
+    "Ik zal me altijd de dag herinneren dat je...",
+    "{name}, als ik één dag met jou opnieuw mocht beleven, dan was het...",
+    "Het verhaal dat ik altijd over je vertel is...",
+    "Iets wat je zei en wat me is bijgebleven is...",
+    "{name}, ik wist dat je bijzonder was toen...",
+    "Een liedje waarbij ik altijd aan jou denk is...",
+    "De lekkerste maaltijd die we ooit samen hadden was..."
    ]
   }
  }
