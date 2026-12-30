@@ -3,7 +3,7 @@
 window.DailiesCircleWords = {
  "s": {
   "readHead": "Cześć, {n}. {r} bardzo chce usłyszeć twój głos.",
-  "ownSub": "Nagraj coś krótkiego, własnymi słowami. {r} będzie mieć to w Medalionie głosów i usłyszy twój głos zawsze, gdy zechce.",
+  "ownSub": "Wystarczy kilka słów. {r} będzie mieć je w Medalionie głosów i usłyszy twój głos zawsze, gdy zechce.",
   "readSub": "Przeczytaj to na głos albo potraktuj jako początek.",
   "own": "Wolę własne słowa",
   "ideas": "Potrzebujesz pomysłu?",
@@ -23,7 +23,7 @@ window.DailiesCircleWords = {
   "denied": "Przeglądarka potrzebuje mikrofonu, aby nagrywać. Zezwól na to tej stronie w ustawieniach przeglądarki, a potem ponownie dotknij przycisku nagrywania.",
   "noMic": "Nie znaleziono mikrofonu. Spróbuj otworzyć ten link na telefonie.",
   "reviewHead": "Posłuchaj, jak wyszło",
-  "reviewSub": "Podoba ci się? Wyślij. Dla: {r}.",
+  "reviewSub": "Właśnie to usłyszy {r}.",
   "send": "Wyślij. Dla: {r}",
   "sending": "Wysyłanie",
   "sendFailed": "Nie udało się wysłać. Twoje nagranie nadal tu jest: sprawdź połączenie i spróbuj ponownie.",
@@ -53,269 +53,244 @@ window.DailiesCircleWords = {
   "cookies": "Pliki cookie",
   "loading": "Wczytywanie",
   "copied": "Skopiowano",
-  "copyLink": "Kopiuj link"
+  "copyLink": "Kopiuj link",
+  "startSub": "Zacznij od tego, a potem dokończ po swojemu.",
+  "ideasHead": "Co {r} chętnie usłyszy?",
+  "ideasSub": "Wybierz coś do przeczytania albo potraktuj to jako początek.",
+  "just": "Tak po prostu",
+  "proud": "Duma",
+  "bigday": "Przed wielkim dniem",
+  "morning": "Dzień dobry",
+  "thanks": "Dziękuję",
+  "memory": "Wspomnienie",
+  "finish": "Dokończ po swojemu",
+  "other": "Wybierz inny pomysł",
+  "from": "Od: {n}",
+  "locket": "Medalion głosów",
+  "locketSub": "Miej blisko głosy, które kochasz",
+  "fresh": "Nowe"
  },
  "ideas": {
-  "encouragement": {
-   "any": [
-    "{name}, wierzę w ciebie.",
-    "Tak trzymaj, {name}. Jesteś bliżej, niż myślisz.",
-    "{name}, dasz radę.",
-    "{name}, dziś trzymam za ciebie kciuki.",
-    "Idzie ci lepiej, niż myślisz, {name}.",
-    "{name}, każdy twój krok się liczy.",
-    "{name}, to radość patrzeć, jak idziesz po swoje.",
-    "{name}, nad czymkolwiek pracujesz, jestem za tobą."
-   ],
+  "just": {
    "partner": [
-    "Cokolwiek przyniesie ten dzień, {name}, jesteśmy w tym razem."
-   ],
-   "parent": [
-    "Rozpiera mnie duma, {name}. Tak trzymaj."
-   ],
-   "child": [
-    "Ty zawsze mi kibicujesz. Dziś ja kibicuję tobie."
-   ],
-   "sibling": [
-    "{name}, od pierwszego dnia jestem po twojej stronie i nic się nie zmienia."
-   ],
-   "friend": [
-    "{name}, jestem po twojej stronie, zawsze."
-   ],
-   "family": [
-    "{name}, cała rodzina stoi za tobą murem."
-   ]
-  },
-  "confidence": {
-   "any": [
-    "{name}, wiem, co potrafisz. Idź i zrób to.",
-    "{name}, masz wszystko, czego trzeba.",
-    "{name}, wierzę w ciebie w każdej sekundzie.",
-    "{name}, zaufaj sobie. Ja ci ufam.",
-    "Wiesz więcej, niż sobie przyznajesz, {name}.",
-    "{name}, wejdź tam jak do siebie, bo to twoje miejsce.",
-    "{name}, masz już na koncie wielkie rzeczy, i to jak zrobione.",
-    "{name}, jeśli ktoś może to zrobić, to właśnie ty."
-   ],
-   "partner": [
-    "{name}, nie znam nikogo, kto ma więcej odwagi niż ty."
-   ],
-   "parent": [
-    "{name}, wyrósł z ciebie niezwykły człowiek."
-   ],
-   "child": [
-    "To od ciebie uczę się odwagi. Nikt nie ma jej więcej niż ty."
-   ],
-   "sibling": [
-    "{name}, podziwiam cię od dawna, tylko rzadko to mówię."
-   ],
-   "friend": [
-    "{name}, stawiam na ciebie za każdym razem."
-   ],
-   "family": [
-    "{name}, to zawsze w tobie było. Wszyscy to widzimy."
-   ]
-  },
-  "push": {
-   "any": [
-    "{name}, dziś jest dobry dzień, żeby zacząć.",
-    "No dalej, {name}. Jeden krok i już idziesz.",
-    "{name}, idź i pokaż, co potrafisz.",
-    "{name}, to twoja chwila. Chwytaj ją.",
-    "Uwaga, {name}. Trzy, dwa, jeden, start.",
-    "{name}, zacznij od czegoś małego, ale zacznij teraz.",
-    "{name}, liczy się pierwszy krok. Zrób go dzisiaj.",
-    "{name}, nie mogę się doczekać, aż mi opowiesz, jak poszło."
-   ],
-   "partner": [
-    "Idź po swoje, {name}. Nie mogę się doczekać, aż to uczcimy."
-   ],
-   "parent": [
-    "Ruszaj, {name}. To coś w sam raz dla ciebie."
-   ],
-   "child": [
-    "Zawsze mi mówisz, żeby próbować. Teraz twoja kolej!"
-   ],
-   "sibling": [
-    "Wstawaj, {name}. Chcę się potem tobą chwalić."
-   ],
-   "friend": [
-    "No dalej, {name}. Zrób to, a potem zadzwoń i opowiedz mi wszystko."
-   ],
-   "family": [
-    "Do dzieła, {name}. Kibicuje ci cała rodzina."
-   ]
-  },
-  "calm": {
-   "any": [
-    "Weź powolny oddech, {name}. Świetnie ci idzie.",
-    "{name}, nie ma pośpiechu. Jedna rzecz naraz.",
-    "Masz czas, {name}. Tyle, ile potrzebujesz.",
-    "{name}, opuść ramiona i oddychaj ze mną.",
-    "Niech ten dzień będzie prosty, {name}.",
-    "{name}, jesteś dokładnie tam, gdzie trzeba.",
-    "{name}, usiądź na chwilę wygodnie. Świat poczeka.",
-    "Jeden wdech, jeden wydech, {name}. Na teraz to wszystko."
-   ],
-   "partner": [
-    "Weź oddech, {name}. Jestem tuż obok."
-   ],
-   "parent": [
-    "Zwolnij na chwilę, {name}. Pięknie ci idzie."
-   ],
-   "child": [
-    "Weź ze mną wielki oddech. Wdech i wydech."
-   ],
-   "sibling": [
-    "Spokojnie, {name}. Zawsze coś wymyślimy."
-   ],
-   "friend": [
-    "Oddychaj, {name}. Wystarczy zadzwonić i jestem."
-   ],
-   "family": [
-    "{name}, weź oddech. Wszyscy tu jesteśmy."
-   ]
-  },
-  "comfort": {
-   "any": [
-    "{name}, myślę o tobie.",
-    "{name}, znaczysz dla ludzi więcej, niż wiesz.",
-    "{name}, tak dobrze, że jesteś.",
-    "{name}, dzwoń o każdej porze. Mówię serio.",
-    "{name}, przytulam cię mocno na odległość.",
-    "{name}, dobry z ciebie człowiek.",
-    "{name}, mam nadzieję, że czujesz, ile znaczysz.",
-    "{name}, jestem tuż przy tobie."
-   ],
-   "partner": [
-    "{name}, przytulam cię, aż się zobaczymy."
-   ],
-   "parent": [
-    "{name}, u mnie zawsze masz dom."
-   ],
-   "child": [
-    "Przesyłam ci największego przytulasa."
-   ],
-   "sibling": [
-    "{name}, gdziekolwiek jesteś, masz mnie."
-   ],
-   "friend": [
-    "{name}, jestem dla ciebie, w dzień i w nocy."
-   ],
-   "family": [
-    "{name}, przy naszym stole zawsze jest dla ciebie miejsce."
-   ]
-  },
-  "love": {
-   "partner": [
-    "Kocham cię, {name}. Każdego dnia.",
-    "{name}, nie ma dla mnie nikogo ponad ciebie.",
-    "To ty jesteś najlepszą częścią mojego dnia, {name}.",
-    "{name}, dziś też wybieram ciebie.",
-    "{name}, dom jest tam, gdzie ty.",
-    "{name}, z każdym dniem kocham cię trochę bardziej.",
-    "Kocham nasze wspólne życie, {name}.",
-    "{name}, kocham cię dokładnie za to, kim jesteś."
+    "{name}, każdy dzień jest najlepszy dzięki tobie. Kocham cię.",
+    "Jeszcze raz wybieram ciebie. Każdego dnia."
    ],
    "parent": [
     "Kocham cię, {name}. Od zawsze i na zawsze.",
-    "{name}, to, że jesteś, to najlepsze, co mnie w życiu spotkało.",
-    "Kocham cię dokładnie za to, kim jesteś, {name}.",
-    "{name}, kocham cię aż do księżyca i z powrotem.",
-    "{name}, jesteś moją dumą, każdego dnia.",
-    "{name}, dzięki tobie mam pełne serce.",
-    "{name}, zawsze będziesz moim maleństwem, nawet gdy mnie przerośniesz.",
-    "Kocham to, kim jesteś, {name}."
+    "Gdziekolwiek jesteś, zawsze mam cię w sercu."
    ],
    "child": [
-    "Bardzo cię kocham.",
-    "Mam ogromne szczęście, że cię mam.",
-    "Kocham cię najbardziej na całym świecie.",
-    "Kocham cię aż do księżyca i z powrotem.",
-    "Dziękuję za wszystko, co dla mnie robisz.",
-    "Nikt na świecie nie przytula tak jak ty.",
-    "Uwielbiam spędzać z tobą czas.",
-    "Moje serce się cieszy, kiedy jestem z tobą."
+    "Kocham cię. Po prostu chcę ci to powiedzieć na głos.",
+    "To, że mam właśnie ciebie, to jedna z najlepszych rzeczy w moim życiu.",
+    "Z tobą wszędzie czuję się jak w domu."
    ],
    "sibling": [
-    "Kocham cię, {name}. Pora mówić to częściej.",
-    "{name}, tak się cieszę, że mam właśnie ciebie.",
-    "Ze wszystkich ludzi na świecie, {name}, wybieram dorastanie z tobą.",
-    "{name}, życie jest lepsze z tobą w drużynie.",
-    "Uwielbiam to, że zawsze będziemy mieć siebie, {name}.",
-    "{name}, zawsze masz u mnie pierwsze miejsce.",
-    "{name}, nikt nie zna mnie tak jak ty i to uwielbiam.",
-    "{name}, nasza przyjaźń jest moją pierwszą i wciąż najlepszą."
-   ],
-   "family": [
-    "Kochamy cię, {name}.",
-    "{name}, to duma mieć cię w rodzinie.",
-    "{name}, jesteś jedną z najlepszych części tej rodziny.",
-    "{name}, wszyscy tu cię kochamy.",
-    "{name}, ta rodzina jest lepsza, bo jesteś jej częścią.",
-    "{name}, jest tu dla ciebie tyle miłości.",
-    "{name}, mamy ogromne szczęście, że cię mamy.",
-    "{name}, kocham cię i dobrze mi to mówić."
-   ]
-  },
-  "smile": {
-   "any": [
-    "{name}, przy tobie ludzie stają się lepsi.",
-    "{name}, robi się jaśniej, kiedy wchodzisz.",
-    "Niech cię dziś spotka coś pięknego, {name}.",
-    "{name}, twój śmiech to jeden z moich ulubionych dźwięków.",
-    "{name}, oto znak, żeby zrobić dziś coś fajnego.",
-    "{name}, do mojej drużyny zawsze wybieram ciebie.",
-    "{name}, dziękuję, że jesteś dokładnie sobą.",
-    "{name}, ktoś się właśnie dzięki tobie uśmiecha. To ja."
-   ],
-   "partner": [
-    "{name}, uśmiecham się na samą myśl o tobie."
-   ],
-   "parent": [
-    "{name}, uśmiecham się dzięki tobie od pierwszego dnia."
-   ],
-   "child": [
-    "Nikt nie rozśmiesza mnie bardziej niż ty."
-   ],
-   "sibling": [
-    "{name}, nikt mnie nie rozśmiesza tak jak ty."
+    "{name}, jak dobrze, że mam właśnie ciebie. Lepiej nie dało się trafić.",
+    "Nasza przyjaźń była moją pierwszą i wciąż jest jedną z najlepszych."
    ],
    "friend": [
-    "{name}, z tobą życie jest o wiele fajniejsze."
+    "{name}, z tobą moje życie jest lepsze.",
+    "Niektóre przyjaźnie są jak rodzina. Nasza właśnie taka jest."
    ],
    "family": [
-    "{name}, z tobą każde rodzinne spotkanie jest lepsze."
+    "{name}, tak się cieszę, że jesteśmy rodziną.",
+    "Z tobą każde spotkanie jest lepsze."
+   ],
+   "any": [
+    "{name}, myślę dziś o tobie i od razu się uśmiecham.",
+    "Ludzie wokół ciebie mają szczęście. Ja też je mam.",
+    "{name}, wiele dla mnie znaczysz. Mówię ci to własnym głosem.",
+    "Tak się cieszę, że jesteś w moim życiu.",
+    "Ludziom jest dobrze już dlatego, że jesteś obok.",
+    "{name}, zawsze czekam na nasze spotkania.",
+    "Z tobą mogę rozmawiać godzinami.",
+    "Naprawdę nie ma drugiej takiej osoby jak ty."
+   ]
+  },
+  "proud": {
+   "partner": [
+    "{name}, być u twojego boku to dla mnie duma.",
+    "Patrzę na ciebie i myślę: to moja osoba."
+   ],
+   "parent": [
+    "{name}, rozpiera mnie duma, kiedy widzę, kim jesteś dzisiaj.",
+    "Napawasz mnie dumą po prostu tym, że jesteś sobą."
+   ],
+   "child": [
+    "Opowiadam o tobie wszystkim, bo rozpiera mnie duma.",
+    "Tak wiele z tego, co w sobie lubię, mam od ciebie.",
+    "To, że cię mam, to moja wielka duma."
+   ],
+   "sibling": [
+    "{name}, kiedy o tobie mówię, zawsze słychać dumę. Bo naprawdę ją czuję.",
+    "Uwielbiam mówić ludziom, że jesteśmy rodziną."
+   ],
+   "friend": [
+    "{name}, widzę, ile w to wkładasz. Rozpiera mnie duma.",
+    "Uwielbiam patrzeć, jak wygrywasz."
+   ],
+   "family": [
+    "{name}, cała rodzina jest z ciebie dumna. Chcę ci to powiedzieć osobiście.",
+    "Ciągle o tobie rozmawiamy i zawsze z uśmiechem."
+   ],
+   "any": [
+    "{name}, zobacz, jak daleko jesteś. Rozpiera mnie duma.",
+    "Podziwiam cię, i to bardzo.",
+    "{name}, widzę wszystko, co robisz, i to naprawdę coś wielkiego.",
+    "Tak wiele się uczę, po prostu patrząc na ciebie.",
+    "To twoje dzieło. Od początku do końca. Rozpiera mnie duma.",
+    "{name}, to, co budujesz, to powód do dumy.",
+    "Uwielbiam patrzeć, jak robisz to, co wychodzi ci najlepiej.",
+    "Przy tobie nawet trudne rzeczy wyglądają na łatwe."
+   ]
+  },
+  "bigday": {
+   "partner": [
+    "{name}, wierzę w ciebie bardziej niż ktokolwiek na świecie.",
+    "Będę dziś o tobie myśleć przez cały dzień. Będzie wspaniale."
+   ],
+   "parent": [
+    "{name}, wierzę w ciebie od dnia twoich narodzin.",
+    "Kocham cię i nie mogę się doczekać, co dziś zrobisz."
+   ],
+   "child": [
+    "Zawsze we mnie wierzysz. Dziś ja wierzę w ciebie.",
+    "Jestem dziś z tobą, od początku do końca.",
+    "Nie znam nikogo silniejszego od ciebie."
+   ],
+   "sibling": [
+    "{name}, znam cię całe życie i wiem, że dasz radę.",
+    "Dasz radę, a ja jestem z tobą."
+   ],
+   "friend": [
+    "{name}, stawiam na ciebie za każdym razem.",
+    "Kiedy skończysz, pierwsze brawa będą ode mnie."
+   ],
+   "family": [
+    "{name}, wszyscy dziś za tobą stoimy.",
+    "Wszyscy tutaj ci kibicują."
+   ],
+   "any": [
+    "{name}, to twój moment. Naprawdę w to wierzę.",
+    "Praca już za tobą. Dziś możesz ją pokazać.",
+    "{name}, myślę dziś o tobie i jestem po twojej stronie.",
+    "Cokolwiek się dziś wydarzy, już teraz rozpiera mnie duma.",
+    "Masz już na koncie wielkie rzeczy. To kolejna z nich.",
+    "{name}, jeśli ktoś ma to zrobić, to właśnie ty.",
+    "Mają szczęście, że dziś tam jesteś.",
+    "Nie mogę się doczekać, aż mi wszystko opowiesz."
+   ]
+  },
+  "morning": {
+   "partner": [
+    "Dzień dobry, {name}. Kocham cię i kocham nasze wspólne życie.",
+    "Dzień dobry, kochanie. Moja pierwsza myśl dzisiaj to ty."
+   ],
+   "parent": [
+    "Dzień dobry, {name}. Kocham cię. Pięknego dnia.",
+    "Dzień dobry, skarbie. Z tobą każdy dzień jest jaśniejszy."
+   ],
+   "child": [
+    "Dzień dobry! Kocham cię. Wspaniałego dnia.",
+    "Dzień dobry! Myślę dziś o tobie.",
+    "Dzień dobry! Nie ma lepszej osoby niż ty."
+   ],
+   "sibling": [
+    "Dzień dobry, {name}. Jestem po twojej stronie, dziś i każdego dnia.",
+    "Dzień dobry. Tak się cieszę, że jesteś moją rodziną."
+   ],
+   "friend": [
+    "Dzień dobry, {name}. Niech cię dziś spotka coś naprawdę dobrego.",
+    "Dzień dobry. Tak się cieszę z naszej przyjaźni."
+   ],
+   "family": [
+    "Dzień dobry, {name}. Wszyscy dziś o tobie myślimy.",
+    "Dzień dobry. Mnóstwo miłości od nas wszystkich."
+   ],
+   "any": [
+    "Dzień dobry, {name}. Ten dzień należy do ciebie.",
+    "Dzień dobry. Niech to będzie pierwsza miła rzecz, jaką dziś słyszysz.",
+    "Dzień dobry, {name}. Z tobą świat jest lepszy.",
+    "Dzień dobry. Dziś czeka na ciebie coś dobrego.",
+    "Dzień dobry. Przesyłam ci trochę słońca.",
+    "Dzień dobry, {name}. Uśmiecham się już, gdy to mówię.",
+    "Dzień dobry. Za naprawdę dobry dzień.",
+    "Dzień dobry, {name}. To zupełnie nowy dzień i jest cały twój."
+   ]
+  },
+  "thanks": {
+   "partner": [
+    "{name}, dziękuję, że kochasz mnie właśnie tak.",
+    "Dziękuję za wszystkie drobiazgi. Zauważam każdy z nich."
+   ],
+   "parent": [
+    "{name}, to, że cię mam, jest radością mojego życia. Dziękuję.",
+    "Dziękuję za wszystko, czego się od ciebie uczę."
+   ],
+   "child": [
+    "Dziękuję za wszystko, co dla mnie robisz. Widzę to.",
+    "Najlepsze, czego można się od ciebie nauczyć, to...",
+    "Dziękuję, że zawsze we mnie wierzysz."
+   ],
+   "sibling": [
+    "{name}, dziękuję, że zawsze jesteś po mojej stronie.",
+    "Dziękuję za nasze wspólne dzieciństwo. Chętnie przeżyję je jeszcze raz."
+   ],
+   "friend": [
+    "{name}, dziękuję, że odbierasz, kiedy tylko dzwonię.",
+    "Dziękuję za przyjaźń, jaką każdy powinien mieć."
+   ],
+   "family": [
+    "{name}, dziękuję za wszystko, co robisz dla tej rodziny.",
+    "To ty nas łączysz. Dziękuję."
+   ],
+   "any": [
+    "{name}, zawsze jesteś, kiedy cię potrzebuję. Będę o tym pamiętać.",
+    "Dziękuję za...",
+    "{name}, nie wiesz, ile znaczyło dla mnie to, że...",
+    "Dziękuję, że zawsze masz dla mnie czas.",
+    "Naprawdę umiesz słuchać. Dziękuję ci za to.",
+    "{name}, robisz dla mnie więcej, niż ci się wydaje.",
+    "Moje życie jest lepsze dzięki tobie, a wszystko przez...",
+    "Coś, czego się od ciebie uczę, to..."
    ]
   },
   "memory": {
-   "any": [
-    "{name}, wciąż się uśmiecham, kiedy myślę o tym, jak...",
-    "{name}, jedna z moich ulubionych chwil z tobą to...",
-    "{name}, nigdy nie zapomnę dnia, kiedy...",
-    "{name}, pamiętasz, jak nie dało się przestać śmiać?",
-    "{name}, dzień z tobą, który chcę przeżyć jeszcze raz, to...",
-    "{name}, wiem, że jesteś kimś wyjątkowym, od kiedy...",
-    "{name}, historia, którą zawsze o nas opowiadam, to...",
-    "{name}, dziękuję ci za tamten raz, kiedy..."
-   ],
    "partner": [
-    "{name}, wciąż myślę o dniu naszego pierwszego spotkania."
+    "{name}, wiem, że cię kocham, od chwili, gdy...",
+    "W dniu naszego pierwszego spotkania..."
    ],
    "parent": [
-    "{name}, z twojego dzieciństwa najlepiej pamiętam..."
+    "{name}, z twojego dzieciństwa najlepiej pamiętam...",
+    "Jeden z dni, z których czuję największą dumę, to ten, gdy..."
    ],
    "child": [
-    "Najbardziej lubię, kiedy razem..."
+    "Najlepsza rzecz, jaką razem zrobiliśmy, to...",
+    "Wciąż pamiętam nasze pierwsze lekcje, kiedy...",
+    "Uwielbiam, kiedy razem..."
    ],
    "sibling": [
-    "{name}, pamiętasz nasze dzieciństwo i to, jak..."
+    "{name}, pamiętasz, jak w dzieciństwie...",
+    "Najlepsza zabawa z naszego dzieciństwa to..."
    ],
    "friend": [
-    "{name}, pamiętasz, jak kiedyś..."
+    "{name}, jeden z moich ulubionych dni z tobą to ten, kiedy...",
+    "Z naszego pierwszego spotkania pamiętam..."
    ],
    "family": [
-    "{name}, jeden z moich ulubionych rodzinnych dni z tobą to..."
+    "{name}, moje ulubione rodzinne wspomnienie z tobą to...",
+    "Zawsze się uśmiecham, gdy wspominam nas wszystkich..."
+   ],
+   "any": [
+    "{name}, wciąż się uśmiecham, kiedy myślę o tym, jak...",
+    "Zawsze będę pamiętać dzień, w którym...",
+    "{name}, dzień z tobą, który chcę przeżyć jeszcze raz, to...",
+    "Historia, którą zawsze o tobie opowiadam, to...",
+    "Twoje słowa, które ze mną zostały, to...",
+    "{name}, wiem, że jesteś kimś wyjątkowym, od chwili, gdy...",
+    "Piosenka, która zawsze przypomina mi o tobie, to...",
+    "Najlepszy posiłek, jaki razem jedliśmy, to..."
    ]
   }
  }
