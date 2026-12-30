@@ -61,6 +61,19 @@ def sub1(pattern, repl, s, flags=0):
     return out
 
 
+def with_store_badges(t):
+    """The page's own store badges again, at the end of the Dailies entry.
+    They report as `compare_entry`, so their taps read apart from the badges
+    at the bottom of the page (`page`)."""
+    strip = re.search(r'<section class="strip">.*?</section>', t, re.S).group(0)
+    badges = re.search(r'<span class="store-badges">.*?</span>', strip, re.S).group(0)
+    badges = badges.replace('data-download="page"', 'data-download="compare_entry"')
+    entry = re.search(r'<section id="dailies">.*?(?=\n *</section>)', t, re.S)
+    if not entry:
+        sys.exit("no Dailies entry to put the badges in")
+    return t[:entry.end()] + '\n        <p class="entry-badges">%s</p>' % badges + t[entry.end():]
+
+
 def build(code, p):
     t = template_for(code)
     url = BASE + p["path"]
@@ -99,6 +112,8 @@ def build(code, p):
         '      </section>\n\n%s\n\n    </div>\n  </div>\n\n  ' % (
             toc_label, toc, p["body"].strip("\n"), p["faq_h2"], faq, p["sources"].strip("\n")))
     t = sub1(r'<div class="wrap doc">.*?(?=<section class="strip">)', doc, t, re.S)
+
+    t = with_store_badges(t)
 
     # JSON-LD, rebuilt from the template's own blocks.
     blocks = re.findall(r'<script type="application/ld\+json">\n(.*?)\n</script>', t, re.S)
