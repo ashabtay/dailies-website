@@ -438,10 +438,15 @@ footer .social svg{width:16px; height:16px; fill:currentColor}
   .review-go{grid-row:2}
   #review-prev{justify-self:end}
 }
-/* The first iPhone SE's 320px: Blog, Guides, Help and the language menu fit
-   beside the brand once the gaps close up a little. */
-@media (max-width:359px){
+/* Small phones, down to the first iPhone SE's 320px: Blog, Handleidingen, Help
+   and the language menu fit beside the brand once the gaps close up. It takes
+   more than on the other home pages, as Handleidingen is a long word. */
+@media (max-width:374px){
   .nav-links{gap:18px}
+}
+@media (max-width:359px){
+  .nav-in{gap:12px}
+  .nav-links{gap:11px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none !important; transition:none !important}
