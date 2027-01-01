@@ -301,6 +301,27 @@ section[id]{scroll-margin-top:84px}
 .shots{display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(14px,2vw,26px)}
 .shots img{width:100%; height:auto; border-radius:18px}
 
+/* ============ REVIEWS ============ */
+/* Real App Store reviews, word for word in English and translated on the other
+   languages' pages: whole sentences, sometimes only part of a longer review.
+   Each carries the name it was posted under. One shows at a time; they sit in
+   the same grid cell, so the section keeps the height of the longest and
+   nothing below it jumps. */
+.reviews{text-align:center; padding:clamp(52px,6vw,80px) 0}
+.carousel{display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:clamp(18px,4vw,56px); max-width:900px; margin:0 auto}
+.review-list{display:grid; touch-action:pan-y}
+.review{grid-area:1/1; margin:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px;
+  opacity:0; visibility:hidden; transition:opacity .6s ease, visibility 0s .6s}
+.review.on{opacity:1; visibility:visible; transition:opacity .6s ease .25s, visibility 0s .25s}
+.review blockquote{font-family:var(--f-display); font-optical-sizing:auto; font-size:clamp(22px,2.5vw,31px); line-height:1.32; letter-spacing:-.01em}
+.review blockquote:is(:lang(ja),:lang(ko),:lang(zh-hant),:lang(ar)){font-size:clamp(20px,2.2vw,27px); line-height:1.6; letter-spacing:0}
+.review figcaption{color:var(--text-dim); font-size:15.5px}
+.review .rating-stars svg{width:20px; height:20px}
+.review-go{width:48px; height:48px; display:grid; place-items:center; padding:0; border:0; border-radius:50%; background:none; color:var(--text); cursor:pointer; transition:background .2s}
+.review-go:hover{background:var(--chip-on)}
+.review-go svg{width:26px; height:26px}
+[dir="rtl"] .review-go svg{transform:scaleX(-1)}
+
 /* ============ FAQ ============ */
 .faq{max-width:70ch}
 details{border-bottom:1px solid var(--rule-soft)}
@@ -338,10 +359,8 @@ footer .social a{display:flex; padding:6px}
 footer .social svg{width:16px; height:16px; fill:currentColor}
 
 /* ============ FREE TO TRY ============
-   The wallpaper makers and the envelope pages, between the hero and the
-   app's screenshots. Each card is a picture you can tap, a line of what you
+   The wallpaper makers and the envelope pages, below the reviews. Each card is a picture you can tap, a line of what you
    get, the topics as their own links (each is its own page), and a button. */
-.free{padding-top:clamp(40px,5vw,64px)}
 .free-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(16px,2.4vw,28px); margin-top:clamp(22px,3vw,34px)}
 .free-card{display:flex; flex-direction:column; border:1px solid var(--rule-soft); border-radius:26px; overflow:hidden;
   background:linear-gradient(var(--chip),var(--chip)),var(--ground); box-shadow:0 14px 40px rgba(0,0,0,.10)}
@@ -426,6 +445,11 @@ footer .social svg{width:16px; height:16px; fill:currentColor}
   .shots{grid-template-columns:none; grid-auto-flow:column; grid-auto-columns:64%; overflow-x:auto; scroll-snap-type:x mandatory; margin-inline:-16px; padding-inline:16px; scroll-padding-inline:16px}
   .shots img{scroll-snap-align:start}
   .home-posts{grid-template-columns:1fr}
+  /* The arrows go under the review, side by side, so the words get the width. */
+  .carousel{grid-template-columns:1fr 1fr; gap:20px 12px}
+  .review-list{grid-column:1/-1; grid-row:1}
+  .review-go{grid-row:2}
+  #review-prev{justify-self:end}
 }
 /* The first iPhone SE's 320px: Blog, Guides, Help and the language menu fit
    beside the brand once the gaps close up a little. */
@@ -535,6 +559,59 @@ html:lang(zh-Hant) .fc span{line-height:1.45}
 </script>
   </section>
 
+  <!-- THE APP -->
+  <section class="band" id="app">
+    <div class="wrap">
+      <div class="head">
+        <div class="eyebrow">App 畫面</div>
+        <h2>在你的 iPhone 上，看起來是這樣。</h2>
+      </div>
+      <div class="shots">
+        <img src="/img/app/zh-hant/lock-screen.jpg" width="600" height="1298" alt="iPhone 鎖定畫面上的 Dailies：時鐘下方有一句話，通知也送來一句" loading="lazy">
+        <img src="/img/app/zh-hant/home-screen.jpg" width="600" height="1298" alt="iPhone 主畫面上的 Dailies 小工具" loading="lazy">
+        <img src="/img/app/zh-hant/topics.jpg" width="600" height="1298" alt="在 Dailies 選擇主題，例如平靜和自信" loading="lazy">
+        <img src="/img/app/zh-hant/notifications.jpg" width="600" height="1298" alt="一句 Dailies 的句子以通知送達" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="band-panel reviews" id="reviews" aria-label="評論">
+    <div class="wrap">
+      <div class="carousel">
+        <button class="review-go" id="review-prev" type="button" aria-label="上一則評論"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button>
+        <div class="review-list" id="review-list">
+          <figure class="review on">
+            <blockquote>「這是少數能很快融入每日生活，又不會讓人覺得待辦清單多了一項的 App。」</blockquote>
+            <span class="rating-stars" role="img" aria-label="5 顆星（滿分 5 顆星）"><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg></span>
+            <figcaption dir="ltr">Josh Shins</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>「設計很美，也讓人平靜。我很喜歡它挑選的句子，也喜歡它有很多可以自訂的地方。鎖定畫面小工具也非常漂亮。」</blockquote>
+            <span class="rating-stars" role="img" aria-label="5 顆星（滿分 5 顆星）"><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg></span>
+            <figcaption dir="ltr">brettski105</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>「很喜歡這個 App，設定簡單，還能定期帶來動力，陪你度過一天。」</blockquote>
+            <span class="rating-stars" role="img" aria-label="5 顆星（滿分 5 顆星）"><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg></span>
+            <figcaption dir="ltr">Psy-Psy</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>「大多數的句子 App 感覺很雜亂。這一個感覺很用心。」</blockquote>
+            <span class="rating-stars" role="img" aria-label="5 顆星（滿分 5 顆星）"><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg></span>
+            <figcaption dir="ltr">C Silver UK</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>「這個 App 讓我對自己有了更多了解。」</blockquote>
+            <span class="rating-stars" role="img" aria-label="5 顆星（滿分 5 顆星）"><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg><svg viewBox="0 0 20 20"><path fill="#f2b632" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.1 5.9L10 14.8l-5.3 2.9 1.1-5.9L1.4 7.7l6-.7z"/></svg></span>
+            <figcaption dir="ltr">Ita112</figcaption>
+          </figure>
+        </div>
+        <button class="review-go" id="review-next" type="button" aria-label="下一則評論"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
   <!-- FREE TO TRY -->
   <section class="band free" id="free">
     <div class="wrap">
@@ -560,22 +637,6 @@ html:lang(zh-Hant) .fc span{line-height:1.45}
             <div class="free-pick"><span class="free-pick-label">點子，內容已經幫你寫好</span><div class="free-topics"><a href="/zh-hant/blog/how-to-write-open-when-letters/">怎麼寫<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></a><a href="/zh-hant/blog/open-when-letters-for-him/">給他<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></a><a href="/zh-hant/blog/open-when-letters-for-best-friend/">給最好的朋友<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></a><a href="/zh-hant/blog/open-when-letters-for-mom/">給媽媽<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></a><a href="/zh-hant/blog/open-when-letters-valentines-day/">情人節<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></a></div></div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- THE APP -->
-  <section class="band" id="app">
-    <div class="wrap">
-      <div class="head">
-        <div class="eyebrow">App 畫面</div>
-        <h2>在你的 iPhone 上，看起來是這樣。</h2>
-      </div>
-      <div class="shots">
-        <img src="/img/app/zh-hant/lock-screen.jpg" width="600" height="1298" alt="iPhone 鎖定畫面上的 Dailies：時鐘下方有一句話，通知也送來一句" loading="lazy">
-        <img src="/img/app/zh-hant/home-screen.jpg" width="600" height="1298" alt="iPhone 主畫面上的 Dailies 小工具" loading="lazy">
-        <img src="/img/app/zh-hant/topics.jpg" width="600" height="1298" alt="在 Dailies 選擇主題，例如平靜和自信" loading="lazy">
-        <img src="/img/app/zh-hant/notifications.jpg" width="600" height="1298" alt="一句 Dailies 的句子以通知送達" loading="lazy">
       </div>
     </div>
   </section>
@@ -762,6 +823,33 @@ html:lang(zh-Hant) .fc span{line-height:1.45}
   const q0 = SETS[0].quotes[0];
   qText.textContent = '\u300C' + q0.t + '\u300D';
   qAttr.textContent = attr(q0);
+})();
+
+/* The reviews switch by themselves every five seconds. An arrow or a swipe
+   starts the five seconds again. They hold still only while the keyboard is on
+   an arrow, so that reader can take their time. */
+(function(){
+  const list = document.getElementById('review-list');
+  const items = [...list.children];
+  const back = document.documentElement.dir === 'rtl' ? 1 : -1;
+  let at = 0, timer;
+
+  function go(step){
+    items[at].classList.remove('on');
+    at = (at + step + items.length) % items.length;
+    items[at].classList.add('on');
+    clearInterval(timer);
+    timer = setInterval(()=>{ if(!document.querySelector('.review-go:focus-visible')) go(1); }, 5000);
+  }
+  document.getElementById('review-prev').addEventListener('click', ()=>go(-1));
+  document.getElementById('review-next').addEventListener('click', ()=>go(1));
+  let x0 = 0;
+  list.addEventListener('touchstart', e=>{ x0 = e.touches[0].clientX; }, {passive:true});
+  list.addEventListener('touchend', e=>{
+    const d = e.changedTouches[0].clientX - x0;
+    if(Math.abs(d) > 40) go(d > 0 ? back : -back);
+  });
+  go(0);
 })();
 </script>
 <script src="/analytics.js"></script>
